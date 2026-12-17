@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shouman Live | شومان لايف — أخبار الأردن وفلسطين والمنطقة</title>
+<meta name="description" content="شومان لايف: أخبار الأردن وفلسطين وغزة والمنطقة لحظة بلحظة. عاجل وفيديو. تابعونا على تلغرام.">
+<meta property="og:title" content="Shouman Live | شومان لايف">
+<meta property="og:description" content="أخبار الأردن وفلسطين والمنطقة لحظة بلحظة — تابعونا على تلغرام">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://shoumanlive.github.io/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+  :root { --wine:#6d1a2a; --wine-d:#4a0f1b; --ink:#1b1b1f; --muted:#6b6b74; --line:#ececf0; --bg:#f7f6f4; --gold:#f2c230; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:'Noto Kufi Arabic', system-ui, sans-serif; background:var(--bg); color:var(--ink); line-height:1.8; }
+  header { background:linear-gradient(135deg,var(--wine),var(--wine-d)); color:#fff; padding:22px 16px 18px; border-bottom:4px solid var(--gold); }
+  .wrap { max-width:760px; margin:0 auto; }
+  .brand { display:flex; align-items:center; gap:12px; }
+  .dot { width:12px; height:12px; border-radius:50%; background:var(--gold); box-shadow:0 0 0 4px rgba(242,194,48,.25); flex:none; }
+  h1 { margin:0; font-size:26px; font-weight:800; letter-spacing:.2px; }
+  .sub { margin:4px 0 0; opacity:.85; font-size:14px; }
+  .tg { display:inline-flex; align-items:center; gap:8px; margin-top:14px; background:#fff; color:var(--wine); text-decoration:none; font-weight:800; padding:9px 18px; border-radius:999px; font-size:15px; }
+  .tg:hover { background:var(--gold); color:var(--wine-d); }
+  main { padding:18px 12px 40px; }
+  .post { background:#fff; border:1px solid var(--line); border-radius:14px; margin:0 0 14px; overflow:hidden; }
+  .post .body { padding:14px 16px 12px; white-space:pre-line; font-size:16px; }
+  .post img, .post video { display:block; width:100%; max-height:520px; object-fit:cover; background:#000; }
+  .meta { display:flex; justify-content:space-between; align-items:center; gap:10px; padding:8px 16px 12px; color:var(--muted); font-size:12.5px; border-top:1px solid var(--line); }
+  .meta a { color:var(--wine); text-decoration:none; font-weight:600; }
+  .tag { display:inline-block; background:#c0182b; color:#fff; font-size:12px; font-weight:800; padding:2px 10px; border-radius:6px; margin-bottom:6px; }
+  .empty { text-align:center; color:var(--muted); padding:40px 0; }
+  footer { text-align:center; color:var(--muted); font-size:13px; padding:0 12px 30px; }
+  footer a { color:var(--wine); font-weight:600; text-decoration:none; }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <div class="brand"><span class="dot"></span><h1>شومان لايف · Shouman Live</h1></div>
+    <p class="sub">أخبار الأردن وفلسطين والمنطقة لحظة بلحظة</p>
+    <a class="tg" href="https://t.me/shoumanm" rel="noopener">📣 تابعونا على تلغرام</a>
+  </div>
+</header>
+<main class="wrap" id="feed">
+  <noscript><p class="empty">آخر الأخبار على قناتنا في تلغرام: <a href="https://t.me/shoumanm">t.me/shoumanm</a></p></noscript>
+  <p class="empty" id="loading">جاري تحميل آخر الأخبار…</p>
+</main>
+<footer>كل الأخبار أولاً بأول على <a href="https://t.me/shoumanm">قناتنا في تلغرام</a></footer>
+<script>
+(function () {
+  var feed = document.getElementById('feed');
+  function esc(s) { return String(s || '').replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
+  function when(iso) {
+    try { return new Date(iso).toLocaleString('ar', { timeZone: 'Asia/Amman', day: 'numeric', month: 'long', hour: 'numeric', minute: '2-digit' }); }
+    catch (e) { return ''; }
+  }
+  fetch('posts.json?t=' + Date.now(), { cache: 'no-store' })
+    .then(function (r) { return r.json(); })
+    .then(function (data) {
+      var posts = (data && data.posts) || [];
+      document.getElementById('loading').remove();
+      if (!posts.length) { feed.insertAdjacentHTML('beforeend', '<p class="empty">لا أخبار بعد — تابعونا على تلغرام</p>'); return; }
+      posts.forEach(function (p) {
+        var text = String(p.text || '');
+        var urgent = /عاجل|🚨/.test(text);
+        var media = '';
+        if (p.photo) media = '<img loading="lazy" src="' + esc(p.photo) + '" alt="">';
+        var html = '<article class="post">' + media +
+          '<div class="body">' + (urgent ? '<span class="tag">عاجل</span><br>' : '') + esc(text) + '</div>' +
+          '<div class="meta"><span>' + esc(when(p.at)) + '</span>' +
+          (p.video ? '<a href="https://t.me/shoumanm" rel="noopener">🎬 شاهد الفيديو على تلغرام</a>' : '<a href="https://t.me/shoumanm" rel="noopener">تلغرام ←</a>') +
+          '</div></article>';
+        feed.insertAdjacentHTML('beforeend', html);
+      });
+    })
+    .catch(function () {
+      var l = document.getElementById('loading');
+      if (l) l.innerHTML = 'آخر الأخبار على قناتنا في تلغرام: <a href="https://t.me/shoumanm">t.me/shoumanm</a>';
+    });
+})();
+</script>
+</body>
+</html>
