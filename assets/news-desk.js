@@ -37,7 +37,8 @@ const places=[
  ['cd','الكونغو',-2.8,23.7,'الكونغو|كونغولي'],
  ['il','أخبار الكيان',31.4,35,'الكيان|تل ابيب|نتنياهو|الكنيست']
 ].map(([id,label,lat,lon,rx])=>({id,label,lat,lon,test:new RegExp(tidy(rx),'u')}));
-const locate=p=>places.filter(x=>x.test.test(tidy(title(p))));
+const locationCache=new WeakMap();
+const locate=p=>{if(!p||typeof p!=='object')return [];if(locationCache.has(p))return locationCache.get(p);const h=tidy(title(p)),out=places.filter(x=>x.test.test(h));locationCache.set(p,out);return out};
 const uniq=rows=>{const m=new Map();for(const p of rows||[])if(p&&typeof p.text==='string'&&/^(?:w)?\d+$/.test(key(p))&&!m.has(key(p)))m.set(key(p),p);return [...m.values()].sort((a,b)=>(Date.parse(b.at)||0)-(Date.parse(a.at)||0))};
 const filter=(rows,{query='',place='',from='',to=''}={})=>uniq(rows).filter(p=>{let dt=dateKey(p.at);return (!query||tidy(p.text).includes(tidy(query.trim())))&&(!place||locate(p).some(x=>x.id===place))&&(!from||dt>=from)&&(!to||dt<=to)});
 let history=[];
@@ -71,7 +72,7 @@ let archiveRows=[],loaded=false,loading=false,limit=20;
 async function loadArchive(){
  if(loaded||loading)return;loading=true;
  const status=$('#desk-archive-state');status.textContent='تحميل فهرس الأرشيف…';
- try{const r=await fetch('/archive-index.json');if(!r.ok)throw Error('archive');const d=await r.json();archiveRows=Array.isArray(d.posts)?d.posts:[];loaded=true}catch{status.textContent='تعذر تحميل الفهرس، ستظهر الأخبار الحالية فقط.'}finally{loading=false;renderArchive()}
+ try{const controller=new AbortController();const timeout=setTimeout(()=>controller.abort(),6000);let r;try{r=await fetch('/archive-index.json',{signal:controller.signal})}finally{clearTimeout(timeout)}if(!r.ok)throw Error('archive');const d=await r.json();archiveRows=Array.isArray(d.posts)?d.posts:[];loaded=true}catch{status.textContent='تعذر تحميل الفهرس، ستظهر الأخبار الحالية فقط.'}finally{loading=false;renderArchive()}
 }
 const current=()=>Array.isArray(window.shoumanPosts)?window.shoumanPosts:[];
 function renderArchive(){
@@ -83,10 +84,11 @@ function renderArchive(){
  $('#desk-archive-more').hidden=rows.length<=limit;
 }
 let map=null,group=null,mapLoading=false,mapId='',mapSig='';
+let bucketFeed=null,bucketCache=[];
 function mapBuckets(){
- const rows=current(),latest=rows.reduce((m,p)=>Math.max(m,Date.parse(p.at)||0),0);
+ const rows=current();if(rows===bucketFeed)return bucketCache;bucketFeed=rows;const latest=rows.reduce((m,p)=>Math.max(m,Date.parse(p.at)||0),0);
  const live=rows.filter(p=>(Date.parse(p.at)||0)>=latest-24*3600000);
- return places.map(place=>({place,rows:live.filter(p=>locate(p).some(x=>x.id===place.id))})).filter(x=>x.rows.length).sort((a,b)=>b.rows.length-a.rows.length);
+ bucketCache=places.map(place=>({place,rows:live.filter(p=>locate(p).some(x=>x.id===place.id))})).filter(x=>x.rows.length).sort((a,b)=>b.rows.length-a.rows.length);return bucketCache;
 }
 function selectMap(id){mapId=id;renderMapResults();const b=mapBuckets().find(x=>x.place.id===id);if(b&&map)map.setView([b.place.lat,b.place.lon],5,{animate:false})}
 function renderMapResults(){
@@ -106,13 +108,13 @@ function drawMap(){
    marker.bindPopup(popup);marker.on('click',()=>{mapId=b.place.id;renderMapResults()});marker.addTo(group);
  }
 }
-function asset(tag,attrs){return new Promise((resolve,reject)=>{const el=document.createElement(tag);Object.assign(el,attrs);el.onload=resolve;el.onerror=reject;document.head.append(el)})}
+function asset(tag,attrs){return new Promise((resolve,reject)=>{const el=document.createElement(tag);Object.assign(el,attrs);const t=setTimeout(()=>{el.remove();reject(Error('Map resource timeout'))},6500);el.onload=()=>{clearTimeout(t);resolve()};el.onerror=()=>{clearTimeout(t);el.remove();reject(Error('Map resource unavailable'))};document.head.append(el)})}
 async function initMap(){
  renderMapResults();if(map){setTimeout(()=>map.invalidateSize(),60);return}if(mapLoading)return;mapLoading=true;
  const status=$('#desk-map-status');
  try{
  if(!window.L){await Promise.all([asset('link',{rel:'stylesheet',href:'https://unpkg.com/leaflet@1.9.4/dist/leaflet.css',integrity:'sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=',crossOrigin:'anonymous'}),asset('script',{src:'https://unpkg.com/leaflet@1.9.4/dist/leaflet.js',integrity:'sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=',crossOrigin:'anonymous'})])}
- map=window.L.map('desk-map',{scrollWheelZoom:false,minZoom:2,maxZoom:8}).setView([29,38],3);
+ $('#desk-map').hidden=false;map=window.L.map('desk-map',{scrollWheelZoom:false,dragging:!matchMedia('(pointer: coarse)').matches,minZoom:2,maxZoom:8}).setView([29,38],3);
  window.L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:8,attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'}).addTo(map);
  group=window.L.layerGroup().addTo(map);drawMap();status.textContent='دوائر تقريبية للمناطق المذكورة في العناوين، لا تمثّل مواقع الحوادث الدقيقة.';
  }catch{status.textContent='تعذر تحميل الخريطة؛ اختر المنطقة من القائمة لعرض أخبارها.';$('#desk-map').hidden=true}finally{mapLoading=false}
@@ -120,7 +122,7 @@ async function initMap(){
 function initHome(){
  if(!$('#desk-archive'))return;
  const select=$('#desk-country');for(const p of places){const o=node('option','',p.label);o.value=p.id;select.append(o)}
- for(const id of ['desk-q','desk-country','desk-from','desk-to'])$('#'+id).addEventListener('input',()=>{limit=20;renderArchive()});
+ let filterTimer;for(const id of ['desk-q','desk-country','desk-from','desk-to'])$('#'+id).addEventListener('input',()=>{clearTimeout(filterTimer);filterTimer=setTimeout(()=>{limit=20;renderArchive()},90)});
  $('#desk-archive-more').onclick=()=>{limit+=20;renderArchive()};
  $('#desk-archive').addEventListener('toggle',e=>{if(e.target.open)loadArchive()});
  $('#desk-map-panel').addEventListener('toggle',e=>{if(e.target.open)initMap()});
