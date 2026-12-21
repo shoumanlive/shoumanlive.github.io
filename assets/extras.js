@@ -292,7 +292,8 @@
     let w, h;
     if (vertical) { h = H; w = Math.round(h * 9 / 16); }
     else { w = Wmax; h = Math.round(w * 9 / 16); if (h > H) { h = H; w = Math.round(h * 16 / 9); } }
-    box.append(fbPlayer(v, w, h), el('span', 'tag', 'آخر فيديو لمصطفى'));
+    const player = fbPlayer(v, w, h); player.className = vertical ? 'ed-tall' : 'ed-wide';
+    box.append(player, el('span', 'tag', 'آخر فيديو للدكتور مصطفى'));
     screen.replaceChildren(box);
     screenVideo = v.id;
     if (caption) {
@@ -324,35 +325,29 @@
   function renderVideos() {
     const sec = videosSection();
     const row = sec.querySelector('.x-vrow');
-    row.replaceChildren(...fbList.slice(0, 6).map(v => {
-      const card = el('a', 'x-v');
-      card.href = v.url; card.target = '_blank'; card.rel = 'noopener noreferrer';
-      const th = el('div', 'thumb' + (v.photo ? ' has-photo' : ''));
-      if (v.photo) { const img = el('img'); img.alt = ''; img.loading = 'lazy'; img.referrerPolicy = 'no-referrer'; img.src = v.photo; img.onerror = () => img.remove(); th.append(img); }
-      card.append(el('span', 'src', 'فيسبوك'), th, el('h3', '', v.title || 'فيديو جديد لمصطفى شومان'), el('small', '', ago(v.at)));
-      card.onclick = e => {
-        if (e.ctrlKey || e.metaKey) return;
-        const dlg = $('#player');
-        if (!dlg || typeof dlg.showModal !== 'function') return;
-        e.preventDefault();
-        const holder = dlg.querySelector('#frame');
-        holder.replaceChildren();
-        isVertical(v).then(vertical => {
-          const maxW = Math.min(640, Math.round(innerWidth * 0.9) - 40);
-          let w, h;
-          if (vertical) { h = Math.min(Math.round(innerHeight * 0.72), 640); w = Math.round(h * 9 / 16); if (w > maxW) { w = maxW; h = Math.round(w * 16 / 9); } }
-          else { w = maxW; h = Math.round(w * 9 / 16); }
-          const f = fbPlayer(v, w, h);
-          f.className = 'x-dlgplay';
-          holder.replaceChildren(f);
-        });
-        const o = dlg.querySelector('#original');
-        if (o) { o.href = v.url; o.textContent = 'صفحة الفيديو على فيسبوك ↖'; }
-        dlg.showModal();
-        count('fb-video', 'fb' + v.id + '|' + (v.title || 'فيديو فيسبوك').slice(0, 80));
-      };
+    // Keep existing players mounted when the feed changes, and use Facebook's native play control.
+    const old = new Map([...row.children].map(card => [card.dataset.videoId, card]));
+    const cards = fbList.slice(0, 6).map(v => {
+      const key = String(v.id || v.url);
+      if (old.has(key)) return old.get(key);
+      const card = el('article', 'x-v');
+      card.dataset.videoId = key;
+      const stage = el('div', 'ed-video-stage');
+      const title = el('h3', '', v.title || 'فيديو جديد للدكتور مصطفى شومان');
+      const link = el('a', 'ed-original', 'شاهد على فيسبوك');
+      link.href = v.url; link.target = '_blank'; link.rel = 'noopener noreferrer';
+      card.append(stage, el('span', 'src', 'فيسبوك'), title, el('small', '', ago(v.at)), link);
+      isVertical(v).then(vertical => {
+        const f = fbPlayer(v, vertical ? 300 : 480, vertical ? 533 : 270);
+        f.loading = 'lazy'; f.className = vertical ? 'ed-tall' : 'ed-wide';
+        f.removeAttribute('style');
+        stage.replaceChildren(f);
+      });
       return card;
-    }));
+    });
+    // Moving or replacing an iframe can restart playback: leave existing order alone unless it changed.
+    const next = cards.map(c => c.dataset.videoId).join('|');
+    if (row.dataset.ids !== next) { row.replaceChildren(...cards); row.dataset.ids = next; }
     row.hidden = !fbList.length;
   }
   function tiktokBlock() {
