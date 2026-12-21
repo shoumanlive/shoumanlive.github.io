@@ -1,0 +1,10 @@
+# The newsroom publisher owns index.html and posts.json in the source tree.
+# Only the stable newsroom template owns /index.html in the built site.
+theme: null
+readme_index:
+  enabled: false
+exclude:
+  - index.html
+  - README.md
+  - CNAME
+data_dir: "."
