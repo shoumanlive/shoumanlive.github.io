@@ -133,3 +133,15 @@ html.x-light #lead a,html.x-light #playlist a{border-color:#dce1e6}
 /* Complete headline and verified media layout; no invented image placeholders. */
 .cards h3,.cards article.np h3,#lead b,#playlist b,.results b,.app-story-nav b{display:block;-webkit-line-clamp:unset;overflow:visible;white-space:normal;overflow-wrap:anywhere;text-overflow:clip}
 .reader-source-media{margin:1rem 0}.reader-source-media img{display:block;max-width:100%;height:auto;border-radius:12px}.reader-source-media figcaption{font-size:.85rem;opacity:.8;margin-top:.35rem}.reader-permalink{display:inline-block;margin:.5rem 0;font-weight:700}
+
+/* Small-screen reading rhythm: real text cards, stable image boxes, progressive lists. */
+#more-news,#more-videos{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin:16px 0 6px}
+#more-news button,#more-videos button{font:inherit;font-weight:800;border:1px solid #798797;border-radius:10px;padding:10px 22px;min-height:44px;background:transparent;color:inherit;cursor:pointer}
+#more-news button[hidden],#more-videos button[hidden]{display:none}
+.cards article.np>a{padding-top:10px}
+.cards article.np h3{min-height:0}
+.cards article{min-width:0}
+@media(max-width:760px){.cards article,.cards article:hover,.cards article:focus-within{transform:none!important;transition:none!important}.cards h3,.cards article.np h3{line-height:1.6;overflow-wrap:anywhere}.cards article.np{min-height:120px}#reader,#finder,#player{max-width:calc(100vw - 16px);max-height:calc(100dvh - 24px);overscroll-behavior:contain}#topics{overscroll-behavior-x:contain}}
+@media(prefers-reduced-motion:reduce){.thumb img{transition:none!important}}
+
+#finder .more-results{width:100%;min-height:44px;font:inherit;font-weight:800;color:inherit;background:transparent;border:1px solid #798797;border-radius:10px;margin-block:10px;cursor:pointer}

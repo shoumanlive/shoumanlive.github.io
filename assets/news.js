@@ -19,7 +19,7 @@
   const clock = new Intl.DateTimeFormat('en-GB', {hour:'2-digit',minute:'2-digit', timeZone:'Asia/Amman'});
   const date = new Intl.DateTimeFormat('ar-JO', {day:'numeric',month:'long',year:'numeric',timeZone:'Asia/Amman'});
   const key = 'shouman:saved:v1';
-  let posts = [], saved = [], topic = 0, start = 0, expanded = false, stamp = '', savedOnly = false;
+  let posts = [], saved = [], topic = 0, start = 0, expanded = false, expandedLimit = 20, videoLimit = 10, stamp = '', savedOnly = false;
   try { saved = normalize(JSON.parse(localStorage.getItem(key) || '[]'),false); } catch { /* Private browsing. */ }
 
   function el(tag, text, cls) {
@@ -64,8 +64,8 @@
     img.decoding = 'async';
     img.fetchPriority = 'low';
     img.referrerPolicy = 'no-referrer';
-    img.onload = () => parent.classList.add('has-photo');
-    img.onerror = () => { img.remove(); if(parent.classList.contains('reader-source-media')||parent.dataset.hideBroken==='1')parent.remove(); };
+    img.onload = () => { parent.classList.add('has-photo'); parent.closest('.cards article')?.classList.remove('np'); };
+    img.onerror = () => { img.remove(); if(parent.classList.contains('reader-source-media')||parent.dataset.hideBroken==='1'){parent.closest('.cards article')?.classList.add('np');parent.remove();} };
     img.src = p.photo;
     parent.append(img);
   }
@@ -154,13 +154,13 @@
     a.append(info);
     return a;
   }
-  function cards(s, entries) {
+  function cards(s, entries, append=false) {
     const fragment = document.createDocumentFragment();
     for (const p of entries) {
       const card = el('article', '', p.video ? 'movie' : '');
       const a = anchor(p, false);
       const t = thumb(p, card);
-      if (t) a.append(t);
+      if (t) a.append(t); else card.classList.add('np');
       a.append(el('h3', title(p)), timestamp(p));
       card.append(a);
       // Dec 21, 2026: one-tap WhatsApp share on every story card.
@@ -179,7 +179,7 @@
       fragment.append(card);
     }
     if (!entries.length) fragment.append(el('p', 'لا توجد أخبار في هذا القسم حالياً.'));
-    $(s).replaceChildren(fragment);
+    if(append) $(s).append(fragment); else $(s).replaceChildren(fragment);
   }
 
   function read(p) {
@@ -245,18 +245,21 @@
   }
   window.shoumanRead = read;
   const fold = s => s.trim().toLowerCase().replace(/[أإآ]/g,'ا').replace(/[\u064b-\u065fـ]/g, '');
+  let resultLimit=24, searchTimer;
   function results() {
     const q = fold(input.value);
     const found = (savedOnly ? saved : posts).filter(p => fold(p.text).includes(q));
     const box = $('#finder .results');
-    box.replaceChildren(...found.map(p => row(p, false)));
+    box.replaceChildren(...found.slice(0,resultLimit).map(p => row(p, false)));
+    if(found.length>resultLimit){const moreResults=el('button','عرض المزيد من النتائج','more-results');moreResults.type='button';moreResults.onclick=()=>{resultLimit+=24;results()};box.append(moreResults)}
     if (!found.length) box.append(el('p', savedOnly && !saved.length ? 'لا توجد أخبار محفوظة بعد.' : 'لا توجد نتائج.'));
   }
-  input.oninput = results;
+  input.oninput = ()=>{clearTimeout(searchTimer);resultLimit=24;searchTimer=setTimeout(results,120)};
   for (const action of document.querySelectorAll('[data-action]')) action.onclick = () => {
     savedOnly = action.dataset.action === 'saved';
     $('#finder h2').textContent = savedOnly ? 'الأخبار المحفوظة' : 'البحث في الأخبار';
     input.value = '';
+    resultLimit=24;clearTimeout(searchTimer);
     results();
     finder.showModal();
     finder.scrollTop = 0;
@@ -477,16 +480,21 @@
     return topics[i][2].test(p.text);
   }) : posts;
   const more = el('button', 'عرض المزيد من الأخبار');
-  $('#more-news').append(more);
+  const less = el('button','عرض أقل'); less.hidden=true; less.type='button';
+  const videoMore = el('button','عرض المزيد من الفيديوهات'); videoMore.type='button'; videoMore.hidden=true;
+  $('#more-videos').append(videoMore);
+  function videoCards(append=false){ const videos=posts.filter(p=>p.video); const existing=append?$('#video .cards').querySelectorAll('article').length:0; cards('#video .cards',videos.slice(existing,videoLimit),append); videoMore.hidden=videoLimit>=videos.length; }
+  videoMore.onclick=()=>{videoLimit+=10;videoCards(true)};
+  $('#more-news').append(more,less);
   function carousel(direction = 0) {
     const list = filtered(topic);
     const pages = Math.max(1,Math.ceil(list.length / 5));
     start = ((start/5 + direction + pages) % pages) * 5;
-    cards('#stories', expanded ? list : list.slice(start,start+5));
+    cards('#stories', expanded ? list.slice(0,expandedLimit) : list.slice(start,start+5));
     $('#stories').classList.toggle('expanded', expanded);
     $('#stories').scrollLeft = 0;
-    more.hidden = list.length <= 5;
-    more.textContent = expanded ? 'عرض أقل' : 'عرض المزيد من الأخبار';
+    more.hidden = expanded ? expandedLimit>=list.length : list.length<=5;
+    less.hidden = !expanded;
     for (const b of document.querySelectorAll('.rail button')) b.disabled = list.length <= 5 || expanded;
     document.querySelectorAll('#topics button').forEach((b,i) => {
       b.classList.toggle('active', topic === i);
@@ -496,11 +504,10 @@
   $('.next').onclick = () => carousel(1);
   $('.prev').onclick = () => carousel(-1);
   more.onclick = () => {
-    expanded = !expanded;
-    start = 0;
-    carousel();
-    if (!expanded) $('#latest').scrollIntoView();
+    if(!expanded){ expanded=true; expandedLimit=20; start=0; carousel(); }
+    else { const list=filtered(topic), previous=expandedLimit; expandedLimit+=20; cards('#stories',list.slice(previous,expandedLimit),true); more.hidden=expandedLimit>=list.length; }
   };
+  less.onclick=()=>{expanded=false;expandedLimit=20;start=0;carousel();$('#latest').scrollIntoView()};
   topics.forEach(([icon, label],i) => {
     const b = el('button');
     const badge = el('i');
@@ -516,7 +523,7 @@
       }
     } else badge.textContent = icon;
     b.append(badge,label);
-    b.onclick = () => { topic = i; start = 0; expanded = false; carousel(); };
+    b.onclick = () => { topic = i; start = 0; expanded = false; expandedLimit=20; carousel(); };
     $('#topics').append(b);
   });
   const menu = $('#sections');
@@ -559,7 +566,7 @@
     else $('.allvideos').href = '#video';
     headlines();
     carousel();
-    cards('#video .cards', videos);
+    videoCards();
     cards('#popular .cards', posts.filter(p => p.views > 0).sort((a,b) => b.views-a.views).slice(0,5));
     ['palestine','jordan','region'].forEach((s,i) => cards('#'+s+' .cards', filtered(i+1).slice(0,5)));
     if (finder.open) results();
