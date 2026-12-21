@@ -100,3 +100,19 @@ html.x-light #lead a,html.x-light #playlist a{border-color:#dce1e6}
 #live .replay.no-photo:hover .play{transform:translate(-50%,-50%) scale(1.06);background:#3f5872}
 @media(min-width:1001px){.hero>#live,.hero>.panel{height:clamp(400px,34vw,540px)}.hero .screen{flex:1;min-height:0}.hero #playlist,.hero #lead{overflow:auto;scrollbar-width:thin;grid-template-rows:none;grid-auto-rows:minmax(54px,1fr)}.hero #playlist a{padding:7px 9px}.hero #lead a{padding:9px 12px}.hero #playlist b{line-height:1.35}.hero #playlist time{font-size:12px}.allvideos{flex:none}}
 @media(prefers-reduced-motion:reduce){#live .replay.no-photo:hover .play{transform:translate(-50%,-50%)!important}}
+
+/* Complete headlines, real source media, and visibly identified fallback when none exists. */
+.cards h3,.cards article.np h3,#lead b,#playlist b,.results b{display:block!important;-webkit-line-clamp:unset!important;overflow:visible!important;white-space:normal;overflow-wrap:break-word}
+.cards h3{min-height:2.8em}
+#lead a,#playlist a{min-height:fit-content}
+.hero #playlist,.hero #lead{grid-auto-rows:minmax(min-content,1fr)}
+.news-media-fallback{position:absolute;inset:0;display:grid;align-content:center;justify-items:center;gap:3px;text-align:center;padding:8px;background:radial-gradient(ellipse at 20% 10%,#3a5268,transparent 70%),linear-gradient(135deg,#0e1b2c,#233849);color:#eee2c5}
+.news-media-fallback strong{font-size:clamp(12px,1.3vw,16px);line-height:1.4}
+.news-media-fallback small{font-size:10px;color:#c6d3df}
+.thumb img{z-index:1}
+.thumb.has-photo .news-media-fallback,.thumb:not(.has-photo) .news-media-credit{display:none}
+.news-media-credit{position:absolute;bottom:4px;right:4px;z-index:3;background:#0c182bdb;color:white;padding:3px 6px;border-radius:4px;font-size:10px}
+#lead .news-media-fallback small,#playlist .news-media-fallback small,.results .news-media-fallback small{display:none}
+#lead .news-media-fallback strong,#playlist .news-media-fallback strong,.results .news-media-fallback strong{font-size:10px}
+.movie .thumb:after{z-index:3}
+#live:not(.is-live) #onair-caption a{white-space:normal;display:block;overflow:visible;-webkit-line-clamp:unset}
