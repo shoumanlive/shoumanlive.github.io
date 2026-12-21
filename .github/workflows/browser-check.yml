@@ -1,0 +1,33 @@
+name: Mobile and desktop browser checks
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'home.html'
+      - 'assets/news.js'
+      - 'assets/signature.css'
+      - '.github/browser-check.cjs'
+      - '.github/workflows/browser-check.yml'
+  schedule:
+    - cron: '43 10 * * *'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: shouman-browser-check
+  cancel-in-progress: true
+jobs:
+  browse:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Install browser automation
+        run: |
+          npm install --no-save --no-package-lock playwright@1.51.1
+          npx playwright install --with-deps chromium
+      - name: Verify public site with news-server requests blocked
+        run: node .github/browser-check.cjs
