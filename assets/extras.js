@@ -114,7 +114,14 @@
     setTimeout(async () => {
       if (done || tryOpen()) return;
       const archive = await timedJson('/archive-index.json');
-      const match = archive?.posts?.find(x => String(x.msg || x.id) === wanted);
+      let match = archive?.posts?.find(x => String(x.msg || x.id) === wanted);
+      if(!match&&!done){
+        const lookup=await timedJson('/archive-days/lookup.json'),date=lookup?.[wanted];
+        if(/^\d{4}-\d{2}-\d{2}$/.test(date||'')){
+          const shard=await timedJson('/archive-days/'+date+'.json');
+          match=shard?.posts?.find(x=>String(x.msg||x.id)===wanted);
+        }
+      }
       if (match && openStory({...match,id:wanted,msg:/^\d+$/.test(wanted)?wanted:'',text:String(match.text||'')})) return;
       if (done || tryOpen()) return;
       if (/^\d+$/.test(wanted)) {

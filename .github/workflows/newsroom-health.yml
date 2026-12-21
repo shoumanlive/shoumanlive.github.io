@@ -17,7 +17,7 @@ jobs:
         shell: bash
         run: |
           python3 - <<'PY'
-          import json, time, urllib.request, urllib.parse, xml.etree.ElementTree as ET
+          import json, re, html as html_lib, time, urllib.request, urllib.parse, xml.etree.ElementTree as ET
           from concurrent.futures import ThreadPoolExecutor
           from datetime import datetime, timezone
           
@@ -70,11 +70,36 @@ jobs:
                           html,_,seconds=get(url)
                           if b"<h1" not in html or b"NewsArticle" not in html:
                               issues.append(f"Article content or metadata missing: {url}")
+                          heading=re.search(r"<h1[^>]*>(.*?)</h1>",html.decode("utf-8","replace"),re.S|re.I)
+                          if heading:
+                              title=html_lib.unescape(re.sub(r"<[^>]+>","",heading.group(1))).strip()
+                              if title.endswith((":", "：", "…")): warnings.append(f"Incomplete source headline: {url}")
                           if seconds>4: warnings.append(f"Slow article: {url} ({seconds:.1f}s)")
                       except Exception as err: issues.append(f"Article unavailable: {url}: {err}")
                   with ThreadPoolExecutor(max_workers=3) as pool: list(pool.map(verify_article,selected))
               except Exception as err: issues.append(f"Invalid sitemap: {err}")
           
+          manifest=required("/archive-days/manifest.json")
+          if manifest:
+              try:
+                  arc=json.loads(manifest)
+                  days=arc["days"]
+                  if not days or sum(int(d["count"]) for d in days)!=int(arc["total"]): raise ValueError("inconsistent counts")
+                  oldest=days[-1]["date"]
+                  if not re.fullmatch(r"\d{4}-\d{2}-\d{2}",oldest): raise ValueError("invalid archive date")
+                  shard=required("/archive-days/"+oldest+".json")
+                  if shard:
+                      oldest_rows=json.loads(shard)["posts"]
+                      if len(oldest_rows)!=int(days[-1]["count"]): raise ValueError("archive day count mismatch")
+                      key=str(oldest_rows[-1]["id"])
+                      if not re.fullmatch(r"(?:w)?\d+",key): raise ValueError("invalid article id")
+                      archived=required("/news/"+key)
+                      if archived and b"<h1" not in archived: issues.append("Old archived article did not return a full story")
+                  print(f"Archive: {arc['total']} published stories across {len(days)} days.")
+              except Exception as err: issues.append(f"Invalid permanent archive: {err}")
+          if isinstance(rows,list) and rows:
+              missing=sum(1 for p in rows if not p.get("photo") or p.get("real") is False)
+              print(f"Source media coverage: {len(rows)-missing}/{len(rows)} supplied photos; {missing} text-only or no verified photo.")
           # Check a handful of genuine supplied photos only. Never invoke live-feed/push webhooks
           # or start external video players; this keeps the health check inexpensive.
           images=[]
