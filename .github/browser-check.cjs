@@ -4,7 +4,7 @@ const SITE='https://shoumanlive.com';
 const sleep=ms=>new Promise(r=>setTimeout(r,ms));
 async function waitForRelease(){
  for(let i=0;i<14;i++){
-  try{const r=await fetch(SITE+'/?browser-check='+Date.now(),{signal:AbortSignal.timeout(12000)});if(r.ok&&(await r.text()).includes('assets/extras.js?v=x10'))return;}catch{}
+  try{const r=await fetch(SITE+'/?browser-check='+Date.now(),{signal:AbortSignal.timeout(12000)});if(r.ok&&(await r.text()).includes('assets/news-desk.js?v=5'))return;}catch{}
   await sleep(12000);
  }
  throw Error('Current release is not visible on public homepage');
@@ -18,6 +18,8 @@ async function waitForRelease(){
   const context=await browser.newContext({viewport:{width,height:width<500?844:920},isMobile:width<500,hasTouch:width<500,deviceScaleFactor:1,serviceWorkers:'block',reducedMotion:'reduce'});
   // Verify the static site is usable during server outages without contacting the news server.
   await context.route('**/webhook/**',route=>route.abort());
+  let archiveManifestAttempts=0;
+  await context.route('**/archive-days/manifest.json',route=>++archiveManifestAttempts===1?route.abort():route.continue());
   const page=await context.newPage();const errors=[];page.on('pageerror',error=>errors.push(error.stack||error.message));
   try{
    const start=Date.now(),response=await page.goto(SITE+'/',{waitUntil:'domcontentloaded',timeout:45000});
@@ -52,10 +54,11 @@ async function waitForRelease(){
    await page.locator('#finder input').fill('');await page.locator('#finder .results a').first().waitFor({timeout:5000});await page.locator('#finder .close').click();
    await page.locator('#desk-archive summary').click();
    await page.locator('#desk-archive-list a').first().waitFor({timeout:15000});
-   await page.waitForFunction(()=>document.querySelector('#desk-archive-state')?.textContent.includes('إجمالي الأرشيف'),null,{timeout:15000});
+   await page.waitForFunction(()=>document.querySelector('#desk-archive-state')?.textContent.includes('إجمالي الأرشيف'),null,{timeout:25000}).catch(async error=>{const state=await page.locator('#desk-archive-state').innerText();throw Error('Archive manifest unavailable: '+state+' ('+error.message+')')});
    await page.locator('#desk-q').fill('اختبار-لا-وجود-له-123456');
    await page.waitForFunction(()=>document.querySelector('#desk-archive-list')?.textContent.includes('لا توجد'),null,{timeout:8000});
    assert(await page.locator('#desk-archive').evaluate(e=>e.open),'Archive did not open');
+   assert(archiveManifestAttempts>=2,'Missing manifest retry after simulated outage');
    await page.goto(SITE+path,{waitUntil:'domcontentloaded',timeout:30000});
    assert((await page.locator('article h1').first().innerText()).trim().length>3,'Permanent page missing headline');
    const articleOverflow=await page.evaluate(()=>document.documentElement.scrollWidth-innerWidth);assert(articleOverflow<=2,'Article overflows viewport by '+articleOverflow);
