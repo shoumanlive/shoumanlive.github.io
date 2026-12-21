@@ -3,9 +3,75 @@
 if(window.shoumanPremiumReady)return;window.shoumanPremiumReady=true;
 const $=s=>document.querySelector(s),el=(tag,cls,text)=>{const x=document.createElement(tag);if(cls)x.className=cls;if(text)x.textContent=text;return x};
 const get=key=>{try{return localStorage.getItem(key)}catch{return null}},put=(key,value)=>{try{localStorage.setItem(key,String(value))}catch{}};
-if(!document.querySelector('link[href*="premium-reader.css"]')){const style=el('link');style.rel='stylesheet';style.href='/assets/premium-reader.css?v=1';document.head.append(style);}
+if(!document.querySelector('link[href*="premium-reader.css"]')){const style=el('link');style.rel='stylesheet';style.href='/assets/premium-reader.css?v=2';document.head.append(style);}
+
+// Device-only Arabic narration. No text leaves the site for a remote synthesis service.
+let audioDispose=null;
+const speedKey='shouman:listen-rate:v1',rates=[0.75,0.9,1,1.15,1.3];
+function splitSpeech(value){
+ const clean=String(value||'').replace(/https?:\/\/[^\s]+/gi,'').replace(/[\s\u00a0]+/g,' ').trim();
+ const chunks=[];let part='';
+ for(const word of clean.split(' ')){
+   if(!word)continue;
+   if(part&&part.length+word.length>190){chunks.push(part);part=''}
+   if(word.length>190){if(part){chunks.push(part);part=''}for(let i=0;i<word.length;i+=190)chunks.push(word.slice(i,i+190));continue}
+   part+=(part?' ':'')+word;
+   if(part.length>=75&&/[.!؟؛،]$/.test(word)){chunks.push(part);part=''}
+ }
+ if(part)chunks.push(part);return chunks;
+}
+function installAudio(bar,source){
+ const chunks=splitSpeech(source);if(!chunks.length)return;
+ if(audioDispose)audioDispose();
+ const area=el('section','listen-panel'),heading=el('h3','listen-title','استمع للخبر'),status=el('p','listen-status','الصوت العربي من جهازك عند توفره.'),buttons=el('div','listen-controls');
+ area.setAttribute('aria-label','استمع للخبر');status.setAttribute('role','status');
+ const play=el('button','listen-play','▶ استمع'),stop=el('button','listen-stop','إيقاف');
+ play.type=stop.type='button';stop.disabled=true;
+ const label=el('label','listen-rate-label','السرعة'),rate=el('select','listen-rate');
+ const saved=Number(get(speedKey));rate.setAttribute('aria-label','سرعة القراءة');
+ for(const n of rates){const opt=el('option','',String(n)+'×');opt.value=String(n);rate.append(opt)}
+ rate.value=String(rates.includes(saved)?saved:1);
+ label.append(rate);buttons.append(play,stop,label);area.append(heading,buttons,status);bar.after(area);
+ const synth=window.speechSynthesis,Utterance=window.SpeechSynthesisUtterance;
+ if(!synth||typeof Utterance!=='function'){play.disabled=true;rate.disabled=true;status.textContent='هذا المتصفح لا يدعم القراءة الصوتية.';return;}
+ let mode='idle',index=0,run=0,utterance=null,voice=null;
+ function arabicVoice(){
+   const choices=synth.getVoices().filter(v=>/^ar(?:[-_]|$)/i.test(v.lang||'')&&v.localService===true);
+   return choices.find(v=>/^ar[-_]jo$/i.test(v.lang))||choices.find(v=>/^ar[-_]sa$/i.test(v.lang))||choices[0]||null;
+ }
+ function display(message){
+   play.textContent=mode==='playing'?'Ⅱ إيقاف مؤقت':mode==='paused'?'▶ استئناف':'▶ استمع';
+   play.setAttribute('aria-label',mode==='playing'?'إيقاف القراءة مؤقتاً':mode==='paused'?'استئناف القراءة الصوتية':'استمع للخبر');
+   stop.disabled=mode==='idle';
+   if(message)status.textContent=message;
+ }
+ function cancel(){run++;utterance=null;try{synth.cancel()}catch{}}
+ function reset(message){const active=mode!=='idle';mode='idle';if(active)cancel();index=0;display(message||'الصوت العربي من جهازك عند توفره.');}
+ function speak(){
+   if(mode!=='playing')return;
+   if(index>=chunks.length){mode='idle';index=0;utterance=null;display('انتهت قراءة الخبر.');return}
+   const id=++run;let u;
+   try {u=new Utterance(chunks[index]);u.lang=voice.lang;u.voice=voice;u.rate=Number(rate.value)||1;}catch{reset('تعذر بدء القراءة الصوتية.');return}
+   utterance=u;
+   u.onstart=()=>{if(id===run&&mode==='playing')display('جارٍ قراءة المقطع '+(index+1)+' من '+chunks.length);};
+   u.onend=()=>{if(id!==run||mode!=='playing')return;utterance=null;index++;speak();};
+   u.onerror=()=>{if(id===run&&mode==='playing')reset('تعذرت القراءة. جرّب مرة أخرى أو تحقق من إعدادات الصوت العربي.');};
+   display('جارٍ بدء القراءة…');
+   try{synth.speak(u)}catch{reset('تعذر بدء القراءة الصوتية.');}
+ }
+ play.onclick=()=>{
+   if(mode==='playing'){mode='paused';cancel();display('توقفت مؤقتاً. الاستئناف من بداية المقطع الحالي.');return}
+   try{voice=arabicVoice()}catch{voice=null}
+   if(!voice){display('لا يتوفر صوت عربي محلي. فعّل صوتاً عربياً في إعدادات الجهاز ثم جرّب مجدداً.');return}
+   mode='playing';speak();
+ };
+ stop.onclick=()=>reset('توقفت القراءة.');
+ rate.onchange=()=>{put(speedKey,rate.value);if(mode==='playing'){cancel();speak()}};
+ audioDispose=()=>{reset();audioDispose=null};
+}
+
 const sizeKey='shouman:reader-size:v1',focusKey='shouman:reader-focus:v1',sizes=[18,20,22,25,28];let level=sizes.includes(Number(get(sizeKey)))?sizes.indexOf(Number(get(sizeKey))):1;let focus=get(focusKey)==='1';
-function controls(root,insertBefore){
+function controls(root,insertBefore,spokenText){
  if(!root||!insertBefore)return;
  const bar=el('div','premium-controls');bar.setAttribute('role','group');bar.setAttribute('aria-label','خيارات القراءة');
  const smaller=el('button','','أ−'),larger=el('button','','أ+'),label=el('span','size-label','حجم الخط'),output=el('output','',''),toggle=el('button','focus-toggle','وضع التركيز');
@@ -13,11 +79,13 @@ function controls(root,insertBefore){
  smaller.setAttribute('aria-label','تصغير خط المقال');larger.setAttribute('aria-label','تكبير خط المقال');output.setAttribute('aria-live','polite');
  const apply=()=>{root.style.setProperty('--pr-size',sizes[level]+'px');root.classList.toggle('pr-focus',focus);toggle.setAttribute('aria-pressed',String(focus));toggle.textContent=focus?'إنهاء التركيز':'وضع التركيز';output.textContent=new Intl.NumberFormat('ar').format(sizes[level]);smaller.disabled=level===0;larger.disabled=level===sizes.length-1;};
  smaller.onclick=()=>{level=Math.max(0,level-1);put(sizeKey,sizes[level]);apply()};larger.onclick=()=>{level=Math.min(sizes.length-1,level+1);put(sizeKey,sizes[level]);apply()};toggle.onclick=()=>{focus=!focus;put(focusKey,focus?'1':'0');apply()};
- bar.append(label,smaller,output,larger,toggle);insertBefore.before(bar);apply();
+ bar.append(label,smaller,output,larger,toggle);insertBefore.before(bar);apply();installAudio(bar,spokenText);
 }
 const reader=$('#reader'),prior=window.shoumanAfterRead;
-if(reader){window.shoumanAfterRead=(p,body)=>{if(typeof prior==='function')try{prior(p,body)}catch{};const anchor=body.querySelector('img,p,.save');if(anchor)controls(reader,anchor);};}
-const article=$('main.st');if(article){article.classList.add('pr-article');const anchor=article.querySelector('article figure, article .tgpost, article .txt, article .x-share, article .follow');if(anchor)controls(article,anchor);}
+window.addEventListener('pagehide',()=>{if(audioDispose)audioDispose()});
+if(reader)reader.addEventListener('close',()=>{if(audioDispose)audioDispose()});
+if(reader){window.shoumanAfterRead=(p,body)=>{if(typeof prior==='function')try{prior(p,body)}catch{};const anchor=body.querySelector('img,p,.save');if(anchor)controls(reader,anchor,p?.text||body.querySelector('h2')?.textContent);};}
+const article=$('main.st');if(article){article.classList.add('pr-article');const anchor=article.querySelector('article figure, article .tgpost, article .txt, article .x-share, article .follow');if(anchor)controls(article,anchor,[article.querySelector('article h1')?.textContent, ...Array.from(article.querySelectorAll('article .txt p')).map(p=>p.textContent)].filter(Boolean).join('. '));}
 const panel=$('#smart-brief');if(!panel)return;
 const list=$('#brief-list'),state=$('#brief-status'),done=$('#brief-done'),more=$('#brief-more'),key='shouman:brief-edition:v1';
 let baseline=Number(get(key))||0,latest=0,limit=3,signature='';
