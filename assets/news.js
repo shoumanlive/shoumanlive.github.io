@@ -61,6 +61,8 @@
     const img = el('img');
     img.alt = '';
     img.loading = 'lazy';
+    img.decoding = 'async';
+    img.fetchPriority = 'low';
     img.referrerPolicy = 'no-referrer';
     img.onload = () => parent.classList.add('has-photo');
     img.onerror = () => img.remove();
@@ -166,6 +168,8 @@
   }
 
   function read(p) {
+    if(reader.open)window.shoumanHistory?.remember(reader.scrollTop);
+    window.shoumanHistory?.record(p);
     const body = $('#reader .body');
     body.replaceChildren(el('h2',title(p)),timestamp(p,true));
     if (p.photo) image(p, body);
