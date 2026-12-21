@@ -260,7 +260,12 @@
     const a = el('a', 'replay x-fb' + (v.photo ? '' : ' no-photo'));
     a.href = v.url; a.target = '_blank'; a.rel = 'noopener noreferrer';
     a.setAttribute('aria-label', 'شغّل فيديو مصطفى شومان: ' + (v.title || ''));
-    if (v.photo) { const img = el('img'); img.alt = ''; img.referrerPolicy = 'no-referrer'; img.src = v.photo; img.onerror = () => { img.remove(); a.classList.add('no-photo'); }; a.append(img); }
+    if (v.photo) {
+      // Dec 20, 2026: show the whole (often vertical) video picture centered, with a soft blurred fill behind it.
+      const blur = el('img', 'x-blur'); blur.alt = ''; blur.referrerPolicy = 'no-referrer'; blur.src = v.photo;
+      const img = el('img', 'x-main'); img.alt = ''; img.referrerPolicy = 'no-referrer'; img.src = v.photo; img.onerror = () => { img.remove(); blur.remove(); a.classList.add('no-photo'); };
+      a.append(blur, img);
+    }
     a.append(el('span', 'play', '▶'), el('span', 'tag', 'آخر فيديو لمصطفى'));
     a.onclick = e => {
       if (e.ctrlKey || e.metaKey) return;
