@@ -72,17 +72,60 @@ function renderHistory(){
 }
 document.addEventListener('click',e=>{const a=e.target.closest?.('a[data-v]');if(!a)return;const p=(window.shoumanPosts||[]).find(p=>key(p)===a.dataset.v)||history.find(p=>key(p)===a.dataset.v);if(p)record(p,'video')},true);
 window.addEventListener('shouman:history',renderHistory);
-let archiveRows=[],loaded=false,loading=false,limit=20;
+let archiveRows=[],rangeRows=[],manifest=null,loaded=false,loading=false,limit=20,rangeNotice='',rangeKey='',rangeRun=0;
+async function archiveJson(url){
+ const controller=new AbortController(),timer=setTimeout(()=>controller.abort(),6500);
+ try{const r=await fetch(url,{signal:controller.signal});if(!r.ok)throw Error('archive');return await r.json()}finally{clearTimeout(timer)}
+}
 async function loadArchive(){
- if(loaded||loading)return;loading=true;
- const status=$('#desk-archive-state');status.textContent='تحميل فهرس الأرشيف…';
- try{const controller=new AbortController();const timeout=setTimeout(()=>controller.abort(),6000);let r;try{r=await fetch('/archive-index.json',{signal:controller.signal})}finally{clearTimeout(timeout)}if(!r.ok)throw Error('archive');const d=await r.json();archiveRows=Array.isArray(d.posts)?d.posts:[];loaded=true}catch{status.textContent='تعذر تحميل الفهرس، ستظهر الأخبار الحالية فقط.'}finally{loading=false;renderArchive()}
+ if(loading)return;
+ if(!loaded){
+  loading=true;
+  $('#desk-archive-state').textContent='تحميل فهرس الأرشيف…';
+  try{
+    const result=await Promise.allSettled([archiveJson('/archive-index.json'),archiveJson('/archive-days/manifest.json')]);
+    if(result[0].status!=='fulfilled')throw Error('archive');
+    archiveRows=Array.isArray(result[0].value.posts)?result[0].value.posts:[];
+    manifest=result[1].status==='fulfilled'?result[1].value:null;
+    loaded=true;
+  }catch{rangeNotice='تعذر تحميل الأرشيف، ستظهر الأخبار الحالية فقط.'}finally{loading=false;}
+ }
+ if(loaded)await loadArchiveRange();
+ renderArchive();
+}
+async function loadArchiveRange(){
+ const from=$('#desk-from').value,to=$('#desk-to').value;
+ const sig=from+'|'+to;
+ if(sig===rangeKey)return;
+ rangeKey=sig;const run=++rangeRun;rangeRows=[];rangeNotice='';
+ if(!from&&!to){renderArchive();return}
+ const available=Array.isArray(manifest?.days)?manifest.days.filter(x=>/^\d{4}-\d{2}-\d{2}$/.test(x.date||'')):[];
+ if(!available.length)return;
+ const requested=available.filter(x=>(!from||x.date>=from)&&(!to||x.date<=to));
+ if(requested.length>31)rangeNotice='يظهر أحدث ٣١ يومًا من الفترة المحددة. ضيّق نطاق التاريخ للبحث في الأيام الأقدم.';
+ const baseDates=new Set(archiveRows.map(p=>dateKey(p.at)));
+ const need=requested.slice(0,31).filter(x=>!baseDates.has(x.date));
+ if(!need.length){renderArchive();return}
+ loading=true;$('#desk-archive-state').textContent='تحميل الأيام المحددة…';
+ let failures=0;
+ try{
+  for(let i=0;i<need.length;i+=4){
+   const batch=await Promise.allSettled(need.slice(i,i+4).map(x=>archiveJson('/archive-days/'+x.date+'.json')));
+   if(run!==rangeRun)return;
+   for(const v of batch){if(v.status==='fulfilled'&&Array.isArray(v.value.posts))rangeRows.push(...v.value.posts);else failures++;}
+  }
+  if(failures){rangeKey='';rangeNotice+=(rangeNotice?' · ':'')+'تعذر تحميل بعض الأيام؛ جرّب اختيار الفترة مجددًا.';}
+ }finally{if(run===rangeRun){loading=false;renderArchive();}}
 }
 const current=()=>Array.isArray(window.shoumanPosts)?window.shoumanPosts:[];
 function renderArchive(){
  const list=$('#desk-archive-list');if(!list)return;
- const q=$('#desk-q').value,place=$('#desk-country').value,from=$('#desk-from').value,to=$('#desk-to').value,rows=filter([...current(),...archiveRows],{query:q,place,from,to});
- const status=$('#desk-archive-state');if(!loading)status.textContent=rows.length+' خبر مطابق'+(loaded?' · من الأخبار الحالية والفهرس المحفوظ':' · من الموجز الحالي');
+ const q=$('#desk-q').value,place=$('#desk-country').value,from=$('#desk-from').value,to=$('#desk-to').value,rows=filter([...current(),...archiveRows,...rangeRows],{query:q,place,from,to});
+ const status=$('#desk-archive-state');
+ if(!loading){
+  const scope=loaded?(!from&&!to?' · أحدث ٧ أيام مفهرسة؛ اختر التاريخ للأقدم':' · الفترة المحددة'):' · من الموجز الحالي';
+  status.textContent=rows.length+' خبر مطابق'+scope+(manifest?.total?' · إجمالي الأرشيف: '+manifest.total:'')+(rangeNotice?' · '+rangeNotice:'');
+ }
  list.replaceChildren(...rows.slice(0,limit).map(p=>link(p)));
  if(!rows.length)list.append(node('p','desk-note','لا توجد أخبار مطابقة لهذه الخيارات.'));
  $('#desk-archive-more').hidden=rows.length<=limit;
@@ -126,7 +169,7 @@ async function initMap(){
 function initHome(){
  if(!$('#desk-archive'))return;
  const select=$('#desk-country');for(const p of places){const o=node('option','',p.label);o.value=p.id;select.append(o)}
- let filterTimer;for(const id of ['desk-q','desk-country','desk-from','desk-to'])$('#'+id).addEventListener('input',()=>{clearTimeout(filterTimer);filterTimer=setTimeout(()=>{limit=20;renderArchive()},90)});
+ let filterTimer;for(const id of ['desk-q','desk-country','desk-from','desk-to'])$('#'+id).addEventListener('input',()=>{clearTimeout(filterTimer);filterTimer=setTimeout(()=>{limit=20;if(id==='desk-from'||id==='desk-to'){if(loaded){loading=false;loadArchiveRange()}else loadArchive()}else renderArchive()},180)});
  $('#desk-archive-more').onclick=()=>{limit+=20;renderArchive()};
  $('#desk-archive').addEventListener('toggle',e=>{if(e.target.open)loadArchive()});
  $('#desk-map-panel').addEventListener('toggle',e=>{if(e.target.open)initMap()});

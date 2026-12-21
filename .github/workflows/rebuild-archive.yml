@@ -1,0 +1,40 @@
+name: Rebuild permanent news archive
+on:
+  schedule:
+    - cron: '26 * * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: shouman-permanent-archive
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+      - name: Rebuild index from published articles only
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name "shouman-archive"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for attempt in 1 2 3; do
+            git fetch origin main
+            git reset --hard origin/main
+            python3 .github/rebuild_archive.py
+            git add -- archive-index.json archive-days/
+            if git diff --cached --quiet; then
+              echo "Archive already current."
+              exit 0
+            fi
+            git commit -m "Refresh permanent news archive"
+            if git push origin HEAD:main; then exit 0; fi
+            sleep 3
+          done
+          echo "::error::Archive update conflicted with ongoing publishing; retry on next run."
+          exit 1
