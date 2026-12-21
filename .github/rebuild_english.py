@@ -12,13 +12,16 @@ ROOT = Path(__file__).resolve().parents[1]
 OUTPUT = ROOT / "assets/english-edition.json"
 MODEL = "Helsinki-NLP/opus-mt-tc-big-ar-en"
 QUALITY_VERSION = 2
+GUARD_REVISION = 1
 REVIEWED = ROOT / ".github/english-reviewed.json"
 MAX_NEW = 30
 ARABIC = re.compile(r"[\u0621-\u063a\u0641-\u064a\u066e-\u06d3\u06fa-\u06fc]")
 # Conservative checks: they catch obvious unsupported quantities, not every semantic error.
 # Do not release the edition merely because structural checks pass.
 AR_QUANTITY = re.compile(r"\d|واحد|واحدة|أحد|إحدى|اثن|اثت|إثن|ثلاث|أربع|خمس|ستة|سبع|ثمان|تسع|عشر|مئة|مائة|ألف|آلاف|مليون|مليار|مئات|عشرات|شخصين|شهيدين|قتيلين|جريحين|طفلين|يومين|ساعتين|عامين|شهرين")
-EN_QUANTITY = re.compile(r"\d|\b(?:two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|thirteen|fourteen|fifteen|sixteen|seventeen|eighteen|nineteen|twenty|thirty|forty|fifty|sixty|seventy|eighty|ninety|hundred|thousand|million|billion|dozen)\b",re.I)
+# Arabic expresses some quantities with grammatical duals instead of number words.
+AR_DUAL = re.compile(r'\b(?:إصابتان|إصابتين|حالتان|حالتين|سيارتان|سيارتين|حادثتان|حادثتين)\b')
+EN_QUANTITY = re.compile(r"\d+|\b(?:two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|thirteen|fourteen|fifteen|sixteen|seventeen|eighteen|nineteen|twenty|thirty|forty|fifty|sixty|seventy|eighty|ninety|hundred|thousand|million|billion|dozen)\b",re.I)
 BREAKING = re.compile(r"^[\s🚨🔴«»]*(?:عاجل|عــــــــاجل)\s*[\s:|ـ–—-]*")
 def clean_translation(source, english):
     english=html.unescape(english).strip()
@@ -34,8 +37,10 @@ def clean_translation(source, english):
 def check_translation(source, english):
     if not english.strip() or ARABIC.search(english):
         raise ValueError("Incomplete English translation")
-    if EN_QUANTITY.search(english) and not AR_QUANTITY.search(source):
-        raise ValueError("Possible unsupported quantity")
+    quantities = EN_QUANTITY.findall(english)
+    if quantities and not AR_QUANTITY.search(source):
+        if not AR_DUAL.search(source) or any(q.lower() not in ("two", "2") for q in quantities):
+            raise ValueError("Possible unsupported quantity")
     if len(source)>120 and len(english)<len(source)*0.34:
         raise ValueError("Possible incomplete report")
     return english
@@ -103,7 +108,7 @@ class Translator:
 
 def build(feed, interviews, previous, translator_factory, limit=MAX_NEW, reviewed=None):
     reviewed=reviewed or {}
-    prior_failures=previous.get('failures',{}) if previous.get('qualityVersion')==QUALITY_VERSION else {}
+    prior_failures=previous.get('failures',{}) if previous.get('qualityVersion')==QUALITY_VERSION and previous.get('guardRevision')==GUARD_REVISION else {}
     failures={}
     now=int(datetime.now(timezone.utc).timestamp())
     previous_rows={}
@@ -112,7 +117,7 @@ def build(feed, interviews, previous, translator_factory, limit=MAX_NEW, reviewe
             if row.get("sourceHash") and row.get("translationStatus") in ("machine","edited"):
                 previous_rows[(kind,source_id(row,kind),row["sourceHash"])]=row
     output={"schemaVersion":1,"language":"en","translationMethod":"machine","model":MODEL,
-            "qualityVersion":QUALITY_VERSION,"modelAttribution":"Helsinki-NLP OPUS-MT, CC BY 4.0","sourceUpdatedAt":feed.get("updatedAt"),"interviewsSourceUpdatedAt":interviews.get("updatedAt"),
+            "qualityVersion":QUALITY_VERSION,"guardRevision":GUARD_REVISION,"modelAttribution":"Helsinki-NLP OPUS-MT, CC BY 4.0","sourceUpdatedAt":feed.get("updatedAt"),"interviewsSourceUpdatedAt":interviews.get("updatedAt"),
             "posts":[],"interviews":[],"pending":{"posts":0,"interviews":0}}
     translate=None
     attempted=0
@@ -187,6 +192,13 @@ def self_test():
         raise AssertionError("Unsupported count accepted")
     except ValueError: pass
     assert check_translation("وصل ثلاثة أشخاص","Three people arrived")
+    assert check_translation("وردت أنباء عن إصابتان","Reports of two injuries")
+    assert check_translation("وردت أنباء عن إصابتين","Reports of 2 injuries")
+    for invalid in ("Reports of three injuries", "Reports of 20 injuries", "Reports of 22 injuries"):
+        try:
+            check_translation("وردت أنباء عن إصابتين",invalid)
+            raise AssertionError("Unsupported dual count accepted")
+        except ValueError: pass
     manual=build(source,interviews,{},fake_factory,0,reviewed={"v1":{"sourceHash":digest("مقابلة"),"english":"Interview"}})
     assert manual["interviews"][0]["translationStatus"]=="edited"
     print("English feed caching, input isolation, updates and incomplete-translation checks passed.")
