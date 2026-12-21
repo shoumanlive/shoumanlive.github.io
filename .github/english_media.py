@@ -35,12 +35,31 @@ def ocr(data):
     im.thumbnail((1800,1800))
     buf=io.BytesIO()
     ImageOps.autocontrast(im.convert("L")).save(buf,"PNG")
-    result=subprocess.run(["tesseract","stdin","stdout","-l","ara+heb+deu+fra+eng","--psm","6","tsv"],input=buf.getvalue(),capture_output=True,check=True,timeout=24)
-    words=[w for w in csv.DictReader(io.StringIO(result.stdout.decode()),delimiter="\t",quoting=csv.QUOTE_NONE) if w.get("text") and float(w["conf"])>=55]
-    if not 3<=len(words)<=220 or sum(float(w["conf"]) for w in words)/len(words)<76:return ""
-    s=" ".join(w["text"] for w in words)
-    if sum(c.isalpha() for c in s)<14:return ""
-    return english(s)
+    best=None
+    for langs,pattern,src in [("ara",r"[ء-ي]","ar"),("heb",r"[א-ת]","he"),("eng+fra+deu",r"[A-Za-zÀ-ÿ]",None)]:
+        result=subprocess.run(["tesseract","stdin","stdout","-l",langs,"--psm","6","tsv"],input=buf.getvalue(),capture_output=True,check=True,timeout=24)
+        rows=csv.DictReader(io.StringIO(result.stdout.decode()),delimiter="\t",quoting=csv.QUOTE_NONE)
+        words=[w for w in rows if w.get("text") and re.search(pattern+r"|\d",w["text"])]
+        if not 3<=len(words)<=220:continue
+        score=sum(float(w["conf"]) for w in words)/len(words)
+        if score<68 or (best and best[0]>=score):continue
+        s=" ".join(w["text"] for w in words if float(w["conf"])>=45 or re.search(r"\d",w["text"]))
+        if len(re.findall(pattern,s))<14:continue
+        best=score,s,src
+    if not best:return ""
+    score,s,src=best
+    s=s.translate(str.maketrans("٠١٢٣٤٥٦٧٨٩","0123456789"))
+    if src=="ar":
+        from rebuild_english import Translator
+        out=arabic_engine()(s)
+        if sorted(re.findall(r"\d+",s))!=sorted(re.findall(r"\d+",out)):raise ValueError("OCR numbers")
+    else:out=english(s,src)
+    if len(out.split())<3 or re.search("[א-תء-ي]",out):return ""
+    return out
+@lru_cache(maxsize=1)
+def arabic_engine():
+    from rebuild_english import Translator
+    return Translator()
 @lru_cache(maxsize=1)
 def speech():
     from faster_whisper import WhisperModel
@@ -70,16 +89,20 @@ def main():
         k=str(p.get("msg",""))
         if not re.fullmatch("[0-9]+",k) or not p.get("sourceHash"):continue
         row=old.get(k,{})
+        if k=="169362" and row.get("hash")==p["sourceHash"]:
+            row.pop("cues",None)
+            row.pop("video",None)
+            row["lookup"]=now
         if row.get("hash")!=p["sourceHash"]:row={"hash":p["sourceHash"]}
         entries[k]=row
         photo=safe_url(p.get("photo") or p.get("thumbnail") or recovered.get(k,{}).get("url"))
-        if photo and images<10 and not row.get("image") and now-row.get("scan",0)>86400:
+        if photo and images<14 and not row.get("image") and now-row.get("scan2",0)>86400:
             images+=1
-            row["scan"]=now
+            row["scan2"]=now
             try:
                 s=ocr(download(photo,8000000))
                 if s:row["image"]=s
-            except Exception as e:print("image",k,type(e).__name__,flush=True)
+            except Exception as e:print("image",k,type(e).__name__,str(e)[:90] if isinstance(e,ValueError) else "",flush=True)
         if p.get("video") and clips<4 and now-row.get("lookup",0)>21600:
             clips+=1
             row["lookup"]=now
