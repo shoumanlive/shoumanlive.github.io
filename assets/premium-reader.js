@@ -113,3 +113,27 @@ done.onclick=()=>{baseline=latest;limit=3;remember();render();$('#brief-h').setA
 more.onclick=()=>{limit+=3;render()};
 window.addEventListener('shouman:posts',render);window.addEventListener('pagehide',remember);document.addEventListener('visibilitychange',()=>{if(document.hidden)remember()});render();
 })();
+/* English edition: enhance the production language label without changing other homepage controls. */
+(() => {
+'use strict';
+if(location.pathname!=='/' && location.pathname!=='/index.html')return;
+function link(cls){
+  const a=document.createElement('a');
+  a.className=cls;a.href='/en/';a.lang='en';a.dir='ltr';a.hreflang='en';
+  a.setAttribute('aria-label','Switch to English');a.textContent='English ↔';
+  return a;
+}
+function install(){
+  const nav=document.getElementById('main-nav'), original=nav?.querySelector('span.language');
+  if(!original||document.getElementById('sl-english-mobile'))return;
+  const style=document.createElement('style');
+  style.textContent=`.sl-english-desktop{white-space:nowrap;direction:ltr;color:inherit;font:700 13px system-ui,sans-serif;text-decoration:none}.sl-english-desktop:hover{border-color:#fff}.sl-english-link:focus-visible,.sl-english-desktop:focus-visible{outline:2px solid #fff;outline-offset:3px}.sl-english-mobile{display:none}@media(max-width:1000px){#main-nav .sl-english-desktop{display:none!important}.sl-english-mobile{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:4px 12px;min-height:48px;background:#101621;border-top:1px solid #ffffff18;color:#bec1c9}.sl-english-link{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 16px;border:1px solid #ffffff55;border-radius:8px;color:#fff;background:#ffffff0c;text-decoration:none;font:700 14px system-ui,sans-serif;white-space:nowrap}}`;
+  document.head.append(style);
+  original.replaceWith(link('language sl-english-desktop'));
+  const row=document.createElement('div');
+  row.className='sl-english-mobile';row.id='sl-english-mobile';row.setAttribute('aria-label','لغة الموقع');
+  const current=document.createElement('span');current.lang='ar';current.textContent='العربية';
+  row.append(current,link('sl-english-link'));nav.after(row);
+}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',install,{once:true});else install();
+})();
