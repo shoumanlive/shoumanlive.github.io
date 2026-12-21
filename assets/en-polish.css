@@ -1,0 +1,12 @@
+/* Dec 21, 2026 (owner: same upgrades on the English site): designed tiles for stories with no photo, follow-us strip. */
+#news .card:not(:has(img)),#news-videos .card:not(:has(img)){position:relative;overflow:hidden;background:radial-gradient(130% 90% at 0 0,#6a1729 0,#3a0f1c 48%,#1a0b12 100%)!important;border:1px solid #d6ae5c55!important;box-shadow:inset 0 3px 0 #d6ae5c,0 10px 24px #0006}
+#news .card:not(:has(img))::after,#news-videos .card:not(:has(img))::after{content:"S";position:absolute;right:-2px;bottom:-30px;font:900 120px/1 system-ui,sans-serif;color:#ffffff0c;pointer-events:none}
+#news .card:not(:has(img)) .desk,#news-videos .card:not(:has(img)) .desk{color:#e8cf9c!important}
+#news .card:not(:has(img)) h3 button,#news-videos .card:not(:has(img)) h3 button{color:#fff8ec!important;position:relative;z-index:1}
+#news .card:not(:has(img)) time{color:#e8cf9c;position:relative;z-index:1}
+.sl-follow-us{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px;margin:22px 0;padding:18px 20px;border-radius:18px;border:1px solid #d6ae5c55;background:linear-gradient(135deg,#3a0f1c,#14213a)}
+.sl-follow-us b{display:block;font-size:1.2rem;color:#fff8ec}.sl-follow-us small{color:#e8cf9c}
+.sl-follow-us nav{display:flex;flex-wrap:wrap;gap:8px}
+.sl-follow-us nav a{display:inline-flex;align-items:center;justify-content:center;min-width:86px;padding:10px 14px;border-radius:12px;font-weight:800;text-decoration:none!important;color:#fff!important;background:#ffffff14!important;border:1px solid #ffffff2e!important}
+.sl-follow-us nav a.tg{background:#229ed9!important;border-color:#229ed9!important}
+@media(max-width:760px){.sl-follow-us{padding:16px}.sl-follow-us nav{width:100%}.sl-follow-us nav a{flex:1 1 40%}}
