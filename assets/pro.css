@@ -43,3 +43,9 @@ main.wrap>#region{order:18}
 }
 /* Calmer, consistent section headings */
 main.wrap>section>h2{font-size:clamp(22px,1.6vw,28px);letter-spacing:0}
+
+/* Video stories whose clip has no preview frame: a designed video tile instead of a plain grey box */
+.thumb:not(.has-photo) .news-media-fallback{background:radial-gradient(120% 90% at 100% 0,#6a1729 0,#3a0f1c 50%,#1a0b12 100%)!important;border-bottom:2px solid #d6ae5c55}
+.thumb:not(.has-photo) .news-media-fallback strong{font-size:0!important}
+.thumb:not(.has-photo) .news-media-fallback strong::before{content:"▶";display:grid;place-items:center;width:56px;height:56px;border-radius:50%;background:#c8102e;color:#fff;font-size:22px;box-shadow:0 0 0 6px #c8102e33}
+.thumb:not(.has-photo) .news-media-fallback small{display:block!important;font-size:12px!important;color:#e8cf9c!important;margin-top:8px}
