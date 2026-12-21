@@ -65,7 +65,7 @@
     img.fetchPriority = 'low';
     img.referrerPolicy = 'no-referrer';
     img.onload = () => { parent.classList.add('has-photo'); parent.closest('.cards article')?.classList.remove('np'); };
-    img.onerror = () => { img.remove(); if(parent.classList.contains('reader-source-media')||parent.dataset.hideBroken==='1'){parent.closest('.cards article')?.classList.add('np');parent.remove();} };
+    img.onerror = () => { if(!img.dataset.retry&&/^\d+$/.test(String(p.msg||''))){img.dataset.retry='1';img.src='https://n8n-150-136-33-164.sslip.io/webhook/site-photo?m='+p.msg;return;} img.remove(); if(parent.classList.contains('reader-source-media')||parent.dataset.hideBroken==='1'){parent.closest('.cards article')?.classList.add('np');parent.remove();} };
     img.src = p.photo;
     parent.append(img);
   }
