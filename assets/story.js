@@ -2,7 +2,7 @@
 (async () => {
   // Shared reader controls: generated article HTML remains untouched.
   const premium = document.createElement('script');
-  premium.src = '/assets/premium-reader.js?v=1';
+  premium.src = '/assets/premium-reader.js?v=2';
   document.head.append(premium);
   const box = document.getElementById('more');
   if (!box) return;
