@@ -12,7 +12,7 @@ const places=[
  ['gaza','غزة / فلسطين',31.5,34.47,'غزة|غزه|فلسطين|القدس|الضفة الغربية|رام الله|نابلس|خانيونس|النصيرات|رفح'],
  ['jo','الأردن',31.2,36.4,'الاردن|اردني|عمان|اربد|الزرقاء|الكرك|العقبة|مادبا'],
  ['iq','العراق',33.2,43.7,'العراق|عراقي|بغداد|البصرة|ذي قار|الحشد الشعبي'],
- ['lb','لبنان',33.9,35.8,'لبنان|لبناني|بيروت|صور|بعلبك'],
+ ['lb','لبنان',33.9,35.8,'لبنان|لبناني|بيروت|مدينة صور|قضاء صور|بعلبك'],
  ['sy','سوريا',35,38,'سوريا|سورية|السوري|دمشق|حلب|ادلب'],
  ['ir','إيران',32,53,'ايران|ايراني|طهران|هرمزغان'],
  ['ye','اليمن',15.6,47.9,'اليمن|يمني|تعز|الحوثي|صنعاء|عدن'],
@@ -38,7 +38,11 @@ const places=[
  ['il','أخبار الكيان',31.4,35,'الكيان|تل ابيب|نتنياهو|الكنيست']
 ].map(([id,label,lat,lon,rx])=>({id,label,lat,lon,test:new RegExp(tidy(rx),'u')}));
 const locationCache=new WeakMap();
-const locate=p=>{if(!p||typeof p!=='object')return [];if(locationCache.has(p))return locationCache.get(p);const h=tidy(title(p)),out=places.filter(x=>x.test.test(h));locationCache.set(p,out);return out};
+const locate=p=>{if(!p||typeof p!=='object')return [];if(locationCache.has(p))return locationCache.get(p);const headline=title(p),h=tidy(headline),out=places.filter(x=>{
+ if(x.id==='gaza'||x.id==='jo')return window.shoumanQuality?.mentions({text:headline},x.id==='gaza'?'ps':'jo') ?? x.test.test(h);
+ if(x.id==='sa')return x.test.test(h.replace(/الرياض[ةه]/gu,''));
+ return x.test.test(h);
+});locationCache.set(p,out);return out};
 const uniq=rows=>{const m=new Map();for(const p of rows||[])if(p&&typeof p.text==='string'&&/^(?:w)?\d+$/.test(key(p))&&!m.has(key(p)))m.set(key(p),p);return [...m.values()].sort((a,b)=>(Date.parse(b.at)||0)-(Date.parse(a.at)||0))};
 const filter=(rows,{query='',place='',from='',to=''}={})=>uniq(rows).filter(p=>{let dt=dateKey(p.at);return (!query||tidy(p.text).includes(tidy(query.trim())))&&(!place||locate(p).some(x=>x.id===place))&&(!from||dt>=from)&&(!to||dt<=to)});
 let history=[];

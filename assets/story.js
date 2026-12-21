@@ -19,7 +19,8 @@
  const tool=window.shoumanStoryTools,box=document.getElementById('more'),article=document.querySelector('article');if(!box||!article)return;
  const here=location.pathname.split('/').filter(Boolean).pop()?.replace(/\.html$/,'')||'';
  let rows=[];
- try{const res=await fetch('/posts.json',{cache:'no-store'});if(res.ok){const data=await res.json();rows=Array.isArray(data.posts)?data.posts:[]}}catch{}
+ const controller=new AbortController(),deadline=setTimeout(()=>controller.abort(),4500);
+ try{const res=await fetch('/posts.json',{cache:'default',signal:controller.signal});if(res.ok){const data=await res.json();rows=Array.isArray(data.posts)?data.posts:[]}}catch{}finally{clearTimeout(deadline)}
  const p=rows.find(p=>String(p.msg||p.id)===here)||{id:here,msg:/^\d+$/.test(here)?here:'',text:[article.querySelector('h1')?.textContent,...Array.from(article.querySelectorAll('.txt p')).map(x=>x.textContent)].filter(Boolean).join('\n'),at:document.querySelector('meta[property="article:published_time"]')?.content};
  if(!tool)return;
  const follow=tool.followButton(p,()=>rows);article.append(follow);

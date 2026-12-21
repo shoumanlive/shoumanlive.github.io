@@ -20,7 +20,7 @@
   const date = new Intl.DateTimeFormat('ar-JO', {day:'numeric',month:'long',year:'numeric',timeZone:'Asia/Amman'});
   const key = 'shouman:saved:v1';
   let posts = [], saved = [], topic = 0, start = 0, expanded = false, stamp = '', savedOnly = false;
-  try { saved = normalize(JSON.parse(localStorage.getItem(key) || '[]')); } catch { /* Private browsing. */ }
+  try { saved = normalize(JSON.parse(localStorage.getItem(key) || '[]'),false); } catch { /* Private browsing. */ }
 
   function el(tag, text, cls) {
     const node = document.createElement(tag);
@@ -28,9 +28,9 @@
     if (cls) node.className = cls;
     return node;
   }
-  function normalize(rows) {
+  function normalize(rows,groupStories=true) {
     const ids = new Set(), texts = new Set(), photos = new Set(), list = [];
-    for (const p of rows) {
+    for (const p of (groupStories?(window.shoumanQuality?.group(rows) || rows):rows)) {
       if (!p || typeof p.text !== 'string' || !p.text.trim()) continue;
       const msg = /^\d+$/.test(p.msg) ? String(p.msg) : '';
       const id = msg || String(p.id || p.text);
@@ -459,7 +459,10 @@
   }
   const headlines = makeTicker();
 
-  const filtered = i => i ? posts.filter(p => topics[i][2].test(p.text)) : posts;
+  const filtered = i => i ? posts.filter(p => {
+    if(i===1||i===2)return window.shoumanQuality?.mentions(p,i===1?'ps':'jo') ?? topics[i][2].test(p.text);
+    return topics[i][2].test(p.text);
+  }) : posts;
   const more = el('button', 'عرض المزيد من الأخبار');
   $('#more-news').append(more);
   function carousel(direction = 0) {
