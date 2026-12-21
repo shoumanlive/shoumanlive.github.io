@@ -66,7 +66,43 @@
     img.src = p.photo;
     parent.append(img);
   }
+  // Keep display headlines independent of the complete report.
+  const edited = new Map(Object.entries({
+    w2096:'مجلس ذي قار يعلن استشهاد القيادي أبو صالح الحلفي',
+    w2102:'اغتيال مدير استخبارات الحشد الشعبي في البصرة',
+    w2082:'ترامب ينتقد مساعي الديمقراطيين لوقف التمويل العسكري',
+    '169306':'القوات الحكومية اليمنية تعلن صد ثلاث هجمات حوثية بجبل صبر',
+    w2076:'ارتفاع عدد الشهداء في غزة إلى 10 اليوم',
+    w2081:'حزب موريتانيا الحاكم يتبنى تعديل الدستور لبقاء الرئيس',
+    '169302':'ملادينوف: نزع سلاح غزة والحكم المدني أساسيان للأمن',
+    '169283':'مصدر قضائي: صدور القرار الاتهامي بانفجار مرفأ بيروت',
+    '169301':'تقارير أولية عن استهداف سيارة تقل قياديين في العراق',
+    '169295':'إصابات فلسطينية بغارة للكيان على مخيم النصيرات',
+    w1864:'آيزنكوت يستبعد رئيس الموساد من وفد لقاء ترامب',
+    '169278':'الكيان يبدأ إنشاء مجمع قضائي في عطروت',
+    '169264':'إنقاذ كلب من أنقاض منزل فلسطيني في مسافر يطا',
+    '169239':'استشهاد ثلاثة فلسطينيين بقصف منشأة للأونروا في غزة',
+    '169236':'مجلس النواب يوافق على المادة السادسة من معدل الضمان',
+    '169235':'إي بي سي نيوز: إيران استخدمت الأشعة تحت الحمراء لإسقاط مقاتلة أمريكية',
+    w1640:'استمرار توقف الرحلات في مطارات نجران وجازان وشرورة'
+  }));
   function title(p) {
+    const manual = edited.get(String(p.msg || p.id || ''));
+    if (manual) return manual;
+    const lines = String(p.text || '').replace(/^[«»\s🚨🔴🔵▪️]+/u,'').replace(/^(?:عاجل|متابعة)\s*[»|:ـ-]*\s*/u,'').split(/\n+/).map(x=>x.replace(/^[\s▪️•]+/u,'').trim()).filter(Boolean);
+    const first = lines[0] || 'خبر جديد';
+    // A speaker-only first line is not a headline: keep the attributed news.
+    let h = /[:：]\s*$/.test(first) && lines[1] ? first + ' ' + lines[1] : first;
+    h = h.split(/(?<=[.!؟])\s+/u)[0].replace(/[.…\s]+$/u,'').trim();
+    // Prefer a complete source clause over an arbitrary character cut.
+    if(h.length>88) {
+      const clause=h.split(/،\s*(?:بينما|فيما|وسط|مع أنباء|ما أدى|مما|ليرتفع|حيث|وذلك|وهو ما)/u)[0];
+      if(clause.length>=32) h=clause;
+    }
+    return h || first;
+  }
+  window.shoumanHeadline = title;
+  function tickerTitle(p) {
     const text = p.text.split(/[\n.]/)[0].trim() || p.text;
     return text.length > 135 ? text.slice(0,135).replace(/\s+\S*$/, '') + '…' : text;
   }
@@ -83,15 +119,20 @@
   }
   // Dec 21, 2026: no photo = no picture box at all (no logo placeholder); the story shows as a clean text tile.
   function thumb(p, holder) {
-    if (!p.photo) { holder.classList.add('np'); return null; }
     const box = el('div', '', 'thumb');
-    image(p, box);
-    const img = box.querySelector('img');
-    if (img) img.onerror = () => { box.remove(); holder.classList.add('np'); };
+    const fallback = el('div', '', 'news-media-fallback');
+    fallback.append(el('strong', p.video ? 'شاهد الفيديو' : 'صورة الخبر غير متاحة'), el('small', p.video ? 'الفيديو الأصلي' : 'شومان لايف'));
+    box.append(fallback);
+    // Exact same event coverage only; never borrow a generic or unrelated photo.
+    const related = !p.photo && p.id === 'w2096' ? posts.find(q=>q.id==='w2102' && q.photo && Math.abs(Date.parse(q.at)-Date.parse(p.at))<6*3600000) : null;
+    if (related) {
+      image(related, box);
+      box.append(el('span','صورة من تغطية الخبر','news-media-credit'));
+    } else if (p.photo) image(p, box);
     return box;
   }
   function row(p, play) {
-    const a = anchor(p, play), info = el('div');
+    const a = anchor(p, false), info = el('div');
     info.append(el('b', title(p)), timestamp(p));
     const t = thumb(p, a);
     if (t) a.append(t);
@@ -102,7 +143,7 @@
     const fragment = document.createDocumentFragment();
     for (const p of entries) {
       const card = el('article', '', p.video ? 'movie' : '');
-      const a = anchor(p, true);
+      const a = anchor(p, false);
       const t = thumb(p, card);
       if (t) a.append(t);
       a.append(el('h3', title(p)), timestamp(p));
@@ -130,7 +171,7 @@
     const body = $('#reader .body');
     body.replaceChildren(el('h2',title(p)),timestamp(p,true));
     if (p.photo) image(p, body);
-    const detail = p.text.startsWith(title(p)) ? p.text.slice(title(p).length).replace(/^[.\s]+/, '') : p.text;
+    const detail = p.text; // Preserve the entire original report, including attribution.
     if (detail) body.append(el('p', detail));
     const save = el('button', '', 'save');
     const chosen = () => saved.some(item => item.id === p.id);
@@ -221,7 +262,7 @@
 
     function headline(p) {
       const a = anchor(p);
-      a.textContent = title(p);
+      a.textContent = tickerTitle(p);
       return a;
     }
     function buttons() {
