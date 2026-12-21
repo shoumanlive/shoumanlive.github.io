@@ -2,6 +2,11 @@ name: Rebuild permanent news archive
 on:
   schedule:
     - cron: '26 * * * *'
+  push:
+    branches: [main]
+    paths:
+      - '.github/rebuild_archive.py'
+      - '.github/workflows/rebuild-archive.yml'
   workflow_dispatch:
 permissions:
   contents: write
@@ -27,7 +32,7 @@ jobs:
             git fetch origin main
             git reset --hard origin/main
             python3 .github/rebuild_archive.py
-            git add -- archive-index.json archive-days/
+            git add -- archive-index.json archive-days/ news-sitemap.xml
             if git diff --cached --quiet; then
               echo "Archive already current."
               exit 0
