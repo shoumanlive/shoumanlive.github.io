@@ -50,7 +50,7 @@ nav a:not(.active):hover,.allvideos:hover,#topics button:hover,.panel a:hover,.r
 .screen iframe,.screen .replay,.screen .live-link,.replay img,.thumb img{position:absolute;inset:0;width:100%;height:100%;border:0;object-fit:cover}
 .replay,.live-link{display:grid;place-items:center}
 .live-link{font-size:1.45em;text-shadow:0 2px 6px #000}
-.replay.no-photo:before,.thumb:not(.has-photo):before{content:"";position:absolute;inset:24% 15%;background:url(mark.svg) center/contain no-repeat;opacity:.56}
+/* Dec 21, 2026: logo placeholders removed. */
 .replay:after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 48%,#0003 64%,#000e)}
 .tag,.play,.movie .thumb:after{position:absolute;color:white;z-index:1;display:grid;place-items:center}
 .tag{left:14px;top:14px;border-radius:7px;padding:.28em .82em;background:#090b10ce;box-shadow:0 2px 14px #0005;font-size:1.06em;pointer-events:none}
@@ -308,3 +308,12 @@ dialog h2{padding-left:42px;margin-bottom:.6em}
 .live-card .lc-note{color:#c9cfd9;font-size:12px}
 @media(max-width:640px){.screen .live-card{flex-direction:column;gap:10px;padding:14px}.live-card .lc-body{align-items:center;text-align:center}.live-card .lc-ring{width:96px}.live-card .lc-bars{display:none}}
 @media (prefers-reduced-motion: reduce){.live-card *{animation:none!important}.live-card .lc-ring i{display:none}}
+
+/* Dec 21, 2026: stories without a photo = clean text tiles, no placeholder picture. */
+.cards article.np{background:linear-gradient(165deg,#2b0910,#14161d 55%,#0b0e12);box-shadow:0 4px 16px #0006,inset 0 3px 0 var(--red)}
+.cards article.np>a{padding-top:.5em}
+.cards article.np h3{font-size:1.1em;line-height:1.5;margin-top:.55em;-webkit-line-clamp:5}
+.cards article.movie.np h3:before{content:"▶";display:inline-grid;place-items:center;width:1.5em;height:1.5em;margin-left:.4em;border-radius:50%;background:var(--red);color:#fff;font-size:.7em;vertical-align:.18em;direction:ltr}
+#lead a.np,#playlist a.np,.results a.np{border-right:3px solid var(--red);padding-right:.9em}
+#lead a.np b{-webkit-line-clamp:3}
+.thumb:not(.has-photo){background:linear-gradient(35deg,#15171e,#0b0c11)}
