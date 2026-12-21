@@ -2,6 +2,10 @@ name: Newsroom health
 on:
   schedule:
     - cron: '17 * * * *'
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/newsroom-health.yml'
   workflow_dispatch:
 permissions:
   contents: read
@@ -79,6 +83,41 @@ jobs:
                   with ThreadPoolExecutor(max_workers=3) as pool: list(pool.map(verify_article,selected))
               except Exception as err: issues.append(f"Invalid sitemap: {err}")
           
+          newsxml=required("/news-sitemap.xml")
+          robots=required("/robots.txt")
+          if robots and (SITE+"/news-sitemap.xml").encode() not in robots: issues.append("News sitemap not discoverable in robots.txt")
+          if newsxml:
+              try:
+                  ns={"s":"http://www.sitemaps.org/schemas/sitemap/0.9","n":"http://www.google.com/schemas/sitemap-news/0.9"}
+                  items=ET.fromstring(newsxml).findall("s:url",ns)
+                  if len(items)>1000: raise ValueError("too many news sitemap entries")
+                  seen=set()
+                  for item in items:
+                      url=item.findtext("s:loc",namespaces=ns)
+                      if not url or not re.fullmatch(re.escape(SITE)+r"/news/(?:w)?\d+",url) or url in seen: raise ValueError("invalid or duplicate article URL")
+                      seen.add(url)
+                      title=item.findtext("n:news/n:title",namespaces=ns)
+                      lang=item.findtext("n:news/n:publication/n:language",namespaces=ns)
+                      date=item.findtext("n:news/n:publication_date",namespaces=ns)
+                      if not title or not title.strip() or lang!="ar" or not date: raise ValueError("missing Arabic title, language or publication date")
+                      age=(datetime.now(timezone.utc)-datetime.fromisoformat(date.replace("Z","+00:00"))).total_seconds()/3600
+                      if age>50: warnings.append("News sitemap entry older than two days plus scheduled rebuild tolerance")
+                  print(f"Google News discovery sitemap: {len(items)} unique article URLs.")
+              except Exception as err: issues.append(f"Invalid Google News sitemap: {err}")
+          
+          recovered=required("/assets/source-media-index.json")
+          if recovered:
+              try:
+                  entries=json.loads(recovered)["entries"]
+                  if not isinstance(entries,dict): raise ValueError("invalid media index")
+                  urls=set()
+                  for key,row in entries.items():
+                      url=row.get("url","")
+                      u=urllib.parse.urlsplit(url);host=u.hostname or ""
+                      if not re.fullmatch(r"\d+",str(key)) or u.scheme!="https" or not any(host==d or host.endswith("."+d) for d in ["telesco.pe","cdn-telegram.org","telegram-cdn.org"]) or url in urls or "userpic" in u.path: raise ValueError("unexpected or duplicate source thumbnail")
+                      urls.add(url)
+                  print(f"Recovered source thumbnails: {len(entries)}.")
+              except Exception as err: issues.append(f"Invalid original-post media index: {err}")
           manifest=required("/archive-days/manifest.json")
           if manifest:
               try:

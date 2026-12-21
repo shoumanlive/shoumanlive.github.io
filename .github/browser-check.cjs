@@ -4,7 +4,7 @@ const SITE='https://shoumanlive.com';
 const sleep=ms=>new Promise(r=>setTimeout(r,ms));
 async function waitForRelease(){
  for(let i=0;i<14;i++){
-  try{const r=await fetch(SITE+'/?browser-check='+Date.now(),{signal:AbortSignal.timeout(12000)});if(r.ok&&(await r.text()).includes('id="edition-status"'))return;}catch{}
+  try{const r=await fetch(SITE+'/?browser-check='+Date.now(),{signal:AbortSignal.timeout(12000)});if(r.ok&&(await r.text()).includes('assets/extras.js?v=x10'))return;}catch{}
   await sleep(12000);
  }
  throw Error('Current release is not visible on public homepage');
@@ -18,7 +18,7 @@ async function waitForRelease(){
   const context=await browser.newContext({viewport:{width,height:width<500?844:920},isMobile:width<500,hasTouch:width<500,deviceScaleFactor:1,serviceWorkers:'block',reducedMotion:'reduce'});
   // Verify the static site is usable during server outages without contacting the news server.
   await context.route('**/webhook/**',route=>route.abort());
-  const page=await context.newPage();const errors=[];page.on('pageerror',error=>errors.push(error.message));
+  const page=await context.newPage();const errors=[];page.on('pageerror',error=>errors.push(error.stack||error.message));
   try{
    const start=Date.now(),response=await page.goto(SITE+'/',{waitUntil:'domcontentloaded',timeout:45000});
    assert(response&&response.ok(),'Homepage response failed');

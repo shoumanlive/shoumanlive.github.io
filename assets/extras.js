@@ -47,7 +47,7 @@
     let r = '';
     try { const h = new URL(document.referrer).hostname; if (h && h !== location.hostname) r = h; } catch { /* none */ }
     const body = JSON.stringify({ v: visitor, p: page, s: story || '', r, tz: Intl.DateTimeFormat().resolvedOptions().timeZone || '', m: matchMedia('(pointer:coarse)').matches ? 1 : 0 });
-    try { fetch(API + 'site-hit', { method: 'POST', mode: 'no-cors', keepalive: true, headers: { 'content-type': 'text/plain' }, body }); } catch { /* ignore */ }
+    try { fetch(API + 'site-hit', { method: 'POST', mode: 'no-cors', keepalive: true, headers: { 'content-type': 'text/plain' }, body }).catch(()=>{}); } catch { /* ignore */ }
   }
   window.shoumanCount = count;
 
