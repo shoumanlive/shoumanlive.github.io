@@ -1,0 +1,45 @@
+/* Dec 21, 2026 (owner: "look professional like CNN / Al Jazeera, easy on the eye, phone first"):
+   news comes first, one big lead story, calmer order of sections. Layout only — no script or data changes. */
+main.wrap{display:flex;flex-direction:column}
+main.wrap>*{order:50;min-width:0}
+main.wrap>#edition-status{order:0}
+main.wrap>.ticker{order:1}
+main.wrap>.reader-update{order:2}
+main.wrap>.hero{order:3}
+main.wrap>.deck{order:4}
+main.wrap>.rail{order:5}
+main.wrap>#more-news{order:6}
+main.wrap>.sl-follow-us{order:7}
+main.wrap>#video{order:8}
+main.wrap>#popular{order:9}
+main.wrap>#palestine{order:10}
+main.wrap>#jordan{order:11}
+main.wrap>#mustafa{order:12}
+main.wrap>#interviews{order:13}
+main.wrap>#analysis{order:14;margin-top:2.35em}
+main.wrap>#books{order:15}
+main.wrap>#smart-brief{order:16;margin-top:2em}
+main.wrap>.sl-more-tools{order:17}
+main.wrap>#region{order:18}
+/* Lead story: the newest story gets the big slot, the rest sit beside it */
+@media(min-width:1001px){
+ .rail #stories{grid-template-columns:repeat(4,minmax(0,1fr))}
+ .rail #stories>article:first-child{grid-column:span 2;grid-row:span 2}
+ .rail #stories>article:first-child .thumb{aspect-ratio:16/9}
+ .rail #stories>article:first-child h3{font-size:clamp(22px,1.9vw,30px)!important;line-height:1.45;-webkit-line-clamp:4}
+}
+/* Phone: the news opens the page, the lead story is full width, video player comes right after */
+@media(max-width:760px){
+ main.wrap>.deck{order:2}
+ main.wrap>.rail{order:3}
+ main.wrap>#more-news{order:3}
+ main.wrap>.hero{order:4;margin-top:18px}
+ main.wrap>.reader-update{order:5}
+ .rail #stories>article:first-child{grid-column:1/-1}
+ .rail #stories>article:first-child .thumb{aspect-ratio:16/9}
+ .rail #stories>article:first-child h3{font-size:21px!important;line-height:1.5}
+ .rail #stories>article:last-child:nth-child(odd){grid-column:auto}
+ .deck{margin-block:16px 10px}
+}
+/* Calmer, consistent section headings */
+main.wrap>section>h2{font-size:clamp(22px,1.6vw,28px);letter-spacing:0}
