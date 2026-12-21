@@ -81,15 +81,21 @@
     });
     return a;
   }
-  function thumb(p) {
+  // Dec 21, 2026: no photo = no picture box at all (no logo placeholder); the story shows as a clean text tile.
+  function thumb(p, holder) {
+    if (!p.photo) { holder.classList.add('np'); return null; }
     const box = el('div', '', 'thumb');
     image(p, box);
+    const img = box.querySelector('img');
+    if (img) img.onerror = () => { box.remove(); holder.classList.add('np'); };
     return box;
   }
   function row(p, play) {
     const a = anchor(p, play), info = el('div');
     info.append(el('b', title(p)), timestamp(p));
-    a.append(thumb(p), info);
+    const t = thumb(p, a);
+    if (t) a.append(t);
+    a.append(info);
     return a;
   }
   function cards(s, entries) {
@@ -97,7 +103,9 @@
     for (const p of entries) {
       const card = el('article', '', p.video ? 'movie' : '');
       const a = anchor(p, true);
-      a.append(thumb(p), el('h3', title(p)), timestamp(p));
+      const t = thumb(p, card);
+      if (t) a.append(t);
+      a.append(el('h3', title(p)), timestamp(p));
       card.append(a);
       fragment.append(card);
     }
