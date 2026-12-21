@@ -56,3 +56,15 @@ html.x-light #interviews .iv-original,html.x-light #interviews .iv-source{color:
 
 #interviews .iv-fallback{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;text-align:center;padding:15px;color:#d3dae4;position:absolute;inset:0}
 #interviews .iv-fallback b{font-size:1em;display:block;padding:0}
+
+/* Desktop and phone: same editorial navigation and private reader tools. */
+@media(min-width:1001px){#main-nav a{padding-inline:clamp(.42em,.85vw,1em);gap:.35em}#main-nav .language{margin-inline:4px}}
+.reader-update{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:12px 16px;background:#15283c;border:1px solid #3e5369;border-inline-start:4px solid #d9b777;border-radius:8px;margin-block:16px;color:#e8edf4;font-size:.95em}
+.reader-update[hidden]{display:none}.reader-update strong{color:#d9b777}.reader-update>div{display:flex;gap:10px;flex-wrap:wrap;align-items:center}.reader-update a{color:#f2d59a;text-decoration:underline;text-underline-offset:3px}.reader-update button{color:#cbd5e1;border:1px solid #526479;padding:6px 9px;border-radius:5px;min-height:36px}
+#reader .ed-related{border-top:1px solid #526479;margin-top:20px;padding-top:15px}#reader .ed-related h3{font-size:1.1em;color:#d9b777;margin:0 0 10px}#reader .ed-related-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
+#reader .ed-related-link{display:flex!important;flex-direction:column;gap:5px;background:#17283d!important;color:#ecf1f7!important;border:1px solid #3c5065;border-radius:6px;margin:0!important;padding:10px 12px!important;text-decoration:none!important;line-height:1.5;min-width:0}
+#reader .ed-related-link small{color:#d9b777;font-size:.8em}
+html.x-light .reader-update{background:#f6f0e6;border-color:#c9b995;color:#233248}
+html.x-light .reader-update strong,html.x-light .reader-update a{color:#73531d}html.x-light .reader-update button{color:#374151;border-color:#bcb6aa}
+html.x-light #reader .ed-related h3{color:#76551f}html.x-light #reader .ed-related-link{background:#f6f0e7!important;color:#293341!important;border-color:#d7cabc}
+@media(max-width:700px){.reader-update{align-items:flex-start;flex-direction:column;padding:10px 12px}#reader .ed-related-list{grid-template-columns:1fr}}
