@@ -24,7 +24,7 @@ AR_DUAL = re.compile(r'\b(?:إصابتان|إصابتين|حالتان|حالت�
 EN_QUANTITY = re.compile(r"\d+|\b(?:two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|thirteen|fourteen|fifteen|sixteen|seventeen|eighteen|nineteen|twenty|thirty|forty|fifty|sixty|seventy|eighty|ninety|hundred|thousand|million|billion|dozen)\b",re.I)
 BREAKING = re.compile(r"^[\s🚨🔴«»]*(?:عاجل|عــــــــاجل)\s*[\s:|ـ–—-]*")
 GLOSSARY = [  # Dec 21, 2026 (owner): names and places must come out right every time
-    (r"^(Breaking:\s*)[»«\s]+", r"\1"), (r"^[»«\s]+", ""),
+    (r"^(Breaking:)\s*[»«][»«\s]*", r"\1 "), (r"^[»«\s]+", ""),
     (r"\b(?:Kamalin|Kamelin|Makamleen|Mekamleen|Mukamilin|Mukammilin)\b", "Mekameleen"),
     (r"«\s*Last words?\s*»|\bLast words\b", "«Akher Kalam»"),
     (r"\bOsama (?:Jawish|Jaweesh|Gawish)\b", "Osama Gaweesh"),
