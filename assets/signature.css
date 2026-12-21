@@ -129,3 +129,7 @@ html.x-light #lead a,html.x-light #playlist a{border-color:#dce1e6}
 .iv-thumb:has(.sl-video-preview):after{display:none!important}
 .sl-video-preview:focus-visible{outline:2px solid #e3c794;outline-offset:-3px}
 @media(prefers-reduced-motion:reduce){.sl-video-preview,.sl-video-preview *{transition:none!important;animation:none!important}}
+
+/* Complete headline and verified media layout; no invented image placeholders. */
+.cards h3,.cards article.np h3,#lead b,#playlist b,.results b,.app-story-nav b{display:block;-webkit-line-clamp:unset;overflow:visible;white-space:normal;overflow-wrap:anywhere;text-overflow:clip}
+.reader-source-media{margin:1rem 0}.reader-source-media img{display:block;max-width:100%;height:auto;border-radius:12px}.reader-source-media figcaption{font-size:.85rem;opacity:.8;margin-top:.35rem}.reader-permalink{display:inline-block;margin:.5rem 0;font-weight:700}
