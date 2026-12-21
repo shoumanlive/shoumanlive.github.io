@@ -251,33 +251,50 @@
     if (d < 1440) return 'منذ ' + Math.round(d / 60) + ' ساعة';
     return 'منذ ' + Math.round(d / 1440) + ' يوم';
   };
-  function fbPlayer(v) {
-    const f = el('iframe', 'x-fbplay');
+  // Dec 20, 2026: Facebook's own player sits on the screen right away, already sized to the video
+  // (vertical reels stand upright in the middle), so one tap plays it and nothing jumps around.
+  function fbPlayer(v, w, h) {
+    const f = el('iframe');
     f.title = v.title || 'فيديو مصطفى شومان';
-    f.allow = 'autoplay; encrypted-media; fullscreen; picture-in-picture';
+    f.allow = 'autoplay; encrypted-media; fullscreen; picture-in-picture; clipboard-write';
     f.allowFullscreen = true;
-    f.src = 'https://www.facebook.com/plugins/video.php?href=' + encodeURIComponent(v.url) + '&show_text=false&autoplay=true';
+    f.setAttribute('scrolling', 'no');
+    f.width = w; f.height = h;
+    f.style.width = w + 'px'; f.style.height = h + 'px';
+    f.src = 'https://www.facebook.com/plugins/video.php?href=' + encodeURIComponent(v.url) + '&show_text=false&width=' + w + '&height=' + h;
     return f;
   }
-  function fbOnScreen(v) {
+  const shape = {};
+  function isVertical(v) {
+    return new Promise(done => {
+      if (v.id in shape) return done(shape[v.id]);
+      if (!v.photo) return done(true);
+      const p = new Image();
+      let settled = false;
+      const end = r => { if (!settled) { settled = true; shape[v.id] = r; done(r); } };
+      p.referrerPolicy = 'no-referrer';
+      p.onload = () => end(p.naturalHeight > p.naturalWidth);
+      p.onerror = () => end(true);
+      setTimeout(() => end(true), 2500);
+      p.src = v.photo;
+    });
+  }
+  let screenVideo = '';
+  async function fbOnScreen(v) {
     if (!screen || (liveBox && liveBox.classList.contains('is-live'))) return false;
-    const a = el('a', 'replay x-fb' + (v.photo ? '' : ' no-photo'));
-    a.href = v.url; a.target = '_blank'; a.rel = 'noopener noreferrer';
-    a.setAttribute('aria-label', 'شغّل فيديو مصطفى شومان: ' + (v.title || ''));
-    if (v.photo) {
-      // Dec 20, 2026: show the whole (often vertical) video picture centered, with a soft blurred fill behind it.
-      const blur = el('img', 'x-blur'); blur.alt = ''; blur.referrerPolicy = 'no-referrer'; blur.src = v.photo;
-      const img = el('img', 'x-main'); img.alt = ''; img.referrerPolicy = 'no-referrer'; img.src = v.photo; img.onerror = () => { img.remove(); blur.remove(); a.classList.add('no-photo'); };
-      a.append(blur, img);
-    }
-    a.append(el('span', 'play', '▶'), el('span', 'tag', 'آخر فيديو لمصطفى'));
-    a.onclick = e => {
-      if (e.ctrlKey || e.metaKey) return;
-      e.preventDefault();
-      screen.replaceChildren(fbPlayer(v));
-      count('fb-video', 'fb' + v.id + '|' + (v.title || 'فيديو فيسبوك').slice(0, 80));
-    };
-    screen.replaceChildren(a);
+    if (screenVideo === v.id && screen.querySelector('.x-fbbox iframe')) return true;
+    const vertical = await isVertical(v);
+    if (liveBox && liveBox.classList.contains('is-live')) return false;
+    const box = el('div', 'x-fbbox');
+    if (v.photo) { const blur = el('img', 'x-blur'); blur.alt = ''; blur.referrerPolicy = 'no-referrer'; blur.src = v.photo; box.append(blur); }
+    const H = Math.max(200, Math.round(screen.clientHeight || 340));
+    const Wmax = Math.max(240, Math.round(screen.clientWidth || 600));
+    let w, h;
+    if (vertical) { h = H; w = Math.round(h * 9 / 16); }
+    else { w = Wmax; h = Math.round(w * 9 / 16); if (h > H) { h = H; w = Math.round(h * 16 / 9); } }
+    box.append(fbPlayer(v, w, h), el('span', 'tag', 'آخر فيديو لمصطفى'));
+    screen.replaceChildren(box);
+    screenVideo = v.id;
     if (caption) {
       const c = el('a', '', v.title || 'آخر فيديو لمصطفى شومان على فيسبوك');
       c.href = v.url; c.target = '_blank'; c.rel = 'noopener noreferrer';
@@ -288,7 +305,8 @@
   const original = window.updateReplay;
   if (typeof original === 'function') {
     window.updateReplay = post => {
-      if (fbList[0] && !(liveBox && liveBox.classList.contains('is-live'))) { original(post); fbOnScreen(fbList[0]); return; }
+      // Keep Mustafa's video playing when new posts arrive: don't swap the screen back and forth.
+      if (fbList[0] && !(liveBox && liveBox.classList.contains('is-live'))) { fbOnScreen(fbList[0]); return; }
       original(post);
     };
   }
@@ -318,9 +336,16 @@
         if (!dlg || typeof dlg.showModal !== 'function') return;
         e.preventDefault();
         const holder = dlg.querySelector('#frame');
-        const f = fbPlayer(v);
-        f.classList.remove('x-fbplay');
-        holder.replaceChildren(f);
+        holder.replaceChildren();
+        isVertical(v).then(vertical => {
+          const maxW = Math.min(640, Math.round(innerWidth * 0.9) - 40);
+          let w, h;
+          if (vertical) { h = Math.min(Math.round(innerHeight * 0.72), 640); w = Math.round(h * 9 / 16); if (w > maxW) { w = maxW; h = Math.round(w * 16 / 9); } }
+          else { w = maxW; h = Math.round(w * 9 / 16); }
+          const f = fbPlayer(v, w, h);
+          f.className = 'x-dlgplay';
+          holder.replaceChildren(f);
+        });
         const o = dlg.querySelector('#original');
         if (o) { o.href = v.url; o.textContent = 'صفحة الفيديو على فيسبوك ↖'; }
         dlg.showModal();
@@ -348,9 +373,7 @@
       fbList = list;
       if (changed) {
         renderVideos();
-        const scr = screen && screen.firstElementChild;
-        const playing = scr && scr.tagName === 'IFRAME';
-        if (fbList[0] && !playing) fbOnScreen(fbList[0]);
+        if (fbList[0]) fbOnScreen(fbList[0]);
       }
     } catch { /* site works without it */ }
   }
