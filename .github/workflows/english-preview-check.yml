@@ -1,0 +1,35 @@
+name: English preview browser checks
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'en/index.html'
+      - 'assets/english-site.js'
+      - 'assets/english-site.css'
+      - '.github/english-preview-check.cjs'
+      - '.github/workflows/english-preview-check.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: shouman-english-preview-check
+  cancel-in-progress: true
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    strategy:
+      fail-fast: false
+      matrix:
+        engine: [chromium, webkit]
+    env:
+      BROWSER_ENGINE: ${{ matrix.engine }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: |
+          npm install --no-save --no-package-lock playwright@1.51.1
+          npx playwright install --with-deps "$BROWSER_ENGINE"
+      - run: node .github/english-preview-check.cjs
