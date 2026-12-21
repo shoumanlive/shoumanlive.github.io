@@ -1,32 +1,39 @@
-// Dec 21, 2026: «لقاءات مصطفى» — Mustafa's TV interviews (Mekameleen etc.), kept up to date by the server from
-// the channel's own posts (interviews.json). Hidden until there is something to show.
+// TV interview presentation only. Existing interviews.json collection and update mechanism unchanged.
 (() => {
   'use strict';
   const box = document.getElementById('interviews');
   if (!box) return;
   const list = box.querySelector('.iv-list');
-  const day = new Intl.DateTimeFormat('ar-JO', {day: 'numeric', month: 'long', timeZone: 'Asia/Amman'});
-  fetch('./interviews.json', {cache: 'no-store'}).then(r => r.ok ? r.json() : null).then(d => {
-    const items = Array.isArray(d?.items) ? d.items.slice(0, 8) : [];
-    if (!items.length) return;
-    for (const it of items) {
-      const a = document.createElement('a');
-      a.className = 'iv';
-      a.href = it.yt ? 'https://www.youtube.com/watch?v=' + encodeURIComponent(it.yt) : 'https://t.me/shoumanm/' + encodeURIComponent(it.msg);
-      a.target = '_blank';
-      a.rel = 'noopener';
-      const th = document.createElement('div');
-      th.className = 'iv-thumb';
-      if (it.show) { const t = document.createElement('span'); t.className = 'iv-tag'; t.textContent = it.show; th.append(t); }
-      if (it.yt) { const img = document.createElement('img'); img.loading = 'lazy'; img.alt = ''; img.referrerPolicy = 'no-referrer'; img.src = 'https://i.ytimg.com/vi/' + encodeURIComponent(it.yt) + '/mqdefault.jpg'; img.onerror = () => img.remove(); img.onload = () => { if (img.naturalWidth <= 120) img.remove(); }; th.append(img); } // YouTube's grey 120px picture = video gone
-      const b = document.createElement('b');
-      b.textContent = it.title;
-      const t = document.createElement('time');
-      const dt = new Date(it.at);
-      if (Number.isFinite(+dt)) t.textContent = day.format(dt);
-      a.append(th, b, t);
-      list.append(a);
+  if (!list) return;
+  const day = new Intl.DateTimeFormat('ar-JO', {day:'numeric',month:'long',timeZone:'Asia/Amman'});
+  function el(tag, cls, text) { const n=document.createElement(tag); if(cls)n.className=cls; if(text)n.textContent=text; return n; }
+  fetch('./interviews.json', {cache:'no-store'}).then(r=>r.ok?r.json():null).then(d=>{
+    const items=Array.isArray(d?.items)?d.items.slice(0,8):[];
+    if(!items.length)return;
+    for(const [index,it] of items.entries()){
+      const yt=typeof it.yt==='string'&&/^[\w-]{11}$/.test(it.yt)?it.yt:'';
+      const source=yt?'https://www.youtube.com/watch?v='+encodeURIComponent(yt):'https://t.me/shoumanm/'+encodeURIComponent(it.msg);
+      const a=el('article','iv iv-player'+(index===0?' iv-featured':''));
+      const th=el('div','iv-thumb');
+      if(yt){
+        const f=el('iframe','iv-native');
+        f.title=it.title||'لقاء الدكتور مصطفى شومان';f.loading='lazy';f.allow='accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen';
+        f.allowFullscreen=true;f.referrerPolicy='strict-origin-when-cross-origin';
+        f.src='https://www.youtube.com/embed/'+encodeURIComponent(yt)+'?playsinline=1&rel=0';
+        th.append(f);
+      }else{
+        const external=el('a','iv-external','شاهد اللقاء على تلغرام');
+        external.href=source;external.target='_blank';external.rel='noopener noreferrer';th.append(external);
+      }
+      const meta=el('div','iv-meta');
+      if(it.show)meta.append(el('span','iv-source',it.show));
+      const title=el('h3','',it.title||'لقاء الدكتور مصطفى شومان');
+      const date=el('time','');const dt=new Date(it.at);
+      if(Number.isFinite(+dt))date.textContent=day.format(dt);
+      const link=el('a','iv-original',yt?'المصدر على يوتيوب':'المصدر على تلغرام');
+      link.href=source;link.target='_blank';link.rel='noopener noreferrer';
+      meta.append(date,link);a.append(th,title,meta);list.append(a);
     }
-    box.hidden = false;
-  }).catch(() => {});
+    box.hidden=false;
+  }).catch(()=>{});
 })();
