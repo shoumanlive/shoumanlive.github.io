@@ -1,0 +1,97 @@
+"""Process bounded public news media, cached by exact post and source hash."""
+import json, time, re, tempfile, subprocess, os, io, csv
+from pathlib import Path
+from functools import lru_cache
+from urllib.request import build_opener, HTTPRedirectHandler, Request
+from rebuild_media import ExactPostMedia, safe_url
+from rebuild_english import ROOT, read
+from english_languages import english
+OUTPUT=ROOT/"assets/english-media.json"
+class NoRedirect(HTTPRedirectHandler):
+    def redirect_request(self,*args):return None
+def download(url,limit,embed=False):
+    if embed:
+        if not re.fullmatch(r"https://t.me/shoumanm/[0-9]+\?embed=1",url):raise ValueError()
+    elif not safe_url(url):raise ValueError()
+    with build_opener(NoRedirect()).open(Request(url,headers={"User-Agent":"ShoumanLiveEnglish/1.0"}),timeout=15) as r:
+        data=r.read(limit+1)
+        if len(data)>limit:raise ValueError("media limit")
+        return data
+class Post(ExactPostMedia):
+    clip=""
+    def handle_starttag(self,tag,attrs):
+        super().handle_starttag(tag,attrs)
+        if tag in ("video","source") and self.stack and self.stack[-1][1]:
+            url=safe_url(dict(attrs).get("src"))
+            if url and not self.clip:self.clip=url
+def video_url(msg):
+    p=Post(msg)
+    p.feed(download("https://t.me/shoumanm/"+msg+"?embed=1",2000000,True).decode())
+    return p.clip
+def ocr(data):
+    from PIL import Image,ImageOps
+    im=Image.open(io.BytesIO(data),formats=("JPEG","PNG","WEBP"))
+    if im.width*im.height>16000000:raise ValueError("large image")
+    im.thumbnail((1800,1800))
+    buf=io.BytesIO()
+    ImageOps.autocontrast(im.convert("L")).save(buf,"PNG")
+    result=subprocess.run(["tesseract","stdin","stdout","-l","ara+heb+deu+fra+eng","--psm","6","tsv"],input=buf.getvalue(),capture_output=True,check=True,timeout=24)
+    words=[w for w in csv.DictReader(io.StringIO(result.stdout.decode()),delimiter="\t",quoting=csv.QUOTE_NONE) if w.get("text") and float(w["conf"])>=55]
+    if not 3<=len(words)<=220 or sum(float(w["conf"]) for w in words)/len(words)<76:return ""
+    s=" ".join(w["text"] for w in words)
+    if sum(c.isalpha() for c in s)<14:return ""
+    return english(s)
+@lru_cache(maxsize=1)
+def speech():
+    from faster_whisper import WhisperModel
+    return WhisperModel("small",device="cpu",compute_type="int8",cpu_threads=3)
+def subtitles(data):
+    import av
+    with av.open(io.BytesIO(data),format="mp4",options={"protocol_whitelist":"file_disabled"}) as f:
+        if not f.streams.audio or not f.duration or f.duration>300000000:return []
+    segs,info=speech().transcribe(io.BytesIO(data),task="translate",vad_filter=True,beam_size=3,condition_on_previous_text=False)
+    if info.language_probability<.55:return []
+    cues=[]
+    for seg in segs:
+        t=seg.text.strip()
+        if seg.no_speech_prob>.65 or seg.avg_logprob< -1 or seg.compression_ratio>2.4:continue
+        if t and 0<=seg.start<seg.end<=301 and not re.search("[א-תء-ي]",t):
+            cues.append([round(seg.start,2),round(seg.end,2),t])
+    return cues
+
+def main():
+    posts=read(ROOT/"assets/english-edition.json",{})["posts"]
+    recovered=read(ROOT/"assets/source-media-index.json",{}).get("entries",{})
+    old=read(OUTPUT,{}).get("entries",{})
+    entries={}
+    now=int(time.time())
+    images=clips=0
+    for p in posts:
+        k=str(p.get("msg",""))
+        if not re.fullmatch("[0-9]+",k) or not p.get("sourceHash"):continue
+        row=old.get(k,{})
+        if row.get("hash")!=p["sourceHash"]:row={"hash":p["sourceHash"]}
+        entries[k]=row
+        photo=safe_url(p.get("photo") or p.get("thumbnail") or recovered.get(k,{}).get("url"))
+        if photo and images<10 and not row.get("image") and now-row.get("scan",0)>86400:
+            images+=1
+            row["scan"]=now
+            try:
+                s=ocr(download(photo,8000000))
+                if s:row["image"]=s
+            except Exception as e:print("image",k,type(e).__name__,flush=True)
+        if p.get("video") and clips<4 and now-row.get("lookup",0)>21600:
+            clips+=1
+            row["lookup"]=now
+            try:
+                url=video_url(k)
+                if not url:continue
+                if not row.get("cues"):
+                    cues=subtitles(download(url,48000000))
+                    if cues:row["cues"]=cues
+                if row.get("cues"):row["video"]=url
+            except Exception as e:print("clip",k,type(e).__name__,flush=True)
+            finally:time.sleep(1)
+    OUTPUT.write_text(json.dumps({"entries":entries},ensure_ascii=False,separators=(",",":"))+"\n")
+    print("Images checked",images,"videos checked",clips,"English image texts",sum(bool(x.get("image")) for x in entries.values()),"subtitled clips",sum(bool(x.get("cues")) for x in entries.values()))
+if __name__=="__main__":main()
