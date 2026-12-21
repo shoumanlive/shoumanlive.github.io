@@ -261,46 +261,46 @@
     f.setAttribute('scrolling', 'no');
     f.width = w; f.height = h;
     f.style.width = w + 'px'; f.style.height = h + 'px';
-    f.src = 'https://www.facebook.com/plugins/video.php?href=' + encodeURIComponent(v.url) + '&show_text=false&width=' + w + '&height=' + h;
+    f.src = 'https://www.facebook.com/plugins/video.php?href=' + encodeURIComponent(v.url) + '&show_text=false&autoplay=true&width=' + w + '&height=' + h;
     return f;
   }
-  const shape = {};
-  function isVertical(v) {
-    return new Promise(done => {
-      if (v.id in shape) return done(shape[v.id]);
-      if (!v.photo) return done(true);
-      const p = new Image();
-      let settled = false;
-      const end = r => { if (!settled) { settled = true; shape[v.id] = r; done(r); } };
-      p.referrerPolicy = 'no-referrer';
-      p.onload = () => end(p.naturalHeight > p.naturalWidth);
-      p.onerror = () => end(true);
-      setTimeout(() => end(true), 2500);
-      p.src = v.photo;
-    });
+  // Only the selected recorded player is mounted. A live broadcast remains independent.
+  let activeRecorded=null;
+  window.shoumanMountRecorded=(stage,restore,frame)=>{
+    if(activeRecorded&&activeRecorded.stage!==stage&&activeRecorded.stage.isConnected)activeRecorded.restore();
+    activeRecorded={stage,restore};
+    stage.replaceChildren(frame);
+  };
+  function facebookStage(stage,v,hero=false){
+    const restore=()=>{
+      const b=el('button','sl-video-preview');b.type='button';
+      b.setAttribute('aria-label','تشغيل '+(v.title||'فيديو مصطفى شومان'));
+      let img;
+      if(typeof v.photo==='string'&&/^https:\/\//.test(v.photo)){
+        img=el('img');img.alt='';img.loading=hero?'eager':'lazy';img.decoding='async';img.referrerPolicy='no-referrer';img.src=v.photo;img.onerror=()=>img.remove();b.append(img);
+      }
+      b.append(el('span','sl-preview-play','▶'),el('span','sl-preview-text','شاهد الفيديو'));
+      b.onclick=()=>{
+        const ratio=img?.naturalWidth&&img?.naturalHeight?img.naturalWidth/img.naturalHeight:Number(v.width)/Number(v.height);
+        const vertical=Number.isFinite(ratio)?ratio<1:true;
+        const H=Math.max(180,Math.round(stage.clientHeight||340)),W=Math.max(200,Math.round(stage.clientWidth||400));
+        let w=vertical?Math.min(W,Math.round(H*9/16)):W,h=vertical?Math.round(w*16/9):Math.round(w*9/16);
+        if(h>H){h=H;w=Math.round(h*(vertical?9/16:16/9))}
+        const f=fbPlayer(v,w,h);f.className=vertical?'ed-tall':'ed-wide';
+        window.shoumanMountRecorded(stage,restore,f);
+      };
+      stage.replaceChildren(b);
+    };
+    restore();
   }
-  let screenVideo = '';
-  async function fbOnScreen(v) {
-    if (!screen || (liveBox && liveBox.classList.contains('is-live'))) return false;
-    if (screenVideo === v.id && screen.querySelector('.x-fbbox iframe')) return true;
-    const vertical = await isVertical(v);
-    if (liveBox && liveBox.classList.contains('is-live')) return false;
-    const box = el('div', 'x-fbbox');
-    if (v.photo) { const blur = el('img', 'x-blur'); blur.alt = ''; blur.referrerPolicy = 'no-referrer'; blur.src = v.photo; box.append(blur); }
-    const H = Math.max(200, Math.round(screen.clientHeight || 340));
-    const Wmax = Math.max(240, Math.round(screen.clientWidth || 600));
-    let w, h;
-    if (vertical) { h = H; w = Math.round(h * 9 / 16); }
-    else { w = Wmax; h = Math.round(w * 9 / 16); if (h > H) { h = H; w = Math.round(h * 16 / 9); } }
-    const player = fbPlayer(v, w, h); player.className = vertical ? 'ed-tall' : 'ed-wide';
-    box.append(player, el('span', 'tag', 'آخر فيديو للدكتور مصطفى'));
-    screen.replaceChildren(box);
-    screenVideo = v.id;
-    if (caption) {
-      const c = el('a', '', v.title || 'آخر فيديو لمصطفى شومان على فيسبوك');
-      c.href = v.url; c.target = '_blank'; c.rel = 'noopener noreferrer';
-      caption.replaceChildren(c);
-    }
+  let screenVideo='';
+  async function fbOnScreen(v){
+    if(!screen||liveBox?.classList.contains('is-live'))return false;
+    if(screenVideo===v.id&&screen.querySelector('.x-fbbox'))return true;
+    const box=el('div','x-fbbox'),stage=el('div','sl-hero-stage');
+    facebookStage(stage,v,true);box.append(stage,el('span','tag','آخر فيديو للدكتور مصطفى'));
+    screen.replaceChildren(box);screenVideo=v.id;
+    if(caption){const c=el('a','',v.title||'آخر فيديو لمصطفى شومان على فيسبوك');c.href=v.url;c.target='_blank';c.rel='noopener noreferrer';caption.replaceChildren(c)}
     return true;
   }
   const original = window.updateReplay;
@@ -337,12 +337,7 @@
       const link = el('a', 'ed-original', 'شاهد على فيسبوك');
       link.href = v.url; link.target = '_blank'; link.rel = 'noopener noreferrer';
       card.append(stage, el('span', 'src', 'فيسبوك'), title, el('small', '', ago(v.at)), link);
-      isVertical(v).then(vertical => {
-        const f = fbPlayer(v, vertical ? 300 : 480, vertical ? 533 : 270);
-        f.loading = 'lazy'; f.className = vertical ? 'ed-tall' : 'ed-wide';
-        f.removeAttribute('style');
-        stage.replaceChildren(f);
-      });
+      facebookStage(stage,v);
       return card;
     });
     // Moving or replacing an iframe can restart playback: leave existing order alone unless it changed.
@@ -360,9 +355,11 @@
     box.append(btn);
     // (TikTok's creator embed doesn't load anymore, so just the button.)
   }
+  let loadingVideos=false;
   async function loadVideos() {
+    if(loadingVideos)return;loadingVideos=true;const controller=new AbortController(),timer=setTimeout(()=>controller.abort(),6000);
     try {
-      const d = await (await fetch(API + 'site-videos', { cache: 'no-store' })).json();
+      const response=await fetch(API+'site-videos',{cache:'no-store',signal:controller.signal});if(!response.ok)return;const d=await response.json();
       const list = (d && Array.isArray(d.facebook) ? d.facebook : []).filter(v => v && /^https:\/\/(www\.)?facebook\.com\//.test(v.url));
       const changed = JSON.stringify(list.map(v => v.id)) !== JSON.stringify(fbList.map(v => v.id));
       fbList = list;
@@ -370,7 +367,7 @@
         renderVideos();
         if (fbList[0]) fbOnScreen(fbList[0]);
       }
-    } catch { /* site works without it */ }
+    } catch { /* site works without it */ } finally{clearTimeout(timer);loadingVideos=false}
   }
   if (screen) {
     videosSection(); tiktokBlock(); loadVideos();
