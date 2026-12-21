@@ -23,6 +23,17 @@ AR_QUANTITY = re.compile(r"\d|واحد|واحدة|أحد|إحدى|اثن|اثت|
 AR_DUAL = re.compile(r'\b(?:إصابتان|إصابتين|حالتان|حالتين|سيارتان|سيارتين|حادثتان|حادثتين)\b')
 EN_QUANTITY = re.compile(r"\d+|\b(?:two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|thirteen|fourteen|fifteen|sixteen|seventeen|eighteen|nineteen|twenty|thirty|forty|fifty|sixty|seventy|eighty|ninety|hundred|thousand|million|billion|dozen)\b",re.I)
 BREAKING = re.compile(r"^[\s🚨🔴«»]*(?:عاجل|عــــــــاجل)\s*[\s:|ـ–—-]*")
+GLOSSARY = [  # Dec 21, 2026 (owner): names and places must come out right every time
+    (r"^(Breaking:\s*)[»«\s]+", r"\1"), (r"^[»«\s]+", ""),
+    (r"\b(?:Kamalin|Kamelin|Makamleen|Mekamleen|Mukamilin|Mukammilin)\b", "Mekameleen"),
+    (r"«\s*Last words?\s*»|\bLast words\b", "«Akher Kalam»"),
+    (r"\bOsama (?:Jawish|Jaweesh|Gawish)\b", "Osama Gaweesh"),
+    (r"\bthe media(?:man)? (Osama|Mohamed|Muhammad|Mohammed)\b", r"presenter \1"),
+    (r"\bgovernment fence\b", "Grand Serail"), (r"\bIsrael Air\b", "Israeli warplanes"),
+]
+def glossary(english):
+    for a, b in GLOSSARY: english = re.sub(a, b, english, flags=re.I if a[0] != "^" else 0)
+    return english
 def clean_translation(source, english):
     english=html.unescape(english).strip()
     english=re.sub(r"(?<=\w)\s*'\s+([a-z])\b",r"'\1",english)
@@ -33,7 +44,7 @@ def clean_translation(source, english):
         english=re.sub(r"\bMustafa (?:Shuman|Schuman|Shoman)\b","Mustafa Shouman",english,flags=re.I)
     if "يسرائيل كاتس" in source:
         english=re.sub(r"\b(?:Sirael|Yisrael|Israel) Katz\b|\bSirael Kats\b","Israel Katz",english,flags=re.I)
-    return english
+    return glossary(english)
 def check_translation(source, english):
     if not english.strip() or ARABIC.search(english):
         raise ValueError("Incomplete English translation")
