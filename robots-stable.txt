@@ -1,0 +1,8 @@
+---
+layout: null
+permalink: /robots.txt
+---
+User-agent: *
+Allow: /
+Sitemap: https://shoumanlive.com/sitemap.xml
+Sitemap: https://shoumanlive.com/news-sitemap.xml

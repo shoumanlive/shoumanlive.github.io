@@ -5,6 +5,7 @@ readme_index:
   enabled: false
 exclude:
   - index.html
+  - robots.txt
   - README.md
   - CNAME
 data_dir: "."
