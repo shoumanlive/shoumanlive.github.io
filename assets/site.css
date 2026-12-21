@@ -97,7 +97,10 @@ time{color:#c2c5ce;font-size:.78em;display:block;margin-top:.35em;font-weight:50
 #topics{flex:1;min-width:0;justify-content:space-evenly;align-self:flex-start;background:linear-gradient(#0a0c10,#0f1216 70%,#0b0d11);box-shadow:inset 0 1px 0 #ffffff18,0 3px 13px #83000924;border-radius:48px 2px 2px 3px;overflow-x:auto;scrollbar-width:none;margin-bottom:.9em;padding-inline:1em;border-bottom:1px solid #481821}
 #topics button{flex-direction:column;font-size:.9em;line-height:1.25;gap:.2em;padding:.48em .8em;border-bottom:2px solid transparent;white-space:nowrap}
 #topics button.active{color:#fff;border-color:#f00010;background:linear-gradient(transparent,#8a001050)}
-#topics i{font:normal 1.4em/1.2 'Noto Color Emoji',sans-serif}
+#topics i{display:flex;align-items:center;justify-content:center;height:28px;gap:2px;font:normal 1.4em/1.2 'Noto Color Emoji',sans-serif}
+#topics i img{display:block;width:28px;height:28px}
+#topics .flag{border-radius:50%;box-shadow:0 0 0 1px #ffffff38,0 2px 4px #0009}
+#topics i img:not(:only-child){width:25px;height:25px}
 .rail{position:relative;padding-inline:2.3em}
 .cards{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:var(--gap)}
 .cards article{border-radius:9px;overflow:hidden;box-shadow:0 4px 16px #0006,inset 0 0 0 1px #ffffff07;background:linear-gradient(130deg,#16191f,#0b0e12)}
@@ -202,9 +205,8 @@ dialog h2{padding-left:42px;margin-bottom:.6em}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 #topics{justify-content:flex-start}
 #topics button{flex:1;padding-inline:.7em}
-#topics button i{height:1.22em}
 #playlist p{padding:1em}
-@media(max-width:760px){#topics button{min-width:6em}.channels a{min-height:36px}}
+@media(max-width:760px){#topics button{flex:1 0 auto;min-width:6em}.channels a{min-height:36px}}
 @media(max-width:354px){.channels a{font-size:10px}}
 #frame{position:relative}
 #frame.waiting iframe{position:absolute;inset:0;opacity:0;pointer-events:none;height:100%}
