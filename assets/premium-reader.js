@@ -92,7 +92,7 @@ let baseline=Number(get(key))||0,latest=0,limit=3,signature='';
 const fmt=new Intl.DateTimeFormat('ar-JO',{hour:'2-digit',minute:'2-digit',timeZone:'Asia/Amman'});
 const nf=new Intl.NumberFormat('ar-JO');
 const fold=s=>String(s||'').normalize('NFKC').replace(/[أإآ]/g,'ا').replace(/[\u064b-\u065fـ]/g,'');
-const headline=p=>String(p.text||'').split(/\n|\.\s/)[0].trim().slice(0,180);
+const headline=p=>window.shoumanHeadline?.(p)||String(p.text||'').split(/\n|\.\s/)[0].trim();
 const topics=[['الأردن',/الاردن|اردني|عمان|اربد|الزرقاء|العقبة|مجلس النواب الاردني/],['فلسطين',/فلسطين|غزة|القدس|الضفة الغربية|نابلس|خان يونس/],['المنطقة',/لبنان|بيروت|سوريا|سوري|اليمن|العراق|السعودي|ايران|طهران|تركيا|مصر|هرمز/],['العالم',/امريك|اميرك|ترامب|اوروب|روسيا|اوكران|الصين|فرنسا|بريطان|المانيا/]];
 const topic=p=>topics.find(t=>t[1].test(fold(headline(p))))?.[0]||'أخبار';
 const significant=/قرار|اعلن|اتفاق|محاكم|توقيف|حكم|تحذير|اضراب|استقال|انتخاب|مفاوض|فتح|اغلاق|انفجار|قصف|هجوم/i;
