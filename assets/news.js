@@ -107,6 +107,19 @@
       if (t) a.append(t);
       a.append(el('h3', title(p)), timestamp(p));
       card.append(a);
+      // Dec 21, 2026: one-tap WhatsApp share on every story card.
+      const link = /^\d+$/.test(p.msg || '') ? 'https://shoumanlive.com/news/' + p.msg : (/^w\d+$/.test(String(p.id || '')) ? 'https://shoumanlive.com/news/' + p.id : '');
+      if (link) {
+        const sh = document.createElement('a');
+        sh.className = 'qs';
+        sh.href = 'https://wa.me/?text=' + encodeURIComponent(title(p) + '\n' + link);
+        sh.target = '_blank';
+        sh.rel = 'noopener noreferrer';
+        sh.title = 'شارك على واتساب';
+        sh.setAttribute('aria-label', 'شارك الخبر على واتساب');
+        sh.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-3.3-.8-2.8-1.1-4.5-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8 0-1.4.7-2 1-2.3.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .5l-.3.5-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.2 1.4 2.5 1.6.3.1.5.1.7-.1l.9-1.1c.2-.3.4-.2.6-.1l2 1c.3.1.5.2.5.3.1.1.1.6-.1 1.2z"/></svg>';
+        card.append(sh);
+      }
       fragment.append(card);
     }
     if (!entries.length) fragment.append(el('p', 'لا توجد أخبار في هذا القسم حالياً.'));
@@ -464,13 +477,31 @@
     if (finder.open) results();
     window.dispatchEvent(new Event('shouman:posts'));
   }
+  // Dec 21, 2026: live feed. posts.json is rebuilt every 10 minutes; the server's live feed carries the stories the
+  // channel posted since, so new stories show on the site within a minute or two of hitting Telegram.
+  const LIVE = 'https://n8n-150-136-33-164.sslip.io/webhook/site-news';
+  async function getJson(url) {
+    try { const r = await fetch(url, {cache:'no-store'}); return r.ok ? await r.json() : null; } catch { return null; }
+  }
+  function mergeFeeds(base, live) {
+    const a = Array.isArray(base?.posts) ? base.posts : [];
+    const b = Array.isArray(live?.posts) ? live.posts : [];
+    if (!b.length) return base;
+    const have = new Set(a.map(p => String(p.msg || '')).filter(Boolean));
+    // Only stories newer than the newest one already on the site: older ones are the 10-minute rebuild's job
+    // (it also drops posts deleted from the channel, which the live feed can't know about).
+    const newestBase = a.reduce((m, p) => Math.max(m, Date.parse(p.at) || 0), 0);
+    const fresh = b.filter(p => p && p.msg && !have.has(String(p.msg)) && (Date.parse(p.at) || 0) > newestBase);
+    if (!fresh.length) return base || {posts: a, updatedAt: live.updatedAt};
+    const all = fresh.concat(a).sort((x, y) => (Date.parse(y.at) || 0) - (Date.parse(x.at) || 0));
+    const newest = fresh.reduce((m, p) => p.at > m ? p.at : m, base?.updatedAt || '');
+    return {posts: all.slice(0, 160), updatedAt: newest > (base?.updatedAt || '') ? newest : (base?.updatedAt || newest)};
+  }
   async function refresh() {
     if (document.hidden || (posts.length && (scrollY > 20 || topic || expanded || start || $('dialog[open]')))) return;
-    try {
-      const r = await fetch('./posts.json', {cache:'no-store'});
-      if (!r.ok) throw new Error('Feed unavailable');
-      render(await r.json());
-    } catch { /* Keep the last good edition. */ }
+    const [base, live] = await Promise.all([getJson('./posts.json'), getJson(LIVE)]);
+    const data = mergeFeeds(base, live);
+    if (data) render(data);
     if (!posts.length) {
       const a = el('a', 'تابع آخر الأخبار على تلغرام ↖');
       a.href = channel;
@@ -479,6 +510,6 @@
   }
   try { render(JSON.parse($('#seed').content.textContent)); } catch { /* Fetch if this build has no embedded edition. */ }
   refresh();
-  setInterval(refresh,180000);
+  setInterval(refresh,90000);
   document.addEventListener('visibilitychange',refresh);
 })();
