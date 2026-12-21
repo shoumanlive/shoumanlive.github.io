@@ -523,9 +523,14 @@
   // Dec 21, 2026: live feed. posts.json is rebuilt every 10 minutes; the server's live feed carries the stories the
   // channel posted since, so new stories show on the site within a minute or two of hitting Telegram.
   const LIVE = 'https://n8n-150-136-33-164.sslip.io/webhook/site-news';
-  async function getJson(url) {
-    try { const r = await fetch(url, {cache:'no-store'}); return r.ok ? await r.json() : null; } catch { return null; }
+  let refreshBusy=false,lastBase=null,pendingData=null;
+  async function getJson(url, wait=5500) {
+    const controller=new AbortController(),timer=setTimeout(()=>controller.abort(),wait);
+    try { const r=await fetch(url,{cache:'no-store',signal:controller.signal});return r.ok?await r.json():null; }
+    catch{return null} finally{clearTimeout(timer)}
   }
+  function canRender(){return !document.hidden&&(!posts.length||!(scrollY>20||topic||expanded||start||$('dialog[open]')))}
+  function flush(){if(pendingData&&canRender()){const d=pendingData;pendingData=null;render(d)}}
   function mergeFeeds(base, live) {
     const a = Array.isArray(base?.posts) ? base.posts : [];
     const b = Array.isArray(live?.posts) ? live.posts : [];
@@ -541,17 +546,26 @@
     return {posts: all.slice(0, 160), updatedAt: newest > (base?.updatedAt || '') ? newest : (base?.updatedAt || newest)};
   }
   async function refresh() {
-    if (document.hidden || (posts.length && (scrollY > 20 || topic || expanded || start || $('dialog[open]')))) return;
-    const [base, live] = await Promise.all([getJson('./posts.json'), getJson(LIVE)]);
-    const data = mergeFeeds(base, live);
-    if (data) render(data);
-    if (!posts.length) {
-      const a = el('a', 'تابع آخر الأخبار على تلغرام ↖');
-      a.href = channel;
-      $('#headlines').replaceChildren(a);
-    }
+    if(document.hidden||refreshBusy)return;
+    refreshBusy=true;
+    try{
+      const basePromise=getJson('./posts.json').then(base=>{if(Array.isArray(base?.posts)&&base.posts.length){lastBase=base;if(!posts.length)render(base)}return base});
+      const [base,live]=await Promise.all([basePromise,canRender()?getJson(LIVE,4000):Promise.resolve(null)]);
+      const data=mergeFeeds(base||lastBase,live);
+      // Never replace a complete working edition with a small partial live feed.
+      if(data&&Array.isArray(data.posts)&&data.posts.length&&(!posts.length||data.updatedAt>stamp)){
+        pendingData=data;flush();
+      }
+      if(!posts.length&&!$('#headlines').children.length){
+        const a=el('a','تعذر تحديث الأخبار مؤقتًا — تابع تلغرام ↖');a.href=channel;$('#headlines').replaceChildren(a);
+      }
+    }finally{refreshBusy=false}
   }
-  try { render(JSON.parse($('#seed').content.textContent)); } catch { /* Fetch if this build has no embedded edition. */ }
+  let scrollTimer;
+  addEventListener('scroll',()=>{clearTimeout(scrollTimer);scrollTimer=setTimeout(flush,150)},{passive:true});
+  for(const dialog of [reader,finder])dialog.addEventListener('close',flush);
+  document.addEventListener('visibilitychange',flush);
+  try { const seed=JSON.parse($('#seed').content.textContent);if(Array.isArray(seed?.posts)&&seed.posts.length){lastBase=seed;render(seed)} } catch { /* Fetch if this build has no embedded edition. */ }
   refresh();
   setInterval(refresh,90000);
   document.addEventListener('visibilitychange',refresh);

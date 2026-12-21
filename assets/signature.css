@@ -116,3 +116,16 @@ html.x-light #lead a,html.x-light #playlist a{border-color:#dce1e6}
 #lead .news-media-fallback strong,#playlist .news-media-fallback strong,.results .news-media-fallback strong{font-size:10px}
 .movie .thumb:after{z-index:3}
 #live:not(.is-live) #onair-caption a{white-space:normal;display:block;overflow:visible;-webkit-line-clamp:unset}
+
+/* Lightweight recorded-video poster; reserve the frame so playback never shifts layout. */
+.sl-video-preview{position:relative;display:grid;place-content:center;justify-items:center;gap:7px;width:100%;height:100%;min-height:0;border:0;background:radial-gradient(ellipse at 35% 20%,#314c65,#0c1827 75%);color:white;overflow:hidden;font:inherit;cursor:pointer;isolation:isolate}
+.sl-video-preview img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;z-index:-2}
+.sl-video-preview:after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 55%,#0007);z-index:-1;pointer-events:none}
+.sl-preview-play{display:grid;place-items:center;border-radius:50%;background:#0f1b2ccf;border:2px solid #dec58d;width:3.1rem;height:3.1rem;direction:ltr;padding-left:3px;font-size:1.2rem;box-shadow:0 4px 20px #0007}
+.sl-preview-text{font-size:14px;font-weight:800;text-shadow:0 2px 5px #000}
+.sl-hero-stage{position:absolute;inset:0;display:grid;place-items:center;width:100%;height:100%;overflow:hidden}
+#mustafa .ed-video-stage,.iv-thumb{position:relative;overflow:hidden}
+#mustafa .ed-video-stage .sl-video-preview,.iv-thumb .sl-video-preview{position:absolute;inset:0}
+.iv-thumb:has(.sl-video-preview):after{display:none!important}
+.sl-video-preview:focus-visible{outline:2px solid #e3c794;outline-offset:-3px}
+@media(prefers-reduced-motion:reduce){.sl-video-preview,.sl-video-preview *{transition:none!important;animation:none!important}}

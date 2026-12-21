@@ -24,13 +24,15 @@
     for (const item of players) {
       if (item.bound || !item.frame.isConnected) continue;
       item.bound = true;
-      try { new YT.Player(item.frame, {events:{onError:()=>fallback(item.stage,item.it)}}); }
+      try { new YT.Player(item.frame, {events:{onError:()=>{if(item.frame.isConnected&&item.stage.contains(item.frame))fallback(item.stage,item.it)}}}); }
       catch { item.bound = false; }
     }
   }
+  let ytApiRequested=false;
   function setupYT() {
     if (!players.length) return;
     if (window.YT?.Player) { watchPlayers(); return; }
+    if(ytApiRequested)return;ytApiRequested=true;
     const old = window.onYouTubeIframeAPIReady;
     window.onYouTubeIframeAPIReady = () => {
       if (typeof old === 'function') old();
@@ -49,11 +51,21 @@
       const a=el('article','iv iv-player'+(index===0?' iv-featured':''));
       const th=el('div','iv-thumb');
       if(yt){
-        const f=el('iframe','iv-native');
-        f.title=it.title||'لقاء الدكتور مصطفى شومان';f.loading='lazy';f.allow='accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen';
-        f.allowFullscreen=true;f.referrerPolicy='strict-origin-when-cross-origin';
-        f.src='https://www.youtube.com/embed/'+encodeURIComponent(yt)+'?playsinline=1&rel=0&enablejsapi=1&origin='+encodeURIComponent(location.origin);
-        th.append(f);players.push({frame:f,stage:th,it,bound:false});
+        const restore=()=>{
+          const b=el('button','sl-video-preview');b.type='button';b.setAttribute('aria-label','تشغيل '+(it.title||'لقاء الدكتور مصطفى شومان'));
+          const img=el('img');img.alt='';img.loading='lazy';img.decoding='async';img.src='https://i.ytimg.com/vi/'+yt+'/hqdefault.jpg';img.onerror=()=>img.remove();
+          b.append(img,el('span','sl-preview-play','▶'),el('span','sl-preview-text','شاهد اللقاء'));
+          b.onclick=()=>{
+            const f=el('iframe','iv-native');f.title=it.title||'لقاء الدكتور مصطفى شومان';f.allow='accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen';
+            f.allowFullscreen=true;f.referrerPolicy='strict-origin-when-cross-origin';
+            f.src='https://www.youtube.com/embed/'+encodeURIComponent(yt)+'?autoplay=1&playsinline=1&rel=0&enablejsapi=1&origin='+encodeURIComponent(location.origin);
+            if(window.shoumanMountRecorded)window.shoumanMountRecorded(th,restore,f);else th.replaceChildren(f);
+            for(let i=players.length-1;i>=0;i--)if(!players[i].frame.isConnected)players.splice(i,1);
+            players.push({frame:f,stage:th,it,bound:false});setupYT();
+          };
+          th.replaceChildren(b);
+        };
+        restore();
       }else{
         const external=el('a','iv-external','شاهد اللقاء على تلغرام');
         external.href=source;external.target='_blank';external.rel='noopener noreferrer';th.append(external);
@@ -68,6 +80,5 @@
       meta.append(date,link);a.append(th,title,meta);list.append(a);
     }
     box.hidden=false;
-    setupYT();
   }).catch(()=>{});
 })();
