@@ -95,27 +95,39 @@
     if (p.msg && !opened.has(p.msg)) { opened.add(p.msg); count('story-open', p.msg + '|' + head.slice(0, 90)); }
   };
 
-  // ---------- open a story from a link (?s=123) ----------
+  // ---------- open a story from its permanent URL while awaiting the static page ----------
   const wanted = new URLSearchParams(location.search).get('s');
-  if (wanted && /^\d+$/.test(wanted)) {
+  if (wanted && /^(?:w)?\d+$/.test(wanted)) {
     let done = false;
-    const tryOpen = () => {
-      if (done || typeof window.shoumanRead !== 'function') return;
-      const p = (window.shoumanPosts || []).find(x => x.msg === wanted);
-      if (p) { done = true; window.shoumanRead(p); }
+    const openStory = p => {
+      if (done || !p || typeof window.shoumanRead !== 'function') return false;
+      done = true; window.shoumanRead(p); return true;
     };
+    const tryOpen = () => openStory((window.shoumanPosts || []).find(x => String(x.msg || x.id) === wanted));
     window.addEventListener('shouman:posts', tryOpen);
     tryOpen();
-    // A brand-new breaking story may not be in the feed yet: use the alert itself.
+    const timedJson = async url => {
+      const controller = new AbortController(), timer = setTimeout(() => controller.abort(), 4000);
+      try {const res=await fetch(url,{cache:'no-store',signal:controller.signal});return res.ok?await res.json():null}
+      catch{return null}finally{clearTimeout(timer)}
+    };
     setTimeout(async () => {
-      if (done) return;
-      try {
-        const a = await (await fetch(API + 'site-push-latest', { cache: 'no-store' })).json();
-        if (!done && a && a.msg === wanted && typeof window.shoumanRead === 'function') {
-          done = true;
-          window.shoumanRead({ id: wanted, msg: wanted, text: String(a.text || a.body || '').replace(/^\s*«?\s*🚨?\s*(?:عاجل\s*[»|:ـ-]?\s*)?/u, '').trim(), photo: a.photo || '', video: false, at: a.at, views: 0 });
-        } else if (!done) location.href = 'https://t.me/shoumanm/' + wanted;
-      } catch { if (!done) location.href = 'https://t.me/shoumanm/' + wanted; }
+      if (done || tryOpen()) return;
+      const archive = await timedJson('/archive-index.json');
+      const match = archive?.posts?.find(x => String(x.msg || x.id) === wanted);
+      if (match && openStory({...match,id:wanted,msg:/^\d+$/.test(wanted)?wanted:'',text:String(match.text||'')})) return;
+      if (done || tryOpen()) return;
+      if (/^\d+$/.test(wanted)) {
+        const alert = await timedJson(API + 'site-push-latest');
+        if (alert && String(alert.msg) === wanted && (alert.text||alert.body) && openStory({id:wanted,msg:wanted,text:String(alert.text||alert.body),photo:alert.photo||'',video:!!alert.video,at:alert.at,views:0})) return;
+      }
+      if (done || tryOpen()) return;
+      const notice=el('div','x-toast','الخبر غير متاح الآن. يمكنك البحث في الأرشيف أو فتح المصدر الأصلي.');
+      notice.style.cssText='position:fixed;bottom:90px;z-index:9999;opacity:1;pointer-events:auto';
+      notice.setAttribute('role','status');document.body.append(notice);
+      if (/^\d+$/.test(wanted)) {
+        const link=el('a','',' فتح المصدر الأصلي ↗');link.href='https://t.me/shoumanm/'+wanted;notice.append(link);
+      }
     }, 2500);
   }
 

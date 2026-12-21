@@ -28,8 +28,7 @@
      b.append(caption);
      if(!item){b.disabled=true;return b;}
      const title=document.createElement('b');
-     const text=String(item.text||'').split(/[\n.]/)[0];
-     title.textContent=text.length>100?text.slice(0,100)+'…':text;
+     title.textContent=window.shoumanHeadline?.(item)||String(item.text||'').split(/\n+/)[0].trim();
      b.append(title);
      b.addEventListener('click',()=>{
        if(typeof window.shoumanRead==='function'){

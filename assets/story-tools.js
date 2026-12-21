@@ -27,7 +27,7 @@ function score(a,b,mode='related'){
  if(mode==='media'&&(!Number.isFinite(gap)||gap>6*3600000))return 0;
  if(ea&&ea===eb){
    // Broad, long-running topics are not sufficient to reuse an image.
-   if(mode!=='media'||ea==='iraq-halfi')return 100;
+   if(mode!=='media')return 100;
  }
  const x=toSet(significant(lead(a))),y=toSet(significant(lead(b)));
  const same=intersect(x,y),den=Math.max(x.size,y.size,1);

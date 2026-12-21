@@ -65,7 +65,7 @@
     img.fetchPriority = 'low';
     img.referrerPolicy = 'no-referrer';
     img.onload = () => parent.classList.add('has-photo');
-    img.onerror = () => img.remove();
+    img.onerror = () => { img.remove(); if(parent.classList.contains('reader-source-media')||parent.dataset.hideBroken==='1')parent.remove(); };
     img.src = p.photo;
     parent.append(img);
   }
@@ -92,8 +92,8 @@
   function title(p) {
     const manual = edited.get(String(p.msg || p.id || ''));
     if (manual) return manual;
-    const lines = String(p.text || '').replace(/^[«»\s🚨🔴🔵▪️]+/u,'').replace(/^(?:عاجل|متابعة)\s*[»|:ـ-]*\s*/u,'').split(/\n+/).map(x=>x.replace(/^[\s▪️•]+/u,'').trim()).filter(Boolean);
-    const first = lines[0] || 'خبر جديد';
+    const lines = String(p.text || '').replace(/^[«»\s\u200e\u200f\u061c🚨🔴🔵▪️]+/u,'').replace(/^(?:عاجل|متابعة)\s*[»|:ـ-]*\s*/u,'').split(/\n+/).map(x=>x.replace(/^[\s▪️•]+/u,'').trim()).filter(Boolean);
+    const first = lines[0]?.replace(/^[\u200e\u200f\u061c]+/u,'') || 'خبر جديد';
     // A speaker-only first line is not a headline: keep the attributed news.
     let h = /[:：]\s*$/.test(first) && lines[1] ? first + ' ' + lines[1] : first;
     h = h.split(/(?<=[.!؟])\s+/u)[0].replace(/[.…\s]+$/u,'').trim();
@@ -106,13 +106,13 @@
   }
   window.shoumanHeadline = title;
   function tickerTitle(p) {
-    const text = p.text.split(/[\n.]/)[0].trim() || p.text;
-    return text.length > 135 ? text.slice(0,135).replace(/\s+\S*$/, '') + '…' : text;
+    return title(p);
   }
   function anchor(p, play = false) {
     const a = el('a');
-    a.href = p.msg ? channel + '/' + p.msg : channel;
-    if (play && p.video) a.dataset.v = p.msg;
+    const id = String(p.msg || p.id || '');
+    a.href = /^(?:w)?\d+$/.test(id) ? '/news/' + id : '/';
+    if (play && p.video && p.msg) a.dataset.v = p.msg;
     else a.addEventListener('click', e => {
       if (e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return;
       e.preventDefault();
@@ -123,12 +123,14 @@
   // Dec 21, 2026: no photo = no picture box at all (no logo placeholder); the story shows as a clean text tile.
   function thumb(p, holder) {
     const box = el('div', '', 'thumb');
+    if(!p.video)box.dataset.hideBroken='1';
     const fallback = el('div', '', 'news-media-fallback');
     fallback.append(el('strong', p.video ? 'شاهد الفيديو' : 'صورة الخبر غير متاحة'), el('small', p.video ? 'الفيديو الأصلي' : 'شومان لايف'));
     box.append(fallback);
     const media = window.shoumanStoryTools?.matchMedia(p,posts);
-    if(media){image({photo:media.url},box);if(media.related)box.append(el('span','صورة من تغطية الخبر','news-media-credit'));}
+    if(media){image({photo:media.url},box);if(media.related)box.append(el('span','صورة من تغطية الخبر ذاته','news-media-credit'));}
     else if(p.photo)image(p,box);
+    else if(!p.video) return null;
     return box;
   }
   function row(p, play) {
@@ -172,7 +174,19 @@
     window.shoumanHistory?.record(p);
     const body = $('#reader .body');
     body.replaceChildren(el('h2',title(p)),timestamp(p,true));
-    if (p.photo) image(p, body);
+    const media = window.shoumanStoryTools?.matchMedia(p,posts);
+    if (media || p.photo) {
+      const figure = el('figure', '', 'reader-source-media');
+      image({photo:media?.url || p.photo},figure);
+      if(media?.related)figure.append(el('figcaption','صورة من تغطية الخبر ذاته'));
+      body.append(figure);
+    }
+    const id=String(p.msg||p.id||'');
+    if (/^(?:w)?\d+$/.test(id)) {
+      const full=el('a','فتح صفحة الخبر','reader-permalink');
+      full.href='/news/'+id;
+      body.append(full);
+    }
     const detail = p.text; // Preserve the entire original report, including attribution.
     if (detail) body.append(el('p', detail));
     const save = el('button', '', 'save');
@@ -190,6 +204,21 @@
     };
     body.append(save);
     if (p.msg) {
+      if(!p.video&&!media&&!p.photo&&/^\d+$/.test(String(p.msg))){
+        const show=el('button','عرض المنشور الأصلي داخل الموقع','save');
+        show.type='button';
+        show.onclick=()=>{
+          const box=el('div','','reader-original-post');
+          const widget=document.createElement('script');widget.async=true;
+          widget.src='https://telegram.org/js/telegram-widget.js?22';
+          widget.dataset.telegramPost='shoumanm/'+p.msg;
+          widget.dataset.width='100%';widget.dataset.userpic='false';
+          widget.dataset.dark=document.documentElement.classList.contains('x-light')?'0':'1';
+          widget.onerror=()=>{box.textContent='تعذر تحميل المنشور. يمكنك فتح رابط المصدر الأصلي أدناه.'};
+          show.replaceWith(box);box.append(widget);
+        };
+        body.append(show);
+      }
       const a = el('a', p.video ? 'شاهد الفيديو' : 'عرض على تلغرام ↖');
       if (p.video) a.dataset.v = p.msg;
       a.href = channel + '/' + p.msg;
