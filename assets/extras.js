@@ -329,27 +329,7 @@
     btn.href = 'https://www.tiktok.com/@mustafa.shouman8'; btn.target = '_blank'; btn.rel = 'noopener noreferrer';
     btn.append(svg(ICON.tt), 'كل فيديوهات مصطفى على تيك توك');
     box.append(btn);
-    // TikTok's own free "creator" embed, loaded only when the section is on screen.
-    const load = () => {
-      if (box.querySelector('.tiktok-embed')) return;
-      const q = el('blockquote', 'tiktok-embed');
-      q.setAttribute('cite', 'https://www.tiktok.com/@mustafa.shouman8');
-      q.dataset.uniqueId = 'mustafa.shouman8';
-      q.dataset.embedType = 'creator';
-      q.style.cssText = 'max-width:780px;min-width:288px;';
-      const s = el('section');
-      const a = el('a', '', '@mustafa.shouman8');
-      a.href = 'https://www.tiktok.com/@mustafa.shouman8'; a.target = '_blank'; a.rel = 'noopener noreferrer';
-      s.append(a); q.append(s);
-      box.prepend(q);
-      const js = document.createElement('script');
-      js.async = true; js.src = 'https://www.tiktok.com/embed.js';
-      document.body.append(js);
-    };
-    if ('IntersectionObserver' in window) {
-      const io = new IntersectionObserver(es => { if (es.some(e => e.isIntersecting)) { io.disconnect(); load(); } }, { rootMargin: '400px' });
-      io.observe(box);
-    } else load();
+    // (TikTok's creator embed doesn't load anymore, so just the button.)
   }
   async function loadVideos() {
     try {
