@@ -3,7 +3,8 @@
 import json, re
 from pathlib import Path
 from html.parser import HTMLParser
-from datetime import datetime
+from datetime import datetime, timezone, timedelta
+from xml.etree import ElementTree as ET
 from zoneinfo import ZoneInfo
 
 ROOT=Path(__file__).resolve().parents[1]
@@ -44,6 +45,31 @@ def parse_time(t):
         d=datetime.fromisoformat(str(t).replace("Z","+00:00"))
         return d if d.tzinfo else d.replace(tzinfo=ZONE)
     except (ValueError,TypeError): return None
+def write_news_sitemap(root, result, headlines, now=None):
+    """Expose only canonical Arabic news published during the last 48 hours."""
+    now=now or datetime.now(timezone.utc)
+    ns="http://www.sitemaps.org/schemas/sitemap/0.9"
+    news="http://www.google.com/schemas/sitemap-news/0.9"
+    ET.register_namespace("",ns); ET.register_namespace("news",news)
+    urls=ET.Element(f"{{{ns}}}urlset")
+    count=0
+    for dt,row in result:
+        title=headlines.get(row["id"],"").strip()
+        if not title or not now-timedelta(days=2)<=dt<=now: continue
+        if count>=1000: break
+        item=ET.SubElement(urls,f"{{{ns}}}url")
+        ET.SubElement(item,f"{{{ns}}}loc").text="https://shoumanlive.com/news/"+row["id"]
+        data=ET.SubElement(item,f"{{{news}}}news")
+        pub=ET.SubElement(data,f"{{{news}}}publication")
+        ET.SubElement(pub,f"{{{news}}}name").text="شومان لايف"
+        ET.SubElement(pub,f"{{{news}}}language").text="ar"
+        ET.SubElement(data,f"{{{news}}}publication_date").text=dt.isoformat()
+        ET.SubElement(data,f"{{{news}}}title").text=title
+        count+=1
+    raw=ET.tostring(urls,encoding="utf-8",xml_declaration=True)
+    path=root/"news-sitemap.xml"
+    if not path.exists() or path.read_bytes()!=raw: path.write_bytes(raw)
+    print(f"News sitemap: {count} recent published articles.")
 def build(root=ROOT):
     output=root/"archive-days"; output.mkdir(exist_ok=True)
     existing={}
@@ -55,7 +81,7 @@ def build(root=ROOT):
         if not isinstance(p,dict): continue
         k=str(p.get("msg") or p.get("id") or "")
         if VALID.fullmatch(k): feed[k]=p
-    result=[]; invalid=[]
+    result=[]; invalid=[]; headlines={}
     for path in sorted((root/"news").glob("*.html")):
         key=path.stem
         if not VALID.fullmatch(key): continue
@@ -72,6 +98,7 @@ def build(root=ROOT):
         row={"id":key,"text":text,"at":date,"video":bool(page.video or source.get("video"))}
         photo=(source.get("photo") if source.get("real") is not False else None) if source else old.get("photo")
         if isinstance(photo,str) and photo.startswith("https://"): row["photo"]=photo
+        headlines[key]="".join(page.title).strip()
         result.append((dt,row))
     if invalid:
         raise RuntimeError("Cannot rebuild safely; unreadable published pages: "+", ".join(invalid[:15]))
@@ -89,5 +116,6 @@ def build(root=ROOT):
     write_json(output/"manifest.json",{"generatedAt":stamp,"total":len(result),"days":[{"date":d,"count":len(days[d])} for d in dates]})
     write_json(output/"lookup.json",lookup)
     write_json(root/"archive-index.json",{"generatedAt":stamp,"posts":[p for d in dates[:7] for p in days[d]]})
+    write_news_sitemap(root,result,headlines)
     print(f"Indexed {len(result)} published articles in {len(dates)} daily files.")
 if __name__=="__main__": build()
