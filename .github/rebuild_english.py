@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Build a separate, explicitly machine-translated English edition from public Arabic feeds."""
 import hashlib
+import html
 import json
 import re
 import sys
@@ -9,9 +10,36 @@ from datetime import datetime, timezone
 
 ROOT = Path(__file__).resolve().parents[1]
 OUTPUT = ROOT / "assets/english-edition.json"
-MODEL = "Helsinki-NLP/opus-mt-ar-en"
+MODEL = "Helsinki-NLP/opus-mt-tc-big-ar-en"
+QUALITY_VERSION = 2
+REVIEWED = ROOT / ".github/english-reviewed.json"
 MAX_NEW = 30
 ARABIC = re.compile(r"[\u0621-\u063a\u0641-\u064a\u066e-\u06d3\u06fa-\u06fc]")
+# Conservative checks: they catch obvious unsupported quantities, not every semantic error.
+# Do not release the edition merely because structural checks pass.
+AR_QUANTITY = re.compile(r"\d|واحد|واحدة|أحد|إحدى|اثن|اثت|إثن|ثلاث|أربع|خمس|ستة|سبع|ثمان|تسع|عشر|مئة|مائة|ألف|آلاف|مليون|مليار|مئات|عشرات|شخصين|شهيدين|قتيلين|جريحين|طفلين|يومين|ساعتين|عامين|شهرين")
+EN_QUANTITY = re.compile(r"\d|\b(?:two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|thirteen|fourteen|fifteen|sixteen|seventeen|eighteen|nineteen|twenty|thirty|forty|fifty|sixty|seventy|eighty|ninety|hundred|thousand|million|billion|dozen)\b",re.I)
+BREAKING = re.compile(r"^[\s🚨🔴«»]*(?:عاجل|عــــــــاجل)\s*[\s:|ـ–—-]*")
+def clean_translation(source, english):
+    english=html.unescape(english).strip()
+    english=re.sub(r"(?<=\w)\s*'\s+([a-z])\b",r"'\1",english)
+    english=re.sub(r"^\s*[:\s🚨🔴]+","",english).strip()
+    if "الجزيرة" in source:
+        english=re.sub(r"\b(?:the )?island\b","Al Jazeera",english,flags=re.I)
+    if "مصطفى شومان" in source:
+        english=re.sub(r"\bMustafa (?:Shuman|Schuman|Shoman)\b","Mustafa Shouman",english,flags=re.I)
+    if "يسرائيل كاتس" in source:
+        english=re.sub(r"\b(?:Sirael|Yisrael|Israel) Katz\b|\bSirael Kats\b","Israel Katz",english,flags=re.I)
+    return english
+def check_translation(source, english):
+    if not english.strip() or ARABIC.search(english):
+        raise ValueError("Incomplete English translation")
+    if EN_QUANTITY.search(english) and not AR_QUANTITY.search(source):
+        raise ValueError("Possible unsupported quantity")
+    if len(source)>120 and len(english)<len(source)*0.34:
+        raise ValueError("Possible incomplete report")
+    return english
+
 def read(path, default):
     try:
         return json.loads(path.read_text(encoding="utf-8"))
@@ -54,7 +82,9 @@ class Translator:
         self.model=MarianMTModel.from_pretrained(MODEL)
         self.model.eval()
     def __call__(self, text):
-        parts=chunks(text,self.tokenizer)
+        breaking=bool(BREAKING.match(text))
+        body=BREAKING.sub('',text,count=1) if breaking else text
+        parts=chunks(body,self.tokenizer)
         output=[]
         for part in parts:
             if not part or not ARABIC.search(part):
@@ -63,20 +93,26 @@ class Translator:
             inputs=self.tokenizer(part,return_tensors="pt",truncation=False)
             with self.torch.inference_mode():
                 ids=self.model.generate(**inputs,max_new_tokens=384,num_beams=3)
-            translated=self.tokenizer.decode(ids[0],skip_special_tokens=True).strip()
-            if not translated or ARABIC.search(translated):
-                raise ValueError("Incomplete English translation")
+            if len(ids[0])>=384: raise ValueError("Possible generation truncation")
+            translated=clean_translation(part,self.tokenizer.decode(ids[0],skip_special_tokens=True))
+            check_translation(part,translated)
             output.append(translated)
-        return "\n".join(output).strip()
+        translated=clean_translation(text,"\n".join(output))
+        if breaking: translated="Breaking: "+re.sub(r"^(?:breaking|urgent(?:ly)?)\s*[:,-]?\s*","",translated,flags=re.I)
+        return check_translation(text,translated)
 
-def build(feed, interviews, previous, translator_factory, limit=MAX_NEW):
+def build(feed, interviews, previous, translator_factory, limit=MAX_NEW, reviewed=None):
+    reviewed=reviewed or {}
+    prior_failures=previous.get('failures',{}) if previous.get('qualityVersion')==QUALITY_VERSION else {}
+    failures={}
+    now=int(datetime.now(timezone.utc).timestamp())
     previous_rows={}
     for kind,field in (("news","posts"),("video","interviews")):
-        for row in previous.get(field,[]):
-            if row.get("sourceHash") and row.get("translationStatus")=="machine":
+        for row in previous.get(field,[]) if previous.get("model")==MODEL and previous.get("qualityVersion")==QUALITY_VERSION else []:
+            if row.get("sourceHash") and row.get("translationStatus") in ("machine","edited"):
                 previous_rows[(kind,source_id(row,kind),row["sourceHash"])]=row
     output={"schemaVersion":1,"language":"en","translationMethod":"machine","model":MODEL,
-            "sourceUpdatedAt":feed.get("updatedAt"),"interviewsSourceUpdatedAt":interviews.get("updatedAt"),
+            "qualityVersion":QUALITY_VERSION,"modelAttribution":"Helsinki-NLP OPUS-MT, CC BY 4.0","sourceUpdatedAt":feed.get("updatedAt"),"interviewsSourceUpdatedAt":interviews.get("updatedAt"),
             "posts":[],"interviews":[],"pending":{"posts":0,"interviews":0}}
     translate=None
     attempted=0
@@ -92,8 +128,18 @@ def build(feed, interviews, previous, translator_factory, limit=MAX_NEW):
                 continue
             h=digest(original)
             old=previous_rows.get((kind,sid,h))
-            if old and old.get(text_field) and not ARABIC.search(old[text_field]):
+            override=reviewed.get(sid,{})
+            status="machine"
+            if override.get("sourceHash")==h and override.get("english"):
+                translated=override["english"]
+                status="edited"
+            elif old and old.get(text_field) and not ARABIC.search(old[text_field]):
                 translated=old[text_field]
+                status=old["translationStatus"]
+            elif prior_failures.get(h,0)>now-2*3600:
+                failures[h]=prior_failures[h]
+                output["pending"][out_field]+=1
+                continue
             elif attempted>=limit:
                 output["pending"][out_field]+=1
                 continue
@@ -104,19 +150,19 @@ def build(feed, interviews, previous, translator_factory, limit=MAX_NEW):
                     attempted+=1
                     if translate is None: translate=translator_factory()
                     try:
-                        translated=translate(original).strip()
-                        if not translated or ARABIC.search(translated):
-                            raise ValueError("Translation missing or incomplete")
+                        translated=check_translation(original,clean_translation(original,translate(original)))
                     except Exception as exc:
-                        print(f"Translation pending for {kind} {sid}: {type(exc).__name__}")
+                        failures[h]=now
+                        print(f"Translation pending for {kind} {sid}: {type(exc).__name__}: {exc}")
                         output["pending"][out_field]+=1
                         continue
             # Preserve original identifiers, images, links and times. Never rewrite the Arabic feed.
             item=dict(row)
             item[text_field]=translated
             item["sourceHash"]=h
-            item["translationStatus"]="machine"
+            item["translationStatus"]=status
             output[out_field].append(item)
+    output["failures"]=failures
     output["sourceCounts"]={"posts":len(feed.get("posts",[])),"interviews":len(interviews.get("items",[]))}
     print(f"English edition: {len(output['posts'])}/{output['sourceCounts']['posts']} news, "
           f"{len(output['interviews'])}/{output['sourceCounts']['interviews']} interview titles, {attempted} new attempts")
@@ -136,6 +182,13 @@ def self_test():
     assert third["posts"][0]["text"]=="Second report"
     bad=build(source,interviews,{},lambda:lambda s:"عربي",3)
     assert not bad["posts"] and bad["pending"]["posts"]==2
+    try:
+        check_translation("وصلت الجثامين","Two bodies arrived")
+        raise AssertionError("Unsupported count accepted")
+    except ValueError: pass
+    assert check_translation("وصل ثلاثة أشخاص","Three people arrived")
+    manual=build(source,interviews,{},fake_factory,0,reviewed={"v1":{"sourceHash":digest("مقابلة"),"english":"Interview"}})
+    assert manual["interviews"][0]["translationStatus"]=="edited"
     print("English feed caching, input isolation, updates and incomplete-translation checks passed.")
 
 def main():
@@ -144,7 +197,7 @@ def main():
     if not isinstance(feed.get("posts"),list) or not feed["posts"]:
         raise RuntimeError("Arabic feed unavailable; preserve previous English edition")
     previous=read(OUTPUT,{})
-    result=build(feed,interviews,previous,Translator)
+    result=build(feed,interviews,previous,Translator,reviewed=read(REVIEWED,{}))
     if not result["posts"] and previous.get("posts"):
         raise RuntimeError("No translated stories; preserve previous English edition")
     # Skip identical output so the workflow does not generate unnecessary commits.
