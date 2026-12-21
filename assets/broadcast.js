@@ -79,7 +79,7 @@
     if (current) return;
     const id = /^\d+$/.test(post?.msg) ? String(post.msg) : '';
     const url = id ? channel + '/' + id : channel;
-    const title = (id && headline(post.text)) || (id ? 'آخر فيديو من شومان لايف' : 'تابع شومان لايف على تلغرام');
+    const title = (id && (window.shoumanHeadline?.(post) || headline(post.text))) || (id ? 'آخر فيديو من شومان لايف' : 'تابع شومان لايف على تلغرام');
     const a = link(url, '', 'replay no-photo');
     const description = link(url, title);
     a.setAttribute('aria-label', title);
