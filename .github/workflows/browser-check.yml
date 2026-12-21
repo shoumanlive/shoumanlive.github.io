@@ -4,9 +4,8 @@ on:
     branches: [main]
     paths:
       - 'home.html'
-      - 'assets/news.js'
-      - 'assets/signature.css'
-      - 'assets/story.css'
+      - 'assets/**/*.js'
+      - 'assets/**/*.css'
       - 'sw.js'
       - '.github/browser-check.cjs'
       - '.github/workflows/browser-check.yml'
@@ -22,6 +21,12 @@ jobs:
   browse:
     runs-on: ubuntu-24.04
     timeout-minutes: 12
+    strategy:
+      fail-fast: false
+      matrix:
+        engine: [chromium, webkit]
+    env:
+      BROWSER_ENGINE: ${{ matrix.engine }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -30,6 +35,6 @@ jobs:
       - name: Install browser automation
         run: |
           npm install --no-save --no-package-lock playwright@1.51.1
-          npx playwright install --with-deps chromium
+          npx playwright install --with-deps "$BROWSER_ENGINE"
       - name: Verify public site with news-server requests blocked
         run: node .github/browser-check.cjs

@@ -1,4 +1,7 @@
-const { chromium } = require('playwright');
+const { chromium, webkit } = require('playwright');
+const engine = process.env.BROWSER_ENGINE || 'chromium';
+const browserType = { chromium, webkit }[engine];
+if (!browserType) throw Error('Unsupported browser: '+engine);
 const assert = require('node:assert/strict');
 const SITE='https://shoumanlive.com';
 const sleep=ms=>new Promise(r=>setTimeout(r,ms));
@@ -11,10 +14,10 @@ async function waitForRelease(){
 }
 (async()=>{
  await waitForRelease();
- const browser=await chromium.launch({headless:true});
+ const browser=await browserType.launch({headless:true});
  const outcomes=[];
  try{
- for(const width of [320,390,1440]){
+ for(const width of (engine==='webkit'?[320,390]:[320,390,1440])){
   const context=await browser.newContext({viewport:{width,height:width<500?844:920},isMobile:width<500,hasTouch:width<500,deviceScaleFactor:1,serviceWorkers:'block',reducedMotion:'reduce'});
   // Verify the static site is usable during server outages without contacting the news server.
   await context.route('**/webhook/**',route=>route.abort());
@@ -68,6 +71,6 @@ async function waitForRelease(){
   finally{await context.close()}
  }
  }finally{await browser.close()}
- console.log(JSON.stringify(outcomes,null,2));
+ console.log(JSON.stringify({engine,outcomes},null,2));
  if(outcomes.some(r=>r.status==='FAIL'))process.exitCode=1;
 })().catch(error=>{console.error(error);process.exitCode=1});
