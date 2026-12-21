@@ -27,12 +27,13 @@ permalink: /index.html
 <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@500;700;800;900&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="./assets/site.css?v=sl07">
 <link rel="stylesheet" href="./assets/extras.css?v=x8">
-<link rel="stylesheet" href="./assets/editorial.css?v=ed4">
+<link rel="stylesheet" href="./assets/editorial.css?v=ed5">
 <script defer src="./assets/broadcast.js?v=sl03"></script>
 <script defer src="./assets/news.js?v=sl10"></script>
 <script defer src="./assets/extras.js?v=x6"></script>
 <script defer src="./assets/interviews.js?v=i4"></script>
 <script defer src="./assets/reading.js?v=r1"></script>
+<script defer src="./assets/app-reader.js?v=1"></script>
 </head>
 <body id="top">
 <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
@@ -114,7 +115,7 @@ permalink: /index.html
   <div id="topics" aria-label="تصفية حسب الموضوع"></div>
  </div>
  <section class="rail" aria-labelledby="latest"><button class="prev" aria-label="السابق">›</button><div id="stories" class="cards"></div><button class="next" aria-label="التالي">‹</button></section>
- <section id="mustafa" aria-labelledby="mustafa-h"><h2 class="label" id="mustafa-h">فيديوهات د. مصطفى شومان</h2><div class="x-vrow" hidden></div><div class="x-tt"></div></section>
+ <section id="mustafa" aria-labelledby="mustafa-h"><h2 class="label" id="mustafa-h">مركز د. مصطفى شومان</h2><div class="media-jump" aria-label="أقسام مركز شومان"><a href="#mustafa"><svg aria-hidden="true"><use href="#film"/></svg><span>أحدث الفيديوهات</span></a><a href="#interviews"><svg aria-hidden="true"><use href="#air"/></svg><span>لقاءات تلفزيونية</span></a><a href="#analysis"><svg aria-hidden="true"><use href="#paper"/></svg><span>رأي وتحليل</span></a><a href="#books"><svg aria-hidden="true"><use href="#bookmark"/></svg><span>المكتبة</span></a></div><h3 class="media-subtitle">أحدث الفيديوهات</h3><div class="x-vrow" hidden></div><div class="x-tt"></div></section>
  <section id="interviews" aria-labelledby="iv-h" hidden>
   <div class="iv-head"><h2 id="iv-h" class="label">🎙️ لقاءات مصطفى شومان</h2><p>إطلالاته على الشاشات — مكملين وغيرها</p></div>
   <div class="iv-list"></div>
@@ -162,6 +163,7 @@ permalink: /index.html
  <noscript>{% for post in site.data.posts.posts limit: 12 %}<p><a href="https://t.me/shoumanm/{{ post.msg | escape }}">{{ post.text | escape }}</a></p>{% endfor %}</noscript>
 </main>
 <footer id="about"><div class="wrap"><h2>شومان لايف</h2><p>أخبار الأردن وفلسطين والمنطقة، بالفيديو والتغطية المباشرة.</p><a href="https://t.me/shoumanm">تابع قناة شومان لايف على تلغرام ↖</a><a href="#top">العودة إلى الأعلى ↑</a></div></footer>
+<div class="app-dock" role="navigation" aria-label="التنقل السريع"><a href="#top"><svg aria-hidden="true"><use href="#house"/></svg><span>الرئيسية</span></a><a href="#latest"><svg aria-hidden="true"><use href="#paper"/></svg><span>الأخبار</span></a><a href="#mustafa"><svg aria-hidden="true"><use href="#film"/></svg><span>مصطفى</span></a><a href="#books"><svg aria-hidden="true"><use href="#bookmark"/></svg><span>المكتبة</span></a><button type="button" data-action="search"><svg aria-hidden="true"><use href="#lens"/></svg><span>بحث</span></button></div>
 <dialog id="player" aria-label="مشاهدة الفيديو"><button class="close" aria-label="إغلاق">×</button><div id="frame"></div><a id="original" target="_blank" rel="noopener noreferrer">صفحة الفيديو على تلغرام ↖</a></dialog>
 <dialog id="reader" aria-label="تفاصيل الخبر"><button class="close" aria-label="إغلاق">×</button><div class="body"></div></dialog>
 <dialog id="finder" aria-label="البحث والأخبار المحفوظة"><button class="close" aria-label="إغلاق">×</button><h2></h2><input type="search" aria-label="بحث" placeholder="ابحث في أخبار شومان لايف"><div class="results"></div></dialog>
