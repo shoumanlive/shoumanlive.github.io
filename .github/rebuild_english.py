@@ -133,6 +133,15 @@ def build(feed, interviews, previous, translator_factory, limit=MAX_NEW, reviewe
                 continue
             h=digest(original)
             old=previous_rows.get((kind,sid,h))
+            foreign=False
+            if not ARABIC.search(original) or re.search(r"[א-ת]",original):
+                from english_languages import language
+                try:
+                    foreign=language(original)!="en"
+                except Exception:
+                    output["pending"][out_field]+=1
+                    continue
+                if foreign and old and old.get("translationEngine")!="m2m100":old=None
             override=reviewed.get(sid,{})
             status="machine"
             if override.get("sourceHash")==h and override.get("english"):
@@ -149,7 +158,17 @@ def build(feed, interviews, previous, translator_factory, limit=MAX_NEW, reviewe
                 output["pending"][out_field]+=1
                 continue
             else:
-                if not ARABIC.search(original):
+                if foreign:
+                    attempted+=1
+                    try:
+                        from english_languages import english
+                        translated=english(original)
+                    except Exception as exc:
+                        failures[h]=now
+                        print("Non-English source held:",sid,type(exc).__name__)
+                        output["pending"][out_field]+=1
+                        continue
+                elif not ARABIC.search(original):
                     translated=original
                 else:
                     attempted+=1
@@ -163,6 +182,7 @@ def build(feed, interviews, previous, translator_factory, limit=MAX_NEW, reviewe
                         continue
             # Preserve original identifiers, images, links and times. Never rewrite the Arabic feed.
             item=dict(row)
+            if foreign and status=="machine":item["translationEngine"]="m2m100"
             item[text_field]=translated
             item["sourceHash"]=h
             item["translationStatus"]=status
