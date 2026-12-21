@@ -31,7 +31,7 @@
      a.href=/^\d+$/.test(p.msg||'')?'https://t.me/shoumanm/'+p.msg:'https://shoumanlive.com/';
      const tag=document.createElement('small');
      const time=new Date(p.at);tag.textContent=labels.map(t=>t.label).join(' · ')+(Number.isFinite(+time)?' · '+fmt.format(time):'');
-     const title=document.createElement('b');title.textContent=String(p.text||'').split(/[\n.]/)[0];
+     const title=document.createElement('b');title.textContent=window.shoumanHeadline?.(p)||String(p.text||'').split(/[\n.]/)[0];
      a.append(tag,title);a.addEventListener('click',e=>{
        if(e.ctrlKey||e.metaKey||e.shiftKey||e.altKey||typeof window.shoumanRead!=='function')return;
        e.preventDefault();window.shoumanRead(p);

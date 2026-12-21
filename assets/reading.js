@@ -11,24 +11,12 @@
  window.shoumanAfterRead=(p,body)=>{
   if(typeof previous==='function'){try{previous(p,body)}catch{}}
   if(!body||!p)return;
-  const tokens=words(title(p)+' '+String(p.text||'').slice(0,500));
-  const candidates=(window.shoumanPosts||[]).filter(q=>key(q)!==key(p)).map((q,i)=>{
-   const match=[...words(title(q))].filter(w=>tokens.has(w));
-   return {q,i,score:match.length};
-  });
-  const related=candidates.filter(x=>x.score>=2).sort((a,b)=>b.score-a.score||a.i-b.i).slice(0,4);
-  const selected=related.length>=2?related:candidates.slice(0,4);
-  if(!selected.length)return;
-  const section=node('section','ed-related');section.append(node('h3','',related.length>=2?'أخبار ذات صلة':'آخر الأخبار'));
-  const list=node('div','ed-related-list');
-  for(const {q} of selected){
-   const a=node('a','ed-related-link');a.href=path(q);
-   a.append(node('span','',title(q)));
-   if(q.video)a.append(node('small','','فيديو'));
-   a.addEventListener('click',e=>{if(e.ctrlKey||e.metaKey||e.shiftKey||e.altKey||typeof window.shoumanRead!=='function')return;e.preventDefault();window.shoumanRead(q);});
-   list.append(a);
-  }
-  section.append(list);body.append(section);
+  const tools=window.shoumanStoryTools;
+  if(!tools)return;
+  const entries=window.shoumanPosts||[];
+  body.append(tools.followButton(p));
+  const related=tools.relatedCards(p,entries);
+  if(related)body.append(related);
  };
  const banner=document.getElementById('reader-update'),count=document.getElementById('reader-update-count'),dismiss=document.getElementById('reader-update-dismiss');
  if(!banner||!count||!dismiss)return;
