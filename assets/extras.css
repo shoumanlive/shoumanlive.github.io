@@ -1,0 +1,79 @@
+/* Dec 20, 2026: extras — share, install, phone alerts, light mode, bigger text, Mustafa's videos. */
+.tools .x-btn{position:relative}
+.tools .x-btn svg{stroke-width:2}
+.x-btn .x-aa{font:900 .82em/1 Tajawal,Arial,sans-serif;letter-spacing:-.04em;filter:drop-shadow(0 1px 3px #000)}
+.x-pop{position:absolute;top:calc(100% + 6px);left:0;z-index:30;min-width:250px;background:#101318;border:1px solid #333841;border-radius:12px;box-shadow:0 14px 40px #000c;padding:.6em;direction:rtl;display:none}
+.x-pop.open{display:block}
+.x-pop button,.x-pop a{display:flex;align-items:center;gap:.6em;width:100%;padding:.7em .8em;border-radius:8px;text-align:right;font-weight:800;font-size:.92rem}
+.x-pop button:hover,.x-pop a:hover{background:#9b000b}
+.x-pop small{display:block;color:#aeb2bb;font-weight:600;font-size:.78rem;padding:.2em .8em .5em;line-height:1.5}
+.x-pop .on{color:#3fdc7a}
+.x-dot{width:9px;height:9px;border-radius:50%;background:#555;flex:none}
+.x-dot.on{background:#3fdc7a;box-shadow:0 0 8px #3fdc7a}
+
+/* Share row in the story reader and on story pages */
+.x-share{display:flex;flex-wrap:wrap;gap:.45em;margin:1.1em 0 .4em;align-items:center}
+.x-share b{font-size:.9em;color:#c9ccd3;margin-left:.3em}
+.x-share a,.x-share button{display:inline-flex;align-items:center;gap:.4em;padding:.5em .9em;border-radius:999px;font-size:.88em;font-weight:800;color:#fff;border:0;margin:0!important;text-decoration:none}
+.x-share svg{width:1.15em;height:1.15em;fill:currentColor;stroke:none}
+.x-share .wa{background:#1fa855}.x-share .tg{background:#2a9fd8}.x-share .xx{background:#000;border:1px solid #444!important}.x-share .fb{background:#1a6ef0}.x-share .cp{background:#2a2f38}
+.x-share a:hover,.x-share button:hover{filter:brightness(1.15)}
+
+/* Toast */
+.x-toast{position:fixed;bottom:22px;left:50%;transform:translateX(-50%) translateY(30px);opacity:0;z-index:99;background:#15181e;color:#fff;border:1px solid #3a3f49;padding:.7em 1.2em;border-radius:10px;font-weight:800;box-shadow:0 10px 30px #000a;transition:.25s;pointer-events:none;direction:rtl;max-width:92vw;text-align:center}
+.x-toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+
+/* Mustafa's videos */
+#mustafa .x-vrow{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:var(--gap)}
+#mustafa .x-v{position:relative;border-radius:10px;overflow:hidden;background:linear-gradient(130deg,#16191f,#0b0e12);box-shadow:0 4px 16px #0006;text-align:right}
+#mustafa .x-v .thumb{aspect-ratio:16/10;width:100%}
+#mustafa .x-v .thumb img{width:100%;height:100%;object-fit:cover}
+#mustafa .x-v .thumb:after{content:"▶";position:absolute;inset:0;margin:auto;width:2.8em;height:2.8em;display:grid;place-items:center;border:2px solid #fff;border-radius:50%;background:#0009;direction:ltr}
+#mustafa .x-v:hover .thumb:after{background:var(--red)}
+#mustafa .x-v h3{font-size:.95em;line-height:1.5;padding:.6em .8em .2em;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+#mustafa .x-v small{display:block;padding:0 .8em .7em;color:#aeb2bb;font-size:.8em}
+#mustafa .x-v .src{position:absolute;top:8px;right:8px;background:#1a6ef0;font-size:.72em;padding:.15em .6em;border-radius:6px;z-index:1}
+#mustafa .x-tt{margin-top:var(--gap);display:flex;gap:var(--gap);flex-wrap:wrap;align-items:flex-start}
+#mustafa .x-tt .tiktok-embed{margin:0!important;max-width:100%!important}
+#mustafa .x-ttbtn{display:inline-flex;align-items:center;gap:.5em;background:#000;border:1px solid #333;padding:.7em 1.2em;border-radius:999px;font-weight:800}
+#mustafa .x-ttbtn svg{fill:currentColor;stroke:none}
+.screen .x-fb{position:absolute;inset:0;display:block}
+.screen .x-fb img{width:100%;height:100%;object-fit:cover}
+.screen iframe.x-fbplay{position:absolute;inset:0;width:100%;height:100%;border:0;background:#000}
+
+/* Bigger text */
+html.x-big body{--size:clamp(16.5px,1.24vw,21px)}
+html.x-big #headlines{font-size:clamp(19px,1.5vw,25px)}
+html.x-big #reader p{font-size:1.08em}
+
+/* Light mode: content goes light, the masthead / nav / breaking bar stay dark like big news sites. */
+html.x-light{color-scheme:light}
+html.x-light body{background:#f3f4f6;color:#15171c}
+html.x-light main.wrap{color:#15171c}
+html.x-light .panel,html.x-light .cards article,html.x-light #mustafa .x-v{background:#fff;box-shadow:0 2px 12px #0000001a,inset 0 0 0 1px #00000010}
+html.x-light .panel a:hover,html.x-light .results a:hover,html.x-light .allvideos:hover{background:#eef0f3;color:#15171c}
+html.x-light #playlist a:first-child{color:#fff}
+html.x-light #topics{background:#fff;box-shadow:0 2px 10px #0000001a}
+html.x-light #topics button{color:#15171c}
+html.x-light #topics button:hover{background:#eef0f3}
+html.x-light #topics button.active{color:#b0000c;background:linear-gradient(transparent,#d8000d1a)}
+html.x-light .deck{background:linear-gradient(90deg,transparent,#d8000d 45%,#8a0010 69%,transparent) bottom/100% 2px no-repeat}
+html.x-light time,html.x-light #mustafa .x-v small{color:#5b606b}
+html.x-light .rail>button{background:#fff;color:#15171c;border-color:#ccd}
+html.x-light #more-news button{background:#fff;color:#15171c;border-color:#c9ccd3}
+html.x-light #more-news button:hover{background:#b0000c;color:#fff}
+html.x-light footer{background:#e7e9ee;color:#15171c}
+html.x-light dialog,html.x-light .x-pop{background:#fff;color:#15171c;border-color:#d5d8de}
+html.x-light .x-pop small{color:#5b606b}
+html.x-light .x-pop button:hover,html.x-light .x-pop a:hover{color:#fff}
+html.x-light dialog .close{background:#eceef2;color:#15171c}
+html.x-light dialog .save,html.x-light dialog .body>a,html.x-light #original{background:#f3f4f6;color:#15171c;border-color:#c9ccd3}
+html.x-light dialog .save:hover,html.x-light dialog .body>a:hover{background:#b0000c;color:#fff}
+html.x-light #finder input{background:#f6f7f9;color:#15171c;border-color:#c9ccd3}
+html.x-light .x-share b{color:#3b3f48}
+html.x-light .x-share .cp{background:#5b606b}
+html.x-light .x-toast{background:#15181e}
+html.x-light header,html.x-light #live,html.x-light .ticker{color:#fafafa}
+html.x-light #mustafa .x-ttbtn{color:#fff}
+.x-pop .x-mob{display:none}
+@media(max-width:760px){.tools .x-theme,.tools .x-size{display:none}.x-pop .x-mob{display:flex}.x-pop{left:-60px}}
