@@ -26,10 +26,11 @@ permalink: /index.html
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@500;700;800;900&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="./assets/site.css?v=sl07">
-<link rel="stylesheet" href="./assets/extras.css?v=x7">
+<link rel="stylesheet" href="./assets/extras.css?v=x8">
+<link rel="stylesheet" href="./assets/editorial.css?v=ed1">
 <script defer src="./assets/broadcast.js?v=sl03"></script>
 <script defer src="./assets/news.js?v=sl10"></script>
-<script defer src="./assets/extras.js?v=x5"></script>
+<script defer src="./assets/extras.js?v=x6"></script>
 <script defer src="./assets/interviews.js?v=i2"></script>
 </head>
 <body id="top">
@@ -82,6 +83,10 @@ permalink: /index.html
    <button id="newer" aria-label="الخبر السابق" aria-controls="headlines">›</button>
   </div>
  </div>
+ <section class="editorial-feature" id="analysis" aria-label="تحليلات الدكتور مصطفى شومان">
+  <div class="editorial-copy"><span class="ed-kicker">رأي وتحليل</span><h2>المشهد السياسي بعيون <span>د. مصطفى شومان</span></h2><p>تحليلات ومقالات ولقاءات حول الأردن وفلسطين وتطورات المنطقة.</p><div class="ed-links"><a href="#mustafa">أحدث الفيديوهات</a><a href="#interviews">اللقاءات</a><a href="#books">المكتبة</a></div></div>
+  <article class="editorial-pick"><span class="ed-kicker">من قلم الدكتور</span><h3>تجارة الإدراك</h3><p>كيف تحوّل خوارزميات الذكاء الاصطناعي ومواقع التواصل شائعات الحرب إلى صدمات في الأسواق.</p><a href="https://t.me/shoumanm/152427" target="_blank" rel="noopener">اقرأ المقال · PDF</a></article>
+ </section>
  <div class="hero">
   <section id="live" aria-label="البث والفيديو">
    <div id="screen" class="screen"><a class="live-link" href="https://t.me/shoumanm">شاهد على تلغرام</a></div>
@@ -104,16 +109,11 @@ permalink: /index.html
   <div id="topics" aria-label="تصفية حسب الموضوع"></div>
  </div>
  <section class="rail" aria-labelledby="latest"><button class="prev" aria-label="السابق">›</button><div id="stories" class="cards"></div><button class="next" aria-label="التالي">‹</button></section>
- <div id="more-news"></div>
+ <section id="mustafa" aria-labelledby="mustafa-h"><h2 class="label" id="mustafa-h">فيديوهات د. مصطفى شومان</h2><div class="x-vrow" hidden></div><div class="x-tt"></div></section>
  <section id="interviews" aria-labelledby="iv-h" hidden>
   <div class="iv-head"><h2 id="iv-h" class="label">🎙️ لقاءات مصطفى شومان</h2><p>إطلالاته على الشاشات — مكملين وغيرها</p></div>
   <div class="iv-list"></div>
  </section>
- <section id="video"><h2 class="label">الفيديوهات</h2><div class="cards"></div></section>
- <section id="popular"><h2 class="label">الأكثر تداولاً</h2><div class="cards"></div></section>
- <section id="palestine"><h2 class="label">فلسطين</h2><div class="cards"></div></section>
- <section id="jordan"><h2 class="label">الأردن</h2><div class="cards"></div></section>
- <section id="region"><h2 class="label">الشرق الأوسط</h2><div class="cards"></div></section>
  <section id="books" aria-labelledby="books-h">
   <div class="bk-head"><h2 id="books-h" class="label">📚 مكتبة مصطفى شومان</h2><p>كتب يقترحها مصطفى شومان لتفهم ما وراء الخبر</p></div>
   <div class="bk-list">
@@ -146,6 +146,14 @@ permalink: /index.html
    </article>
   </div>
  </section>
+ <div id="more-news"></div>
+
+ <section id="video"><h2 class="label">الفيديوهات</h2><div class="cards"></div></section>
+ <section id="popular"><h2 class="label">الأكثر تداولاً</h2><div class="cards"></div></section>
+ <section id="palestine"><h2 class="label">فلسطين</h2><div class="cards"></div></section>
+ <section id="jordan"><h2 class="label">الأردن</h2><div class="cards"></div></section>
+ <section id="region"><h2 class="label">الشرق الأوسط</h2><div class="cards"></div></section>
+
  <noscript>{% for post in site.data.posts.posts limit: 12 %}<p><a href="https://t.me/shoumanm/{{ post.msg | escape }}">{{ post.text | escape }}</a></p>{% endfor %}</noscript>
 </main>
 <footer id="about"><div class="wrap"><h2>شومان لايف</h2><p>أخبار الأردن وفلسطين والمنطقة، بالفيديو والتغطية المباشرة.</p><a href="https://t.me/shoumanm">تابع قناة شومان لايف على تلغرام ↖</a><a href="#top">العودة إلى الأعلى ↑</a></div></footer>
