@@ -4,7 +4,7 @@ const SITE='https://shoumanlive.com';
 const sleep=ms=>new Promise(r=>setTimeout(r,ms));
 async function waitForRelease(){
  for(let i=0;i<14;i++){
-  try{const r=await fetch(SITE+'/?browser-check='+Date.now(),{signal:AbortSignal.timeout(12000)});if(r.ok&&(await r.text()).includes('id="more-videos"'))return;}catch{}
+  try{const r=await fetch(SITE+'/?browser-check='+Date.now(),{signal:AbortSignal.timeout(12000)});if(r.ok&&(await r.text()).includes('id="edition-status"'))return;}catch{}
   await sleep(12000);
  }
  throw Error('Current release is not visible on public homepage');
@@ -22,6 +22,7 @@ async function waitForRelease(){
   try{
    const start=Date.now(),response=await page.goto(SITE+'/',{waitUntil:'domcontentloaded',timeout:45000});
    assert(response&&response.ok(),'Homepage response failed');
+   assert(await page.locator('#edition-status').count()===1,'Missing connection status indicator');
    const card=page.locator('#stories article>a[data-news-post]').first();
    await card.waitFor({timeout:20000});const ready=Date.now()-start;
    assert(await page.locator('#stories article').count()<=5,'Initial news page is too large');

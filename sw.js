@@ -1,17 +1,27 @@
 // Dec 20, 2026: shoumanlive.com app shell + breaking alerts. Alerts carry no data: the phone asks the server for the latest one.
 const LATEST = 'https://n8n-150-136-33-164.sslip.io/webhook/site-push-latest';
 const CACHE = 'sl-v1';
+const ASSETS = 'sl-static-v2';
 self.addEventListener('install', e => { self.skipWaiting(); });
 self.addEventListener('activate', e => { e.waitUntil(self.clients.claim()); });
-// Network first for pages, so news is always fresh; offline falls back to the last copy.
-self.addEventListener('fetch', e => {
-  const r = e.request;
-  if (r.method !== 'GET' || r.mode !== 'navigate' || new URL(r.url).origin !== location.origin) return;
-  e.respondWith(fetch(r).then(res => {
-    const copy = res.clone();
-    caches.open(CACHE).then(c => c.put(r, copy)).catch(() => {});
-    return res;
-  }).catch(() => caches.match(r).then(m => m || caches.match('/'))));
+// Network first; cache only existing same-origin public files, never the news-server webhooks.
+const offlinePage=()=>new Response('<!doctype html><html lang="ar" dir="rtl"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>شومان لايف</title><body style="font:18px system-ui;padding:2rem"><h1>الاتصال غير متاح</h1><p>لم تُحفظ هذه الصفحة على هذا الجهاز. أعد المحاولة بعد عودة الاتصال.</p><a href="/">العودة إلى الرئيسية</a></body></html>',{status:503,headers:{'Content-Type':'text/html; charset=utf-8'}});
+self.addEventListener('fetch',e=>{
+ const r=e.request,u=new URL(r.url);
+ if(r.method!=='GET'||u.origin!==location.origin)return;
+ const nav=r.mode==='navigate',feed=u.pathname==='/posts.json';
+ const core=/^\/assets\/[^/]+\.(?:js|css|svg|webp)$/.test(u.pathname)||/^\/assets\/(?:brand|topics)\//.test(u.pathname);
+ if(!nav&&!feed&&!core)return;
+ const cacheName=nav?CACHE:ASSETS;
+ const network=fetch(r).then(response=>{if(response.status>=500)throw Error('Unavailable');return response});
+ e.waitUntil(network.then(async response=>{if(response.ok&&response.type!=='opaque'){const copy=response.clone();const c=await caches.open(cacheName);await c.put(r,copy)}}).catch(()=>{}));
+ e.respondWith(network.catch(async()=>{
+  const c=await caches.open(cacheName);const cached=await c.match(r);
+  if(cached&&feed){const headers=new Headers(cached.headers);headers.set('X-Shouman-Cached','1');return new Response(cached.body,{status:200,headers})}
+  if(cached)return cached;
+  if(nav)return offlinePage();
+  return Response.error();
+ }));
 });
 self.addEventListener('push', e => {
   e.waitUntil((async () => {

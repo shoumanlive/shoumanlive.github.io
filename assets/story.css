@@ -49,3 +49,8 @@ html.x-light .all{background:#eef0f3}
 html.x-light .all:hover{color:#fff}
 html.x-light .sf{background:#e7e9ee;color:#3b3f48}
 html.x-light .sf a{color:#15171c}
+
+/* Keep Arabic report text and controls readable at the narrowest phone sizes. */
+.st>*{min-width:0}h1,#more b{overflow-wrap:anywhere;word-break:normal}#more b{display:block;-webkit-line-clamp:unset;overflow:visible}
+.tgpost,figure,.txt{max-width:100%;min-width:0}.tgpost iframe{max-width:100%}
+@media(max-width:480px){.st{gap:20px;padding-top:18px}.sh .w{height:auto;min-height:64px;gap:.6em}.logo span{min-width:0}.logo i{letter-spacing:.17em}.logo img{width:34px;height:34px}.home{flex:none;min-height:44px;display:grid;place-items:center;padding:.4em .65em;font-size:.85em}h1{font-size:clamp(23px,6.3vw,30px);line-height:1.5}.txt p{line-height:1.95}}
