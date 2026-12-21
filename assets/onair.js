@@ -32,7 +32,7 @@
       box.append(a, x);
       document.body.appendChild(box);
     }
-    box.querySelector('span').textContent = en ? 'Dr. Mustafa Shouman is live now — watch' : 'مصطفى شومان على الهواء الآن — شاهد';
+    box.querySelector('span').textContent = en ? 'Mustafa Shouman is live now — watch' : 'مصطفى شومان على الهواء الآن — شاهد';
     box.querySelector('a').title = title || '';
   }
   function check() {
