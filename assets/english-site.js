@@ -3,7 +3,7 @@ const $=id=>document.getElementById(id), make=(tag,text,cls)=>{const el=document
 const groups={all:"All news",jo:"Jordan",ps:"Palestine",region:"Middle East",world:"World"};
 let englishMedia={},edition=null,media={},transcripts={},photoOwners=new Map(),topic="all",visible=9,savedOnly=false,openId="";
 let bookmarks=new Set();try{bookmarks=new Set(JSON.parse(localStorage.getItem("sl:en:saved")||"[]"))}catch{}
-function slFix(t){return t.replace(/^(Breaking:)\s*[»«][»«\s]*/,"$1 ").replace(/^[»«\s]+/,"").replace(/\b(?:Kamalin|Kamelin|Makamleen|Mekamleen|Mukamilin|Mukammilin)\b/gi,"Mekameleen").replace(/«\s*Last words?\s*»|\bLast words\b/gi,"«Akher Kalam»").replace(/\bOsama (?:Jawish|Jaweesh|Gawish)\b/gi,"Osama Gaweesh").replace(/\bthe media(?:man)? (Osama|Mohamed|Muhammad|Mohammed)\b/gi,"presenter $1").replace(/\bgovernment fence\b/gi,"Grand Serail").replace(/\bIsrael Air\b/g,"Israeli warplanes").replace(/\bMustafa (?:Shuman|Schuman|Shoman)\b/gi,"Mustafa Shouman")}
+function slFix(t){return t.replace(/^(Breaking:)\s*[»«][»«\s]*/,"$1 ").replace(/^[»«\s]+/,"").replace(/\b(?:Kamalin|Kamelin|Makamleen|Mekamleen|Mukamilin|Mukammilin)\b/gi,"Mekameleen").replace(/«\s*Last words?\s*»|\bLast words\b/gi,"«Akher Kalam»").replace(/\bOsama (?:Jawish|Jaweesh|Gawish)\b/gi,"Osama Gaweesh").replace(/\bthe media(?:man)? (Osama|Mohamed|Muhammad|Mohammed)\b/gi,"presenter $1").replace(/\bgovernment fence\b/gi,"Grand Serail").replace(/\bIsrael Air\b/g,"Israeli warplanes").replace(/\bMustafa (?:Shuman|Schuman|Shoman)\b/gi,"Mustafa Shouman").replace(/\bDr\.?\s+(?=Mustafa)/g,"").replace(/\bDoctor\s+(?=Mustafa)/g,"")}
 const clean=s=>slFix(String(s||"").replace(/&apos;|&#39;/g,"'").replace(/&quot;/g,'"').replace(/&amp;/g,"&").replace(/&lt;/g,"<").replace(/&gt;/g,">").replace(/^\s*[:\s🚨🔴]+/u,"").trim());
 const title=p=>clean(p.text||p.title).split(/\n+/)[0];
 const id=p=>String(p.msg||p.id||p.key||"");
@@ -136,7 +136,7 @@ function setupBroadcast(){
   const v=live||replay,key=String(!!live)+v.url+"|"+(v.photo?1:0);
   if(key===current||playing&&!live&&current.startsWith("false"))return;
   current=key;playing=false;
-  const label=live?"Live now":"Latest video",headline=live?"Dr. Mustafa Shouman live":"Dr. Mustafa Shouman";
+  const label=live?"Live now":"Latest video",headline=live?"Mustafa Shouman live":"Mustafa Shouman";
   const name=v.url.includes("/4566931676888116/")?"Social Security":/^[\x20-\x7e]{2,95}$/.test(v.title||"")?v.title:"";
   $("feature-title").textContent=headline+(name?" · "+name:"");
   $("fb-source").href=replay.url;
