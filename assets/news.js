@@ -163,9 +163,38 @@
     const windowEl = $('#headlines'), toggle = $('#ticker-toggle');
     const older = $('#older'), newer = $('#newer');
     const reduced = matchMedia('(prefers-reduced-motion: reduce)');
-    const supported = typeof windowEl.animate === 'function';
+    const optInKey = 'shouman:ticker:motion';
     let entries = [], track, strip, animation, offsets = [], pixelsPerMs = 0;
-    let index = 0, still = reduced.matches || !supported, paused = false, keyboard = false;
+    let index = 0, still = reduced.matches, paused = false, keyboard = false;
+    let manual = typeof windowEl.animate !== 'function', lastX = null;
+    try {
+      if (still && localStorage.getItem(optInKey) === 'play') still = false;
+    } catch { /* Storage is optional. */ }
+
+    // Use frame timestamps if native animation is unavailable or stalls.
+    function frameMotion(node, width, speed) {
+      let frame = null, previous = null, time = 0;
+      function paint() {
+        node.style.transform = 'translate3d(' + ((time * speed) % width) + 'px,0,0)';
+      }
+      function advance(now) {
+        if (previous != null) time += Math.min(80,Math.max(0,now - previous));
+        previous = now;
+        paint();
+        frame = requestAnimationFrame(advance);
+      }
+      function pause() {
+        if (frame != null) cancelAnimationFrame(frame);
+        previous = frame = null;
+      }
+      return {
+        get currentTime() { return time; },
+        set currentTime(value) { time = value; paint(); },
+        play() { if (frame == null) frame = requestAnimationFrame(advance); },
+        pause,
+        cancel() { pause(); node.style.transform = ''; }
+      };
+    }
 
     function headline(p) {
       const a = anchor(p);
@@ -173,14 +202,15 @@
       return a;
     }
     function buttons() {
-      const stopped = still || paused;
-      toggle.hidden = !supported || !entries.length;
+      const stopped = still || paused || keyboard;
+      toggle.hidden = !entries.length;
       toggle.classList.toggle('paused', stopped);
       toggle.title = stopped ? 'تشغيل شريط الأخبار' : 'إيقاف شريط الأخبار مؤقتًا';
       toggle.setAttribute('aria-label',toggle.title);
       older.disabled = newer.disabled = entries.length < 2;
+      lastX = null;
       if (animation) {
-        if (paused || keyboard || document.hidden) animation.pause();
+        if (stopped || document.hidden) animation.pause();
         else animation.play();
       }
     }
@@ -224,9 +254,16 @@
         track.append(copy);
       }
       // Arabic headlines enter from the left, with the first word on the right.
-      pixelsPerMs = Math.min(68,parseFloat(getComputedStyle(windowEl).fontSize) * 3.5) / 1000;
-      animation = track.animate([{transform:'translateX(0)'},{transform:'translateX(' + box.width + 'px)'}],
-        {duration:box.width / pixelsPerMs,iterations:Infinity,easing:'linear'});
+      const font = parseFloat(getComputedStyle(windowEl).fontSize);
+      pixelsPerMs = Math.min(96, font * (windowEl.clientWidth < 400 ? 4.15 : 4.6)) / 1000;
+      if (!manual) {
+        try {
+          animation = track.animate([{transform:'translate3d(0,0,0)'},{transform:'translate3d(' + box.width + 'px,0,0)'}],
+            {duration:box.width / pixelsPerMs,iterations:Infinity,easing:'linear'});
+          if (!animation) manual = true;
+        } catch { manual = true; }
+      }
+      if (manual) animation = frameMotion(track,box.width,pixelsPerMs);
       seek(here.index,here.fraction);
       buttons();
     }
@@ -256,26 +293,59 @@
     function skip(by) {
       if (entries.length) seek(position().index + by);
     }
+    // Sample actual position. A browser can report "running" while nothing moves.
+    setInterval(() => {
+      if (manual || !animation || document.hidden || paused || keyboard) return;
+      const bounds = windowEl.getBoundingClientRect();
+      if (!bounds.width || bounds.bottom < 0 || bounds.top > innerHeight) { lastX = null; return; }
+      const x = strip.getBoundingClientRect().right - bounds.right;
+      if (lastX != null && Math.abs(x - lastX) < 0.5) {
+        manual = true;
+        animation.cancel();
+        animation = frameMotion(track,offsets[offsets.length - 1],pixelsPerMs);
+        animation.currentTime = Math.max(0,x) / pixelsPerMs;
+        buttons();
+      } else lastX = x;
+    }, 900);
     older.onclick = () => skip(1);
     newer.onclick = () => skip(-1);
+    let resumeOnClick = false;
+    toggle.onpointerdown = () => { resumeOnClick = keyboard; };
     toggle.onclick = () => {
+      if (reduced.matches) {
+        try {
+          if (still || paused || resumeOnClick) localStorage.setItem(optInKey,'play');
+          else localStorage.removeItem(optInKey);
+        } catch { /* Keep the choice for this page only. */ }
+      }
       if (still) { still = false; renderTicker(); }
-      else { paused = !paused; buttons(); }
+      else { paused = !paused && !resumeOnClick; keyboard = false; buttons(); }
+      resumeOnClick = false;
     };
-    // Only keyboard navigation inside a headline should hold the moving link.
+    // Only an explicit Tab holds a headline. Closing a dialog restores focus too.
+    let tabbing = false;
+    document.addEventListener('keydown',e => {
+      tabbing = e.key === 'Tab' && !reader.open;
+      if (tabbing) setTimeout(() => { tabbing = false; },0);
+    },true);
     windowEl.addEventListener('focusin',e => {
-      if (!strip?.contains(e.target) || !e.target.matches(':focus-visible')) return;
+      if (!tabbing || !strip?.contains(e.target)) return;
+      tabbing = false;
       keyboard = true;
       buttons();
       seek([...strip.children].indexOf(e.target));
     });
-    windowEl.addEventListener('focusout',() => {
+    function releaseHeadline() {
       if (keyboard) { keyboard = false; buttons(); }
-    });
+    }
+    windowEl.addEventListener('focusout',releaseHeadline);
+    reader.addEventListener('close',releaseHeadline);
     document.addEventListener('visibilitychange',buttons);
+    window.addEventListener('pageshow',buttons);
     reduced.addEventListener?.('change',() => {
       index = position().index;
-      still = reduced.matches || !supported;
+      still = reduced.matches;
+      try { localStorage.removeItem(optInKey); } catch { /* Storage is optional. */ }
       paused = false;
       renderTicker();
     });
