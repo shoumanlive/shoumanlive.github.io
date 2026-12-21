@@ -5,12 +5,36 @@
 <meta name="robots" content="index,follow"><link rel="canonical" href="https://shoumanlive.com/en/"><link rel="alternate" hreflang="ar" href="https://shoumanlive.com/"><link rel="alternate" hreflang="en" href="https://shoumanlive.com/en/"><link rel="alternate" hreflang="x-default" href="https://shoumanlive.com/"><meta name="theme-color" content="#08090c">
 <title>Shouman Live | English edition</title><meta name="description" content="English news from Jordan, Palestine and the region.">
 <link rel="icon" href="/assets/mark.svg"><link rel="stylesheet" href="/assets/english-site.css?v=clean-status-20261221b">
-<script defer src="/assets/english-site.js?v=interviews-20261221a"></script><style>#status[hidden]{display:none!important}</style></head>
+<script defer src="/assets/english-site.js?v=desk-20261221d"></script><style>#status[hidden]{display:none!important}
+#sections-toggle{display:none}
+.hero>div{padding:0;background:none;border:0;min-width:0}
+.hero h1{font-size:23px;border-left:5px solid var(--red);padding-left:11px;margin:0 0 15px;line-height:1.2}
+.card button{overflow-wrap:anywhere}
+.dispatch{background:linear-gradient(123deg,#192231,#10141d 85%);padding:20px}
+.desk{display:flex;gap:9px;align-items:center;font-size:12px;letter-spacing:.1em;text-transform:uppercase;font-weight:800;color:#ff7784;margin-bottom:13px}
+.desk:before{content:"";width:21px;height:3px;background:var(--red)}
+.dispatch button{font-size:20px;line-height:1.3}
+#lead .card{padding:clamp(18px,3vw,32px);border-top:3px solid var(--red)}
+#lead button{font-size:clamp(22px,3vw,34px);line-height:1.16;letter-spacing:-.02em}
+#lead p{font-size:16px}
+#reader-content summary{cursor:pointer;color:#cbd5e1;padding:10px 0}
+@media(max-width:800px){
+ nav.compact{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:5px;padding-bottom:8px}
+ nav.compact>*{text-align:center;min-height:42px;font-size:14px;padding:9px 0;margin:0}
+ nav.compact #sections-toggle{display:block}
+ nav.compact:not(.expanded) #sections-toggle~*{display:none}
+ .hero{margin:16px 0 24px;gap:14px}
+ .hero aside{padding:14px}.hero aside p{display:none}.hero aside h2{font-size:18px;margin-bottom:8px}
+ .hero aside .actions{margin:8px 0;gap:6px}.actions a{padding:8px;font-size:14px}
+ .head{padding:10px 0}.sectionhead label{min-width:0}.sectionhead input{min-width:0}
+}
+@media(max-width:360px){.brand{font-size:14px;gap:5px}.language{padding:7px}.brand img{width:31px}}
+</style></head>
 <body><a class="skip" href="#latest">Skip to news</a>
 <header class="mast"><div class="wrap head"><a class="brand" href="/en/"><img src="/assets/mark.svg" alt=""><span>SHOUMAN <b>LIVE</b><small>English edition</small></span></a><a class="language" href="/" lang="ar" dir="rtl" aria-label="Switch to Arabic">العربية <span>↔</span></a></div>
-<nav class="wrap" aria-label="Sections"><a href="#latest">News</a><a href="#live">Live</a><a href="#mustafa">Mustafa</a><a href="#analysis">Analysis</a><a href="#library">Library</a><a href="#videos">Videos</a><button id="saved" type="button">Saved</button></nav></header>
+<nav class="wrap" aria-label="Sections"><a href="#latest">News</a><a href="#watch">Live</a><a href="#mustafa">Mustafa</a><button id="sections-toggle" type="button" aria-expanded="false">More ▾</button><a href="#analysis">Analysis</a><a href="#library">Library</a><a href="#videos">Videos</a><button id="saved" type="button">Saved</button></nav></header>
 <main class="wrap"><p id="status" role="status" hidden></p>
-<section class="hero" id="live"><div><span class="eyebrow">SHOUMAN LIVE</span><h1>News from Jordan, Palestine and the region</h1><p>English translations of the original Arabic news feed.</p><div id="lead"></div></div><aside><h2>Watch Mustafa</h2><p>Read English transcripts alongside recorded interviews. Live captions depend on the streaming platform.</p><div class="actions"><a href="https://www.tiktok.com/@mustafa.shouman8/live" target="_blank" rel="noopener">TikTok live</a><a href="https://www.facebook.com/678153468725816" target="_blank" rel="noopener">Facebook</a><a href="https://t.me/shoumanm" target="_blank" rel="noopener">Telegram</a></div><a href="#mustafa">Recorded interviews →</a></aside></section>
+<section class="hero" id="live"><div><h1>Top story</h1><div id="lead"></div></div><aside id="watch"><h2>Watch Mustafa</h2><p>Read English transcripts alongside recorded interviews. Live captions depend on the streaming platform.</p><div class="actions"><a href="https://www.tiktok.com/@mustafa.shouman8/live" target="_blank" rel="noopener">TikTok live</a><a href="https://www.facebook.com/678153468725816" target="_blank" rel="noopener">Facebook</a><a href="https://t.me/shoumanm" target="_blank" rel="noopener">Telegram</a></div><a href="#mustafa">Recorded interviews →</a></aside></section>
 <section id="latest"><div class="sectionhead"><h2>Latest news</h2><label>Search news <input type="search" id="search" placeholder="Search headlines and reports"></label></div><div id="filters" class="filters" role="group" aria-label="Filter news"></div><div class="cards" id="news"></div><button class="more" id="more" hidden>Load more news</button></section>
 <section id="videos"><h2>News videos</h2><div class="cards" id="news-videos"></div></section>
 <section id="mustafa"><h2>Dr. Mustafa Shouman</h2><p>Select an interview to watch. Tap a timestamp in the English transcript to play from that point.</p><div class="cards" id="interviews"></div></section>
