@@ -317,7 +317,7 @@
     if(!screen||liveBox?.classList.contains('is-live'))return false;
     if(screenVideo===v.id&&screen.querySelector('.x-fbbox'))return true;
     const box=el('div','x-fbbox'),stage=el('div','sl-hero-stage');
-    facebookStage(stage,v,true);box.append(stage,el('span','tag','آخر فيديو للدكتور مصطفى'));
+    facebookStage(stage,v,true);box.append(stage,el('span','tag','آخر فيديو لمصطفى'));
     screen.replaceChildren(box);screenVideo=v.id;
     if(caption){const c=el('a','',v.title||'آخر فيديو لمصطفى شومان على فيسبوك');c.href=v.url;c.target='_blank';c.rel='noopener noreferrer';caption.replaceChildren(c)}
     return true;
@@ -352,7 +352,7 @@
       const card = el('article', 'x-v');
       card.dataset.videoId = key;
       const stage = el('div', 'ed-video-stage');
-      const title = el('h3', '', v.title || 'فيديو جديد للدكتور مصطفى شومان');
+      const title = el('h3', '', v.title || 'فيديو جديد لمصطفى شومان');
       const link = el('a', 'ed-original', 'شاهد على فيسبوك');
       link.href = v.url; link.target = '_blank'; link.rel = 'noopener noreferrer';
       card.append(stage, el('span', 'src', 'فيسبوك'), title, el('small', '', ago(v.at)), link);
