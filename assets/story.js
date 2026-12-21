@@ -1,5 +1,17 @@
 // Shared articles: use the same story tools and media rules as the home reader.
 (async()=>{
+ // Generated pages may have an attribution-only first line. Make the headline a complete source statement.
+ const h1=document.querySelector('article h1'), first=document.querySelector('article .txt p');
+ if(h1&&first&&/[:：]\s*$/.test(h1.textContent.trim())&&first.textContent.trim()){
+   const headline=h1.textContent.trim()+' '+first.textContent.trim();
+   h1.textContent=headline;document.title=headline+' | شومان لايف';
+   for(const name of ['og:title','twitter:title']){
+     const meta=document.querySelector('meta[property="'+name+'"],meta[name="'+name+'"]');
+     if(meta)meta.content=headline;
+   }
+   const schema=document.querySelector('script[type="application/ld+json"]');
+   try{if(schema){const data=JSON.parse(schema.textContent);if(data['@type']==='NewsArticle'){data.headline=headline;schema.textContent=JSON.stringify(data)}}}catch{}
+ }
  const desk=document.createElement('script');desk.src='/assets/news-desk.js?v=1';document.head.append(desk);
  const premium=document.createElement('script');premium.src='/assets/premium-reader.js?v=3';document.head.append(premium);
  const css=document.createElement('link');css.rel='stylesheet';css.href='/assets/story-tools.css?v=1';document.head.append(css);
