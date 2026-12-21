@@ -94,10 +94,10 @@ const nf=new Intl.NumberFormat('ar-JO');
 const fold=s=>String(s||'').normalize('NFKC').replace(/[أإآ]/g,'ا').replace(/[\u064b-\u065fـ]/g,'');
 const headline=p=>window.shoumanHeadline?.(p)||String(p.text||'').split(/\n|\.\s/)[0].trim();
 const topics=[['الأردن',/الاردن|اردني|عمان|اربد|الزرقاء|العقبة|مجلس النواب الاردني/],['فلسطين',/فلسطين|غزة|القدس|الضفة الغربية|نابلس|خان يونس/],['المنطقة',/لبنان|بيروت|سوريا|سوري|اليمن|العراق|السعودي|ايران|طهران|تركيا|مصر|هرمز/],['العالم',/امريك|اميرك|ترامب|اوروب|روسيا|اوكران|الصين|فرنسا|بريطان|المانيا/]];
-const topic=p=>topics.find(t=>t[1].test(fold(headline(p))))?.[0]||'أخبار';
+const topic=p=>topics.find(t=>t[0]==='الأردن'||t[0]==='فلسطين'?(window.shoumanQuality?.mentions({text:headline(p)},t[0]==='الأردن'?'jo':'ps')??t[1].test(fold(headline(p)))):t[1].test(fold(headline(p))))?.[0]||'أخبار';
 const significant=/قرار|اعلن|اتفاق|محاكم|توقيف|حكم|تحذير|اضراب|استقال|انتخاب|مفاوض|فتح|اغلاق|انفجار|قصف|هجوم/i;
 const tokens=s=>new Set(fold(s).match(/[\p{L}\p{N}]{4,}/gu)||[]);
-function similar(a,b){const x=tokens(headline(a)),y=tokens(headline(b));const hit=[...x].filter(w=>y.has(w)).length;return Math.min(x.size,y.size)>=4&&hit/Math.min(x.size,y.size)>=.75}
+function similar(a,b){return window.shoumanQuality?.duplicate(a,b)??(fold(a.text)===fold(b.text));}
 function choose(rows){const ranked=rows.map((p,i)=>({p,score:Math.max(0,24-i)+Math.min(8,Math.log1p(Math.max(0,p.views||0))*2)+(significant.test(fold(headline(p)))?5:0)})).sort((a,b)=>b.score-a.score);const out=[],deferred=[],used=new Set();for(const {p} of ranked){if(out.some(q=>similar(p,q)))continue;const t=topic(p);if(used.has(t))deferred.push(p);else{out.push(p);used.add(t)}}for(const p of deferred){if(!out.some(q=>similar(p,q)))out.push(p)}return out}
 function remember(){if(latest)put(key,Math.max(latest,Number(get(key))||0));}
 function render(){

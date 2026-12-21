@@ -13,7 +13,7 @@
  const reset=panel.querySelector('#my-news-reset'),more=panel.querySelector('#my-news-more');
  const fmt=new Intl.DateTimeFormat('ar-JO',{dateStyle:'short',timeStyle:'short',timeZone:'Asia/Amman'});
  const fold=s=>String(s||'').replace(/[\u064b-\u065f\u0670ـ]/g,'');
- const matching=p=>topics.filter(t=>picked.has(t.id)&&(t.id==='video'?p.video:t.pattern.test(fold(p.text))));
+ const matching=p=>topics.filter(t=>picked.has(t.id)&&(t.id==='video'?p.video:(t.id==='ps'||t.id==='jo')?(window.shoumanQuality?.mentions(p,t.id)??t.pattern.test(fold(p.text))):t.pattern.test(fold(p.text))));
  const render=()=>{
    for(const b of buttons)b.setAttribute('aria-pressed',String(picked.has(b.dataset.myTopic)));
    summary.textContent=picked.size?'مواضيعك: '+topics.filter(t=>picked.has(t.id)).map(t=>t.label).join('، '):'اختر المواضيع التي تهمك';
@@ -28,7 +28,7 @@
    const fragment=document.createDocumentFragment();
    for(const {p,labels} of visible){
      const a=document.createElement('a');
-     a.href=/^\d+$/.test(p.msg||'')?'https://t.me/shoumanm/'+p.msg:'https://shoumanlive.com/';
+     const id=String(p.msg||p.id||'');a.href=/^(?:w)?\d+$/.test(id)?'/news/'+id:'/';
      const tag=document.createElement('small');
      const time=new Date(p.at);tag.textContent=labels.map(t=>t.label).join(' · ')+(Number.isFinite(+time)?' · '+fmt.format(time):'');
      const title=document.createElement('b');title.textContent=window.shoumanHeadline?.(p)||String(p.text||'').split(/[\n.]/)[0];
