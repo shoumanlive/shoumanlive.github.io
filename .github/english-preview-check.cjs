@@ -3,7 +3,7 @@ const assert=require('node:assert/strict');
 const site='https://shoumanlive.com',engine=process.env.BROWSER_ENGINE||'chromium';
 const sleep=ms=>new Promise(r=>setTimeout(r,ms));
 async function waitForPreview(){
- for(let i=0;i<18;i++){try{const r=await fetch(site+'/en/?check='+Date.now(),{signal:AbortSignal.timeout(10000)});if(r.ok&&(await r.text()).includes('english-site.js'))return;}catch{} await sleep(10000)}
+ for(let i=0;i<18;i++){try{const r=await fetch(site+'/en/?check='+Date.now(),{signal:AbortSignal.timeout(10000)});if(r.ok&&(await r.text()).includes(require('node:fs').readFileSync('en/index.html','utf8').match(/english-site\.js\?v=[\w-]+/)[0]))return;}catch{} await sleep(10000)}
  throw Error('English preview not yet deployed');
 }
 (async()=>{
@@ -34,7 +34,7 @@ async function waitForPreview(){
     assert.equal(await page.locator('.language').getAttribute('href'),'/');
     assert(await page.evaluate(()=>document.documentElement.scrollWidth-innerWidth)<=2,'Horizontal overflow');
     if(width===390){
-      await page.waitForLoadState('networkidle');
+      await page.locator('#lead button').waitFor();
       await page.locator('#lead button').click();
       assert((await page.locator('#reader').innerText()).includes("Example image text"));
       const timing=await page.locator('#reader video').evaluate(v=>{const cue=v.textTracks[0].cues[0];return [cue.startTime,cue.endTime,cue.text]});
