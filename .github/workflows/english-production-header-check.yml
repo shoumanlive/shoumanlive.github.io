@@ -1,0 +1,52 @@
+name: Test switch against the real production header
+on:
+  push:
+    branches: [english-production-header]
+permissions:
+  contents: read
+jobs:
+  browser:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --no-save playwright@1.56.1
+      - run: npx playwright install --with-deps chromium webkit
+      - name: Test the staged asset in the unmodified live homepage
+        run: |
+          node <<'JS'
+          const {chromium,webkit}=require('playwright');
+          const fs=require('node:fs'),assert=require('node:assert/strict');
+          (async()=>{
+            const base='https://shoumanlive.com';
+            const body=fs.readFileSync('assets/premium-reader.js','utf8');
+            for(const engine of [chromium,webkit]){
+              const browser=await engine.launch({headless:true});
+              for(const width of [320,390,768,1440]){
+                const page=await browser.newPage({viewport:{width,height:844}});
+                await page.route('**/assets/premium-reader.js*',route=>route.fulfill({status:200,contentType:'application/javascript',body}));
+                await page.goto(base+'/',{waitUntil:'domcontentloaded',timeout:30000});
+                assert.equal(await page.locator('html').getAttribute('lang'),'ar');
+                const link=page.locator('a[aria-label="Switch to English"]:visible');
+                await link.waitFor({state:'visible'});
+                assert.equal(await link.count(),1);
+                const b=await link.boundingBox();
+                assert(b && b.x>=0 && b.x+b.width<=width+1 && b.height>=32,'Switch outside viewport');
+                assert(await page.locator('html').evaluate(el=>el.scrollWidth-el.clientWidth)<=2,'Page overflow');
+                await link.click();
+                await page.waitForURL('**/en/');
+                assert.equal(await page.locator('html').getAttribute('lang'),'en');
+                await page.locator('#news .card').first().waitFor();
+                await page.getByRole('link',{name:'Switch to Arabic'}).click();
+                await page.waitForURL(base+'/');
+                assert.equal(await page.locator('html').getAttribute('lang'),'ar');
+                console.log('PASS production header',engine.name(),width);
+                await page.close();
+              }
+              await browser.close();
+            }
+          })().catch(err=>{console.error(err);process.exit(1)});
+          JS
