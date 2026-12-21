@@ -6,6 +6,8 @@ on:
       - 'home.html'
       - 'assets/news.js'
       - 'assets/signature.css'
+      - 'assets/story.css'
+      - 'sw.js'
       - '.github/browser-check.cjs'
       - '.github/workflows/browser-check.yml'
   schedule:
@@ -18,7 +20,7 @@ concurrency:
   cancel-in-progress: true
 jobs:
   browse:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     timeout-minutes: 12
     steps:
       - uses: actions/checkout@v4

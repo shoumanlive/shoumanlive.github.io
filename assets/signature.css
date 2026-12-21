@@ -145,3 +145,6 @@ html.x-light #lead a,html.x-light #playlist a{border-color:#dce1e6}
 @media(prefers-reduced-motion:reduce){.thumb img{transition:none!important}}
 
 #finder .more-results{width:100%;min-height:44px;font:inherit;font-weight:800;color:inherit;background:transparent;border:1px solid #798797;border-radius:10px;margin-block:10px;cursor:pointer}
+
+#edition-status{font-size:14px;font-weight:700;line-height:1.5;color:inherit;border:1px solid #b58e50;border-radius:10px;background:#b58e501a;padding:10px 14px;margin:12px 0}
+#edition-status[hidden]{display:none}

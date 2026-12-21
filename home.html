@@ -32,7 +32,7 @@ permalink: /index.html
 <script defer src="./assets/source-media.js?v=1"></script>
 <script defer src="./assets/story-tools.js?v=4"></script>
 <script defer src="./assets/news-quality.js?v=1"></script>
-<script defer src="./assets/news.js?v=sl18"></script>
+<script defer src="./assets/news.js?v=sl19"></script>
 <script defer src="./assets/news-desk.js?v=4"></script>
 <script defer src="./assets/extras.js?v=x9"></script>
 <script defer src="./assets/interviews.js?v=i5"></script>
@@ -41,7 +41,7 @@ permalink: /index.html
 <script defer src="./assets/my-news.js?v=3"></script>
 <link rel="stylesheet" href="./assets/premium-reader.css?v=2">
 <script defer src="./assets/premium-reader.js?v=4"></script>
-<link rel="stylesheet" href="./assets/signature.css?v=6">
+<link rel="stylesheet" href="./assets/signature.css?v=7">
 <link rel="stylesheet" href="./assets/story-tools.css?v=1">
 <link rel="stylesheet" href="./assets/news-desk.css?v=1">
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"NewsMediaOrganization","@id":"https://shoumanlive.com/#publisher","name":"شومان لايف","alternateName":"Shouman Live","url":"https://shoumanlive.com/","logo":{"@type":"ImageObject","url":"https://shoumanlive.com/assets/brand/icon-512.png"},"sameAs":["https://t.me/shoumanm","https://x.com/ShoumanLive"]},{"@type":"WebSite","@id":"https://shoumanlive.com/#website","name":"شومان لايف","alternateName":"Shouman Live","url":"https://shoumanlive.com/","inLanguage":"ar","publisher":{"@id":"https://shoumanlive.com/#publisher"}}]}</script>
@@ -89,6 +89,7 @@ permalink: /index.html
  </nav>
 </header>
 <main class="wrap">
+ <p id="edition-status" role="status" hidden></p>
  <div class="ticker" role="region" aria-label="أخبار عاجلة">
   <strong><svg viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M10 1h11l-8 9h7L4 24l5-11H3z"/></svg>عاجل</strong>
   <div id="headlines"></div>
@@ -128,6 +129,7 @@ permalink: /index.html
   <div id="topics" aria-label="تصفية حسب الموضوع"></div>
  </div>
  <section class="rail" aria-labelledby="latest"><button class="prev" aria-label="السابق">›</button><div id="stories" class="cards"></div><button class="next" aria-label="التالي">‹</button></section>
+ <div id="more-news"></div>
  <details id="my-news" class="my-news"><summary><svg aria-hidden="true"><use href="#paper"/></svg><span><b>أخباري</b><small id="my-news-summary">اختر المواضيع التي تهمك</small></span><span class="my-news-chevron" aria-hidden="true">⌄</span></summary><div class="my-news-body"><p>خصص موجزك من الأخبار الحالية. تُحفظ اختياراتك على هذا الجهاز فقط.</p><div class="my-news-topics" role="group" aria-label="المواضيع المفضلة"><button type="button" data-my-topic="jo" aria-pressed="false">الأردن</button><button type="button" data-my-topic="ps" aria-pressed="false">فلسطين</button><button type="button" data-my-topic="region" aria-pressed="false">الشرق الأوسط</button><button type="button" data-my-topic="global" aria-pressed="false">العالم</button><button type="button" data-my-topic="economy" aria-pressed="false">الاقتصاد</button><button type="button" data-my-topic="sport" aria-pressed="false">الرياضة</button><button type="button" data-my-topic="video" aria-pressed="false">فيديوهات الأخبار</button></div><div class="my-news-actions"><span id="my-news-state" role="status"></span><button type="button" id="my-news-reset" hidden>مسح الاختيارات</button></div><div id="my-news-results" class="my-news-results"></div><button type="button" id="my-news-more" hidden>عرض المزيد</button></div></details>
  <details id="sl-follow-panel" class="sl-follow-panel"><summary><span>تابع تطورات الأخبار</span><small id="sl-follow-count" aria-live="polite">0 ملفات تتابعها</small></summary><div class="sl-follow-body"><p>تحديثات الأخبار التي اخترت متابعتها، محفوظة على جهازك. تظهر عند زيارة الموقع.</p><div id="sl-follow-list"></div></div></details>
  <section id="news-desk" class="desk-hub" aria-label="استكشف الأخبار" dir="rtl">
@@ -174,7 +176,6 @@ permalink: /index.html
    </article>
   </div>
  </section>
- <div id="more-news"></div>
 
  <section id="video"><h2 class="label">الفيديوهات</h2><div class="cards"></div><div id="more-videos"></div></section>
  <section id="popular"><h2 class="label">الأكثر تداولاً</h2><div class="cards"></div></section>

@@ -578,7 +578,7 @@
   let refreshBusy=false,lastBase=null,pendingData=null;
   async function getJson(url, wait=5500) {
     const controller=new AbortController(),timer=setTimeout(()=>controller.abort(),wait);
-    try { const r=await fetch(url,{cache:'no-store',signal:controller.signal});return r.ok?await r.json():null; }
+    try { const r=await fetch(url,{cache:'no-store',signal:controller.signal});if(!r.ok)return null;const data=await r.json();if(r.headers.get('X-Shouman-Cached')==='1'&&data&&typeof data==='object')data._cached=true;return data; }
     catch{return null} finally{clearTimeout(timer)}
   }
   function canRender(){return !document.hidden&&(!posts.length||!(scrollY>20||topic||expanded||start||$('dialog[open]')))}
@@ -597,6 +597,7 @@
     const newest = fresh.reduce((m, p) => p.at > m ? p.at : m, base?.updatedAt || '');
     return {posts: all.slice(0, 160), updatedAt: newest > (base?.updatedAt || '') ? newest : (base?.updatedAt || newest)};
   }
+  function editionStatus(stale){const note=$('#edition-status');if(!note)return;note.hidden=!stale;note.textContent=stale?(posts.length?'تعذر تحديث الأخبار الآن — تُعرض آخر نسخة متاحة.':'الاتصال غير متاح الآن — حاول مجدداً.'):'';}
   async function refresh() {
     if(document.hidden||refreshBusy)return;
     refreshBusy=true;
@@ -604,6 +605,7 @@
       const basePromise=getJson('./posts.json').then(base=>{if(Array.isArray(base?.posts)&&base.posts.length){lastBase=base;if(!posts.length)render(base)}return base});
       const [base,live]=await Promise.all([basePromise,canRender()?getJson(LIVE,4000):Promise.resolve(null)]);
       const data=mergeFeeds(base||lastBase,live);
+      editionStatus(!navigator.onLine||((!base||base._cached)&&!live));
       // Never replace a complete working edition with a small partial live feed.
       if(data&&Array.isArray(data.posts)&&data.posts.length&&(!posts.length||data.updatedAt>stamp)){
         pendingData=data;flush();
@@ -621,4 +623,6 @@
   refresh();
   setInterval(refresh,90000);
   document.addEventListener('visibilitychange',refresh);
+  addEventListener('offline',()=>editionStatus(true));
+  addEventListener('online',refresh);
 })();
