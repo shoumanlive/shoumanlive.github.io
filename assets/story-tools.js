@@ -41,7 +41,7 @@ function score(a,b,mode='related'){
  }else if(same.length<3||ratio<.32)return 0;
  return same.length*4+ratio*20+phrases.length*3;
 }
-const photo=p=>p?.real!==false&&[p?.photo,p?.thumbnail,p?.poster].find(u=>typeof u==='string'&&/^https:\/\//i.test(u))||'';
+const photo=p=>(p?.real!==false&&[p?.photo,p?.thumbnail,p?.poster].find(u=>typeof u==='string'&&/^https:\/\//i.test(u)))||window.shoumanSourceMedia?.photo(p)||'';
 function related(p,rows,limit=4,mode='related'){
  const seen=new Set();
  return (Array.isArray(rows)?rows:[]).filter(q=>q&&key(q)&&key(q)!==key(p)).map(q=>({q,score:score(p,q,mode)})).filter(x=>x.score>0).sort((a,b)=>b.score-a.score||(Date.parse(b.q.at)||0)-(Date.parse(a.q.at)||0)).filter(({q})=>{const k=clean(lead(q)).replace(/[\p{P}\s]/gu,'');if(seen.has(k))return false;seen.add(k);return true}).slice(0,limit).map(x=>x.q);
