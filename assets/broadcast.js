@@ -55,6 +55,25 @@
     return String(text || '').trim().split('\n')[0].replace(/^(?:🚨\s*)?(?:عاجل\s*[:|ـ-]?\s*)?/, '').trim().slice(0, 130);
   }
 
+  // Dec 20, 2026: a proper "on air" card for lives that can't play inside the site (TikTok, Telegram, X).
+  function liveCard(name, label, href, photoUrl) {
+    const a = link(href, '', 'live-card lc-' + name);
+    a.setAttribute('aria-label', 'مصطفى شومان مباشر الآن على ' + label + ' — شاهد البث');
+    const bg = node('span', 'lc-bg');
+    const photo = https(photoUrl);
+    if (photo) bg.style.backgroundImage = 'url("' + photo.href + '")';
+    const ring = node('span', 'lc-ring');
+    const face = node('span', 'lc-face');
+    if (photo) { const img = node('img'); img.alt = ''; img.referrerPolicy = 'no-referrer'; img.src = photo.href; img.onerror = () => img.remove(); face.append(img); }
+    else face.textContent = 'ش';
+    ring.append(node('i'), node('i'), node('i'), face);
+    const bars = node('span', 'lc-bars'); for (let i = 0; i < 5; i++) bars.append(node('i'));
+    const body = node('span', 'lc-body');
+    body.append(node('span', 'lc-kicker', 'بث مباشر الآن'), node('b', 'lc-name', 'مصطفى شومان'), node('span', 'lc-where', 'على ' + label), bars, node('span', 'lc-go', 'شاهد البث الآن ←'), node('small', 'lc-note', 'يفتح في تطبيق ' + label));
+    a.append(bg, ring, body);
+    return a;
+  }
+
   window.updateReplay = post => {
     latest = post;
     if (current) return;
@@ -109,7 +128,7 @@
       const id = url.searchParams.get('v') || url.pathname.split('/').filter(Boolean).pop();
       if (/^[\w-]{11}$/.test(id)) embed = 'https://www.youtube.com/embed/' + id + '?autoplay=1&mute=1';
     }
-    const player = embed ? frame(embed, title) : link(url.href, 'شاهد البث على ' + label + ' ↗', 'live-link');
+    const player = embed ? frame(embed, title) : liveCard(name, label, url.href, data.photo);
     screen.replaceChildren(player, node('span', 'tag on', 'مباشر الآن'));
   }
 
