@@ -165,7 +165,7 @@
     const reduced = matchMedia('(prefers-reduced-motion: reduce)');
     const optInKey = 'shouman:ticker:motion';
     let entries = [], track, strip, animation, offsets = [], pixelsPerMs = 0;
-    let index = 0, still = reduced.matches, paused = false, keyboard = false;
+    let index = 0, still = false, paused = false, keyboard = false;
     let manual = typeof windowEl.animate !== 'function', lastX = null;
     try {
       if (still && localStorage.getItem(optInKey) === 'play') still = false;
@@ -344,7 +344,7 @@
     window.addEventListener('pageshow',buttons);
     reduced.addEventListener?.('change',() => {
       index = position().index;
-      still = reduced.matches;
+      still = false;
       try { localStorage.removeItem(optInKey); } catch { /* Storage is optional. */ }
       paused = false;
       renderTicker();
