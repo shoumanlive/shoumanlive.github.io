@@ -131,6 +131,8 @@
     const media = window.shoumanStoryTools?.matchMedia(p,posts);
     if(media){image({photo:media.url},box);if(media.related)box.append(el('span','صورة من تغطية الخبر ذاته','news-media-credit'));}
     else if(p.photo)image(p,box);
+    // Dec 21, 2026: a video with no picture used to show an empty dark box; fetch its fresh preview frame from the channel post.
+    else if(p.video&&/^\d+$/.test(String(p.msg||'')))image({photo:'https://n8n-150-136-33-164.sslip.io/webhook/site-photo?m='+p.msg},box);
     else if(!p.video) return null;
     return box;
   }
