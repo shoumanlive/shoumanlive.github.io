@@ -18,7 +18,7 @@
       const th = document.createElement('div');
       th.className = 'iv-thumb';
       if (it.show) { const t = document.createElement('span'); t.className = 'iv-tag'; t.textContent = it.show; th.append(t); }
-      if (it.yt) { const img = document.createElement('img'); img.loading = 'lazy'; img.alt = ''; img.referrerPolicy = 'no-referrer'; img.src = 'https://i.ytimg.com/vi/' + encodeURIComponent(it.yt) + '/hqdefault.jpg'; img.onerror = () => img.remove(); th.append(img); }
+      if (it.yt) { const img = document.createElement('img'); img.loading = 'lazy'; img.alt = ''; img.referrerPolicy = 'no-referrer'; img.src = 'https://i.ytimg.com/vi/' + encodeURIComponent(it.yt) + '/mqdefault.jpg'; img.onerror = () => img.remove(); img.onload = () => { if (img.naturalWidth <= 120) img.remove(); }; th.append(img); } // YouTube's grey 120px picture = video gone
       const b = document.createElement('b');
       b.textContent = it.title;
       const t = document.createElement('time');
