@@ -195,3 +195,16 @@ dialog h2{padding-left:42px;margin-bottom:.6em}
 #playlist p{padding:1em}
 @media(max-width:760px){#topics button{min-width:6em}.channels a{min-height:36px}}
 @media(max-width:354px){.channels a{font-size:10px}}
+#frame{position:relative}
+#frame.waiting iframe{position:absolute;inset:0;opacity:0;pointer-events:none;height:100%}
+#player{padding:0;max-height:90dvh}
+#player #original{display:block;border:0;margin:0;padding:1em;text-align:center;color:#afd9ff}
+.poster{text-align:center;background:#101318;overflow:hidden;padding-bottom:1.2em}
+.poster img{width:100%;max-height:40vh;aspect-ratio:16/8.6;object-fit:cover}
+.poster h2{font-size:1.12em;padding:1em 1.2em 0}
+.poster h2:first-child{padding-top:3.2em}
+.poster p{font-size:.91em;font-weight:500;color:var(--soft);margin:.5em 1em .9em}
+.poster .open-app,.poster button{padding:.65em 1em;font-size:.95em;background:var(--accent);border-radius:7px;margin:.5em .4em;display:inline-block}
+.poster button{background:#20252e}
+#player .close{background:#05060ae8}
+@media(max-width:760px){.mast:before{height:min(70px,14vw)}}

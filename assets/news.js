@@ -126,7 +126,8 @@
     };
     body.append(save);
     if (p.msg) {
-      const a = el('a', 'عرض على تلغرام ↖');
+      const a = el('a', p.video ? 'شاهد الفيديو' : 'عرض على تلغرام ↖');
+      if (p.video) a.dataset.v = p.msg;
       a.href = channel + '/' + p.msg;
       a.target = '_blank';
       a.rel = 'noopener noreferrer';
@@ -230,7 +231,7 @@
     else $('.allvideos').href = '#video';
     headlines(0);
     carousel();
-    cards('#video .cards', videos.slice(0,10));
+    cards('#video .cards', videos);
     cards('#popular .cards', posts.filter(p => p.views > 0).sort((a,b) => b.views-a.views).slice(0,5));
     ['palestine','jordan','region'].forEach((s,i) => cards('#'+s+' .cards', filtered(i+1).slice(0,5)));
     if (finder.open) results();

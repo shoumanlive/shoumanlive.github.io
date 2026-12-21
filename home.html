@@ -19,9 +19,9 @@ permalink: /index.html
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@500;700;800;900&amp;display=swap" rel="stylesheet">
-<link rel="stylesheet" href="./assets/site.css?v=sl01">
-<script defer src="./assets/broadcast.js?v=sl01"></script>
-<script defer src="./assets/news.js?v=sl01"></script>
+<link rel="stylesheet" href="./assets/site.css?v=sl02">
+<script defer src="./assets/broadcast.js?v=sl02"></script>
+<script defer src="./assets/news.js?v=sl02"></script>
 </head>
 <body id="top">
 <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
@@ -96,7 +96,7 @@ permalink: /index.html
  <noscript>{% for post in site.data.posts.posts limit: 12 %}<p><a href="https://t.me/shoumanm/{{ post.msg | escape }}">{{ post.text | escape }}</a></p>{% endfor %}</noscript>
 </main>
 <footer id="about"><div class="wrap"><h2>شومان لايف</h2><p>أخبار الأردن وفلسطين والمنطقة، بالفيديو والتغطية المباشرة.</p><a href="https://t.me/shoumanm">تابع قناة شومان لايف على تلغرام ↖</a><a href="#top">العودة إلى الأعلى ↑</a></div></footer>
-<dialog id="player" aria-label="مشاهدة الفيديو"><button class="close" aria-label="إغلاق">×</button><div id="frame"></div><a id="original" target="_blank" rel="noopener noreferrer">شاهد على تلغرام ↖</a></dialog>
+<dialog id="player" aria-label="مشاهدة الفيديو"><button class="close" aria-label="إغلاق">×</button><div id="frame"></div><a id="original" target="_blank" rel="noopener noreferrer">صفحة الفيديو على تلغرام ↖</a></dialog>
 <dialog id="reader" aria-label="تفاصيل الخبر"><button class="close" aria-label="إغلاق">×</button><div class="body"></div></dialog>
 <dialog id="finder" aria-label="البحث والأخبار المحفوظة"><button class="close" aria-label="إغلاق">×</button><h2></h2><input type="search" aria-label="بحث" placeholder="ابحث في أخبار شومان لايف"><div class="results"></div></dialog>
 <template id="seed">{{ site.data.posts | jsonify | escape }}</template>

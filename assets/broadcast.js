@@ -116,6 +116,24 @@
   // Delegation also covers replays that return after a stream ends.
   if (dialog && typeof dialog.showModal === 'function') {
     const holder = dialog.querySelector('#frame');
+    let timer;
+    function reveal() {
+      clearTimeout(timer);
+      holder.classList.remove('waiting');
+      holder.querySelector('iframe')?.removeAttribute('inert');
+      holder.querySelector('.poster')?.remove();
+    }
+    // A failed cross-origin document can also fire load. Only a message
+    // from this specific Telegram frame confirms the widget is responding.
+    window.addEventListener('message', e => {
+      const widget = holder.querySelector('iframe');
+      if (!dialog.open || !widget || e.source !== widget.contentWindow || e.origin !== 'https://t.me') return;
+      let data = e.data;
+      if (typeof data === 'string') {
+        try { data = JSON.parse(data); } catch { return; }
+      }
+      if (data?.event === 'resize' || data?.event === 'ready') reveal();
+    });
     document.addEventListener('click', event => {
       const a = event.target.closest('a[data-v]');
       if (!a || event.defaultPrevented || event.button || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
@@ -123,12 +141,36 @@
       event.preventDefault();
       const url = channel + '/' + a.dataset.v;
       dialog.querySelector('#original').href = url;
-      holder.replaceChildren(frame(url + '?embed=1&mode=tme', 'فيديو شومان لايف'));
+      const poster = node('div', 'poster');
+      const source = a.querySelector('img') || document.querySelector('a[data-v="' + a.dataset.v + '"] img');
+      if (source) {
+        const img = source.cloneNode();
+        img.loading = 'eager';
+        img.onerror = () => img.remove();
+        poster.append(img);
+      }
+      const title = a.getAttribute('aria-label') || a.querySelector('b,h3')?.textContent || a.textContent;
+      const note = node('p', 'status', 'جارٍ تحميل الفيديو…');
+      note.setAttribute('role', 'status');
+      const app = node('a', 'open-app', 'افتح الفيديو في تطبيق تلغرام');
+      app.href = 'tg://resolve?domain=shoumanm&post=' + a.dataset.v;
+      const button = node('button', '', 'عرض المشغّل داخل الصفحة');
+      button.hidden = true;
+      button.onclick = reveal;
+      poster.append(node('h2', '', title), note, app, button);
+      const widget = frame(url + '?embed=1&mode=tme', 'فيديو شومان لايف');
+      widget.setAttribute('inert','');
+      holder.classList.add('waiting');
+      holder.replaceChildren(widget, poster);
       dialog.showModal();
+      timer = setTimeout(() => {
+        note.textContent = 'إذا لم يظهر الفيديو، يمكنك فتحه مباشرة على تلغرام.';
+        button.hidden = false;
+      }, 4000);
     });
     dialog.querySelector('.close').onclick = () => dialog.close();
     dialog.addEventListener('click', e => { if (e.target === dialog) dialog.close(); });
-    dialog.addEventListener('close', () => holder.replaceChildren());
+    dialog.addEventListener('close', () => { clearTimeout(timer); holder.replaceChildren(); });
   }
 
   async function poll() {
