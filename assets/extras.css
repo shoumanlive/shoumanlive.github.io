@@ -82,3 +82,9 @@ html.x-light header,html.x-light #live,html.x-light .ticker{color:#fafafa}
 html.x-light #mustafa .x-ttbtn{color:#fff}
 .x-pop .x-mob{display:none}
 @media(max-width:760px){.tools .x-theme,.tools .x-size{display:none}.x-pop .x-mob{display:flex}.x-pop{left:-60px}}
+
+.screen .x-fbbox{position:absolute;inset:0;background:#000;overflow:hidden;display:grid;place-items:center}
+.screen .x-fbbox img.x-blur{position:absolute;inset:-30px;width:calc(100% + 60px);height:calc(100% + 60px);object-fit:cover;filter:blur(24px) brightness(.4) saturate(1.2)}
+.screen .x-fbbox iframe{position:relative;z-index:1;border:0;display:block;background:#000;max-width:100%;max-height:100%}
+.screen .x-fbbox .tag{z-index:2}
+#frame iframe.x-dlgplay{display:block;margin:0 auto;border:0;background:#000;max-width:100%}
