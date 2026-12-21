@@ -1,0 +1,53 @@
+name: English launch switch staging checks
+on:
+  push:
+    branches: [english-launch-switch]
+permissions:
+  contents: read
+jobs:
+  browser:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --no-save playwright@1.56.1
+      - run: npx playwright install --with-deps chromium webkit
+      - name: Validate Arabic default and bidirectional language switch
+        run: |
+          python3 -m http.server 8765 >/tmp/shouman-switch.log 2>&1 &
+          node <<'JS'
+          const {chromium,webkit}=require('playwright');
+          const assert=require('node:assert/strict');
+          (async()=>{
+          const base='http://127.0.0.1:8765';
+          for(const engine of [chromium,webkit]){
+            const browser=await engine.launch({headless:true});
+            for(const width of [320,390,768,1440]){
+              const page=await browser.newPage({viewport:{width,height:844}});
+              await page.route('**/*',route=>route.request().url().startsWith(base)?route.continue():route.abort());
+              await page.goto(base+'/',{waitUntil:'domcontentloaded'});
+              assert.equal(await page.locator('html').getAttribute('lang'),'ar');
+              const link=page.getByRole('link',{name:'Switch to English'});
+              await link.waitFor({state:'visible'});
+              const bounds=await link.boundingBox();
+              assert(bounds && bounds.x>=0 && bounds.x+bounds.width<=width+1 && bounds.height>=40,'English switch outside viewport');
+              assert(await page.locator('header.mast').evaluate(el=>el.scrollWidth-el.clientWidth)<=2,'Header overflow');
+              await link.click();
+              await page.waitForURL('**/en/');
+              assert.equal(await page.locator('html').getAttribute('lang'),'en');
+              await page.locator('#news .card').first().waitFor();
+              const back=page.getByRole('link',{name:'Switch to Arabic'});
+              await back.waitFor({state:'visible'});
+              await back.click();
+              await page.waitForURL(base+'/');
+              assert.equal(await page.locator('html').getAttribute('lang'),'ar');
+              console.log('PASS',engine.name(),width,'Arabic default, visible switch and return, automatic news loaded');
+              await page.close();
+            }
+            await browser.close();
+          }
+          })().catch(err=>{console.error(err);process.exit(1)});
+          JS
