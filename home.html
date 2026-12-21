@@ -26,7 +26,7 @@ permalink: /index.html
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@500;700;800;900&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="./assets/site.css?v=sl07">
-<link rel="stylesheet" href="./assets/extras.css?v=x5">
+<link rel="stylesheet" href="./assets/extras.css?v=x6">
 <script defer src="./assets/broadcast.js?v=sl03"></script>
 <script defer src="./assets/news.js?v=sl09"></script>
 <script defer src="./assets/extras.js?v=x5"></script>
@@ -109,6 +109,38 @@ permalink: /index.html
  <section id="palestine"><h2 class="label">فلسطين</h2><div class="cards"></div></section>
  <section id="jordan"><h2 class="label">الأردن</h2><div class="cards"></div></section>
  <section id="region"><h2 class="label">الشرق الأوسط</h2><div class="cards"></div></section>
+ <section id="books" aria-labelledby="books-h">
+  <div class="bk-head"><h2 id="books-h" class="label">📚 مكتبة مصطفى شومان</h2><p>كتب يقترحها مصطفى شومان لتفهم ما وراء الخبر</p></div>
+  <div class="bk-list">
+   <article class="bk">
+    <div class="bk-cover c1" aria-hidden="true"><span class="bk-tag">حصري</span><b>تجارة الإدراك</b><i>د. مصطفى شومان</i></div>
+    <div class="bk-info">
+     <h3>تجارة الإدراك</h3>
+     <span class="bk-by">بقلم د. مصطفى شومان</span>
+     <p>كيف تحوّل خوارزميات الذكاء الاصطناعي ومواقع التواصل شائعات الحرب إلى صدمات في الأسواق.</p>
+     <a class="bk-btn" href="https://t.me/shoumanm/152427" target="_blank" rel="noopener">⬇ تحميل PDF</a>
+    </div>
+   </article>
+   <article class="bk">
+    <div class="bk-cover c2" aria-hidden="true"><span class="bk-tag">رواية</span><b>يوم مشهود</b><i>أيمن العتوم</i></div>
+    <div class="bk-info">
+     <h3>يوم مشهود</h3>
+     <span class="bk-by">أيمن العتوم</span>
+     <p>رواية تاريخية عن سيرة مشهور حديثة الجازي، قائد الجيش الأردني في معركة الكرامة، من ضياع فلسطين حتى 1970.</p>
+     <a class="bk-btn" href="https://www.noor-book.com/en/ebook-%D9%8A%D9%88%D9%85-%D9%85%D8%B4%D9%87%D9%88%D8%AF-pdf" target="_blank" rel="noopener">اقرأ الرواية</a>
+    </div>
+   </article>
+   <article class="bk">
+    <div class="bk-cover c3" aria-hidden="true"><span class="bk-tag">تحقيق</span><b>أمراء ولصوص</b><i>ماثيو كول</i></div>
+    <div class="bk-info">
+     <h3>أمراء ولصوص</h3>
+     <span class="bk-by">ماثيو كول · Princes and Thieves</span>
+     <p>تحقيق صحفي أمريكي عمّا يقول الكاتب إنه تفاهم سري بين جاريد كوشنر ومحمد بن زايد لإعادة رسم الشرق الأوسط، وينفي محامو كوشنر ما ورد فيه.</p>
+     <a class="bk-btn" href="https://www.simonandschuster.com/books/Princes-and-Thieves/Matthew-Cole/9781668095324" target="_blank" rel="noopener">صفحة الكتاب</a>
+    </div>
+   </article>
+  </div>
+ </section>
  <noscript>{% for post in site.data.posts.posts limit: 12 %}<p><a href="https://t.me/shoumanm/{{ post.msg | escape }}">{{ post.text | escape }}</a></p>{% endfor %}</noscript>
 </main>
 <footer id="about"><div class="wrap"><h2>شومان لايف</h2><p>أخبار الأردن وفلسطين والمنطقة، بالفيديو والتغطية المباشرة.</p><a href="https://t.me/shoumanm">تابع قناة شومان لايف على تلغرام ↖</a><a href="#top">العودة إلى الأعلى ↑</a></div></footer>
