@@ -53,3 +53,6 @@ html.x-light #interviews .iv-meta{color:#535b66}
 html.x-light #interviews .iv-original,html.x-light #interviews .iv-source{color:#76551f}
 @media(max-width:1000px){#interviews .iv-list{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:700px){#interviews .iv-list{grid-template-columns:1fr}#interviews .iv-featured{grid-column:span 1}}
+
+#interviews .iv-fallback{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;text-align:center;padding:15px;color:#d3dae4;position:absolute;inset:0}
+#interviews .iv-fallback b{font-size:1em;display:block;padding:0}
