@@ -133,9 +133,11 @@
       a.rel = 'noopener noreferrer';
       body.append(a);
     }
+    try { window.shoumanAfterRead?.(p, body); } catch { /* extras are optional */ }
     reader.showModal();
     reader.scrollTop = 0;
   }
+  window.shoumanRead = read;
   const fold = s => s.trim().toLowerCase().replace(/[أإآ]/g,'ا').replace(/[\u064b-\u065fـ]/g, '');
   function results() {
     const q = fold(input.value);
@@ -437,6 +439,7 @@
     if (!news.length) return;
     posts = news;
     stamp = data.updatedAt || '';
+    window.shoumanPosts = posts;
     const videos = posts.filter(p => p.video);
     window.updateReplay?.(videos[0]);
     const leads = posts.filter(p => !p.video);
@@ -451,6 +454,7 @@
     cards('#popular .cards', posts.filter(p => p.views > 0).sort((a,b) => b.views-a.views).slice(0,5));
     ['palestine','jordan','region'].forEach((s,i) => cards('#'+s+' .cards', filtered(i+1).slice(0,5)));
     if (finder.open) results();
+    window.dispatchEvent(new Event('shouman:posts'));
   }
   async function refresh() {
     if (document.hidden || (posts.length && (scrollY > 20 || topic || expanded || start || $('dialog[open]')))) return;
