@@ -43,7 +43,7 @@
     }
   }
   fetch('./interviews.json', {cache:'no-store'}).then(r=>r.ok?r.json():null).then(d=>{
-    const items=Array.isArray(d?.items)?d.items.slice(0,8):[];
+    const items=Array.isArray(d?.items)?d.items.slice(0,8):[];items.forEach(it=>{if(it&&it.title)it.title=String(it.title).replace(/للدكتور\s+(?=مصطفى)/g,'ل').replace(/الدكتور\s+(?=مصطفى)/g,'').replace(/د\.\s*(?=مصطفى)/g,'')});
     if(!items.length)return;
     for(const [index,it] of items.entries()){
       const yt=typeof it.yt==='string'&&/^[\w-]{11}$/.test(it.yt)?it.yt:'';
@@ -52,11 +52,11 @@
       const th=el('div','iv-thumb');
       if(yt){
         const restore=()=>{
-          const b=el('button','sl-video-preview');b.type='button';b.setAttribute('aria-label','تشغيل '+(it.title||'لقاء الدكتور مصطفى شومان'));
+          const b=el('button','sl-video-preview');b.type='button';b.setAttribute('aria-label','تشغيل '+(it.title||'لقاء مصطفى شومان'));
           const img=el('img');img.alt='';img.loading='lazy';img.decoding='async';img.src='https://i.ytimg.com/vi/'+yt+'/hqdefault.jpg';img.onerror=()=>img.remove();
           b.append(img,el('span','sl-preview-play','▶'),el('span','sl-preview-text','شاهد اللقاء'));
           b.onclick=()=>{
-            const f=el('iframe','iv-native');f.title=it.title||'لقاء الدكتور مصطفى شومان';f.allow='accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen';
+            const f=el('iframe','iv-native');f.title=it.title||'لقاء مصطفى شومان';f.allow='accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen';
             f.allowFullscreen=true;f.referrerPolicy='strict-origin-when-cross-origin';
             f.src='https://www.youtube.com/embed/'+encodeURIComponent(yt)+'?autoplay=1&playsinline=1&rel=0&enablejsapi=1&origin='+encodeURIComponent(location.origin);
             if(window.shoumanMountRecorded)window.shoumanMountRecorded(th,restore,f);else th.replaceChildren(f);
@@ -72,7 +72,7 @@
       }
       const meta=el('div','iv-meta');
       if(it.show)meta.append(el('span','iv-source',it.show));
-      const title=el('h3','',it.title||'لقاء الدكتور مصطفى شومان');
+      const title=el('h3','',it.title||'لقاء مصطفى شومان');
       const date=el('time','');const dt=new Date(it.at);
       if(Number.isFinite(+dt))date.textContent=day.format(dt);
       const link=el('a','iv-original',yt?'المصدر على يوتيوب':'المصدر على تلغرام');
