@@ -72,23 +72,34 @@ function renderHistory(){
 }
 document.addEventListener('click',e=>{const a=e.target.closest?.('a[data-v]');if(!a)return;const p=(window.shoumanPosts||[]).find(p=>key(p)===a.dataset.v)||history.find(p=>key(p)===a.dataset.v);if(p)record(p,'video')},true);
 window.addEventListener('shouman:history',renderHistory);
-let archiveRows=[],rangeRows=[],manifest=null,loaded=false,loading=false,limit=20,rangeNotice='',rangeKey='',rangeRun=0;
+let archiveRows=[],rangeRows=[],manifest=null,loaded=false,loading=false,limit=20,rangeNotice='',archiveNotice='',rangeKey='',rangeRun=0;
 async function archiveJson(url){
  const controller=new AbortController(),timer=setTimeout(()=>controller.abort(),6500);
  try{const r=await fetch(url,{signal:controller.signal});if(!r.ok)throw Error('archive');return await r.json()}finally{clearTimeout(timer)}
 }
+async function archiveWithRetry(url,valid){
+ let last;
+ for(let attempt=0;attempt<2;attempt++){
+  try{const value=await archiveJson(url);if(!valid(value))throw Error('invalid archive');return value}
+  catch(error){last=error;if(!navigator.onLine)break;}
+ }
+ throw last;
+}
 async function loadArchive(){
  if(loading)return;
- if(!loaded){
+ if(!loaded||!manifest){
   loading=true;
+  const retry=$('#desk-archive-retry');if(retry)retry.hidden=true;
   $('#desk-archive-state').textContent='تحميل فهرس الأرشيف…';
   try{
-    const result=await Promise.allSettled([archiveJson('/archive-index.json'),archiveJson('/archive-days/manifest.json')]);
-    if(result[0].status!=='fulfilled')throw Error('archive');
-    archiveRows=Array.isArray(result[0].value.posts)?result[0].value.posts:[];
-    manifest=result[1].status==='fulfilled'?result[1].value:null;
-    loaded=true;
-  }catch{rangeNotice='تعذر تحميل الأرشيف، ستظهر الأخبار الحالية فقط.'}finally{loading=false;}
+    const result=await Promise.allSettled([
+      loaded?Promise.resolve({posts:archiveRows}):archiveWithRetry('/archive-index.json',x=>Array.isArray(x?.posts)),
+      manifest?Promise.resolve(manifest):archiveWithRetry('/archive-days/manifest.json',x=>Array.isArray(x?.days)&&Number.isFinite(Number(x?.total)))
+    ]);
+    if(result[0].status==='fulfilled'){archiveRows=result[0].value.posts;loaded=true}
+    if(result[1].status==='fulfilled'){manifest=result[1].value;rangeKey=''}
+    archiveNotice=!loaded?'تعذر تحميل الأرشيف، ستظهر الأخبار الحالية فقط.':!manifest?'تعذر تحميل فهرس التواريخ؛ يمكنك البحث في الأخبار المتاحة وإعادة المحاولة.':'';
+  }finally{loading=false;if(retry)retry.hidden=!!(loaded&&manifest)}
  }
  if(loaded)await loadArchiveRange();
  renderArchive();
@@ -124,7 +135,7 @@ function renderArchive(){
  const status=$('#desk-archive-state');
  if(!loading){
   const scope=loaded?(!from&&!to?' · أحدث ٧ أيام مفهرسة؛ اختر التاريخ للأقدم':' · الفترة المحددة'):' · من الموجز الحالي';
-  status.textContent=rows.length+' خبر مطابق'+scope+(manifest?.total?' · إجمالي الأرشيف: '+manifest.total:'')+(rangeNotice?' · '+rangeNotice:'');
+  status.textContent=rows.length+' خبر مطابق'+scope+(manifest?.total?' · إجمالي الأرشيف: '+manifest.total:'')+(archiveNotice?' · '+archiveNotice:'')+(rangeNotice?' · '+rangeNotice:'');
  }
  list.replaceChildren(...rows.slice(0,limit).map(p=>link(p)));
  if(!rows.length)list.append(node('p','desk-note','لا توجد أخبار مطابقة لهذه الخيارات.'));
@@ -171,6 +182,7 @@ function initHome(){
  const select=$('#desk-country');for(const p of places){const o=node('option','',p.label);o.value=p.id;select.append(o)}
  let filterTimer;for(const id of ['desk-q','desk-country','desk-from','desk-to'])$('#'+id).addEventListener('input',()=>{clearTimeout(filterTimer);filterTimer=setTimeout(()=>{limit=20;if(id==='desk-from'||id==='desk-to'){if(loaded){loading=false;loadArchiveRange()}else loadArchive()}else renderArchive()},180)});
  $('#desk-archive-more').onclick=()=>{limit+=20;renderArchive()};
+ const retry=$('#desk-archive-retry');if(retry)retry.onclick=loadArchive;
  $('#desk-archive').addEventListener('toggle',e=>{if(e.target.open)loadArchive()});
  $('#desk-map-panel').addEventListener('toggle',e=>{if(e.target.open)initMap()});
  $('#desk-map-place').onchange=e=>{mapId=e.target.value;renderMapResults();if(map&&mapId){const p=places.find(x=>x.id===mapId);map.setView([p.lat,p.lon],5,{animate:false})}else if(map)map.setView([29,38],3)};
@@ -178,6 +190,7 @@ function initHome(){
  const reader=$('#reader');if(reader)reader.addEventListener('scroll',()=>remember(reader.scrollTop),{passive:true});
  window.addEventListener('shouman:posts',()=>{if($('#desk-archive').open)renderArchive();if($('#desk-map-panel').open)drawMap()});
  if($('#desk-archive').open)loadArchive();if($('#desk-map-panel').open)initMap();renderHistory();
+ window.addEventListener('online',()=>{if($('#desk-archive').open&&(!loaded||!manifest))loadArchive()});
 }
 function initShared(){
  const article=$('main.st article');if(!article)return;const id=location.pathname.split('/').filter(Boolean).pop()?.replace(/\.html$/,'');
