@@ -105,6 +105,7 @@ jobs:
                   print(f"Google News discovery sitemap: {len(items)} unique article URLs.")
               except Exception as err: issues.append(f"Invalid Google News sitemap: {err}")
           
+          entries={}
           recovered=required("/assets/source-media-index.json")
           if recovered:
               try:
@@ -117,7 +118,9 @@ jobs:
                       if not re.fullmatch(r"\d+",str(key)) or u.scheme!="https" or not any(host==d or host.endswith("."+d) for d in ["telesco.pe","cdn-telegram.org","telegram-cdn.org"]) or url in urls or "userpic" in u.path: raise ValueError("unexpected or duplicate source thumbnail")
                       urls.add(url)
                   print(f"Recovered source thumbnails: {len(entries)}.")
-              except Exception as err: issues.append(f"Invalid original-post media index: {err}")
+              except Exception as err:
+                  entries={}
+                  issues.append(f"Invalid original-post media index: {err}")
           manifest=required("/archive-days/manifest.json")
           if manifest:
               try:
@@ -136,9 +139,34 @@ jobs:
                       if archived and b"<h1" not in archived: issues.append("Old archived article did not return a full story")
                   print(f"Archive: {arc['total']} published stories across {len(days)} days.")
               except Exception as err: issues.append(f"Invalid permanent archive: {err}")
-          if isinstance(rows,list) and rows:
-              missing=sum(1 for p in rows if not p.get("photo") or p.get("real") is False)
-              print(f"Source media coverage: {len(rows)-missing}/{len(rows)} supplied photos; {missing} text-only or no verified photo.")
+          # Count only fresh exact-post recoveries, using the same 18-hour window as the browser.
+          media_urls={}
+          recovered_urls=[]
+          supplied_count=0
+          recovered_count=0
+          no_source_id=0
+          missing_videos=0
+          now=datetime.now(timezone.utc).timestamp()
+          for p in rows if isinstance(rows,list) else []:
+              key=str(p.get("msg") or p.get("id") or "")
+              supplied=next((p.get(f) for f in ("photo","thumbnail","poster") if isinstance(p.get(f),str) and p.get(f)),None) if p.get("real") is not False else None
+              recovery=entries.get(key,{})
+              url=supplied
+              if supplied: supplied_count+=1
+              elif recovery and 0<=now-float(recovery.get("checkedAt",0))<18*3600:
+                  url=recovery["url"]
+                  recovered_count+=1
+                  recovered_urls.append(url)
+              else:
+                  if not re.fullmatch(r"\d+",key): no_source_id+=1
+                  if p.get("video"): missing_videos+=1
+              if url: media_urls.setdefault(url,set()).add(key)
+          duplicates=sum(1 for keys in media_urls.values() if len(keys)>1)
+          if duplicates: warnings.append(f"{duplicates} identical source image URL(s) used across different article IDs; review before reuse.")
+          if rows:
+              covered=supplied_count+recovered_count
+              print(f"Original media coverage: {covered}/{len(rows)} ({covered/len(rows):.0%}); {supplied_count} supplied, {recovered_count} recovered; {len(rows)-covered} without verified image, {missing_videos} of these videos, {no_source_id} with no original post ID.")
+              print(f"Duplicate original image URLs: {duplicates}.")
           # Check a handful of genuine supplied photos only. Never invoke live-feed/push webhooks
           # or start external video players; this keeps the health check inexpensive.
           images=[]
@@ -148,6 +176,9 @@ jobs:
               if not isinstance(url,str) or not url.startswith("https://") or p.get("real") is False: continue
               host=urllib.parse.urlparse(url).hostname or ""
               if not (host=="telesco.pe" or host.endswith(".telesco.pe") or host=="shoumanlive.com"): continue
+              if url not in images: images.append(url)
+              if len(images)>=3: break
+          for url in recovered_urls:
               if url not in images: images.append(url)
               if len(images)>=5: break
           def verify_image(url):

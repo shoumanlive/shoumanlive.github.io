@@ -9,7 +9,7 @@ ROOT=Path(__file__).resolve().parents[1]
 INDEX=ROOT/"assets/source-media-index.json"
 STATE=ROOT/".github/media-attempts.json"
 CHANNEL="shoumanm"
-MAX_REQUESTS=12
+MAX_REQUESTS=18
 VOID={"area","base","br","col","embed","hr","img","input","link","meta","param","source","track","wbr"}
 MEDIA_CLASSES={"tgme_widget_message_photo_wrap","tgme_widget_message_video_thumb"}
 def safe_url(raw):
@@ -66,8 +66,8 @@ def recover(root=ROOT):
         if k in current and not supplied(current[k]) and url and url not in used and now-int(e.get("checkedAt",0))<18*3600:
             kept[k]=e;used.add(url)
     state={k:v for k,v in state.items() if k in current and isinstance(v,dict)}
-    candidates=[(k,p) for k,p in current.items() if not supplied(p) and k not in kept and now-int(state.get(k,{}).get("checkedAt",0))>(6*3600 if state.get(k,{}).get("status")=="absent" else 45*60)]
-    candidates.sort(key=lambda q:(bool(q[1].get("video")),str(q[1].get("at",""))),reverse=True)
+    candidates=[(k,p) for k,p in current.items() if not supplied(p) and k not in kept and now-int(state.get(k,{}).get("checkedAt",0))>(6*3600 if state.get(k,{}).get("status") in ("absent","duplicate") else 45*60)]
+    candidates.sort(key=lambda q:(bool(q[1].get("video")),q[0] not in state,str(q[1].get("at",""))),reverse=True)
     attempted=0;found=0
     for k,p in candidates[:MAX_REQUESTS]:
         if attempted:time.sleep(1.2)
@@ -80,7 +80,7 @@ def recover(root=ROOT):
                 raw=response.read(600001)
                 if len(raw)>600000:raise ValueError("embed too large")
             url=extract(raw.decode("utf-8","replace"),k)
-            state[k]={"checkedAt":now,"status":"found" if url else "absent"}
+            state[k]={"checkedAt":now,"status":"duplicate" if url in used else ("found" if url else "absent")}
             if url and url not in used:
                 kept[k]={"url":url,"checkedAt":now};used.add(url);found+=1
                 print("Verified source-post thumbnail:",k)
