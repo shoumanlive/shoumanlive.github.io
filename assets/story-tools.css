@@ -1,0 +1,19 @@
+
+.sl-follow-panel{margin:20px 0;border:1px solid #526781;border-radius:18px;background:linear-gradient(145deg,#20374e,#132332);color:#f1f3f7;overflow:hidden;box-shadow:0 8px 24px #0003}
+.sl-follow-panel summary{cursor:pointer;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;padding:15px 19px;font-weight:800;font-size:19px}
+.sl-follow-panel summary small,.sl-count{color:#ebd2a0;font-size:13px;font-weight:700}
+.sl-follow-body{padding:0 18px 16px}.sl-follow-body>p,.sl-follow-empty,.sl-related-note{font-size:14px;color:#b8c8d7;margin:0 0 12px}
+.sl-follow-item{border-top:1px solid #ffffff23;padding:13px 0;display:grid;gap:8px}
+.sl-follow-head{display:flex;align-items:center;gap:8px;flex-wrap:wrap}.sl-follow-head b{flex:1;min-width:140px;line-height:1.5}
+.sl-follow-btn,.sl-follow-remove{font:inherit;font-weight:700;border-radius:10px;padding:9px 14px;cursor:pointer;border:1px solid #b99a65;background:#263a4b;color:#f5dfb6;align-self:start;max-width:100%}
+.sl-follow-btn[aria-pressed=true]{background:#d8b779;color:#142131}.sl-follow-remove{font-size:12px;background:transparent;border-color:#697c8d;color:inherit}
+.sl-update-link{color:inherit;display:block;line-height:1.6;text-decoration:underline;text-underline-offset:4px}
+.sl-related{margin-block:20px;border-top:1px solid #87939e55;padding-top:14px;clear:both}
+.sl-related h3{font-size:20px;margin:0 0 4px}.sl-related-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:12px}
+.sl-related-card{display:flex!important;flex-direction:column;align-items:stretch!important;gap:5px;text-decoration:none;color:inherit;border:1px solid #8497ab55;background:#8093a514;border-radius:12px;padding:9px;overflow:hidden}
+.sl-related-card b{display:block;white-space:normal;line-height:1.5;font-size:15px;overflow-wrap:break-word}
+.sl-related-card small{font-size:12px;color:#bbcad8}.sl-related-thumb{position:relative;display:block;aspect-ratio:16/9;border-radius:7px;overflow:hidden;background:linear-gradient(145deg,#21354c,#101a27)}
+.sl-related-thumb img{width:100%;height:100%;object-fit:cover;display:block}.sl-play,.sl-media-label{position:absolute;inset:auto auto 5px 5px;background:#111d2cdb;color:white!important;padding:3px 7px;border-radius:5px}.sl-media-label{left:auto;right:5px}
+html.x-light .sl-follow-panel{background:#f3f7fa;color:#172838;border-color:#c2d0dc}
+html.x-light .sl-follow-panel small,html.x-light .sl-count,html.x-light .sl-related-note,html.x-light .sl-related-card small{color:#526578}
+@media(max-width:440px){.sl-follow-panel summary{font-size:17px;padding:13px}.sl-follow-body{padding:0 12px 12px}.sl-related-grid{gap:7px}.sl-related-card{padding:6px}.sl-related-card b{font-size:14px}}
