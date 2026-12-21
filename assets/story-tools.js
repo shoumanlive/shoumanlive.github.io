@@ -46,10 +46,15 @@ function related(p,rows,limit=4,mode='related'){
  const seen=new Set();
  return (Array.isArray(rows)?rows:[]).filter(q=>q&&key(q)&&key(q)!==key(p)).map(q=>({q,score:score(p,q,mode)})).filter(x=>x.score>0).sort((a,b)=>b.score-a.score||(Date.parse(b.q.at)||0)-(Date.parse(a.q.at)||0)).filter(({q})=>{const k=clean(lead(q)).replace(/[\p{P}\s]/gu,'');if(seen.has(k))return false;seen.add(k);return true}).slice(0,limit).map(x=>x.q);
 }
+const mediaCache=new WeakMap();
 function matchMedia(p,rows){
  if(photo(p))return {post:p,url:photo(p),related:false};
+ let cache=Array.isArray(rows)?mediaCache.get(rows):null;
+ if(!cache&&Array.isArray(rows)){cache=new Map();mediaCache.set(rows,cache)}
+ const id=key(p);if(cache?.has(id))return cache.get(id);
  const q=related(p,(rows||[]).filter(q=>photo(q)),1,'media')[0];
- return q?{post:q,url:photo(q),related:true}:null;
+ const out=q?{post:q,url:photo(q),related:true}:null;
+ if(id)cache?.set(id,out);return out;
 }
 const path=p=>/^\d+$/.test(p?.msg||'')?'/news/'+p.msg:/^w\d+$/.test(key(p))?'/news/'+key(p):'/';
 const storage='shouman:story-follows:v1';
