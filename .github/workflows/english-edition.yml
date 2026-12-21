@@ -6,6 +6,7 @@ on:
       - 'posts.json'
       - 'interviews.json'
       - '.github/rebuild_english.py'
+      - '.github/english_languages.py'
       - '.github/english-reviewed.json'
       - '.github/workflows/english-edition.yml'
   schedule:
@@ -39,8 +40,8 @@ jobs:
       - name: Install local CPU translation model dependencies
         run: |
           python -m pip install torch==2.7.1 --index-url https://download.pytorch.org/whl/cpu
-          python -m pip install transformers==4.53.3 sentencepiece==0.2.0 sacremoses==0.1.1
-      - name: Translate new public Arabic news locally
+          python -m pip install transformers==4.53.3 sentencepiece==0.2.0 sacremoses==0.1.1 langdetect==1.0.9
+      - name: Translate new public news locally
         run: python .github/rebuild_english.py
       - name: Publish separate machine-translated data file
         run: |
