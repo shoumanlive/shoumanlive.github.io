@@ -19,7 +19,7 @@
   const clock = new Intl.DateTimeFormat('en-GB', {hour:'2-digit',minute:'2-digit', timeZone:'Asia/Amman'});
   const date = new Intl.DateTimeFormat('ar-JO', {day:'numeric',month:'long',year:'numeric',timeZone:'Asia/Amman'});
   const key = 'shouman:saved:v1';
-  let posts = [], saved = [], tick = 0, topic = 0, start = 0, expanded = false, stamp = '', savedOnly = false;
+  let posts = [], saved = [], topic = 0, start = 0, expanded = false, stamp = '', savedOnly = false;
   try { saved = normalize(JSON.parse(localStorage.getItem(key) || '[]')); } catch { /* Private browsing. */ }
 
   function el(tag, text, cls) {
@@ -159,23 +159,140 @@
     d.onclick = e => { if (e.target === d) d.close(); };
   }
 
-  function headlines(step) {
-    if (!posts.length) return;
-    const limit = Math.min(12,posts.length);
-    tick = (tick + step + limit) % limit;
-    const items = [];
-    for (let i=0; i<Math.min(limit,2); i++) {
-      const p = posts[(tick + i) % limit], a = anchor(p);
+  function makeTicker() {
+    const windowEl = $('#headlines'), toggle = $('#ticker-toggle');
+    const older = $('#older'), newer = $('#newer');
+    const reduced = matchMedia('(prefers-reduced-motion: reduce)');
+    const supported = typeof windowEl.animate === 'function';
+    let entries = [], track, strip, animation, offsets = [], pixelsPerMs = 0;
+    let index = 0, still = reduced.matches || !supported, paused = false, keyboard = false;
+
+    function headline(p) {
+      const a = anchor(p);
       a.textContent = title(p);
-      items.push(a);
+      return a;
     }
-    $('#headlines').replaceChildren(...items);
+    function buttons() {
+      const stopped = still || paused;
+      toggle.hidden = !supported || !entries.length;
+      toggle.classList.toggle('paused', stopped);
+      toggle.title = stopped ? 'تشغيل شريط الأخبار' : 'إيقاف شريط الأخبار مؤقتًا';
+      toggle.setAttribute('aria-label',toggle.title);
+      older.disabled = newer.disabled = entries.length < 2;
+      if (animation) {
+        if (paused || keyboard || document.hidden) animation.pause();
+        else animation.play();
+      }
+    }
+    function position() {
+      if (!animation) return {index, fraction:0};
+      const length = offsets[offsets.length - 1];
+      const x = (animation.currentTime * pixelsPerMs) % length;
+      const i = Math.max(0, offsets.findIndex(edge => edge > x) - 1);
+      return {index:i, fraction:(x - offsets[i]) / (offsets[i+1] - offsets[i])};
+    }
+    function seek(i, fraction = 0) {
+      index = (i + entries.length) % entries.length;
+      if (still) {
+        const items = [headline(entries[index])];
+        if (entries.length > 1) items.push(headline(entries[(index+1) % entries.length]));
+        windowEl.replaceChildren(...items);
+      } else if (animation) {
+        const x = offsets[index] + fraction * (offsets[index+1] - offsets[index]);
+        animation.currentTime = x / pixelsPerMs;
+      }
+    }
+    function measure() {
+      if (!strip) return;
+      const box = strip.getBoundingClientRect();
+      if (!box.width) return;
+      const here = position();
+      // Fractional widths keep the loop seamless at non-integer browser zoom.
+      offsets = [...strip.children].map(a => box.right - a.getBoundingClientRect().right);
+      offsets.push(box.width);
+      animation?.cancel();
+      const repeats = Math.ceil(windowEl.clientWidth / box.width) + 1;
+      while (track.childElementCount > repeats) track.lastChild.remove();
+      while (track.childElementCount < repeats) {
+        const copy = el('div', '', 'crawl-strip');
+        copy.setAttribute('aria-hidden','true');
+        for (const p of entries) {
+          const a = headline(p);
+          a.tabIndex = -1;
+          copy.append(a);
+        }
+        track.append(copy);
+      }
+      // Arabic headlines enter from the left, with the first word on the right.
+      pixelsPerMs = Math.min(68,parseFloat(getComputedStyle(windowEl).fontSize) * 3.5) / 1000;
+      animation = track.animate([{transform:'translateX(0)'},{transform:'translateX(' + box.width + 'px)'}],
+        {duration:box.width / pixelsPerMs,iterations:Infinity,easing:'linear'});
+      seek(here.index,here.fraction);
+      buttons();
+    }
+    const resize = typeof ResizeObserver === 'function' ? new ResizeObserver(measure) : null;
+    if (!resize) window.addEventListener('resize',measure);
+    function renderTicker() {
+      resize?.disconnect();
+      animation?.cancel();
+      animation = strip = track = null;
+      keyboard = false;
+      windowEl.classList.toggle('moving',!still);
+      if (!entries.length) return;
+      if (still) {
+        seek(index);
+      } else {
+        track = el('div', '', 'crawl-track');
+        strip = el('div', '', 'crawl-strip');
+        strip.append(...entries.map(headline));
+        track.append(strip);
+        windowEl.replaceChildren(track);
+        measure();
+        resize?.observe(windowEl);
+        resize?.observe(strip);
+      }
+      buttons();
+    }
+    function skip(by) {
+      if (entries.length) seek(position().index + by);
+    }
+    older.onclick = () => skip(1);
+    newer.onclick = () => skip(-1);
+    toggle.onclick = () => {
+      if (still) { still = false; renderTicker(); }
+      else { paused = !paused; buttons(); }
+    };
+    // Only keyboard navigation inside a headline should hold the moving link.
+    windowEl.addEventListener('focusin',e => {
+      if (!strip?.contains(e.target) || !e.target.matches(':focus-visible')) return;
+      keyboard = true;
+      buttons();
+      seek([...strip.children].indexOf(e.target));
+    });
+    windowEl.addEventListener('focusout',() => {
+      if (keyboard) { keyboard = false; buttons(); }
+    });
+    document.addEventListener('visibilitychange',buttons);
+    reduced.addEventListener?.('change',() => {
+      index = position().index;
+      still = reduced.matches || !supported;
+      paused = false;
+      renderTicker();
+    });
+    return () => {
+      const next = posts.slice(0,12);
+      if (entries.length === next.length && next.every((p,i) =>
+        p.id === entries[i].id && p.text === entries[i].text && p.photo === entries[i].photo)) return;
+      // Keep the current headline in place when newer posts arrive.
+      const here = position(), current = entries[here.index];
+      const keep = current ? next.findIndex(p => p.id === current.id && title(p) === title(current)) : -1;
+      entries = next;
+      index = Math.max(0,keep);
+      renderTicker();
+      if (!still && keep >= 0) seek(index,here.fraction);
+    };
   }
-  $('#older').onclick = () => headlines(1);
-  $('#newer').onclick = () => headlines(-1);
-  setInterval(() => {
-    if (!document.hidden && !$('.ticker').matches(':hover,:focus-within') && !matchMedia('(prefers-reduced-motion: reduce)').matches) headlines(1);
-  }, 9000);
+  const headlines = makeTicker();
 
   const filtered = i => i ? posts.filter(p => topics[i][2].test(p.text)) : posts;
   const more = el('button', 'عرض المزيد من الأخبار');
@@ -246,7 +363,7 @@
     $('#playlist').replaceChildren(...(playlist.length ? playlist : [el('p','تابع الفيديوهات على قناة شومان لايف')]));
     if (!videos.length) $('.allvideos').href = channel;
     else $('.allvideos').href = '#video';
-    headlines(0);
+    headlines();
     carousel();
     cards('#video .cards', videos);
     cards('#popular .cards', posts.filter(p => p.views > 0).sort((a,b) => b.views-a.views).slice(0,5));
