@@ -17,23 +17,77 @@ function category(p){const t=clean(p.text).toLowerCase();if(/\b(jordan|amman|jor
 function link(label,url){const a=make("a",label);a.href=url;if(url.startsWith("https:")){a.target="_blank";a.rel="noopener noreferrer"}return a}
 function date(p){if(!p.at)return"";const d=new Date(p.at);return Number.isNaN(+d)?"":new Intl.DateTimeFormat("en-US",{dateStyle:"medium",timeStyle:"short",timeZone:"Asia/Amman"}).format(d)+" (Amman)"}
 function img(p){const url=photo(p);if(!url)return null;const i=make("img");i.src=url;i.alt="";i.loading="lazy";i.onerror=()=>i.remove();return i}
+// Match a recording by its exact ID or a reviewed archive key. Never infer from a title.
+function recordings(){
+ const matches=new Map(), seen=new Set(), clips=[];
+ for(const [yt,t] of Object.entries(transcripts)){
+  if(!/^[a-zA-Z0-9_-]{11}$/.test(yt)||!t?.segments?.length)continue;
+  for(const k of [yt,...(t.sourceKeys||[])])matches.set(k,{yt,t});
+ }
+ for(const p of edition.interviews){
+  const match=matches.get(p.yt||p.key);
+  if(!match){
+   // These old streams were removed or point to another program.
+   const unavailable=["zFE5HR_W2-E","8lAy0463Iyg","Ki0nS5Flo7M","XvHblGGF4-Q","FYfCkPBhzTA","sfsfuk0ynBg"].includes(p.yt);
+   clips.push(unavailable?{...p,yt:""}:p);
+   continue;
+  }
+  const {yt,t}=match;
+  if(seen.has(yt))continue;
+  seen.add(yt);
+  clips.push({...p,yt,title:t.title||p.title,hasText:true});
+ }
+ return clips;
+}
+function transcriptPanel(box,p,yt){
+ const panel=make("section",undefined,"transcript");
+ panel.append(make("h3","English transcript"));
+ const t=transcripts[yt||p.key];
+ if(!yt||!t?.segments?.length){
+  panel.append(make("p","No English transcript is available for this recording yet.","muted"));
+  box.append(panel);return;
+ }
+ const source=t.sourceLanguage==="ar"?"AI translation of automatic Arabic captions":"Automatic English captions";
+ panel.append(make("p",source+" · "+(t.provider||"YouTube")+". Names and wording may be inaccurate. Statements reflect the speakers’ views.","muted"));
+ const rows=make("div",undefined,"cues");
+ for(const seg of t.segments){
+  if(typeof seg.text!=="string")continue;
+  const row=make("p");
+  if(Number.isSafeInteger(seg.start)&&seg.start>=0&&seg.time){
+   const seek=make("button",seg.time);
+   seek.type="button";
+   seek.setAttribute("aria-label","Play from "+seg.time);
+   seek.onclick=()=>{
+    const frame=box.querySelector("iframe");
+    if(!frame)return;
+    const u=new URL(frame.src);
+    u.searchParams.set("start",String(seg.start));u.searchParams.set("autoplay","1");
+    frame.src=u.href;
+    frame.scrollIntoView({block:"center"});
+   };
+   row.append(seek);
+  }
+  row.append(document.createTextNode(seg.text));rows.append(row);
+ }
+ panel.append(rows);box.append(panel);
+}
 function open(p,video=false){const box=$("reader-content");box.replaceChildren();openId=id(p);const h=make("h2",title(p));h.id="reader-title";box.append(h);if(date(p))box.append(make("p",date(p),"muted"));
 const yt=/^[A-Za-z0-9_-]{11}$/.test(p.yt||"")?p.yt:"";
-if(video&&yt){const f=make("iframe");f.title="Mustafa Shouman interview";f.src="https://www.youtube-nocookie.com/embed/"+encodeURIComponent(yt)+"?playsinline=1&cc_load_policy=1&cc_lang_pref=en";f.allow="encrypted-media; picture-in-picture; fullscreen";f.allowFullscreen=true;box.append(f)}
+if(video&&yt){const f=make("iframe");f.title="Mustafa Shouman interview";f.src="https://www.youtube-nocookie.com/embed/"+encodeURIComponent(yt)+"?playsinline=1&cc_load_policy=1&cc_lang_pref=en";f.allow="autoplay; encrypted-media; picture-in-picture; fullscreen";f.allowFullscreen=true;box.append(f)}
 else {const i=img(p);if(i)box.append(i)}
 if(p.text)box.append(make("p",clean(p.text)));
-const a=make("div",undefined,"reader-actions");a.append(link("Read Arabic original",original(p)));if(p.msg&&/^\d+$/.test(p.msg))a.append(link("Original Telegram post","https://t.me/shoumanm/"+p.msg));
+const a=make("div",undefined,"reader-actions");if(!p.key)a.append(link("Read Arabic original",original(p)));if(p.msg&&/^\d+$/.test(p.msg))a.append(link("Original Telegram post","https://t.me/shoumanm/"+p.msg));
 const upstream=exactSource(p);if(upstream&&upstream!=="https://t.me/shoumanm/"+p.msg)a.append(link("Original upstream post",upstream));
 if(video&&yt)a.append(link("Watch on YouTube","https://www.youtube.com/watch?v="+yt));
 if(!video){const b=make("button",bookmarks.has(openId)?"Remove from saved":"Save article");b.type="button";b.onclick=()=>{if(bookmarks.has(openId))bookmarks.delete(openId);else bookmarks.add(openId);try{localStorage.setItem("sl:en:saved",JSON.stringify([...bookmarks]))}catch{}b.textContent=bookmarks.has(openId)?"Remove from saved":"Save article";if(savedOnly)renderNews()};a.append(b)}
-box.append(a);if(video&&p.key){const panel=make("section",undefined,"transcript");panel.append(make("h3","English transcript"));const t=transcripts[p.yt||p.key||p.msg];if(t&&Array.isArray(t.segments)&&t.segments.length){for(const seg of t.segments){if(typeof seg.text==="string")panel.append(make("p",(seg.time?seg.time+"  ":"")+seg.text))}}else panel.append(make("p","No English transcript is available for this recording yet. English captions may be available in the player settings.","muted"));box.append(panel)}else box.append(make("p",p.translationStatus==="edited"?"AI-edited English translation; not human-verified. Refer to the Arabic original.":"Machine translated from Arabic; refer to the original for accuracy.","muted"));$("reader").showModal()}
-function card(p,video=false){const c=make("article",undefined,"card"),i=img(p);if(i)c.append(i);const h=make("h3"),b=make("button",title(p));b.type="button";b.onclick=()=>open(p,video);h.append(b);c.append(h);if(p.text){const excerpt=clean(p.text).split(/\n+/).slice(1).join(" ").trim();if(excerpt)c.append(make("p",excerpt.length>160?excerpt.slice(0,157)+"…":excerpt))}if(date(p)){const time=make("time",date(p));time.dateTime=p.at;c.append(time)}return c}
+box.append(a);if(video&&p.key)transcriptPanel(box,p,yt);else box.append(make("p",p.translationStatus==="edited"?"AI-edited English translation; not human-verified. Refer to the Arabic original.":"Machine translated from Arabic; refer to the original for accuracy.","muted"));$("reader").showModal();$("reader").scrollTop=0}
+function card(p,video=false){const c=make("article",undefined,"card"),i=img(p);if(i)c.append(i);const h=make("h3"),b=make("button",title(p));b.type="button";b.onclick=()=>open(p,video);h.append(b);c.append(h);if(p.hasText)c.append(make("span","Watch with English transcript","has-transcript"));if(p.text){const excerpt=clean(p.text).split(/\n+/).slice(1).join(" ").trim();if(excerpt)c.append(make("p",excerpt.length>160?excerpt.slice(0,157)+"…":excerpt))}if(date(p)){const time=make("time",date(p));time.dateTime=p.at;c.append(time)}return c}
 function renderNews(){if(!edition)return;const q=$("search").value.trim().toLowerCase();const p=edition.posts.filter(x=>(topic==="all"||category(x)===topic)&&(!q||clean(x.text).toLowerCase().includes(q))&&(!savedOnly||bookmarks.has(id(x))));
 $("news").replaceChildren(...p.slice(0,visible).map(x=>card(x)));if(!p.length)$("news").append(make("p","No matching translated stories.","muted"));$("more").hidden=visible>=p.length}
 function render(){if(!edition)return;const total=edition.sourceCounts?.posts||edition.posts.length;const pending=edition.pending?.posts||0;$("status").textContent="English edition · "+edition.posts.length+" / "+total+" news stories translated"+(pending?" · "+pending+" awaiting translation":"")+". Machine translation; Arabic is authoritative."+(edition.sourceUpdatedAt?" Arabic feed snapshot: "+date({at:edition.sourceUpdatedAt})+".":"");
-$("lead").replaceChildren();if(edition.posts[0])$("lead").append(card(edition.posts[0]));renderNews();$("news-videos").replaceChildren(...edition.posts.filter(x=>x.video).slice(0,12).map(x=>card(x,true)));$("interviews").replaceChildren(...edition.interviews.map(x=>card(x,true)))}
-async function get(path){const r=await fetch(path,{cache:"no-store"});if(!r.ok)throw Error("Unable to load "+path);return r.json()}
-async function refresh(){try{const data=await get("/assets/english-edition.json");if(data.language!=="en"||!Array.isArray(data.posts)||!Array.isArray(data.interviews))throw Error("Invalid edition");edition=data;try{const e=await get("/assets/source-media-index.json");media=e.entries||{}}catch{}try{const t=await get("/assets/english-transcripts.json");transcripts=t.entries||{}}catch{}ownPhotos();if(!$("reader").open)render()}catch{$("status").textContent=edition?"English edition refresh unavailable; showing last loaded news.":"English translation data is temporarily unavailable. Arabic edition remains available."}}
+$("lead").replaceChildren();if(edition.posts[0])$("lead").append(card(edition.posts[0]));renderNews();$("news-videos").replaceChildren(...edition.posts.filter(x=>x.video).slice(0,12).map(x=>card(x,true)));$("interviews").replaceChildren(...recordings().map(x=>card(x,true)))}
+async function get(path,cache="no-store"){const r=await fetch(path,{cache});if(!r.ok)throw Error("Unable to load "+path);return r.json()}
+async function refresh(){try{const data=await get("/assets/english-edition.json");if(data.language!=="en"||!Array.isArray(data.posts)||!Array.isArray(data.interviews))throw Error("Invalid edition");edition=data;try{const e=await get("/assets/source-media-index.json");media=e.entries||{}}catch{}try{const t=await get("/assets/english-transcripts.json","no-cache");transcripts=t.entries||{}}catch{}ownPhotos();if(!$("reader").open)render()}catch{$("status").textContent=edition?"English edition refresh unavailable; showing last loaded news.":"English translation data is temporarily unavailable. Arabic edition remains available."}}
 for(const [k,v] of Object.entries(groups)){const b=make("button",v);b.type="button";b.dataset.topic=k;b.setAttribute("aria-pressed",String(k===topic));b.onclick=()=>{topic=k;visible=9;for(const a of $("filters").children)a.setAttribute("aria-pressed",String(a===b));renderNews()};$("filters").append(b)}
 $("search").addEventListener("input",()=>{visible=9;renderNews()});$("more").onclick=()=>{visible+=9;renderNews()};$("saved").setAttribute("aria-pressed","false");$("saved").onclick=()=>{savedOnly=!savedOnly;$("saved").setAttribute("aria-pressed",String(savedOnly));visible=9;renderNews();$("latest").scrollIntoView()};$("close").onclick=()=>$("reader").close();$("reader").addEventListener("close",()=>{$("reader-content").replaceChildren();openId="";render()});refresh();setInterval(()=>{if(!document.hidden)refresh()},60000)
 })();
