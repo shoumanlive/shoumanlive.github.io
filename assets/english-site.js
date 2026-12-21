@@ -132,7 +132,7 @@ function setupBroadcast(){
  let replay={url:$("fb-source").href,platform:"facebook",title:"Social Security"},live=null,current="",playing=false,stamp=0;
  function valid(v){try{const u=new URL(safePhoto(v.url));return hosts[v.platform]?.some(h=>u.hostname===h||u.hostname.endsWith("."+h))}catch{return false}}
  function draw(){
-  const v=live||replay,key=String(!!live)+v.url;
+  const v=live||replay,key=String(!!live)+v.url+"|"+(v.photo?1:0);
   if(key===current||playing&&!live&&current.startsWith("false"))return;
   current=key;playing=false;
   const label=live?"Live now":"Latest video",headline=live?"Dr. Mustafa Shouman live":"Dr. Mustafa Shouman";
