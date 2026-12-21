@@ -3,7 +3,8 @@ const $=id=>document.getElementById(id), make=(tag,text,cls)=>{const el=document
 const groups={all:"All news",jo:"Jordan",ps:"Palestine",region:"Middle East",world:"World"};
 let englishMedia={},edition=null,media={},transcripts={},photoOwners=new Map(),topic="all",visible=9,savedOnly=false,openId="";
 let bookmarks=new Set();try{bookmarks=new Set(JSON.parse(localStorage.getItem("sl:en:saved")||"[]"))}catch{}
-const clean=s=>String(s||"").replace(/&apos;|&#39;/g,"'").replace(/&quot;/g,'"').replace(/&amp;/g,"&").replace(/&lt;/g,"<").replace(/&gt;/g,">").replace(/^\s*[:\s🚨🔴]+/u,"").trim();
+function slFix(t){return t.replace(/^(Breaking:\s*)[»«\s]+/,"$1").replace(/^[»«\s]+/,"").replace(/\b(?:Kamalin|Kamelin|Makamleen|Mekamleen|Mukamilin|Mukammilin)\b/gi,"Mekameleen").replace(/«\s*Last words?\s*»|\bLast words\b/gi,"«Akher Kalam»").replace(/\bOsama (?:Jawish|Jaweesh|Gawish)\b/gi,"Osama Gaweesh").replace(/\bthe media(?:man)? (Osama|Mohamed|Muhammad|Mohammed)\b/gi,"presenter $1").replace(/\bgovernment fence\b/gi,"Grand Serail").replace(/\bIsrael Air\b/g,"Israeli warplanes").replace(/\bMustafa (?:Shuman|Schuman|Shoman)\b/gi,"Mustafa Shouman")}
+const clean=s=>slFix(String(s||"").replace(/&apos;|&#39;/g,"'").replace(/&quot;/g,'"').replace(/&amp;/g,"&").replace(/&lt;/g,"<").replace(/&gt;/g,">").replace(/^\s*[:\s🚨🔴]+/u,"").trim());
 const title=p=>clean(p.text||p.title).split(/\n+/)[0];
 const id=p=>String(p.msg||p.id||p.key||"");
 const original=p=>p.key&&/^\d+$/.test(String(p.msg))?"https://t.me/shoumanm/"+p.msg:/^(?:w)?\d+$/.test(id(p))?"/news/"+id(p):"https://t.me/shoumanm";
