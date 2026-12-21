@@ -25,13 +25,22 @@ async function waitForPreview(){
     assert(await page.locator('.language').isVisible());
     assert.equal(await page.locator('.language').getAttribute('href'),'/');
     assert(await page.evaluate(()=>document.documentElement.scrollWidth-innerWidth)<=2,'Horizontal overflow');
+    const lead=await page.locator('#lead button').innerText();
+    assert(!(await page.locator('#news .card button').allInnerTexts()).includes(lead),'Repeated lead');
+    assert.equal(await page.locator('#status').isVisible(),false);
+    if(width<=800){
+      assert.equal(await page.locator('nav > :visible').count(),4);
+      assert.equal(await page.locator('nav > :visible').evaluateAll(els=>new Set(els.map(el=>el.offsetTop)).size),1);
+    }
     await page.locator('#news .card button').first().click();
     assert(await page.locator('#reader').isVisible());
     assert((await page.locator('#reader-title').innerText()).length>3);
     await page.getByRole('button',{name:'Save article',exact:true}).click();
     await page.locator('#close').click();
+    if(width<=800)await page.locator('#sections-toggle').click();
     await page.locator('#saved').click();
     assert.equal(await page.locator('#news .card').count(),1);
+    if(width<=800)await page.locator('#sections-toggle').click();
     await page.locator('#saved').click();
     await page.locator('#search').fill('zzzzzzzz_no_matching_story');
     assert((await page.locator('#news').innerText()).includes('No matching'));
