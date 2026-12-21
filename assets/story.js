@@ -1,8 +1,9 @@
 // Shared articles: use the same story tools and media rules as the home reader.
 (async()=>{
+ const desk=document.createElement('script');desk.src='/assets/news-desk.js?v=1';document.head.append(desk);
  const premium=document.createElement('script');premium.src='/assets/premium-reader.js?v=3';document.head.append(premium);
  const css=document.createElement('link');css.rel='stylesheet';css.href='/assets/story-tools.css?v=1';document.head.append(css);
- if(!window.shoumanStoryTools)await new Promise(resolve=>{const script=document.createElement('script');script.src='/assets/story-tools.js?v=1';script.onload=script.onerror=resolve;document.head.append(script)});
+ if(!window.shoumanStoryTools)await new Promise(resolve=>{const script=document.createElement('script');script.src='/assets/story-tools.js?v=2';script.onload=script.onerror=resolve;document.head.append(script)});
  const tool=window.shoumanStoryTools,box=document.getElementById('more'),article=document.querySelector('article');if(!box||!article)return;
  const here=location.pathname.split('/').filter(Boolean).pop()?.replace(/\.html$/,'')||'';
  let rows=[];
