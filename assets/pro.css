@@ -49,3 +49,7 @@ main.wrap>section>h2{font-size:clamp(22px,1.6vw,28px);letter-spacing:0}
 .thumb:not(.has-photo) .news-media-fallback strong{font-size:0!important}
 .thumb:not(.has-photo) .news-media-fallback strong::before{content:"▶";display:grid;place-items:center;width:56px;height:56px;border-radius:50%;background:#c8102e;color:#fff;font-size:22px;box-shadow:0 0 0 6px #c8102e33}
 .thumb:not(.has-photo) .news-media-fallback small{display:block!important;font-size:12px!important;color:#e8cf9c!important;margin-top:8px}
+
+/* Polish toward 9/10: one play button per video tile, and a desktop menu that fits (the English switch was cut off) */
+.thumb:not(.has-photo) .sl-play{display:none!important}
+@media(min-width:1001px){#main-nav a[href="#news-desk"],#main-nav a[href="#analysis"],#main-nav a[href="#about"]{display:none!important}}
