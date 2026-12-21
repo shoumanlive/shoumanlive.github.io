@@ -5,11 +5,11 @@
   const here = location.pathname.split('/').pop().replace(/\.html$/, '');
   try {
     const d = await (await fetch('/posts.json', { cache: 'no-store' })).json();
-    const list = (d.posts || []).filter(p => /^\d+$/.test(p.msg || '') && p.msg !== here).slice(0, 8);
+    const list = (d.posts || []).map(p => Object.assign({}, p, { key: /^\d+$/.test(p.msg || '') ? p.msg : (/^w\d+$/.test(String(p.id || '')) ? String(p.id) : '') })).filter(p => p.key && p.key !== here).slice(0, 8);
     const clock = new Intl.DateTimeFormat('en-GB', { hour: '2-digit', minute: '2-digit', timeZone: 'Asia/Amman' });
     for (const p of list) {
       const a = document.createElement('a');
-      a.href = '/news/' + p.msg;
+      a.href = '/news/' + p.key;
       if (p.real !== false && /^https:\/\//.test(p.photo || '')) {
         const img = document.createElement('img');
         img.alt = ''; img.loading = 'lazy'; img.referrerPolicy = 'no-referrer'; img.src = p.photo;
