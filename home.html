@@ -27,13 +27,14 @@ permalink: /index.html
 <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@500;700;800;900&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="./assets/site.css?v=sl07">
 <link rel="stylesheet" href="./assets/extras.css?v=x8">
-<link rel="stylesheet" href="./assets/editorial.css?v=ed5">
+<link rel="stylesheet" href="./assets/editorial.css?v=ed6">
 <script defer src="./assets/broadcast.js?v=sl03"></script>
 <script defer src="./assets/news.js?v=sl10"></script>
 <script defer src="./assets/extras.js?v=x6"></script>
 <script defer src="./assets/interviews.js?v=i4"></script>
 <script defer src="./assets/reading.js?v=r1"></script>
 <script defer src="./assets/app-reader.js?v=1"></script>
+<script defer src="./assets/my-news.js?v=1"></script>
 </head>
 <body id="top">
 <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
@@ -115,6 +116,7 @@ permalink: /index.html
   <div id="topics" aria-label="تصفية حسب الموضوع"></div>
  </div>
  <section class="rail" aria-labelledby="latest"><button class="prev" aria-label="السابق">›</button><div id="stories" class="cards"></div><button class="next" aria-label="التالي">‹</button></section>
+ <details id="my-news" class="my-news"><summary><svg aria-hidden="true"><use href="#paper"/></svg><span><b>أخباري</b><small id="my-news-summary">اختر المواضيع التي تهمك</small></span><span class="my-news-chevron" aria-hidden="true">⌄</span></summary><div class="my-news-body"><p>خصص موجزك من الأخبار الحالية. تُحفظ اختياراتك على هذا الجهاز فقط.</p><div class="my-news-topics" role="group" aria-label="المواضيع المفضلة"><button type="button" data-my-topic="jo" aria-pressed="false">الأردن</button><button type="button" data-my-topic="ps" aria-pressed="false">فلسطين</button><button type="button" data-my-topic="region" aria-pressed="false">الشرق الأوسط</button><button type="button" data-my-topic="global" aria-pressed="false">العالم</button><button type="button" data-my-topic="economy" aria-pressed="false">الاقتصاد</button><button type="button" data-my-topic="sport" aria-pressed="false">الرياضة</button><button type="button" data-my-topic="video" aria-pressed="false">فيديوهات الأخبار</button></div><div class="my-news-actions"><span id="my-news-state" role="status"></span><button type="button" id="my-news-reset" hidden>مسح الاختيارات</button></div><div id="my-news-results" class="my-news-results"></div><button type="button" id="my-news-more" hidden>عرض المزيد</button></div></details>
  <section id="mustafa" aria-labelledby="mustafa-h"><h2 class="label" id="mustafa-h">مركز د. مصطفى شومان</h2><div class="media-jump" aria-label="أقسام مركز شومان"><a href="#mustafa"><svg aria-hidden="true"><use href="#film"/></svg><span>أحدث الفيديوهات</span></a><a href="#interviews"><svg aria-hidden="true"><use href="#air"/></svg><span>لقاءات تلفزيونية</span></a><a href="#analysis"><svg aria-hidden="true"><use href="#paper"/></svg><span>رأي وتحليل</span></a><a href="#books"><svg aria-hidden="true"><use href="#bookmark"/></svg><span>المكتبة</span></a></div><h3 class="media-subtitle">أحدث الفيديوهات</h3><div class="x-vrow" hidden></div><div class="x-tt"></div></section>
  <section id="interviews" aria-labelledby="iv-h" hidden>
   <div class="iv-head"><h2 id="iv-h" class="label">🎙️ لقاءات مصطفى شومان</h2><p>إطلالاته على الشاشات — مكملين وغيرها</p></div>
