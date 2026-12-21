@@ -26,9 +26,7 @@ html:not(.x-light) .label:before{background:var(--ed-gold)}
 .screen .x-fbbox iframe.ed-tall{width:auto!important;height:100%!important;aspect-ratio:9/16;max-height:100%;max-width:100%}
 .screen .x-fbbox iframe.ed-wide{width:100%!important;height:auto!important;aspect-ratio:16/9;max-height:100%;max-width:100%}
 .screen .x-fbbox img.x-blur{object-fit:contain;inset:0;width:100%;height:100%;filter:blur(18px) brightness(.35)}
-.cards .qs{background:#18283b!important;border:1px solid #d9b77788;color:#e6c78d!important;box-shadow:none!important;opacity:.95}
 .x-share .wa{background:#334255!important;color:#fff!important}
-html.x-light .cards .qs{background:#f3eee3!important;color:#594527!important;border-color:#9c845b}
 html.x-light #mustafa .x-v{background:#fff;border-color:#d6d0c5}
 html.x-light #mustafa .ed-original{color:#6e4b13}
 html.x-light #mustafa .x-v .src{color:#526070}
