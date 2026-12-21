@@ -209,6 +209,23 @@
     b.onclick = () => { topic = i; start = 0; expanded = false; carousel(); };
     $('#topics').append(b);
   });
+  const menu = $('#sections');
+  const nav = $('#main-nav');
+  function setMenu(show) {
+    nav.classList.toggle('expanded', show);
+    menu.setAttribute('aria-expanded', String(show));
+    menu.setAttribute('aria-label', show ? 'إغلاق القائمة' : 'كل الأقسام');
+  }
+  menu.onclick = () => setMenu(!nav.classList.contains('expanded'));
+  document.addEventListener('click', e => {
+    if (nav.classList.contains('expanded') && !menu.contains(e.target)) setMenu(false);
+  });
+  document.addEventListener('keydown', e => {
+    if (e.key === 'Escape' && nav.classList.contains('expanded')) {
+      setMenu(false);
+      menu.focus();
+    }
+  });
   function activeNav() {
     for (const a of document.querySelectorAll('nav a')) a.classList.toggle('active',a.hash === (location.hash || '#top'));
   }

@@ -19,9 +19,9 @@ permalink: /index.html
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@500;700;800;900&amp;display=swap" rel="stylesheet">
-<link rel="stylesheet" href="./assets/site.css?v=sl02">
-<script defer src="./assets/broadcast.js?v=sl02"></script>
-<script defer src="./assets/news.js?v=sl02"></script>
+<link rel="stylesheet" href="./assets/site.css?v=sl03">
+<script defer src="./assets/broadcast.js?v=sl03"></script>
+<script defer src="./assets/news.js?v=sl03"></script>
 </head>
 <body id="top">
 <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
@@ -48,7 +48,7 @@ permalink: /index.html
    <button data-action="search" aria-label="البحث في الأخبار" title="بحث"><svg><use href="#lens"/></svg></button>
   </div>
  </div>
- <nav class="wrap" aria-label="أقسام الموقع">
+ <nav id="main-nav" class="wrap" aria-label="أقسام الموقع">
   <a class="active" href="#top"><svg><use href="#house"/></svg>الرئيسية</a>
   <a href="#live"><svg><use href="#air"/></svg>بث مباشر</a>
   <a href="#latest"><svg><use href="#paper"/></svg>الأخبار</a>
@@ -57,6 +57,7 @@ permalink: /index.html
   <a href="#jordan">الأردن</a>
   <a href="#popular"><svg><use href="#chart"/></svg>الأكثر تداولاً</a>
   <a href="#about"><svg><use href="#info"/></svg>عن شومان لايف</a>
+  <button id="sections" aria-label="كل الأقسام" aria-expanded="false" aria-controls="main-nav"><svg><use href="#list"/></svg></button>
   <span class="language" lang="ar" title="لغة الموقع"><svg><use href="#globe"/></svg>العربية</span>
  </nav>
 </header>
