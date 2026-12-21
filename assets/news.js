@@ -112,6 +112,7 @@
     const a = el('a');
     const id = String(p.msg || p.id || '');
     a.href = /^(?:w)?\d+$/.test(id) ? '/news/' + id : '/';
+    a.dataset.newsPost=id;
     if (play && p.video && p.msg) a.dataset.v = p.msg;
     else a.addEventListener('click', e => {
       if (e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return;
@@ -133,6 +134,18 @@
     else if(!p.video) return null;
     return box;
   }
+  // Refresh only cards whose exact source thumbnail has just arrived; don't reset the ticker or reader.
+  window.addEventListener('shouman:source-media',()=>{
+    const byId=new Map(posts.map(p=>[String(p.msg||p.id),p]));
+    for(const a of document.querySelectorAll('#stories a[data-news-post],.cards a[data-news-post],#lead a[data-news-post],#playlist a[data-news-post],.results a[data-news-post]')){
+      const p=byId.get(a.dataset.newsPost);
+      const url=p&&window.shoumanSourceMedia?.photo(p);
+      if(!url||p.photo||a.querySelector('.thumb img'))continue;
+      const box=a.querySelector('.thumb');
+      if(box) image({photo:url},box);
+      else {const t=thumb(p,a);if(t)a.prepend(t);}
+    }
+  });
   function row(p, play) {
     const a = anchor(p, false), info = el('div');
     info.append(el('b', title(p)), timestamp(p));

@@ -15,9 +15,23 @@
  const desk=document.createElement('script');desk.src='/assets/news-desk.js?v=1';document.head.append(desk);
  const premium=document.createElement('script');premium.src='/assets/premium-reader.js?v=3';document.head.append(premium);
  const css=document.createElement('link');css.rel='stylesheet';css.href='/assets/story-tools.css?v=1';document.head.append(css);
- if(!window.shoumanStoryTools)await new Promise(resolve=>{const script=document.createElement('script');script.src='/assets/story-tools.js?v=3';script.onload=script.onerror=resolve;document.head.append(script)});
+ if(!window.shoumanStoryTools)await new Promise(resolve=>{const script=document.createElement('script');script.src='/assets/story-tools.js?v=4';script.onload=script.onerror=resolve;document.head.append(script)});
  const tool=window.shoumanStoryTools,box=document.getElementById('more'),article=document.querySelector('article');if(!box||!article)return;
  const here=location.pathname.split('/').filter(Boolean).pop()?.replace(/\.html$/,'')||'';
+ // A source image is displayed only if it belongs to this exact post. Existing real media takes precedence.
+ if(/^\d+$/.test(here)&&!article.querySelector('figure,.tgpost')){
+   const showOriginal=async()=>{
+     await window.shoumanSourceMedia?.load();
+     const url=window.shoumanSourceMedia?.photo({msg:here});
+     if(!url||article.querySelector('figure,.tgpost'))return;
+     const figure=document.createElement('figure'),img=document.createElement('img'),cap=document.createElement('figcaption');
+     img.alt='';img.decoding='async';img.referrerPolicy='no-referrer';img.onerror=()=>figure.remove();img.src=url;
+     cap.textContent='صورة من المنشور الأصلي';figure.append(img,cap);
+     article.querySelector('h1')?.after(figure);
+   };
+   if(window.shoumanSourceMedia)showOriginal();
+   else{const script=document.createElement('script');script.src='/assets/source-media.js?v=1';script.onload=showOriginal;document.head.append(script);}
+ }
  let rows=[];
  const controller=new AbortController(),deadline=setTimeout(()=>controller.abort(),4500);
  try{const res=await fetch('/posts.json',{cache:'default',signal:controller.signal});if(res.ok){const data=await res.json();rows=Array.isArray(data.posts)?data.posts:[]}}catch{}finally{clearTimeout(deadline)}
