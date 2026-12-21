@@ -15,6 +15,14 @@ async function waitForPreview(){
   await context.route('**/*',r=>r.request().url().startsWith(site+'/')?r.continue():r.abort());
   const entries=width===390?{'zFE5HR_W2-E':{segments:[{time:'00:01',text:'Synthetic UI test only'}]}}:{};
   await context.route('**/assets/english-transcripts.json',r=>r.fulfill({json:{entries}}));
+  if(width===390){
+   await context.route('**/assets/english-edition.json',async r=>{
+    const result=await r.fetch(), json=await result.json();
+    Object.assign(json.posts[0],{msg:'999999999',video:true,sourceHash:'ui-only'});
+    await r.fulfill({json});
+   });
+   await context.route('**/assets/english-media.json',r=>r.fulfill({json:{entries:{"999999999":{hash:"ui-only",image:"Example image text",video:"https://cdn1.telesco.pe/sample.mp4",cues:[[1,3,"Subtitle test"]]}}}}));
+  }
   const page=await context.newPage(), errors=[];
   page.on('pageerror',e=>errors.push(e.message));
   try{
@@ -25,6 +33,14 @@ async function waitForPreview(){
     assert(await page.locator('.language').isVisible());
     assert.equal(await page.locator('.language').getAttribute('href'),'/');
     assert(await page.evaluate(()=>document.documentElement.scrollWidth-innerWidth)<=2,'Horizontal overflow');
+    if(width===390){
+      await page.waitForLoadState('networkidle');
+      await page.locator('#lead button').click();
+      assert((await page.locator('#reader').innerText()).includes("Example image text"));
+      const timing=await page.locator('#reader video').evaluate(v=>{const cue=v.textTracks[0].cues[0];return [cue.startTime,cue.endTime,cue.text]});
+      assert.deepEqual(timing,[1,3,"Subtitle test"]);
+      await page.locator('#close').click();
+    }
     const lead=await page.locator('#lead button').innerText();
     assert(!(await page.locator('#news .card button').allInnerTexts()).includes(lead),'Repeated lead');
     assert.equal(await page.locator('#status').isVisible(),false);

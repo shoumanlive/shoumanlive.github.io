@@ -1,7 +1,7 @@
 (()=>{"use strict";
 const $=id=>document.getElementById(id), make=(tag,text,cls)=>{const el=document.createElement(tag);if(text!==undefined)el.textContent=text;if(cls)el.className=cls;return el};
 const groups={all:"All news",jo:"Jordan",ps:"Palestine",region:"Middle East",world:"World"};
-let edition=null,media={},transcripts={},photoOwners=new Map(),topic="all",visible=9,savedOnly=false,openId="";
+let englishMedia={},edition=null,media={},transcripts={},photoOwners=new Map(),topic="all",visible=9,savedOnly=false,openId="";
 let bookmarks=new Set();try{bookmarks=new Set(JSON.parse(localStorage.getItem("sl:en:saved")||"[]"))}catch{}
 const clean=s=>String(s||"").replace(/&apos;|&#39;/g,"'").replace(/&quot;/g,'"').replace(/&amp;/g,"&").replace(/&lt;/g,"<").replace(/&gt;/g,">").replace(/^\s*[:\s🚨🔴]+/u,"").trim();
 const title=p=>clean(p.text||p.title).split(/\n+/)[0];
@@ -71,23 +71,53 @@ function transcriptPanel(box,p,yt){
  }
  panel.append(rows);box.append(panel);
 }
+function translatedMedia(p,box){
+ const entry=englishMedia[p.msg];
+ if(!entry||!entry.hash||entry.hash!==p.sourceHash||p.key)return;
+ if(entry.image)box.append(make("h3","Image text · Automatic translation"),make("p",entry.image));
+ if(!p.video||!Array.isArray(entry.cues)||!entry.cues.length)return;
+ const url=safePhoto(entry.video);
+ const valid=url&&/(^|\.)(telesco\.pe|cdn-telegram\.org|telegram-cdn\.org)$/.test(new URL(url).hostname);
+ const panel=make("details"),content=make("div",undefined,"cues");
+ panel.append(make("summary","English transcript · Automatic"),content);
+ let player=null,track;
+ if(valid){
+  player=make("video");player.controls=true;player.playsInline=true;player.preload="metadata";player.src=url;
+  player.style.width="100%";player.style.maxHeight="55vh";
+  box.append(player);
+  if(typeof VTTCue==="function"){track=player.addTextTrack("subtitles","English","en");track.mode="showing"}
+  player.onerror=()=>{player.hidden=true;panel.open=true;for(const b of content.querySelectorAll("button"))b.disabled=true};
+ }
+ for(const cue of entry.cues){
+  const [start,end,line]=cue;
+  if(!Number.isFinite(start)||start<0||!Number.isFinite(end)||end<=start||typeof line!=="string")continue;
+  if(track)track.addCue(new VTTCue(start,end,line.replace(/&/g,"&amp;").replace(/</g,"&lt;")));
+  const row=make("p"),time=Math.floor(start/60)+":"+String(Math.floor(start%60)).padStart(2,"0");
+  if(player){
+   const seek=make("button",time);seek.type="button";
+   seek.onclick=()=>{player.currentTime=start;player.play().catch(()=>{});player.scrollIntoView({block:"center"})};row.append(seek);
+  }
+  row.append(document.createTextNode(line));content.append(row);
+ }
+ box.append(panel);
+}
 function open(p,video=false){const box=$("reader-content");box.replaceChildren();openId=id(p);const h=make("h2",title(p));h.id="reader-title";box.append(h);if(date(p))box.append(make("p",date(p),"muted"));
 const yt=/^[A-Za-z0-9_-]{11}$/.test(p.yt||"")?p.yt:"";
 if(video&&yt){const f=make("iframe");f.title="Mustafa Shouman interview";f.src="https://www.youtube-nocookie.com/embed/"+encodeURIComponent(yt)+"?playsinline=1&cc_load_policy=1&cc_lang_pref=en";f.allow="autoplay; encrypted-media; picture-in-picture; fullscreen";f.allowFullscreen=true;box.append(f)}
 else {const i=img(p);if(i){const d=make("details");d.append(make("summary","View original image"),i);box.append(d)}}
-if(p.text)box.append(make("p",clean(p.text)));
+if(p.text&&clean(p.text).includes("\n"))box.append(make("p",clean(p.text).split(/\n+/).slice(1).join("\n")));translatedMedia(p,box);
 const a=make("div",undefined,"reader-actions");if(!p.key)a.append(link("Read Arabic original",original(p)));if(p.msg&&/^\d+$/.test(p.msg))a.append(link("Original Telegram post","https://t.me/shoumanm/"+p.msg));
 const upstream=exactSource(p);if(upstream&&upstream!=="https://t.me/shoumanm/"+p.msg)a.append(link("Original upstream post",upstream));
 if(video&&yt)a.append(link("Watch on YouTube","https://www.youtube.com/watch?v="+yt));
 if(!video){const b=make("button",bookmarks.has(openId)?"Remove from saved":"Save article");b.type="button";b.onclick=()=>{if(bookmarks.has(openId))bookmarks.delete(openId);else bookmarks.add(openId);try{localStorage.setItem("sl:en:saved",JSON.stringify([...bookmarks]))}catch{}b.textContent=bookmarks.has(openId)?"Remove from saved":"Save article";if(savedOnly)renderNews()};a.append(b)}
-box.append(a);if(video&&p.key)transcriptPanel(box,p,yt);else box.append(make("p",p.translationStatus==="edited"?"AI-edited English translation; not human-verified. Refer to the Arabic original.":"Machine translated from Arabic; refer to the original for accuracy.","muted"));$("reader").showModal();$("reader").scrollTop=0}
+box.append(a);if(video&&p.key)transcriptPanel(box,p,yt);else box.append(make("p",p.translationStatus==="edited"?"AI-edited English translation; not human-verified. Refer to the Arabic original.":"Machine-translated edition. Refer to the original for accuracy.","muted"));$("reader").showModal();$("reader").scrollTop=0}
 function card(p,video=false){const c=make("article",undefined,"card"),i=p.key?img(p):null;if(i)c.append(i);else if(!p.key&&photo(p)){c.classList.add("dispatch");c.append(make("span",groups[category(p)]+(p.video?"  •  Video":""),"desk"))}const h=make("h3"),b=make("button",title(p));b.type="button";b.onclick=()=>open(p,video);h.append(b);c.append(h);if(p.hasText)c.append(make("span","Watch with English transcript","has-transcript"));if(p.text){const excerpt=clean(p.text).split(/\n+/).slice(1).join(" ").trim();if(excerpt)c.append(make("p",excerpt.length>160?excerpt.slice(0,157)+"…":excerpt))}if(date(p)){const time=make("time",date(p));time.dateTime=p.at;c.append(time)}return c}
 function renderNews(){if(!edition)return;const q=$("search").value.trim().toLowerCase();const list=q||savedOnly||topic!=="all"?edition.posts:edition.posts.slice(1).filter(x=>id(x)!==id(edition.posts[0])&&title(x).toLowerCase()!==title(edition.posts[0]).toLowerCase());const p=list.filter(x=>(topic==="all"||category(x)===topic)&&(!q||clean(x.text).toLowerCase().includes(q))&&(!savedOnly||bookmarks.has(id(x))));
 $("news").replaceChildren(...p.slice(0,visible).map(x=>card(x)));if(!p.length&&(q||savedOnly||topic!=="all"||!edition.posts.length))$("news").append(make("p","No matching translated stories.","muted"));$("more").hidden=visible>=p.length}
 function render(){if(!edition)return;$("status").hidden=true;$("status").textContent="";
 $("lead").replaceChildren();if(edition.posts[0])$("lead").append(card(edition.posts[0]));renderNews();$("news-videos").replaceChildren(...edition.posts.filter(x=>x.video).slice(0,12).map(x=>card(x,true)));$("interviews").replaceChildren(...recordings().map(x=>card(x,true)))}
 async function get(path,cache="no-store"){const r=await fetch(path,{cache});if(!r.ok)throw Error("Unable to load "+path);return r.json()}
-async function refresh(){try{const data=await get("/assets/english-edition.json");if(data.language!=="en"||!Array.isArray(data.posts)||!Array.isArray(data.interviews))throw Error("Invalid edition");edition=data;try{const e=await get("/assets/source-media-index.json");media=e.entries||{}}catch{}try{const t=await get("/assets/english-transcripts.json","no-cache");transcripts=t.entries||{}}catch{}ownPhotos();if(!$("reader").open)render()}catch{$("status").hidden=false;$("status").textContent=edition?"English edition refresh unavailable; showing last loaded news.":"English translation data is temporarily unavailable. Arabic edition remains available."}}
+async function refresh(){try{const data=await get("/assets/english-edition.json");if(data.language!=="en"||!Array.isArray(data.posts)||!Array.isArray(data.interviews))throw Error("Invalid edition");edition=data;try{const e=await get("/assets/source-media-index.json");media=e.entries||{}}catch{}try{const t=await get("/assets/english-transcripts.json","no-cache");transcripts=t.entries||{}}catch{}ownPhotos();if(!$("reader").open)render();try{englishMedia=(await get("/assets/english-media.json","no-cache")).entries||{}}catch{} }catch{$("status").hidden=false;$("status").textContent=edition?"English edition refresh unavailable; showing last loaded news.":"English translation data is temporarily unavailable. Arabic edition remains available."}}
 const menu=$("sections-toggle");
 if(menu){
  const nav=menu.parentElement;
