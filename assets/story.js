@@ -1,39 +1,17 @@
-// Dec 20, 2026: "latest news" list on story pages, read from the same feed as the front page.
-(async () => {
-  // Shared reader controls: generated article HTML remains untouched.
-  const premium = document.createElement('script');
-  premium.src = '/assets/premium-reader.js?v=2';
-  document.head.append(premium);
-  const box = document.getElementById('more');
-  if (!box) return;
-  const here = location.pathname.split('/').pop().replace(/\.html$/, '');
-  try {
-    const d = await (await fetch('/posts.json', { cache: 'no-store' })).json();
-    const candidates = (d.posts || []).map(p => Object.assign({}, p, { key: /^\d+$/.test(p.msg || '') ? p.msg : (/^w\d+$/.test(String(p.id || '')) ? String(p.id) : '') })).filter(p => p.key && p.key !== here);
-    const tokens=s=>new Set(String(s||'').normalize('NFKC').replace(/[أإآ]/g,'ا').replace(/[\u064b-\u065fـ]/g,'').match(/[\p{L}\p{N}]{4,}/gu)||[]);
-    const own=tokens(document.querySelector('article h1')?.textContent);
-    const related=candidates.map(p=>({p,score:[...tokens(String(p.text||'').split('\n')[0])].filter(t=>own.has(t)).length})).filter(x=>x.score>=3).sort((a,b)=>b.score-a.score).map(x=>x.p);
-    const list=(related.length>=2?related:candidates).slice(0,8);
-    if(related.length>=2){const label=document.querySelector('aside h2');if(label)label.textContent='أخبار ذات صلة';}
-    const clock = new Intl.DateTimeFormat('en-GB', { hour: '2-digit', minute: '2-digit', timeZone: 'Asia/Amman' });
-    for (const p of list) {
-      const a = document.createElement('a');
-      a.href = '/news/' + p.key;
-      if (p.real !== false && /^https:\/\//.test(p.photo || '')) {
-        const img = document.createElement('img');
-        img.alt = ''; img.loading = 'lazy'; img.referrerPolicy = 'no-referrer'; img.src = p.photo;
-        img.onerror = () => img.remove();
-        a.append(img);
-      }
-      const t = document.createElement('div');
-      const b = document.createElement('b');
-      b.textContent = String(p.text || '').split('\n')[0].replace(/^[«\s]*(🚨|⚡)?\s*(عاجل\s*)?[»|:ـ-]*\s*/u, '').slice(0, 120);
-      const s = document.createElement('small');
-      const d0 = new Date(p.at);
-      s.textContent = Number.isFinite(+d0) ? clock.format(d0) + ' بتوقيت عمّان' : '';
-      t.append(b, s);
-      a.append(t);
-      box.append(a);
-    }
-  } catch { /* the page works without it */ }
+// Shared articles: use the same story tools and media rules as the home reader.
+(async()=>{
+ const premium=document.createElement('script');premium.src='/assets/premium-reader.js?v=3';document.head.append(premium);
+ const css=document.createElement('link');css.rel='stylesheet';css.href='/assets/story-tools.css?v=1';document.head.append(css);
+ if(!window.shoumanStoryTools)await new Promise(resolve=>{const script=document.createElement('script');script.src='/assets/story-tools.js?v=1';script.onload=script.onerror=resolve;document.head.append(script)});
+ const tool=window.shoumanStoryTools,box=document.getElementById('more'),article=document.querySelector('article');if(!box||!article)return;
+ const here=location.pathname.split('/').filter(Boolean).pop()?.replace(/\.html$/,'')||'';
+ let rows=[];
+ try{const res=await fetch('/posts.json',{cache:'no-store'});if(res.ok){const data=await res.json();rows=Array.isArray(data.posts)?data.posts:[]}}catch{}
+ const p=rows.find(p=>String(p.msg||p.id)===here)||{id:here,msg:/^\d+$/.test(here)?here:'',text:[article.querySelector('h1')?.textContent,...Array.from(article.querySelectorAll('.txt p')).map(x=>x.textContent)].filter(Boolean).join('\n'),at:document.querySelector('meta[property="article:published_time"]')?.content};
+ if(!tool)return;
+ const follow=tool.followButton(p,()=>rows);article.append(follow);
+ const section=tool.relatedCards(p,rows);
+ if(section){article.append(section);const label=document.querySelector('aside h2');if(label)label.textContent='أخبار ذات صلة';}
+ const selected=section?tool.related(p,rows,5):rows.filter(q=>String(q.msg||q.id)!==here).slice(0,5);
+ for(const q of selected){const id=String(q.msg||q.id);if(!/^(?:w)?\d+$/.test(id))continue;const a=document.createElement('a');a.href='/news/'+id;const media=tool.matchMedia(q,rows);if(media){const img=document.createElement('img');img.alt='';img.loading='lazy';img.referrerPolicy='no-referrer';img.src=media.url;img.onerror=()=>img.remove();a.append(img)}const t=document.createElement('div'),b=document.createElement('b');b.textContent=tool.headline(q);b.style.display='block';b.style.overflow='visible';t.append(b);if(media?.related){const s=document.createElement('small');s.textContent='صورة من تغطية الخبر';t.append(s)}a.append(t);box.append(a)}
 })();
