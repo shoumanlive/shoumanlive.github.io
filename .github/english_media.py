@@ -28,7 +28,12 @@ def video_url(msg):
     p=Post(msg)
     p.feed(download("https://t.me/shoumanm/"+msg+"?embed=1",2000000,True).decode())
     return p.clip
-def ocr(data):
+def matches_headline(text, headline):
+    def tokens(t):
+        return set(re.findall(r"[ء-ي]{3,}",re.sub(r"[\u064b-\u065fـ]","",t)))-{"عاجل","على","إلى","الى","التي","هذا","هذه","عن"}
+    a,b=tokens(text),tokens(headline)
+    return len(a&b)>=4 and len(a&b)>=.52*len(b)
+def ocr(data,source,headline):
     from PIL import Image,ImageOps
     im=Image.open(io.BytesIO(data),formats=("JPEG","PNG","WEBP"))
     if im.width*im.height>16000000:raise ValueError("large image")
@@ -49,13 +54,18 @@ def ocr(data):
     if not best:return ""
     score,s,src=best
     s=s.translate(str.maketrans("٠١٢٣٤٥٦٧٨٩","0123456789"))
+    if src=="ar" and source and matches_headline(s,source.splitlines()[0]):
+        return {"summary":headline}
+    if re.search(r"قناة|شومان|مصطفى|ديسمبر|الاثنين|الإثنين|\d{4}",s):return {}
+    if not source or any(n not in re.findall(r"\d+",source) for n in re.findall(r"\d+",s)):return {}
+    if score<85:return {}
     if src=="ar":
         from rebuild_english import Translator
         out=arabic_engine()(s)
         if sorted(re.findall(r"\d+",s))!=sorted(re.findall(r"\d+",out)):raise ValueError("OCR numbers")
     else:out=english(s,src)
     if len(out.split())<3 or re.search("[א-תء-ي]",out):return ""
-    return out
+    return {"image":out}
 @lru_cache(maxsize=1)
 def arabic_engine():
     from rebuild_english import Translator
@@ -81,6 +91,8 @@ def subtitles(data):
 def main():
     posts=read(ROOT/"assets/english-edition.json",{})["posts"]
     recovered=read(ROOT/"assets/source-media-index.json",{}).get("entries",{})
+    originals={str(p.get("msg")):p.get("text","").strip() for p in read(ROOT/"posts.json",{}).get("posts",[])}
+    from rebuild_english import digest
     old=read(OUTPUT,{}).get("entries",{})
     entries={}
     now=int(time.time())
@@ -89,21 +101,27 @@ def main():
         k=str(p.get("msg",""))
         if not re.fullmatch("[0-9]+",k) or not p.get("sourceHash"):continue
         row=old.get(k,{})
-        if k=="169362" and row.get("hash")==p["sourceHash"]:
+        if k=="169362" and row.get("hash")==p["sourceHash"] and not row.get("withheld"):
+            row["withheld"]=True
             row.pop("cues",None)
             row.pop("video",None)
             row["lookup"]=now
         if row.get("hash")!=p["sourceHash"]:row={"hash":p["sourceHash"]}
+        if row.get("revision")!=3:
+            row.pop("image",None)
+            row["revision"]=3
         entries[k]=row
         photo=safe_url(p.get("photo") or p.get("thumbnail") or recovered.get(k,{}).get("url"))
-        if photo and images<14 and not row.get("image") and now-row.get("scan2",0)>86400:
+        if photo and images<14 and not row.get("image") and not row.get("summary") and now-row.get("scan3",0)>86400:
             images+=1
-            row["scan2"]=now
+            row["scan3"]=now
             try:
-                s=ocr(download(photo,8000000))
-                if s:row["image"]=s
+                source=originals.get(k,"")
+                if source and digest(source)==p["sourceHash"]:
+                    s=ocr(download(photo,8000000),source,p["text"].splitlines()[0])
+                    if s:row.update(s)
             except Exception as e:print("image",k,type(e).__name__,str(e)[:90] if isinstance(e,ValueError) else "",flush=True)
-        if p.get("video") and clips<4 and now-row.get("lookup",0)>21600:
+        if p.get("video") and not row.get("withheld") and clips<4 and now-row.get("lookup",0)>21600:
             clips+=1
             row["lookup"]=now
             try:
@@ -116,5 +134,5 @@ def main():
             except Exception as e:print("clip",k,type(e).__name__,flush=True)
             finally:time.sleep(1)
     OUTPUT.write_text(json.dumps({"entries":entries},ensure_ascii=False,separators=(",",":"))+"\n")
-    print("Images checked",images,"videos checked",clips,"English image texts",sum(bool(x.get("image")) for x in entries.values()),"subtitled clips",sum(bool(x.get("cues")) for x in entries.values()))
+    print("Images checked",images,"videos checked",clips,"Matched headlines",sum(bool(x.get("summary")) for x in entries.values()),"English image texts",sum(bool(x.get("image")) for x in entries.values()),"subtitled clips",sum(bool(x.get("cues")) for x in entries.values()))
 if __name__=="__main__":main()

@@ -74,6 +74,10 @@ function transcriptPanel(box,p,yt){
 function translatedMedia(p,box){
  const entry=englishMedia[p.msg];
  if(!entry||!entry.hash||entry.hash!==p.sourceHash||p.key)return;
+ if(entry.summary){
+  const image=box.querySelector("details img");
+  if(image){image.alt=entry.summary;image.parentElement.append(make("p","English headline: "+entry.summary))}
+ }
  if(entry.image)box.append(make("h3","Image text · Automatic translation"),make("p",entry.image));
  if(!p.video||!Array.isArray(entry.cues)||!entry.cues.length)return;
  const url=safePhoto(entry.video);
