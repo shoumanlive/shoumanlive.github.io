@@ -1,4 +1,4 @@
-name: Test switch against the real production header
+name: Verify live bilingual navigation
 on:
   push:
     branches: [english-production-header]
@@ -15,19 +15,19 @@ jobs:
           node-version: '22'
       - run: npm install --no-save playwright@1.56.1
       - run: npx playwright install --with-deps chromium webkit
-      - name: Test the staged asset in the unmodified live homepage
+      - name: Verify deployed language links and English news
         run: |
           node <<'JS'
           const {chromium,webkit}=require('playwright');
           const fs=require('node:fs'),assert=require('node:assert/strict');
           (async()=>{
             const base='https://shoumanlive.com';
-            const body=fs.readFileSync('assets/premium-reader.js','utf8');
+
             for(const engine of [chromium,webkit]){
               const browser=await engine.launch({headless:true});
               for(const width of [320,390,768,1440]){
                 const page=await browser.newPage({viewport:{width,height:844}});
-                await page.route('**/assets/premium-reader.js*',route=>route.fulfill({status:200,contentType:'application/javascript',body}));
+
                 await page.goto(base+'/',{waitUntil:'domcontentloaded',timeout:30000});
                 assert.equal(await page.locator('html').getAttribute('lang'),'ar');
                 const link=page.locator('a[aria-label="Switch to English"]:visible');
