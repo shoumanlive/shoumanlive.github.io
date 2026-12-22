@@ -21,7 +21,9 @@
     '.sl-iv-screen .pl:after{content:"";margin-left:6px;border-style:solid;border-width:13px 0 13px 21px;border-color:transparent transparent transparent #fff}' +
     '.sl-iv-screen .tt{position:absolute;left:14px;right:14px;bottom:12px;color:#fff;font:800 clamp(15px,2.2vw,20px)/1.45 Tajawal,system-ui,sans-serif;text-shadow:0 2px 8px #000;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}' +
     '.sl-iv-screen .tg{position:absolute;top:12px;' + (en ? 'left' : 'right') + ':12px;background:#c8102e;color:#fff;font:800 13px Tajawal,system-ui,sans-serif;padding:5px 10px;border-radius:6px;z-index:2}' +
-    '.sl-iv-screen iframe{position:absolute;inset:0;width:100%;height:100%;border:0;background:#000}';
+    '.sl-iv-screen iframe{position:absolute;inset:0;width:100%;height:100%;border:0;background:#000}' +
+    // Dec 22, 2026 (owner: the screen used to be on top): on phones the big screen goes first, under the breaking strip, while it shows the interview.
+    '@media(max-width:760px){main.wrap>.hero:has(.sl-iv-screen){order:1;margin-top:0}}';
   var st = document.createElement('style'); st.textContent = css; document.head.appendChild(st);
 
   var iv = null, mounting = false;
