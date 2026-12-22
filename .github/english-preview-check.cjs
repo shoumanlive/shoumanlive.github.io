@@ -50,6 +50,13 @@ async function waitForPreview(){
     const positions=await page.evaluate(()=>({menu:document.querySelector('header .sl-dr-open').getBoundingClientRect(),brand:document.querySelector('header .brand').getBoundingClientRect()}));
     assert(positions.menu.right<=positions.brand.left+2,'English menu is not at far left');
     await headerMenu.click();assert.equal(await headerMenu.getAttribute('aria-expanded'),'true','English menu did not open');
+    assert.equal(await page.locator('.sl-dr-follow a').count(),4,'English social shortcuts missing');
+    for(const key of ['Telegram','X','Facebook','TikTok']){
+      const link=page.locator('.sl-dr-follow [data-social="'+key+'"]');
+      assert.equal(await link.count(),1,'Missing '+key+' link');
+      assert.equal(await link.locator('.sl-dr-social-icon svg path').count(),1,'Missing '+key+' vector mark');
+      assert((await link.getAttribute('href')).startsWith('https://'),key+' destination invalid');
+    }
     await page.locator('.sl-dr-x').click();assert.equal(await headerMenu.getAttribute('aria-expanded'),'false','English menu did not close');
     if(width<=800){
       assert.equal(await page.locator('header nav.wrap').isVisible(),false,'Long mobile section row should be folded');
@@ -60,10 +67,10 @@ async function waitForPreview(){
     assert((await page.locator('#reader-title').innerText()).length>3);
     await page.getByRole('button',{name:'Save article',exact:true}).click();
     await page.locator('#close').click();
-    if(width<=800){await headerMenu.click();await page.locator('.sl-dr-grid a[data-saved]').click();}
+    if(width<=800){await headerMenu.click();const more=page.locator('.sl-dr details').last();if(!(await more.evaluate(el=>el.open)))await more.locator('summary').click();await more.locator('a[data-saved]').click();}
     else await page.locator('#saved').click();
     assert.equal(await page.locator('#news .card').count(),1,'Saved menu did not show bookmarked news');
-    if(width<=800){await headerMenu.click();await page.locator('.sl-dr-grid a[data-saved]').click();}
+    if(width<=800){await headerMenu.click();const more=page.locator('.sl-dr details').last();if(!(await more.evaluate(el=>el.open)))await more.locator('summary').click();await more.locator('a[data-saved]').click();}
     else await page.locator('#saved').click();
     await page.locator('#search').fill('zzzzzzzz_no_matching_story');
     assert((await page.locator('#news').innerText()).includes('No matching'));
