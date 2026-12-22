@@ -67,8 +67,48 @@
         };
         restore();
       }else{
-        const external=el('a','iv-external','شاهد اللقاء على تلغرام');
-        external.href=source;external.target='_blank';external.rel='noopener noreferrer';th.append(external);
+        const msg=String(it.msg||'');
+        if(!/^\d+$/.test(msg)){fallback(th,it);}
+        else{
+          let timer;
+          const restore=()=>{
+            clearTimeout(timer);
+            th.style.removeProperty('aspect-ratio');th.style.removeProperty('overflow');th.style.removeProperty('display');
+            const b=el('button','sl-video-preview');b.type='button';
+            b.setAttribute('aria-label','تشغيل '+(it.title||'لقاء مصطفى شومان'));
+            b.append(el('span','sl-preview-play','▶'),el('span','sl-preview-text','شاهد اللقاء'));
+            b.onclick=()=>{
+              // Use the official public-channel post widget, loaded only on demand.
+              // Its player and content are served by Telegram, not our server.
+              const panel=el('div','iv-telegram-widget');
+              panel.style.cssText='width:100%;min-width:0;max-width:100%;';
+              const status=el('p','','جارٍ تحميل اللقاء…');
+              status.style.cssText='padding:12px;text-align:center;';
+              panel.append(status);
+              if(window.shoumanMountRecorded)window.shoumanMountRecorded(th,restore,panel);else th.replaceChildren(panel);
+              th.style.aspectRatio='auto';th.style.overflow='visible';th.style.display='block';
+              const script=document.createElement('script');script.async=true;
+              script.src='https://telegram.org/js/telegram-widget.js?22';
+              script.dataset.telegramPost='shoumanm/'+msg;
+              script.dataset.width='100%';script.dataset.userpic='false';
+              script.dataset.dark=document.documentElement.classList.contains('x-light')?'0':'1';
+              const unavailable=()=>{
+                if(!panel.isConnected)return;
+                th.style.removeProperty('aspect-ratio');th.style.removeProperty('overflow');th.style.removeProperty('display');
+                fallback(th,it);
+              };
+              script.onerror=unavailable;
+              const observer=new MutationObserver(()=>{
+                if(panel.querySelector('iframe')){status.remove();observer.disconnect();clearTimeout(timer);}
+              });
+              observer.observe(panel,{childList:true,subtree:true});
+              timer=setTimeout(()=>{observer.disconnect();if(!panel.querySelector('iframe'))unavailable();},12000);
+              panel.append(script);
+            };
+            th.replaceChildren(b);
+          };
+          restore();
+        }
       }
       const meta=el('div','iv-meta');
       if(it.show)meta.append(el('span','iv-source',it.show));
