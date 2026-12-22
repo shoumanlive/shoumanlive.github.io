@@ -79,7 +79,8 @@
     row.appendChild(a);
   });
   box.appendChild(row);
-  L.groups.forEach(function (g) {
+  // Dec 22, 2026 (owner): the opening sections (من نحن / تواصل معنا / منصاتنا) were removed; logo, follow icons and back-to-top stay.
+  [].forEach(function (g) {
     var d = el('details'); d.appendChild(el('summary', '', g[0]));
     var links = el('div', 'sl-f-links');
     g[1].forEach(function (l) {
