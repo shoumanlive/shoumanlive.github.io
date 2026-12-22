@@ -55,6 +55,10 @@ async function waitForRelease(){
    await page.locator('header [data-action=search]').click();
    await page.locator('#finder[open]').waitFor({timeout:5000});assert(await page.locator('#finder .results a').count()<=24,'Search renders too many initial results');
    await page.locator('#finder input').fill('');await page.locator('#finder .results a').first().waitFor({timeout:5000});await page.locator('#finder .close').click();
+   // Archive lives inside the intentionally collapsed More Tools section.
+   const moreTools=page.locator('#sl-more-tools');
+   await moreTools.locator(':scope > summary').click();
+   assert(await moreTools.evaluate(el=>el.open),'More Tools section did not open');
    await page.locator('#desk-archive summary').click();
    await page.locator('#desk-archive-list a').first().waitFor({timeout:15000});
    await page.waitForFunction(()=>document.querySelector('#desk-archive-state')?.textContent.includes('إجمالي الأرشيف'),null,{timeout:25000}).catch(async error=>{const state=await page.locator('#desk-archive-state').innerText();throw Error('Archive manifest unavailable: '+state+' ('+error.message+')')});
