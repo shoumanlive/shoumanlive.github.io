@@ -47,6 +47,13 @@ async function waitForRelease(){
    assert(bounds.menu.left>bounds.brand.left,'Arabic menu is not at the right of the logo');
    assert(bounds.tools.right<bounds.brand.left,'Arabic action icons are not grouped on far left');
    await menuButton.click();assert(await page.locator('html.sl-dr-on').count()===1,'Menu icon does not open drawer');
+   assert.equal(await page.locator('.sl-dr-follow a').count(),4,'Expected four branded social links');
+   for(const key of ['Telegram','X','Facebook','TikTok']){
+     const link=page.locator('.sl-dr-follow [data-social="'+key+'"]');
+     assert.equal(await link.count(),1,'Missing '+key+' shortcut');
+     assert(await link.locator('.sl-dr-social-icon svg path').count()===1,key+' has no recognizable vector icon');
+     assert((await link.getAttribute('href')).startsWith('https://'),key+' destination invalid');
+   }
    await page.locator('.sl-dr-x').click();assert(await page.locator('html.sl-dr-on').count()===0,'Menu close failed');
    await page.locator('header [data-action="saved"]').click();
    await page.locator('#finder[open]').waitFor({timeout:5000});
@@ -77,7 +84,8 @@ async function waitForRelease(){
    const moreTools=page.locator('#sl-more-tools');
    await moreTools.locator(':scope > summary').click();
    assert(await moreTools.evaluate(el=>el.open),'More Tools section did not open');
-   await page.locator('#desk-archive summary').click();
+   // Keyboard-accessible toggle avoids the moving breaking ticker intercepting a pointer click.
+   await page.locator('#desk-archive summary').press('Enter');
    await page.locator('#desk-archive-list a').first().waitFor({timeout:15000});
    await page.waitForFunction(()=>document.querySelector('#desk-archive-state')?.textContent.includes('إجمالي الأرشيف'),null,{timeout:25000}).catch(async error=>{const state=await page.locator('#desk-archive-state').innerText();throw Error('Archive manifest unavailable: '+state+' ('+error.message+')')});
    await page.locator('#desk-q').fill('اختبار-لا-وجود-له-123456');
