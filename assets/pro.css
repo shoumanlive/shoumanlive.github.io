@@ -53,3 +53,5 @@ main.wrap>section>h2{font-size:clamp(22px,1.6vw,28px);letter-spacing:0}
 /* Polish toward 9/10: one play button per video tile, and a desktop menu that fits (the English switch was cut off) */
 .thumb:not(.has-photo) .sl-play{display:none!important}
 @media(min-width:1001px){#main-nav a[href="#news-desk"],#main-nav a[href="#analysis"],#main-nav a[href="#about"]{display:none!important}}
+/* live-first-on-phone: Dec 21, 2026 (owner: "it used to be on top"). On phones, while Mustafa is live the live screen comes first, right under the breaking bar. When he is not live the news opens the page as before. */
+@media(max-width:760px){main.wrap>.hero:has(#live.is-live){order:1;margin-top:0}}
