@@ -25,20 +25,19 @@
  header nav.wrap.compact{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:5px}
  header nav.wrap.compact>a,header nav.wrap.compact>button{min-width:0;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 }
-
-/* 2026-12-22: English identity reads left-to-right, menu on the far left, no clipped LIVE. */
-html[lang="en"] header.mast .head{display:flex;flex-wrap:nowrap;justify-content:flex-start;align-items:center;gap:clamp(7px,1.3vw,16px)}
+/* Preserve original English typography, logo and color. Mirror header placement only. */
+html[lang="en"] header.mast .head{display:flex;flex-wrap:nowrap;justify-content:flex-start;align-items:center;gap:clamp(6px,1.3vw,15px)}
 html[lang="en"] header.mast .head>.sl-dr-open{order:0;flex:none}
-html[lang="en"] header.mast .head>.brand{order:1;display:inline-flex;align-items:center;gap:9px;min-width:0;max-width:100%;margin:0;flex:0 1 auto;letter-spacing:.025em}
-html[lang="en"] header.mast .head>.brand img{width:50px;height:50px;object-fit:contain;flex:none;border-radius:14px;box-shadow:0 0 0 1px #ffffff38,0 4px 12px #0004}
+html[lang="en"] header.mast .head>.brand{order:1;display:flex;align-items:center;gap:10px;min-width:0;margin:0;flex:0 1 auto}
+html[lang="en"] header.mast .head>.brand img{width:46px;height:46px;object-fit:contain;flex:none;border-radius:10px}
 html[lang="en"] header.mast .head>.brand span{white-space:nowrap}
 html[lang="en"] header.mast .head>.language{order:2;margin-inline-start:auto;flex:none}
 @media(max-width:460px){
- html[lang="en"] header.mast .head{gap:6px;padding-block:10px}
- html[lang="en"] header.mast .head>.brand{font-size:clamp(13px,4.15vw,17px);gap:5px;letter-spacing:0}
- html[lang="en"] header.mast .head>.brand img{width:34px;height:34px;border-radius:10px}
+ html[lang="en"] header.mast .head{gap:5px;padding-block:10px}
+ html[lang="en"] header.mast .head>.brand{font-size:clamp(13px,4vw,17px);gap:5px;letter-spacing:0}
+ html[lang="en"] header.mast .head>.brand img{width:34px;height:34px}
  html[lang="en"] header.mast .head>.brand small{display:none}
  html[lang="en"] header.mast .head>.language{font-size:13px;padding:7px 8px;min-height:40px}
  html[lang="en"] header.mast .head>.language span{display:none}
- html[lang="en"] header.mast .head>.sl-dr-open{width:40px;height:40px}
+ html[lang="en"] header.mast .head>.sl-dr-open{width:40px;height:44px}
 }
