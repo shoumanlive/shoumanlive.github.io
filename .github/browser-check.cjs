@@ -7,7 +7,7 @@ const SITE='https://shoumanlive.com';
 const sleep=ms=>new Promise(r=>setTimeout(r,ms));
 async function waitForRelease(){
  for(let i=0;i<14;i++){
-  try{const r=await fetch(SITE+'/?browser-check='+Date.now(),{signal:AbortSignal.timeout(12000)});if(r.ok&&(await r.text()).includes('assets/news-desk.js?v=5'))return;}catch{}
+  try{const r=await fetch(SITE+'/?browser-check='+Date.now(),{signal:AbortSignal.timeout(12000)});if(r.ok&&(await r.text()).includes('assets/signature.css?v=original-20261222b'))return;}catch{}
   await sleep(12000);
  }
  throw Error('Current release is not visible on public homepage');
