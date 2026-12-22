@@ -20,3 +20,8 @@
 @media(hover:hover) and (pointer:fine){.card:hover{transform:translateY(-3px);box-shadow:0 15px 32px #0008;border-color:#61728c}}
 @media(max-width:470px){.card{box-shadow:0 5px 16px #0005}.card button{font-size:18px;line-height:1.55}}
 @media(prefers-reduced-motion:reduce){.card{transition:none!important;transform:none!important}}
+/* Keep the English mobile header on one compact row; follow links may wrap separately. */
+@media(max-width:800px){
+ header nav.wrap.compact{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:5px}
+ header nav.wrap.compact>a,header nav.wrap.compact>button{min-width:0;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+}
