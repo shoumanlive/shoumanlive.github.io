@@ -26,7 +26,22 @@
       ['المزيد', [['الأرشيف والخريطة', '#news-desk'], ['الأخبار المحفوظة', 'saved'], ['عن شومان لايف', '#about'], ['English', '/en/']]]
     ]
   };
-  var follow = [['Telegram', 'https://t.me/shoumanm'], ['TikTok', 'https://www.tiktok.com/@mustafa.shouman8'], ['Facebook', 'https://www.facebook.com/678153468725816'], ['X', 'https://x.com/ShoumanLive']];
+  var follow = [
+    ['Telegram', 'https://t.me/shoumanm'],
+    ['X', 'https://x.com/ShoumanLive'],
+    ['Facebook', 'https://www.facebook.com/678153468725816'],
+    ['TikTok', 'https://www.tiktok.com/@mustafa.shouman8']
+  ];
+  // Reuse the site's existing vector social marks (no external icon requests).
+  var socialPaths = {
+    Telegram: 'M9.8 15.6 9.6 19c.4 0 .6-.2.8-.4l2-1.9 4.1 3c.8.4 1.3.2 1.5-.7l2.7-12.7c.3-1.1-.4-1.6-1.2-1.3L3.7 11.1c-1.1.4-1.1 1-.2 1.3l4.1 1.3 9.6-6c.5-.3.9-.1.5.2z',
+    X: 'M17.8 3h3.1l-6.8 7.7L22 21h-6.2l-4.9-6.4L5.3 21H2.2l7.2-8.3L1.8 3h6.4l4.4 5.8zM16.7 19.2h1.7L7.3 4.7H5.5z',
+    Facebook: 'M14 8.5V6.6c0-.9.6-1.1 1-1.1h2.5V2H14c-3.6 0-4.4 2.7-4.4 4.4v2.1H7.5V12h2.1v10H14V12h3l.4-3.5z',
+    TikTok: 'M16.6 2h-3.4v13.4a2.9 2.9 0 1 1-2.1-2.8V9.1a6.3 6.3 0 1 0 5.5 6.3V8.6a8 8 0 0 0 4.6 1.5V6.7a4.6 4.6 0 0 1-4.6-4.7z'
+  };
+  var socialLabels = en
+    ? {Telegram:'Telegram', X:'X', Facebook:'Facebook', TikTok:'TikTok'}
+    : {Telegram:'تلغرام', X:'إكس', Facebook:'فيسبوك', TikTok:'تيك توك'};
 
   var side = en ? 'left' : 'right';
   var css =
@@ -58,9 +73,16 @@
     '.sl-dr-grid{display:grid;grid-template-columns:1fr 1fr;gap:2px 10px;padding:6px 18px 14px}' +
     '.sl-dr-grid a{display:block;padding:11px 0;color:#e8ebf0;text-decoration:none;font-size:16px;font-weight:700}' +
     '.sl-dr-grid a:active,.sl-dr-grid a:hover{color:#f3dca5}' +
-    '.sl-dr-follow{display:flex;flex-wrap:wrap;gap:8px;padding:16px 18px 28px;margin-top:auto}' +
-    '.sl-dr-follow a{flex:1 1 40%;text-align:center;padding:10px 6px;border-radius:10px;border:1px solid #ffffff22;background:#ffffff0a;color:#fff;text-decoration:none;font-weight:800;font-size:14px}' +
-    '.sl-dr-follow a.tg{background:#229ed9;border-color:#229ed9}' +
+    '.sl-dr-follow{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:7px;padding:16px 13px 24px;margin-top:auto;direction:ltr}' +
+    '.sl-dr-follow a{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:7px;min-width:0;min-height:82px;padding:9px 3px;border:1px solid #ffffff24;border-radius:14px;background:linear-gradient(160deg,#223248,#141e2d);color:#f6f7fb;text-decoration:none;font:800 11px/1.2 system-ui,Tajawal,sans-serif;white-space:nowrap;transition:background .15s,border-color .15s}' +
+    '.sl-dr-follow a:hover,.sl-dr-follow a:focus-visible{border-color:#e8c891;background:#263b54;outline-offset:2px}' +
+    '.sl-dr-social-icon{width:38px;height:38px;flex:none;border-radius:12px;display:grid;place-items:center;background:#142130;box-shadow:0 3px 12px #0005}' +
+    '.sl-dr-social-icon svg{width:21px;height:21px;display:block;fill:currentColor;stroke:none}' +
+    '.sl-dr-follow [data-social=Telegram] .sl-dr-social-icon{background:#229ed9}' +
+    '.sl-dr-follow [data-social=X] .sl-dr-social-icon{background:#090c12;border:1px solid #5b6574}' +
+    '.sl-dr-follow [data-social=Facebook] .sl-dr-social-icon{background:#1877f2}' +
+    '.sl-dr-follow [data-social=TikTok] .sl-dr-social-icon{background:#0b0f14;border:1px solid #314655}' +
+    '@media(max-width:340px){.sl-dr-follow{gap:5px;padding-inline:10px}.sl-dr-follow a{font-size:10px}}' +
     '.sl-iv-hits{margin:0 0 12px;padding:10px 12px;border:1px solid #d6ae5c66;border-radius:12px;background:#d6ae5c12}' +
     '.sl-iv-hits h3{margin:0 0 6px;font-size:15px;color:#f3dca5}' +
     '.sl-iv-hits a{display:block;padding:8px 0;border-top:1px solid #ffffff12;color:#fff;text-decoration:none;font-weight:700;line-height:1.5}' +
@@ -107,7 +129,19 @@
     d.appendChild(grid); dr.appendChild(d);
   });
   var fol = el('div', 'sl-dr-follow');
-  follow.forEach(function (f) { var a = el('a', f[0] === 'Telegram' ? 'tg' : '', f[0]); a.href = f[1]; a.target = '_blank'; a.rel = 'noopener noreferrer'; fol.appendChild(a); });
+  fol.setAttribute('aria-label', en ? 'Follow Shouman Live' : 'تابع شومان لايف');
+  follow.forEach(function (f) {
+    var a = el('a');
+    a.href = f[1]; a.target = '_blank'; a.rel = 'noopener noreferrer';
+    a.dataset.social = f[0];
+    a.setAttribute('aria-label', f[0]);
+    var mark = el('span', 'sl-dr-social-icon');
+    mark.setAttribute('aria-hidden', 'true');
+    mark.appendChild(svg(socialPaths[f[0]]));
+    a.appendChild(mark);
+    a.appendChild(el('span', 'sl-dr-social-name', socialLabels[f[0]]));
+    fol.appendChild(a);
+  });
   dr.appendChild(fol);
   document.body.appendChild(veil); document.body.appendChild(dr);
 
