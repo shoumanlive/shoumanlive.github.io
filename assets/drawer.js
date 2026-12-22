@@ -28,19 +28,18 @@
   };
   var follow = [['Telegram', 'https://t.me/shoumanm'], ['TikTok', 'https://www.tiktok.com/@mustafa.shouman8'], ['Facebook', 'https://www.facebook.com/678153468725816'], ['X', 'https://x.com/ShoumanLive']];
 
-  var side = 'right';
+  var side = en ? 'left' : 'right';
   var css =
-    '.sl-dr-open{display:none}' +
+    '.sl-dr-open{display:grid;place-items:center;width:44px;height:44px;flex:none;border-radius:12px;border:1px solid #d6ae5c66;background:#ffffff0d;color:#fff;cursor:pointer;padding:0;margin:0;position:relative;z-index:2}' +
+    '.sl-dr-open svg{width:23px;height:23px;stroke:currentColor;stroke-width:2;fill:none;stroke-linecap:round}' +
     '@media(max-width:' + PHONE + 'px){' +
       (en ? 'header.mast>nav.wrap{display:none!important}.head{position:relative}'
           : '#main-nav{display:none!important}.tools .bell{display:none!important}') +
-      '.sl-dr-open{display:grid;place-items:center;width:42px;height:42px;flex:none;border-radius:10px;border:1px solid #d6ae5c66;background:#ffffff0d;color:#fff;cursor:pointer;padding:0;margin:0 ' + (en ? '0 0 auto' : '0 0 0 4px') + '}' +
-      '.sl-dr-open svg{width:22px;height:22px;stroke:currentColor;stroke-width:2;fill:none;stroke-linecap:round}' +
     '}' +
     '.sl-dr-veil{position:fixed;inset:0;z-index:10000;background:#000a;opacity:0;pointer-events:none;transition:opacity .2s}' +
     '.sl-dr{position:fixed;top:0;bottom:0;' + side + ':0;z-index:10001;width:min(88vw,380px);display:flex;flex-direction:column;' +
-      'background:linear-gradient(180deg,#121b29,#0a0f17);border-left:2px solid #d6ae5c;box-shadow:0 0 40px #000c;' +
-      'transform:translateX(105%);transition:transform .22s ease;color:#fff;font-family:Tajawal,system-ui,sans-serif;overflow-y:auto;overscroll-behavior:contain}' +
+      'background:linear-gradient(180deg,#121b29,#0a0f17);border-' + (en ? 'right' : 'left') + ':2px solid #d6ae5c;box-shadow:0 0 40px #000c;' +
+      'transform:translateX(' + (en ? '-105%' : '105%') + ');transition:transform .22s ease;color:#fff;font-family:Tajawal,system-ui,sans-serif;overflow-y:auto;overscroll-behavior:contain}' +
     '.sl-dr-on .sl-dr{transform:none}.sl-dr-on .sl-dr-veil{opacity:1;pointer-events:auto}' +
     'html.sl-dr-lock,html.sl-dr-lock body{overflow:hidden}' +
     '.sl-dr-top{display:flex;align-items:center;justify-content:space-between;padding:14px 16px;border-bottom:1px solid #ffffff14}' +
@@ -77,9 +76,11 @@
   var openBtn = el('button', 'sl-dr-open'); openBtn.type = 'button';
   openBtn.setAttribute('aria-label', T.menu); openBtn.setAttribute('aria-expanded', 'false');
   openBtn.appendChild(svg('M4 7h16M4 12h16M4 17h16'));
-  var host = en ? document.querySelector('.head') : document.querySelector('header .tools');
-  if (!host) return;
-  if (en) host.appendChild(openBtn); else host.insertBefore(openBtn, host.firstChild);
+  var host = en ? document.querySelector('header .head') : document.querySelector('header .mast');
+  var logo = host && host.querySelector('.brand');
+  if (!host || !logo) return;
+  // One predictable identity order: menu then complete logo, mirrored by page direction.
+  host.insertBefore(openBtn, logo);
 
   var veil = el('div', 'sl-dr-veil');
   var dr = el('aside', 'sl-dr'); dr.setAttribute('role', 'dialog'); dr.setAttribute('aria-modal', 'true'); dr.setAttribute('aria-label', T.menu);
