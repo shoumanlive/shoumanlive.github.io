@@ -148,32 +148,28 @@ html.x-light #lead a,html.x-light #playlist a{border-color:#dce1e6}
 
 #edition-status{font-size:14px;font-weight:700;line-height:1.5;color:inherit;border:1px solid #b58e50;border-radius:10px;background:#b58e501a;padding:10px 14px;margin:12px 0}
 #edition-status[hidden]{display:none}
-
-/* 2026-12-22: complete, unclipped Arabic identity, menu on the far right on every screen. */
-html[lang="ar"] header .mast{direction:rtl;justify-content:flex-start;align-items:center;gap:clamp(7px,1.25vw,16px);height:auto;min-height:76px;padding-block:9px;flex-wrap:nowrap}
+/* Preserve the original Shouman Live masthead artwork, wording, type and red mark.
+   Only position it beside the RTL menu; do not replace its identity with new text. */
+html[lang="ar"] header .mast{direction:rtl;display:flex;align-items:center;justify-content:flex-start;flex-wrap:nowrap;gap:8px;min-height:76px;height:auto;padding-block:7px}
 html[lang="ar"] header .mast::before{content:none!important;display:none!important}
 html[lang="ar"] header .mast>.sl-dr-open{order:0;flex:none;z-index:2}
-html[lang="ar"] header .mast>.brand{order:1;display:inline-flex;align-items:center;gap:9px;flex:0 1 auto;width:auto!important;min-width:0;height:auto!important;margin:0!important;background:none!important;mask-image:none!important;overflow:visible;z-index:1}
-html[lang="ar"] header .mast>.brand img{width:50px;height:50px;object-fit:contain;flex:none;border-radius:14px;box-shadow:0 0 0 1px #ffffff38,0 4px 12px #0004}
-html[lang="ar"] header .mast>.brand .sl-brand-name{font-size:clamp(19px,2.15vw,27px);font-weight:900;line-height:1.25;white-space:nowrap;color:#fff;display:inline-flex;gap:.22em;align-items:baseline}
-html[lang="ar"] header .mast>.brand .sl-brand-name b{color:#f1d39a;font-weight:900}
-html[lang="ar"] header .mast>.tools{order:2;margin-inline-start:auto;flex:0 0 auto;z-index:1}
+html[lang="ar"] header .mast>.brand{order:1;flex:0 0 clamp(250px,26vw,345px);display:block;width:clamp(250px,26vw,345px)!important;height:82px!important;min-width:0;margin:0!important;background:url(masthead.webp) right center / auto 88% no-repeat!important;mask-image:none!important;border-radius:13px;overflow:hidden}
+html[lang="ar"] header .mast>.tools{order:2;margin-inline-start:auto;flex:0 0 auto;display:flex;align-items:center;z-index:2;gap:5px}
+html[lang="ar"] header .mast>.tools .go-live{margin:0}
 @media(max-width:760px){
- html[lang="ar"] header .mast{min-height:64px;padding-block:7px;gap:7px}
- html[lang="ar"] header .mast>.brand{gap:6px}
- html[lang="ar"] header .mast>.brand img{width:38px;height:38px;border-radius:11px}
- html[lang="ar"] header .mast>.brand .sl-brand-name{font-size:clamp(14px,3.9vw,19px)}
+ html[lang="ar"] header .mast{min-height:64px;gap:6px;padding-block:6px}
+ html[lang="ar"] header .mast>.brand{flex-basis:clamp(148px,39vw,232px);width:clamp(148px,39vw,232px)!important;height:56px!important;background-size:auto 80%!important;border-radius:10px}
  html[lang="ar"] header .mast>.tools{gap:0}
- html[lang="ar"] header .mast>.tools>*{width:36px;min-width:0}
- html[lang="ar"] header .mast>.tools .go-live{width:36px;margin:0}
- html[lang="ar"] header .mast>.sl-dr-open{width:42px;height:42px}
+ html[lang="ar"] header .mast>.tools .bell{display:flex!important}
+ html[lang="ar"] header .mast>.tools>*{width:clamp(29px,8vw,39px);min-width:0;height:44px;min-height:44px;padding:0}
+ html[lang="ar"] header .mast>.tools .go-live{width:clamp(29px,8vw,39px);min-width:0;height:38px;min-height:38px}
+ html[lang="ar"] header .mast>.sl-dr-open{width:42px;height:44px}
 }
 @media(max-width:370px){
- html[lang="ar"] header .mast{gap:5px}
- html[lang="ar"] header .mast>.brand{gap:5px}
- html[lang="ar"] header .mast>.brand img{width:34px;height:34px}
- html[lang="ar"] header .mast>.brand .sl-brand-name{font-size:14px}
- html[lang="ar"] header .mast>.tools>*{width:32px;min-width:0}
- html[lang="ar"] header .mast>.tools .go-live{width:32px}
- html[lang="ar"] header .mast>.sl-dr-open{width:40px;height:40px}
+ html[lang="ar"] header .mast.wrap{width:calc(100% - 10px)}
+ html[lang="ar"] header .mast{gap:4px}
+ html[lang="ar"] header .mast>.brand{flex-basis:136px;width:136px!important;height:50px!important;background-size:auto 76%!important}
+ html[lang="ar"] header .mast>.tools>*{width:30px;min-width:0}
+ html[lang="ar"] header .mast>.tools .go-live{width:30px;min-width:0}
+ html[lang="ar"] header .mast>.sl-dr-open{width:40px;height:44px}
 }

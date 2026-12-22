@@ -34,6 +34,24 @@ async function waitForRelease(){
    assert(await page.locator('#video .cards article').count()<=10,'Initial video batch exceeds 10');
    const metrics=await page.evaluate(()=>({viewport:innerWidth,scroll:document.documentElement.scrollWidth,feed:window.shoumanPosts.length,load:performance.getEntriesByType('navigation')[0]?.domContentLoadedEventEnd}));
    assert(metrics.scroll<=metrics.viewport+2,'Horizontal page overflow '+metrics.scroll+' / '+metrics.viewport);
+   // Verify the actual RTL header functions, not merely its appearance.
+   const menuButton=page.locator('header .mast > .sl-dr-open');
+   await menuButton.waitFor({state:'visible',timeout:8000});
+   assert(await page.locator('header .brand').evaluate(el=>getComputedStyle(el).backgroundImage.includes('masthead.webp')),'Original Arabic artwork not restored');
+   for(const action of ['saved','search'])assert(await page.locator('header [data-action="'+action+'"]').isVisible(),action+' action hidden');
+   const liveAction=page.locator('header .go-live');
+   assert(await liveAction.isVisible(),'Red live icon hidden');
+   assert.equal(await liveAction.getAttribute('href'),'#live','Live icon lost its target');
+   const bell=page.locator('header .tools .bell');assert(await bell.isVisible(),'Notification icon hidden');
+   const bounds=await page.evaluate(()=>({menu:document.querySelector('header .sl-dr-open').getBoundingClientRect(),brand:document.querySelector('header .brand').getBoundingClientRect(),tools:document.querySelector('header .tools').getBoundingClientRect()}));
+   assert(bounds.menu.left>bounds.brand.left,'Arabic menu is not at the right of the logo');
+   assert(bounds.tools.right<bounds.brand.left,'Arabic action icons are not grouped on far left');
+   await menuButton.click();assert(await page.locator('html.sl-dr-on').count()===1,'Menu icon does not open drawer');
+   await page.locator('.sl-dr-x').click();assert(await page.locator('html.sl-dr-on').count()===0,'Menu close failed');
+   await page.locator('header [data-action="saved"]').click();
+   await page.locator('#finder[open]').waitFor({timeout:5000});
+   assert((await page.locator('#finder h2').innerText()).includes('المحفوظة'),'Bookmark icon did not open saved news');
+   await page.locator('#finder .close').click();
    if(await page.locator('#sections').isVisible()){
      await page.locator('#sections').click();assert.equal(await page.locator('#sections').getAttribute('aria-expanded'),'true');
      await page.keyboard.press('Escape');assert.equal(await page.locator('#sections').getAttribute('aria-expanded'),'false');

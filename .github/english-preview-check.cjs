@@ -44,23 +44,27 @@ async function waitForPreview(){
     const lead=await page.locator('#lead button').innerText();
     assert(!(await page.locator('#news .card button').allInnerTexts()).includes(lead),'Repeated lead');
     assert.equal(await page.locator('#status').isVisible(),false);
+    const headerMenu=page.locator('header .sl-dr-open');
+    await headerMenu.waitFor({state:'visible',timeout:8000});
+    assert((await page.locator('header .brand img').getAttribute('src')).endsWith('/assets/mark.svg'),'Original English logo changed');
+    const positions=await page.evaluate(()=>({menu:document.querySelector('header .sl-dr-open').getBoundingClientRect(),brand:document.querySelector('header .brand').getBoundingClientRect()}));
+    assert(positions.menu.right<=positions.brand.left+2,'English menu is not at far left');
+    await headerMenu.click();assert.equal(await headerMenu.getAttribute('aria-expanded'),'true','English menu did not open');
+    await page.locator('.sl-dr-x').click();assert.equal(await headerMenu.getAttribute('aria-expanded'),'false','English menu did not close');
     if(width<=800){
-      // Check the header menu only: the separate follow-us nav can wrap on phones.
-      const headerMenu=page.locator('header nav.wrap.compact > :visible');
-      assert.equal(await headerMenu.count(),4,'Collapsed mobile header should show four items');
-      assert.equal(await headerMenu.evaluateAll(els=>new Set(els.map(el=>el.offsetTop)).size),1,'Mobile header items should share one row');
-      assert.equal(await page.locator('.sl-follow-us nav a').count(),4,'Social-follow links should remain available');
+      assert.equal(await page.locator('header nav.wrap').isVisible(),false,'Long mobile section row should be folded');
+      assert.equal(await page.locator('.sl-follow-us nav a').count(),4,'Social links missing');
     }
     await page.locator('#news .card button').first().click();
     assert(await page.locator('#reader').isVisible());
     assert((await page.locator('#reader-title').innerText()).length>3);
     await page.getByRole('button',{name:'Save article',exact:true}).click();
     await page.locator('#close').click();
-    if(width<=800)await page.locator('#sections-toggle').click();
-    await page.locator('#saved').click();
-    assert.equal(await page.locator('#news .card').count(),1);
-    if(width<=800)await page.locator('#sections-toggle').click();
-    await page.locator('#saved').click();
+    if(width<=800){await headerMenu.click();await page.locator('.sl-dr-grid a[data-saved]').click();}
+    else await page.locator('#saved').click();
+    assert.equal(await page.locator('#news .card').count(),1,'Saved menu did not show bookmarked news');
+    if(width<=800){await headerMenu.click();await page.locator('.sl-dr-grid a[data-saved]').click();}
+    else await page.locator('#saved').click();
     await page.locator('#search').fill('zzzzzzzz_no_matching_story');
     assert((await page.locator('#news').innerText()).includes('No matching'));
     await page.locator('#search').fill('');
