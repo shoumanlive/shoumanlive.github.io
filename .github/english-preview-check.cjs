@@ -45,8 +45,11 @@ async function waitForPreview(){
     assert(!(await page.locator('#news .card button').allInnerTexts()).includes(lead),'Repeated lead');
     assert.equal(await page.locator('#status').isVisible(),false);
     if(width<=800){
-      assert.equal(await page.locator('nav > :visible').count(),4);
-      assert.equal(await page.locator('nav > :visible').evaluateAll(els=>new Set(els.map(el=>el.offsetTop)).size),1);
+      // Check the header menu only: the separate follow-us nav can wrap on phones.
+      const headerMenu=page.locator('header nav.wrap.compact > :visible');
+      assert.equal(await headerMenu.count(),4,'Collapsed mobile header should show four items');
+      assert.equal(await headerMenu.evaluateAll(els=>new Set(els.map(el=>el.offsetTop)).size),1,'Mobile header items should share one row');
+      assert.equal(await page.locator('.sl-follow-us nav a').count(),4,'Social-follow links should remain available');
     }
     await page.locator('#news .card button').first().click();
     assert(await page.locator('#reader').isVisible());
