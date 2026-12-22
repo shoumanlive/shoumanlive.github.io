@@ -3,7 +3,7 @@ const assert=require('node:assert/strict');
 const site='https://shoumanlive.com',engine=process.env.BROWSER_ENGINE||'chromium';
 const sleep=ms=>new Promise(r=>setTimeout(r,ms));
 async function waitForPreview(){
- for(let i=0;i<18;i++){try{const r=await fetch(site+'/en/?check='+Date.now(),{signal:AbortSignal.timeout(10000)});if(r.ok&&(await r.text()).includes('assets/en-polish.css?v=original-20261222b'))return;}catch{} await sleep(10000)}
+ for(let i=0;i<18;i++){try{const r=await fetch(site+'/en/?check='+Date.now(),{signal:AbortSignal.timeout(10000)});if(r.ok&&(await r.text()).includes('drawer.js?v=social-icons-20261222'))return;}catch{} await sleep(10000)}
  throw Error('English preview not yet deployed');
 }
 (async()=>{
