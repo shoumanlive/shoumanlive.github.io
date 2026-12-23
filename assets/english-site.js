@@ -133,9 +133,11 @@ function setupBroadcast(){
  let replay={url:$("fb-source").href,platform:"facebook",title:"Social Security"},live=null,current="",playing=false,stamp=0;
  function valid(v){try{const u=new URL(safePhoto(v.url));return hosts[v.platform]?.some(h=>u.hostname===h||u.hostname.endsWith("."+h))}catch{return false}}
  function draw(){
-  const v=live||replay,key=String(!!live)+v.url+"|"+(v.photo?1:0);
+  const v=live||replay,relay=live&&live.platform==="tiktok"?window.ShoumanLiveRelay?.normalize(live.relay_hls_url):null;
+  const key=String(!!live)+v.url+"|"+(v.photo?1:0)+"|"+(relay||"");
   if(key===current||playing&&!live&&current.startsWith("false"))return;
   current=key;playing=false;
+  window.ShoumanLiveRelay?.clear();
   const label=live?"Live now":"Latest video",headline=live?"Mustafa Shouman live":"Mustafa Shouman";
   const name=v.url.includes("/4566931676888116/")?"Social Security":/^[\x20-\x7e]{2,95}$/.test(v.title||"")?v.title:"";
   $("feature-title").textContent=headline+(name?" · "+name:"");
@@ -145,6 +147,13 @@ function setupBroadcast(){
   if(src){img.alt="";img.referrerPolicy="no-referrer";img.onerror=()=>img.remove();img.src=src;b.append(img)}
   b.append(make("b","▶"),make("span",live?"Watch live":"Watch video"));
   stage.replaceChildren(b,make("em",label));
+  if(relay){
+   const holder=make("div");holder.className="sl-relay-stage";
+   stage.replaceChildren(holder,make("em","Live now"));
+   window.ShoumanLiveRelay.mount(holder,relay,()=>{
+    if(current===key)stage.replaceChildren(b,make("em",label));
+   });
+  }
   b.onclick=()=>{
    const u=new URL(v.url),yt=u.searchParams.get("v")||u.pathname.split("/").filter(Boolean).pop();
    const tall=img.naturalWidth?img.naturalHeight>img.naturalWidth:u.pathname.includes("/reel/");
