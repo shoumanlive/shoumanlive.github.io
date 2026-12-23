@@ -275,6 +275,11 @@
     "sourceHash": "f2b5209049013a94d56409cb9b932f014e7e94792b8fb212241929ed10a8d5cf",
     "english": "Breaking: Two people injured, one critically, in an Israeli military drone strike in western Gaza City.\n\nReports say the strike targeted a group of Palestinians in the city’s Beach Camp, injuring two people."
   },
+  "w4301": {
+    "sourceHash": "9b7b0dd3b61a0981cfc5b6d789d1ef22ceccf28f8a3508b9e4772c9b3227f958",
+    "english": "Breaking: Oil prices drop by about 3% in global markets\n\nThe decline came during Wednesday's trading following US President Donald Trump's announcement that there are no immediate plans for military action against Iran.",
+    "by": "n8n"
+  },
   "2026-12-23-wvblbe-1tswsj8-260": {
     "sourceHash": "b26b37771b22cec5bdfd57d7d19e5faa31f94c3259ad73ce41e6d31a9dff7bef",
     "english": "Breaking: Ukrainian President Volodymyr Zelenskyy announces Ukraine has been subjected to a massive Russian attack with 76 missiles and more than 240 drones.\n\nZelenskyy explained that the Russian attacks targeted energy infrastructure, water supply facilities, and bridges in Kyiv, noting that the dam of the Kyiv hydroelectric power station was among the targets.",
@@ -563,11 +568,6 @@
   "w4179": {
     "sourceHash": "c98a3157594341856225aa4a167ef54b219b77dd38e822e5b8480143f90fb007",
     "english": "Breaking: Disagreements between Syrian military advisors and Saudi army officials regarding confrontation methods in Yemen\n\nReports stated that a small group of Syrian military advisors left Yemen returning to their country, following disagreements with Saudi army officials over field confrontation tactics. The reports indicated that the disputes arose after the Saudi side treated the Syrian advisors as \"novices,\" despite their previous combat experiences in diverse geographical environments.",
-    "by": "n8n"
-  },
-  "w4181": {
-    "sourceHash": "e22548a4b99318e34ef0dddff05134e089bf4ead129dc73f7973360468d41e0d",
-    "english": "Breaking: UNICEF warns of rising death toll among children in the Gaza Strip\n\nThe United Nations Children's Fund (UNICEF) reported the martyrdom of 387 Palestinian children as a result of Israeli army attacks since the US-backed ceasefire took effect, and also recorded the deaths of 5 infants due to low temperatures since the beginning of winter.",
     "by": "n8n"
   },
   "w4182": {
@@ -908,106 +908,6 @@
   "w4051": {
     "sourceHash": "9ce1dce86ce915a611e92d8da04a1d95f580e20b9a9267a35f6e0a59178345a8",
     "english": "Breaking: Lebanese parliament member Hassan Fadlallah delivers a speech today at Bechara El Khoury Square in Beirut.\n\nHezbollah's media relations announced that Loyalty to the Resistance bloc MP Hassan Fadlallah will deliver a speech at 12:00 noon.",
-    "by": "n8n"
-  },
-  "2026-12-23-wnxl86-xaccwi-271": {
-    "sourceHash": "8e3059bccc62de78bd5baad13e84b663c3a405878f7a0769570481712bc5f7bb",
-    "english": "Breaking: A Palestinian Health Ministry employee is martyred in an Israeli army strike\n\nThe employee was martyred while heading to perform his work duties, making him the second ministry employee to be martyred in less than 24 hours, amid escalating Israeli army attacks despite talk of a ceasefire.",
-    "by": "n8n"
-  },
-  "2026-12-23-rh9yyl-yoq1z9-94": {
-    "sourceHash": "8e4d0c4944fba098fdf78b9ee44649ef6a99cb4f70bc19980460bc43857e44ab",
-    "english": "Breaking: A Palestinian is wounded by an Israeli army drone strike in the vicinity of the al-Tall area, southwest of the city of Deir al-Balah in the central Gaza Strip.",
-    "by": "n8n"
-  },
-  "2026-12-23-1wgu8qw-10pcs7g-59": {
-    "sourceHash": "e83539c276cc27ebadd25b824f1b2d57426073d960bf96e71425e7fbfefe2258",
-    "english": "Breaking: Israeli army vehicles open fire north of the Bureij camp in the central Gaza Strip\n\nReports also indicated a strike carried out by an Israeli army drone on the south of the city of Deir al-Balah in the central Gaza Strip.",
-    "by": "n8n"
-  },
-  "2026-12-23-qsjnpe-1qzdyao-712": {
-    "sourceHash": "011b23d25846d7979537a98eb005f26bdb87528c1b97d53a777f26482c259619",
-    "english": "Breaking: An Israeli Knesset member claims that US President Trump agreed to a joint strike\n\nIsraeli Knesset member Israel Katz claimed that US President Donald Trump gave the green light for a joint military strike after the US elections, alleging that former Israeli Prime Minister Benjamin Netanyahu was coordinating for this operation. Katz added that former Israeli Prime Minister Gadi Eisenkot thwarted these plans after the US side contacted him, as Eisenkot expressed his opposition to the military operation.",
-    "by": "n8n"
-  },
-  "2026-12-23-4yngld-ofrhbp-152": {
-    "sourceHash": "24e6b375f3decc35a8a61ed7a3db71050f798af2c3a31649b985f721a4e05a40",
-    "english": "The Lebanese president announces the launch of commercial flights from René Mouawad Airport in Qleiat, describing the step as a \"long-awaited national and developmental achievement\".. Details with our correspondent Ahmed Hussein",
-    "by": "n8n"
-  },
-  "2026-12-23-1f7yg6w-6hgwni-96": {
-    "sourceHash": "6dd2ad34ba7a147ddb37291b44b8324913678c8704293ac8be062774918af188",
-    "english": "Breaking: Civil Defense Director in Samtah Lieutenant Colonel Rashed Suhli martyred by a missile at Al-Khadhra camp\n\nReports stated that Lieutenant Colonel Rashed Suhli was martyred as a result of a missile fired from Yemen hitting Al-Khadhra camp in the Samtah governorate of the Jazan region in Saudi Arabia.",
-    "by": "n8n"
-  },
-  "w4037": {
-    "sourceHash": "cb11326582fb4cb87e39210040f9df8ed20e37820d8f2e322984a9f905543f80",
-    "english": "Breaking: Amnesty International warns that the suffering of Palestinians with disabilities in the Gaza Strip has doubled\n\nAmnesty International researcher Bodor Hassan stated that the military operations of Israel in the Gaza Strip exposed Palestinians with disabilities to disproportionate risks including martyrdom, injury and displacement, amid the destruction of health services and the collapse of basic support systems.",
-    "by": "n8n"
-  },
-  "2026-12-23-8wxuya-1cbwve6-55": {
-    "sourceHash": "160aaa48cb933c222a800a681ad07c14748800c51533dfccd32af741d96dd18c",
-    "english": "Breaking: Traces of an attack on a ship monitored near the port of Sohar in the Sultanate of Oman\n\nCirculating footage shows traces sustained by a ship that was sailing near the Omani port of Sohar, with no further details reported yet on the nature of the targeting or the identity of the vessel.",
-    "by": "n8n"
-  },
-  "2026-12-23-1n920sl-jzvfub-140": {
-    "sourceHash": "cf9be6aa6e93133f3bc50452dc9f0c8ab947e7c8b780ae37f929117263915c81",
-    "english": "Breaking: The Saudi-led coalition announces the interception and destruction of a drone launched by the Houthis towards the Riyadh region.",
-    "by": "n8n"
-  },
-  "2026-12-23-bk6no1-95ezsx-124": {
-    "sourceHash": "34998396b419c254d66facda9d3154346df7019973d32e248e2b4261108f62e4",
-    "english": "Breaking: An Israeli airstrike targets the heights of Nabi Chit in the Beqaa, eastern Lebanon.",
-    "by": "n8n"
-  },
-  "2026-12-23-1mmtuh3-eu62yt-173": {
-    "sourceHash": "e630a784bd2bf08a85d3c09fc2ed29c788da8fbb8a0076cc62e1e313865e4f6b",
-    "english": "Breaking: Palestinians are martyred following an Israeli army strike on a tent in northern Khan Younis in the southern Gaza Strip\n\nA fire broke out in the tent after it was targeted by Israeli forces, leading to the martyrdom of those inside it.",
-    "by": "n8n"
-  },
-  "w4027": {
-    "sourceHash": "bc50381c9efd3adecdd63d607c1cb6a0aabcbedd453a4bb230aaef2354211f43",
-    "english": "Breaking: Power is cut off to more than 330,000 homes in the Ukrainian capital, Kyiv\n\nThe power operator company reported that the outage was the result of Russian strikes.",
-    "by": "n8n"
-  },
-  "w4031": {
-    "sourceHash": "e0c3966fe724b261fb8c904804a5e8c3924dca5d6e36b271d6adcbd63ec8c270",
-    "english": "Breaking: Demonstrators open the road for a Red Cross ambulance in the Galerie Semaan area in Beirut, Lebanon.",
-    "by": "n8n"
-  },
-  "w4012": {
-    "sourceHash": "edd9119553f3af540314de3919acad62f95b63b570f74b9f40e27ac2d0c4d663",
-    "english": "Breaking: Jordanian woman dies after being attacked by a horse in Jordan's Zarqa Governorate\n\nReports indicated that a woman died after being attacked and kicked by a horse owned by a young man during a frenzy in Jordan's Zarqa Governorate. The damage extended to smashing the rear window of a vehicle at the scene, leading to legal prosecution against the horse's owner and a prison sentence.",
-    "by": "n8n"
-  },
-  "w4014": {
-    "sourceHash": "daf7e24d29a0cfef567b382c677100d754e23aa84778cb0cd727b679350e25d6",
-    "english": "Breaking: Ukrainian President Volodymyr Zelensky denounced overnight Russian shelling ahead of the truce",
-    "by": "n8n"
-  },
-  "w4015": {
-    "sourceHash": "316a7802fa7cfef97295ff1bc18dbb9321d8b14994e3d3fb85777785f09d9ae7",
-    "english": "Breaking: Jordanian House of Representatives passes the amended Social Security Law draft\n\nJordanian House of Representatives concluded its discussions on the amended Social Security Law draft for the year 2026 by approving the draft, which consists of 61 articles, following fundamental amendments to several of its provisions after days of parliamentary debate. The amendments approved by the house included mandatory retirement conditions and the bases for calculating retirement salaries, contributions, and insurance.",
-    "by": "n8n"
-  },
-  "2026-12-23-18sih02-9jbdxq-41": {
-    "sourceHash": "2a9f1ea63fd92b10c7091a3f0ed39b7dc7a335e4d67447fa490aacef595a5fc5",
-    "english": "Breaking: Airstrike targets the Shaara area in the Beqaa, eastern Lebanon",
-    "by": "n8n"
-  },
-  "2026-12-23-10q0t6p-1o4q2j9-48": {
-    "sourceHash": "555c30d7cd22ef3f49ea07d380302e910358b541f3ec45e509450984d5ab9264",
-    "english": "Breaking: Explosions heard in the Saudi capital, Riyadh\n\nReports indicated that the sound of explosions was heard in the city of Riyadh in the Kingdom of Saudi Arabia, amid news that it was targeted by a drone.",
-    "by": "n8n"
-  },
-  "2026-12-23-48njmd-1vz756r-205": {
-    "sourceHash": "80e27c157cec306d3cacb0b4f83ee33bc646d1aa647dfa3b7c8e0ee11f4f637e",
-    "english": "Breaking: Several members of the Hassan family martyred in an airstrike targeting their home in the Gaza Strip\n\nReports stated that Israeli warplanes bombed the Hassan family home in the Gaza Strip, completely destroying it and turning it into rubble, amid grief and breakdown among family members over the loss of their children.",
-    "by": "n8n"
-  },
-  "w4007": {
-    "sourceHash": "d8751163da0b5de1c42e049d2ecea463d2388e5eb68b9115dea53bd02e2c47a9",
-    "english": "Breaking: Iraq's Integrity Commission seizes three suspects over the theft of materials valued at approximately 4 million dollars in Nineveh province",
     "by": "n8n"
   }
 }
