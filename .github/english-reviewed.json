@@ -275,6 +275,21 @@
     "sourceHash": "f2b5209049013a94d56409cb9b932f014e7e94792b8fb212241929ed10a8d5cf",
     "english": "Breaking: Two people injured, one critically, in an Israeli military drone strike in western Gaza City.\n\nReports say the strike targeted a group of Palestinians in the city’s Beach Camp, injuring two people."
   },
+  "2026-12-23-1qxm6sb-1tiisph-110": {
+    "sourceHash": "35ae7272808bbf8572bc66d685799a9e2da9eca5d199802b1cb47d5662e1a183",
+    "english": "Breaking: A gas tanker was disabled in a missile attack in the Strait of Hormuz\n\nReports indicated that a gas tanker was targeted by a missile attack while attempting to pass through an unauthorized corridor in the Strait of Hormuz, resulting in it being disabled and brought to a standstill.",
+    "by": "n8n"
+  },
+  "w4536": {
+    "sourceHash": "d7fd6fd8b3d6597507c8451d4d8a3aa39a87adf3fc451e085e9c1c63945f0f2e",
+    "english": "Breaking: Security officials in Israel express concern over the leak of intelligence through internal political discourse\n\nSecurity sources reported that senior officials, in talks with Israeli Prime Minister Gadi Eisenkot, Defense Minister Avigdor Lieberman, and opposition leader Benjamin Netanyahu, warned that the current political rhetoric regarding military plans and relations with the United States exposes Israel's decision-making mechanisms to the enemy and provides free intelligence to Iran, threatening Israel's security.",
+    "by": "n8n"
+  },
+  "w4534": {
+    "sourceHash": "dfd7c8c4ac023dc7b6b213e038dbd0f99b0421767979b954646f0e48dfdace7e",
+    "english": "Breaking: The Basra Provincial Council affirms that attacks on tankers were not launched from Iraqi territory\n\nBasra Provincial Council in Iraq reported that the investigative committee confirmed that the attacks targeting foreign vessels transporting dark oil since the tenth of this December were not launched from inside Iraqi territory.",
+    "by": "n8n"
+  },
   "2026-12-23-18urfjj-1imeuzj-90": {
     "sourceHash": "4ab0883a54849194313debc8a8969ec7a32e80f35a49726de8d13f9d8361e3aa",
     "english": "Breaking: Seven Palestinians are martyred in seven strikes launched by the Israeli army on the Gaza Strip since this morning\n\nPalestinian reports stated that 7 Palestinians were martyred as a result of a series of airstrikes carried out by the Israeli army on various areas in the Gaza Strip since the morning hours.",
@@ -293,11 +308,6 @@
   "2026-12-23-3sdcqi-9jifta-424": {
     "sourceHash": "8e4385d4412adebf118f0d3d44578b92ee85e2336ef982eab4f87074e10223ea",
     "english": "Breaking: Houthi advance on the Sabr fronts south of Taiz amid accusations of blocking the entry of medicine trucks\n\nMilitary confrontations continue in the vicinity of the city of Taiz in southwestern Yemen, with the Houthi group intensifying its attacks in parallel with an exchange of strikes with Saudi Arabia. The fiercest confrontations were concentrated on the Sabr fronts south of the city, along with the western and northern axes, amid intense artillery shelling and international warnings of the aggravation of the humanitarian crisis and the repercussions of escalation on civilians.",
-    "by": "n8n"
-  },
-  "w4528": {
-    "sourceHash": "69321b47ff7f504240cd001d9c07958484cc9c04ac32ba127cd515f99b916eb9",
-    "english": "Breaking: Israeli Prime Minister Gadi Eisenkot briefed coalition party leaders on the details of his meeting with the US president.\n\nEisenkot's office stated that immediately upon landing in Israel, he spoke with the heads of the coalition parties, namely Defense Minister Avigdor Lieberman, Foreign Minister Yair Lapid, Internal Security Minister Yair Golan, and Deputy Interior Minister Yaakov Asher, briefing them on the details of his meeting last night with US President Donald Trump.",
     "by": "n8n"
   },
   "w4525": {
@@ -973,41 +983,6 @@
   "2026-12-23-1dj2zok-1r5ipei-366": {
     "sourceHash": "9306df00bf9d9bcd31df7e9cfc856faef354c1e6e8db918f5b415cf31cf99c0f",
     "english": "Breaking: A gas tanker is damaged by a mine explosion in the Strait of Hormuz near the Sea of Oman.\n\nThe Iranian army navy announced that a natural gas tanker violating regulations collided with a naval mine near the eastern end of the Strait of Hormuz at the entrance to the Sea of Oman, causing a fire to break out on board.",
-    "by": "n8n"
-  },
-  "2026-12-23-5v0ijn-1nbk8a9-162": {
-    "sourceHash": "60c171d9f48f4b13140a52e7a039c2ec05a834f37e4e0e57c7e382cf76addec0",
-    "english": "Breaking: The Israeli army announces the arrest of about 240 Palestinians in the West Bank during 2026 on charges of incitement.\n\nThe Israeli army reported that the total number of detainees on charges of incitement since the beginning of the war has reached nearly 700 Palestinians.",
-    "by": "n8n"
-  },
-  "w4297": {
-    "sourceHash": "c5fd2cc1a739a712367249f443572ef271e7cf6585772e3b7ff7b5d6befc101f",
-    "english": "Breaking: The Iranian army navy in Iran announced the collision of a violating natural gas ship with a naval mine and its burning.\n\nThe incident occurred at the eastern end of the Strait of Hormuz at the entrance to the Sea of Oman, where the ship, which was involved in violations and carrying natural gas, collided with a naval mine, causing flames to ignite on it this afternoon.",
-    "by": "n8n"
-  },
-  "w4295": {
-    "sourceHash": "714d8fe86bf3e91beac42e6a7233c99d10ec1456ff4dbfd3cc3beff0b85eefe0",
-    "english": "Breaking: Israeli Prime Minister Gadi Eisenkot warns of serious repercussions if US military aid is halted in 2027.\n\nIsraeli Prime Minister Gadi Eisenkot affirmed, following his meeting with US President Donald Trump in Florida, that suddenly cutting off military aid would pose a major challenge to the army, noting that next year's military plans were drawn up on the assumption that it would continue. Reports indicated that the meeting witnessed differences over the Syrian file, as Trump is exerting pressure to withdraw from areas controlled by Israeli forces inside Syrian territory, and the US president also affirmed that there are no immediate plans for a military confrontation with Iran.",
-    "by": "n8n"
-  },
-  "w4293": {
-    "sourceHash": "114942f2626e0fa797184a1844b0047baf7d7bb51be9f5c1f8d9030cfb1d3d5c",
-    "english": "Breaking: Two people are killed in a US military strike targeting a boat in the Caribbean Sea.\n\nThe Guardian reported that the US military announced the killing of two people in an airstrike targeting a small boat on Tuesday, claiming it was operating within drug smuggling routes in the Caribbean Sea. The newspaper stated that this operation brings the death toll in similar strikes to at least 259 people since the beginning of US President Donald Trump's administration campaign against those it describes as \"narcoterrorists\" in September 2025. While the US president justifies these attacks as part of an \"armed conflict\" against drug cartels, this approach faces widespread legal and human rights criticism, as the administration faces lawsuits regarding the legality and effectiveness of these strikes, which opponents describe as extrajudicial killings.",
-    "by": "n8n"
-  },
-  "2026-12-23-1469vp5-ozggpx-1689": {
-    "sourceHash": "02728e1d6ea7e101d8e2edc8df0207b099c014ddc15e8a6de08123f21350f06c",
-    "english": "Trump on December 7, one day before Assad's flight and the liberation of Damascus, and before taking office as US President: In an unprecedented move, opposition fighters in Syria have taken full control of numerous cities in a highly coordinated offensive, and are now on the outskirts of Damascus, clearly preparing for a very big move to overthrow Assad. As for Russia, because it is heavily bogged down in Ukraine, and due to losing more than 600,000 troops there, it appears powerless to stop this literal sweep across Syria, a country it has protected for years. Here, former President Obama refused to uphold his commitment to protect the \"red line in the sand,\" so things completely unraveled, and Russia intervened. But now, and perhaps Assad himself too, they are being forced out, and this might actually be the best thing that could happen to them. Russia never got much use out of Syria anyway, other than making Obama look truly stupid. In any case, Syria is a mess, but it is no friend of ours, and the United States should have nothing to do with this. This is not our fight. Let things take their course. Do not intervene!\n\nTrump on December 7, one day before Assad's flight and the liberation of Damascus, and before taking office as US President: In an unprecedented move, opposition fighters in Syria have taken full control of numerous cities in a highly coordinated offensive, and are now on the outskirts of Damascus, clearly preparing for a very big move to overthrow Assad. As for Russia, because it is heavily bogged down in Ukraine, and due to losing more than 600,000 troops there, it appears powerless to stop this literal sweep across Syria, a country it has protected for years. Here, former President Obama refused to uphold his commitment to protect the \"red line in the sand,\" so things completely unraveled, and Russia intervened. But now, and perhaps Assad himself too, they are being forced out, and this might actually be the best thing that could happen to them. Russia never got much use out of Syria anyway, other than making Obama look truly stupid. In any case, Syria is a mess, but it is no friend of ours, and the United States should have nothing to do with this. This is not our fight. Let things take their course. Do not intervene!",
-    "by": "n8n"
-  },
-  "2026-12-23-x2kk6x-hidcnx-161": {
-    "sourceHash": "60722b4f4bc8e1762beb938971fc41b829d908821c25412b24338a5be0ec5561",
-    "english": "Breaking: The heads of Galatasaray, Fenerbahce, Besiktas and Trabzonspor call for a solidarity march with Gaza in Istanbul.\n\nThe heads of the four Turkish clubs called on their fans to participate in a march starting on the morning of next January 1 on the Galata Bridge in Istanbul, under the slogan \"Even if everyone remains silent, we will not remain silent,\" in expression of solidarity with the Gaza Strip.",
-    "by": "n8n"
-  },
-  "2026-12-23-6cl352-1imrwys-266": {
-    "sourceHash": "356a11e4fbb7747fc6b715416c0e89f6dcf9586a0d48788c86a9ac18c8fce25d",
-    "english": "Breaking: Israeli Prime Minister Gadi Eisenkot announces his agreement to a proposal by US President Donald Trump to begin dialogue with Syria.\n\nEisenkot stated that US President Donald Trump proposed during their meeting to push for dialogue between Israel and Syria, pointing out that the two parties have not yet agreed on a formula for the talks. Eisenkot explained to the US president that Israel wishes to maintain a security zone in Syria for the time being, but he stressed that Israel is not demanding any Syrian territory.",
     "by": "n8n"
   }
 }
