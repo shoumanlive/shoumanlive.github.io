@@ -275,6 +275,16 @@
     "sourceHash": "f2b5209049013a94d56409cb9b932f014e7e94792b8fb212241929ed10a8d5cf",
     "english": "Breaking: Two people injured, one critically, in an Israeli military drone strike in western Gaza City.\n\nReports say the strike targeted a group of Palestinians in the city’s Beach Camp, injuring two people."
   },
+  "w4277": {
+    "sourceHash": "bed71e5ff9384a44c0fda8ba05419c9ffcdd9a98d8bd1a9655f2993f00174ea1",
+    "english": "Breaking: Oil tanker suffers heavy damage after being targeted by a drone while heading to Fujairah port\n\nSources reported that the targeted vessel is named \"Wildebeest\" and sustained major damage as a result of the attack.",
+    "by": "n8n"
+  },
+  "2026-12-23-1vojkex-xxbitj-1225": {
+    "sourceHash": "f9ec86b6cf0b1cc27a9c75133f0b3ddbdec07efd732984223adedfd454ace17f",
+    "english": "Breaking: Israeli Prime Minister Gadi Eisenkot makes his first official visit to Washington\n\nReports indicated that during the visit Eisenkot declined US President Donald Trump's invitation to participate in the G20 summit, amid internal disagreements within the Israeli government regarding the cancellation of a potential attack on Iran. The reports stated that Trump emphasized during a 20-minute closed meeting that the decision on how to deal with the Hamas movement rests with Israel, announcing his support for disarming the movement, and ruled out any immediate plan to attack Iran, while Eisenkot announced the formation of a joint working group with the United States on the Iranian file.",
+    "by": "n8n"
+  },
   "w4279": {
     "sourceHash": "333d65e837af7b82a53673255ae30e054c0c72f2c3d98760d186b2e94258dc0f",
     "english": "Breaking: Diyala police command in Iraq denies military headquarters belonging to the Popular Mobilization Forces were bombed inside the governorate",
@@ -333,11 +343,6 @@
   "w4259": {
     "sourceHash": "f4e49c16e728d7a64872ef19a8669830d6e44b180eec286b6b6afae9d3974cc1",
     "english": "Breaking: The Syrian judiciary issues a death sentence against Major General Akram Salloum Al-Abdullah\n\nA Syrian court issued a death sentence against Major General Akram Salloum Al-Abdullah, the former commander of the military police and supervisor of Sednaya prison, after convicting him of the felony of complicity in torture leading to death.",
-    "by": "n8n"
-  },
-  "w4251": {
-    "sourceHash": "87df4ab4be4b982d1caf27696c093e4085c10aae8ea57c6ef2947e8165d36c30",
-    "english": "Breaking: French Foreign Minister Jean-Noël Barrot calls on the Israeli government to fulfill its commitments\n\nThe French Foreign Minister condemned the expansion of settlements in the West Bank, the restrictions imposed on the entry of humanitarian aid into the Gaza Strip, and the acts of violence committed by settlers in the West Bank, stressing that Paris has clearly conveyed these positions to the new government in Israel, which has pledged to make progress on these files.",
     "by": "n8n"
   },
   "w4252": {
@@ -998,21 +1003,6 @@
   "2026-12-23-1svaki7-1h37ncd-67": {
     "sourceHash": "240cea126af151dc1a8ef5c204f05cd3d40dc6ce1f301746c669fbc6250da1c9",
     "english": "Breaking: A Palestinian is martyred from wounds sustained in an Israeli strike on the city of Deir al-Balah in the central Gaza Strip.\n\nReports also indicated an airstrike by an Israeli drone targeting the al-Mawasi area north of the city of Khan Younis in the southern Gaza Strip.",
-    "by": "n8n"
-  },
-  "w3996": {
-    "sourceHash": "e687c12dbc6683d057e456c42bd544e27c3b611ac2172d42a6899497c67d9e51",
-    "english": "Breaking: At least ten people are killed in Russian missile attacks in Ukraine\n\nUkrainian authorities announced that Russia launched ballistic missiles at Ukraine, killing at least ten people, hours before the scheduled start of a Christmas truce.",
-    "by": "n8n"
-  },
-  "2026-12-23-m53c7k-12yq6vu-1353": {
-    "sourceHash": "4c7a2f5ca739dc0cbc3653568fd098fcf281026c5784d9bf60427e7d107e8c50",
-    "english": "Breaking: A Palestinian Health Ministry engineer is martyred in an attack in the central Gaza Strip.\n\nThe Gaza Health Ministry announced the martyrdom of engineer Attia Salem Abu Awwad, after he was targeted while heading to perform his professional duty at Al-Shifa Medical Complex, noting that this targeting comes less than 24 hours after the martyrdom of nurse Hayam Zammat, and holding the international community responsible for providing protection to medical crews.",
-    "by": "n8n"
-  },
-  "2026-12-23-138sq8o-174bk9s-729": {
-    "sourceHash": "5cdf0ceef49d34fa477814dafc7142cf391487d8dbd7959ac5d568371134dd9b",
-    "english": "Breaking: US President Donald Trump expects Israel to return land to Syria.\n\nUS President Donald Trump expressed confidence in reaching an understanding between Israel and Syria, following his meeting with Israeli Prime Minister Gadi Eisenkot at the Mar-a-Lago resort in Florida. Trump praised Syrian President Ahmed al-Sharaa, describing him as \"one of the great success stories in the Middle East,\" without specifying which lands he expects to be returned. For his part, US Envoy Thomas Barak stated that Washington wishes to resume negotiations between Syria and Israel under the new government.",
     "by": "n8n"
   }
 }
