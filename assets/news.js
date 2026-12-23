@@ -124,9 +124,11 @@
   // Dec 21, 2026: no photo = no picture box at all (no logo placeholder); the story shows as a clean text tile.
   function thumb(p, holder) {
     const box = el('div', '', 'thumb');
+    if(p.video)box.classList.add('video-thumb');
     if(!p.video)box.dataset.hideBroken='1';
     const fallback = el('div', '', 'news-media-fallback');
-    fallback.append(el('strong', p.video ? 'شاهد الفيديو' : 'صورة الخبر غير متاحة'), el('small', p.video ? 'الفيديو الأصلي' : 'شومان لايف'));
+    fallback.append(el('strong', p.video ? 'شاهد الفيديو' : 'صورة الخبر غير متاحة'));
+    if(!p.video)fallback.append(el('small','شومان لايف'));
     box.append(fallback);
     const media = window.shoumanStoryTools?.matchMedia(p,posts);
     if(media){image({photo:media.url},box);if(media.related)box.append(el('span','صورة من تغطية الخبر ذاته','news-media-credit'));}
