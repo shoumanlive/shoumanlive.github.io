@@ -1,0 +1,171 @@
+/* Shouman Live — Cinematic Studio 2.1
+   Visual-only layer: no data, publishing, network, auth, or player changes.
+   Uses existing approved app colors and responsive Arabic/English layouts. */
+html:root{
+  --studio-night:#090d14;
+  --studio-coal:#10151f;
+  --studio-red:#b81037;
+  --studio-soft:#ff91a8;
+  --studio-line:rgba(221,226,237,.13);
+}
+html:root .studio-opening{
+  position:relative;isolation:isolate;display:grid;
+  grid-template-columns:minmax(0,1.2fr) minmax(260px,.8fr);
+  align-items:center;min-width:0;min-height:clamp(330px,32vw,468px);
+  padding:clamp(24px,4.1vw,70px);margin:18px 0 17px;
+  color:#f8f8fb;background:
+    radial-gradient(ellipse 60% 100% at 80% 50%,rgba(184,16,55,.27),transparent 72%),
+    radial-gradient(ellipse 90% 130% at 10% 115%,rgba(53,67,91,.36),transparent 65%),
+    linear-gradient(112deg,#080b11 0%,#151a26 58%,#0a0c12 100%);
+  overflow:hidden;border:1px solid #56607180;border-radius:28px;
+  box-shadow:0 25px 80px #0007,inset 0 1px 0 #ffffff1a;
+  direction:inherit;
+}
+html:root .studio-opening::before{
+  content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;
+  background:repeating-linear-gradient(90deg,transparent 0,transparent 89px,#ffffff08 90px,#ffffff08 91px),
+    repeating-linear-gradient(0deg,transparent 0,transparent 89px,#ffffff06 90px,#ffffff06 91px);
+  mask-image:linear-gradient(90deg,#0002,#000c);
+}
+html:root .studio-opening::after{
+  content:"";pointer-events:none;position:absolute;inset:0;border-radius:inherit;
+  box-shadow:inset 0 0 0 1px #ffffff0b,inset 0 -55px 90px #060a1266;
+}
+html:root .studio-copy{position:relative;z-index:2;min-width:0;max-width:850px}
+html:root .studio-eyebrow{display:flex;align-items:center;flex-wrap:wrap;gap:10px;margin:0 0 18px;
+  font:800 clamp(11px,1vw,14px)/1.5 system-ui,sans-serif;letter-spacing:.18em;color:#f7c4cf}
+html:root .studio-eyebrow::before{content:"";width:7px;height:7px;flex:none;border-radius:50%;
+  background:#ff718e;box-shadow:0 0 0 5px #b8103730,0 0 22px #f52d62}
+html:root .studio-eyebrow small{color:#bac5d4;font-size:.82em;letter-spacing:.025em;font-weight:600}
+html:root .studio-copy h2{font-size:clamp(35px,5.2vw,77px);font-weight:900;line-height:1.14;
+  margin:0 0 14px;letter-spacing:-.045em;text-wrap:balance;color:#fff;border:0;padding:0}
+html:root .studio-copy h2 span,html:root .studio-copy h2 em{display:block}
+html:root .studio-copy h2 em{font-style:normal;color:#ff9ab0;
+  text-shadow:0 7px 40px #b8103760}
+html:root .studio-deck{font-size:clamp(14px,1.3vw,19px);max-width:560px;color:#c6cbd8;
+  line-height:1.8;font-weight:550;margin:0 0 23px}
+html:root .studio-actions{display:flex;align-items:center;flex-wrap:wrap;gap:10px}
+html:root .studio-actions a{
+  display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:46px;
+  border:1px solid #ffffff3b;border-radius:13px;padding:10px clamp(14px,1.5vw,21px);
+  color:#fff;background:#ffffff12;letter-spacing:0;font-size:clamp(14px,1.1vw,17px);
+  font-weight:800;transition:transform .22s ease,background .22s ease,border-color .22s ease
+}
+html:root .studio-actions a:first-child{border-color:#d62b55;background:linear-gradient(140deg,#b81037,#831331);
+  box-shadow:0 7px 24px #b8103744}
+html:root .studio-actions a:focus-visible{outline:2px solid #ffd0dd;outline-offset:3px}
+html:root .studio-actions a:hover{background:#ae2047;border-color:#ff9db5;transform:translateY(-2px)}
+html:root .studio-art{position:relative;z-index:1;display:grid;place-items:center;height:310px;
+  min-width:0;perspective:800px;overflow:visible}
+html:root .studio-ring{position:absolute;width:min(28vw,310px);height:min(28vw,310px);min-width:215px;min-height:215px;
+  border-radius:50%;border:1px solid #e2a2b840;box-shadow:0 0 55px #a8123740,inset 0 0 65px #b8103730;
+  transform:rotate(-12deg) rotateX(56deg)}
+html:root .studio-ring:nth-child(2){width:min(36vw,390px);height:min(36vw,390px);border-color:#f0afc01e;
+  transform:rotate(25deg) rotateX(62deg)}
+html:root .studio-ring:nth-child(3){width:min(20vw,200px);height:min(20vw,200px);border-color:#ffffff24;
+  transform:rotate(58deg) rotateX(56deg)}
+html:root .studio-monogram{position:relative;display:flex;flex-direction:column;text-align:center;
+  align-items:center;justify-content:center;gap:4px;line-height:1;color:#f6f5f8;
+  filter:drop-shadow(0 10px 28px #0009)}
+html:root .studio-monogram b{font:900 clamp(23px,3.4vw,47px)/1 system-ui,sans-serif;
+  letter-spacing:.11em;color:#f9f8fb}
+html:root .studio-monogram strong{font:950 clamp(56px,8vw,108px)/.9 system-ui,sans-serif;
+  color:#f05579;letter-spacing:-.08em;transform:translateX(-.04em)}
+html:root .studio-monogram small{font:700 12px/1.5 system-ui,sans-serif;
+  letter-spacing:.33em;color:#d4aab7;margin-top:11px}
+html:root .studio-trace{position:absolute;bottom:14px;inset-inline-end:24px;display:flex;gap:7px;align-items:center;
+  color:#aeb6c4;font:700 10px/1.5 system-ui,sans-serif;letter-spacing:.17em}
+html:root .studio-trace::before{content:"";width:32px;height:1px;background:#e34a75}
+html:root .hero{grid-template-columns:minmax(0,.95fr) minmax(0,2.2fr) minmax(0,.95fr);
+  grid-template-areas:"spotlight broadcast program";align-items:stretch;gap:clamp(12px,1.2vw,18px)}
+html:root .hero #live{grid-area:broadcast;min-width:0;border:1px solid #8b4660;
+  border-radius:24px;background:#090e17;box-shadow:0 15px 45px #0005,0 0 0 4px #b8103715}
+html:root .hero .highlights{grid-area:spotlight}
+html:root .hero .lineup{grid-area:program}
+html:root .studio-player-strip{display:flex;justify-content:space-between;gap:8px;align-items:center;
+  flex-wrap:wrap;padding:10px 14px;min-height:43px;background:#111925;color:#e9d8de;
+  border-bottom:1px solid #ffffff19;font:800 12px/1.5 system-ui,sans-serif;letter-spacing:.04em}
+html:root .studio-player-strip .studio-player-name{color:#f8f8f8;font-size:13px;letter-spacing:.04em}
+html:root .studio-player-strip .studio-player-mode{color:#ce859a;font-size:11px;font-weight:700}
+html:root .hero #live.is-live{border-color:#ed527c;box-shadow:0 0 0 4px #b8103729,0 22px 60px #740c2740}
+html:root .hero #live.is-live .studio-player-mode{color:#fff}
+html:root .hero #live.is-live .studio-player-mode::before{content:"● ";color:#f86b8b}
+html:root .hero #live .screen{min-height:clamp(340px,30vw,525px);
+  background:radial-gradient(ellipse at center,#263348,#060a12 78%)}
+html:root .hero #live .screen img{object-fit:contain}
+html:root .hero .panel{border-radius:22px;border-color:#434b5c;background:linear-gradient(155deg,#222a36,#121924)}
+html:root .hero .panel h2{min-height:49px;padding-inline:16px;color:#f5f1f2;background:#1d2430;
+  border-bottom:1px solid #ffffff1b;font-size:clamp(15px,1.25vw,20px)}
+html:root .hero .panel :is(#lead a,#playlist a){transition:background .2s ease;padding-block:12px;border-color:#ffffff14}
+html:root .hero .panel :is(#lead a,#playlist a):hover{background:#a41a3c19}
+html:root .hero .panel .thumb{border-radius:9px}
+html:root .hero #live .channels{min-height:52px;padding:7px;gap:6px;background:#161f2d;border-color:#b81037}
+html:root .hero #live .channels a{border:1px solid #ffffff1b;border-radius:10px;padding:9px 7px}
+html[lang=ar]:root main.wrap>.studio-opening{order:2}
+html:root main.wrap>.deck{margin-block:clamp(24px,3vw,44px) 13px}
+html:root .rail #stories>article:first-child{border-color:#835169;box-shadow:0 12px 35px #0004}
+html:root .rail #stories>article:first-child .thumb{overflow:hidden}
+html:root .rail #stories>article:first-child .thumb img{object-fit:cover}
+html:root .editorial-feature{background:linear-gradient(125deg,#1d2635,#131824);border-color:#6a4051}
+html[lang=en]:root main.wrap>.studio-opening{margin-top:20px}
+html[lang=en]:root .hero#watch{grid-template-areas:"broadcast program";grid-template-columns:minmax(0,2fr) minmax(0,.82fr);
+ gap:16px;align-items:stretch}
+html[lang=en]:root .hero#watch>div{grid-area:broadcast;border-radius:24px;background:#121925;
+ border:1px solid #73465b;padding:14px;min-width:0;box-shadow:0 12px 36px #0004}
+html[lang=en]:root .hero#watch>aside{grid-area:program;border-radius:22px;background:#202631}
+html[lang=en]:root .hero#watch #stage{height:clamp(365px,35vw,555px);border-radius:17px}
+html[lang=en]:root .hero#watch .studio-player-strip{margin:-14px -14px 12px;border-radius:24px 24px 0 0}
+html[lang=en]:root .hero#watch h1{color:#f5f5f4;font-size:clamp(19px,1.8vw,27px);margin:12px 0}
+html[lang=en]:root .hero#watch:has(#stage em)>div{border-color:#e7517d;box-shadow:0 18px 48px #b810374a}
+@media(prefers-reduced-motion:no-preference){
+ html:root .studio-ring:first-child{animation:studio-drift 18s ease-in-out infinite alternate}
+ html:root .studio-ring:nth-child(2){animation:studio-drift-reverse 23s ease-in-out infinite alternate}
+}
+@keyframes studio-drift{from{transform:rotate(-12deg) rotateX(56deg)}to{transform:rotate(25deg) rotateX(62deg)}}
+@keyframes studio-drift-reverse{from{transform:rotate(25deg) rotateX(62deg)}to{transform:rotate(-10deg) rotateX(60deg)}}
+@media(max-width:1150px){
+ html:root .hero{grid-template-columns:repeat(2,minmax(0,1fr));
+  grid-template-areas:"broadcast broadcast" "spotlight program"}
+ html:root .hero #live .screen{min-height:clamp(315px,48vw,490px)}
+}
+@media(max-width:800px){
+ html:root .studio-opening{grid-template-columns:1fr;min-height:330px;padding:clamp(22px,5vw,38px);margin:12px 0}
+ html:root .studio-copy{max-width:620px}
+ html:root .studio-art{position:absolute;inset-inline-end:-65px;top:8px;height:100%;width:70%;opacity:.32;pointer-events:none}
+ html:root .studio-copy h2{font-size:clamp(36px,8vw,55px)}
+ html:root .studio-deck{max-width:475px}
+ html[lang=en]:root .hero#watch{grid-template-columns:1fr;grid-template-areas:"broadcast" "program"}
+ html[lang=en]:root .hero#watch #stage{height:clamp(320px,58vw,490px)}
+}
+@media(max-width:760px){
+ html[lang=ar]:root main.wrap>.hero{order:2;margin-top:0}
+ html[lang=ar]:root main.wrap>.studio-opening{order:1}
+ html[lang=ar]:root main.wrap>.ticker{order:0}
+ html[lang=ar]:root main.wrap>.deck{order:3}
+ html[lang=ar]:root main.wrap>.rail{order:4}
+ html[lang=ar]:root main.wrap>#more-news{order:5}
+ html:root .hero{grid-template-columns:1fr;grid-template-areas:"broadcast" "spotlight" "program"}
+ html:root .hero #live .screen{min-height:clamp(235px,57vw,395px)}
+ html:root .studio-opening{border-radius:21px;min-height:310px;padding:25px 19px}
+ html:root .studio-opening::before{opacity:.65}
+ html:root .studio-copy h2{font-size:clamp(34px,9vw,51px)}
+ html:root .studio-eyebrow{font-size:10px;letter-spacing:.1em;gap:8px;margin-bottom:15px}
+ html:root .studio-deck{font-size:14px;max-width:340px;margin-bottom:19px}
+ html:root .studio-art{opacity:.21;inset-inline-end:-125px}
+ html:root .studio-actions{gap:8px}
+ html:root .studio-actions a{min-height:43px;padding:9px 12px;font-size:13px}
+ html:root .studio-trace{display:none}
+ html:root .hero .panel{border-radius:16px}
+ html:root .hero .panel h2{font-size:18px}
+ html:root .hero #live{border-radius:18px}
+ html:root .studio-player-strip{padding:8px 12px;min-height:39px}
+ html[lang=en]:root .hero#watch #stage{height:clamp(270px,70vw,410px)}
+}
+@media(max-width:370px){
+ html:root .studio-copy h2{font-size:32px}
+ html:root .studio-opening{padding:20px 16px;min-height:290px}
+ html:root .studio-eyebrow small{display:none}
+}
+@media(prefers-reduced-motion:reduce){
+ html:root .studio-actions a{transition:none;transform:none!important}
+}
