@@ -275,6 +275,31 @@
     "sourceHash": "f2b5209049013a94d56409cb9b932f014e7e94792b8fb212241929ed10a8d5cf",
     "english": "Breaking: Two people injured, one critically, in an Israeli military drone strike in western Gaza City.\n\nReports say the strike targeted a group of Palestinians in the city’s Beach Camp, injuring two people."
   },
+  "2026-12-23-z0nvc5-z6p95f-37": {
+    "sourceHash": "b52c9f80102088ba8966fbc69501e2319e2f547d86f1b2110796288a7e1ff80c",
+    "english": "Breaking: Multiple explosions heard in the Strait of Hormuz",
+    "by": "n8n"
+  },
+  "x-2135722129467310388": {
+    "sourceHash": "dadb277d84cab42e5594c8d9c15874cf46525d4dd118ea3c3be38455340a75ac",
+    "english": "Breaking: Tucker Carlson announced that US Secretary of War Pete Hegseth is pushing for a radical escalation in the war with Iran.\n\nDuring a multi-hour meeting today in Mar-a-Lago with Israel's new prime minister, Gadi Eisenkot, Hegseth strongly called for targeting Iranian civilian energy infrastructure. The attacks proposed by Hegseth would take place within the next ten days, before the Democratic Congress is sworn in on January 3.",
+    "by": "n8n"
+  },
+  "2026-12-23-3uzkae-1w7z01o-157": {
+    "sourceHash": "ecbbecbd43000f836918642825892304f10e5ca4e900eb93b5f11085fdb30ea8",
+    "english": "Breaking: Israeli Prime Minister Gadi Eisenkot rules out turning Turkey into an enemy",
+    "by": "n8n"
+  },
+  "w4159": {
+    "sourceHash": "0082c1cf32dee3dac4c0de9ed275d424d571a8209cb7a919b2540355e9907116",
+    "english": "The Ukrainian Interior Ministry announces the suspension of traffic on all bridges of the capital, Kyiv, following a Russian ballistic attack",
+    "by": "n8n"
+  },
+  "2026-12-23-1u8byl-nus30b-668": {
+    "sourceHash": "7ccf79de111cafcd61100c6924a7c26ca7754c1ac56fc0804231f6c0e6d0cfad",
+    "english": "Breaking: A Knesset member demands stopping the appointment of MK Ahmad Tibi as head of the Health Committee.\n\nOtzma Yehudit MK Limor Son Har-Melech, along with 15 other MKs, submitted an urgent letter to the prime minister, the Knesset speaker, and the legal adviser, demanding that Tibi be prevented from assuming the chairmanship of the committee. The MK justified her request by citing concerns regarding access to sensitive information, accusing Tibi of past positions towards the Israeli army and the Hamas movement.",
+    "by": "n8n"
+  },
   "w4154": {
     "sourceHash": "202178a72cd868e38efcd3a65d3e2b5eec9a0adc2a391201b715395044001cf6",
     "english": "Breaking: Large fire breaks out following a fuel tanker explosion at a station in Iraq's Duhok governorate\n\nReports indicated an explosion occurred in a fuel tanker inside a gas station in Duhok governorate, leading to a large fire at the site.",
@@ -963,41 +988,6 @@
   "2026-12-23-6h2o0x-1h356jp-145": {
     "sourceHash": "656cea5214e9e1e62a1b3bfa45eac72d17dd340e99e99d6d31b503c5e190c938",
     "english": "Breaking: Israeli Prime Minister Gadi Eisenkot announces joint decision with the United States to prevent Iran from developing chemical weapons",
-    "by": "n8n"
-  },
-  "w3855": {
-    "sourceHash": "7768569181f74c478c7629873acd8eac38a45a8f0bb62503a63f042d4085fc66",
-    "english": "Breaking: 12 people killed in Pakistani army airstrikes on eastern Afghanistan homes\n\nThe Afghan Taliban government said the raids targeted three homes at dawn on Wednesday, killing 12 people and wounding about 20 others, noting that most of the victims were women and children.",
-    "by": "n8n"
-  },
-  "2026-12-23-nkw42o-185x3wu-130": {
-    "sourceHash": "4988bfb2a4d7e5df3a7c782fcc98eb0bd5d76e472a5ac54ff3b8dfa913dc1585",
-    "english": "Breaking: US President Donald Trump says Israel will withdraw from Syrian territory\n\nPresident Donald Trump told Israeli Prime Minister Gadi Eisenkot that Syria is seeing an improvement in its situation, adding that it wants Israeli forces to pull out of its territory.",
-    "by": "n8n"
-  },
-  "w3849": {
-    "sourceHash": "667e99da57e4dbe360cc678554a41f52343dacd54911a746156468ac923bdfbd",
-    "english": "Breaking: Dollar steadies near 21‑month high ahead of US inflation data\n\nThe U.S. dollar remains stable amid limited trading due to holidays, while investors await inflation figures that could provide decisive signals on the Federal Reserve’s monetary policy direction.",
-    "by": "n8n"
-  },
-  "2026-12-23-4oyyxh-1mz6ny5-85": {
-    "sourceHash": "5e729761ccb0ffe1673e536b10588f15c49baf5cfef7625dbc373ff4947a2e13",
-    "english": "Breaking: Palestinian martyr after Israeli army strike in Nuseirat camp in central Gaza Strip\n\nPalestinian Muhammad Fathi al-Hafi was martyred after a bombing that hit the Abu Sarar roundabout in Nuseirat camp in central Gaza Strip.",
-    "by": "n8n"
-  },
-  "2026-12-23-ku0tl-1slo16j-83": {
-    "sourceHash": "34824ee59bb41b493dbbacf62ad4991a64841654e4d162959cf9ec8f285395c3",
-    "english": "Breaking: Israeli settlers close the northern entrance to the city of Salfit in the West Bank and assault Palestinian vehicles\n\nElder settlers began closing the northern entrance to the city with stones and proceeded to assault passing Palestinian civilian vehicles in the area.",
-    "by": "n8n"
-  },
-  "2026-12-23-1frvdxe-l02uag-146": {
-    "sourceHash": "f4117f369b279e18dd219832a8cd78b9d09186a2747ba628c732fa56fb4daab5",
-    "english": "Breaking: Former Lebanese president accuses court ruling on Beirut port blast of covering up settlement\n\nHe said the indictment related to the Beirut port explosion covered up a political settlement that traded the blood of martyrs and victims, considering himself a target of the ruling.",
-    "by": "n8n"
-  },
-  "2026-12-23-ov74nv-wu3s91-147": {
-    "sourceHash": "3805002b12dc86d6f0f84a77fed9e75e25c7337e60640b0d9496587fa1aff971",
-    "english": "Breaking: Israeli Prime Minister Gadi Eisenkot plans meeting with opposition leader Benjamin Netanyahu\n\nThe move follows remarks by US President Donald Trump, with Eisenkot aiming to raise a specific question during the anticipated meeting.",
     "by": "n8n"
   }
 }
