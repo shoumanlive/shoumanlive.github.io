@@ -275,6 +275,21 @@
     "sourceHash": "f2b5209049013a94d56409cb9b932f014e7e94792b8fb212241929ed10a8d5cf",
     "english": "Breaking: Two people injured, one critically, in an Israeli military drone strike in western Gaza City.\n\nReports say the strike targeted a group of Palestinians in the city’s Beach Camp, injuring two people."
   },
+  "2026-12-23-1femeee-pp7mj8-606": {
+    "sourceHash": "23301abdcfe475731cc7f967ab099b7f7d95deba39a2e203be727e1efd33ff7d",
+    "english": "Breaking: Evacuation of 43 Palestinians from Gaza to France and discussion of developments between Macron and Abbas\n\nFrench foreign minister Jean-Noël Barrot announced the evacuation of 43 Palestinians from Gaza to France during a visit to the Karem Abu Salem crossing. Meanwhile, Palestinian President Mahmoud Abbas discussed the latest regional developments in a phone call with French President Emmanuel Macron, saying he hoped the formation of a new government in Israel would speed up the implementation of UN Security Council Resolution 2803 on a ceasefire in Gaza.",
+    "by": "n8n"
+  },
+  "w4822": {
+    "sourceHash": "7280f7a06062ce3f1b1aa9624f3c6dee721453d99d0b677cb14325a31c8b1c3d",
+    "english": "Breaking: Aramco Saudi Arabia works on repairing a distillation unit at Ras Tanura refinery\n\nRepair work at the Ras Tanura refinery is expected to continue until mid‑January 2027, amid reports that attacks on Saudi energy infrastructure have increased uncertainty over fuel oil supplies.",
+    "by": "n8n"
+  },
+  "w4771": {
+    "sourceHash": "27b640bf83dae65f9a527de6a6bb7bad7b0cfbf1da554ff325ceb6ae7ea5aaa1",
+    "english": "Breaking: Foreign oil tanker targeted near Basra port in Iraq\n\nFootage showed a foreign oil tanker being targeted in the vicinity of Basra port in southern Iraq.",
+    "by": "n8n"
+  },
   "w4811": {
     "sourceHash": "d6748e2225d8a95268d4f11498191650c2767f3f5cc02f521302d2a49c3d2d82",
     "english": "Breaking: Afghan defence ministry says its forces carried out airstrikes targeting Pakistani intelligence and armed groups in Khyber Pakhtunkhwa\nJust now | Afghan defence ministry: Our forces carried out airstrikes that targeted Pakistani intelligence and armed groups in the Khyber Pakhtunkhwa region of Pakistan\nAfghanistan Pakistan",
@@ -348,6 +363,46 @@
   "w4797": {
     "sourceHash": "cc7e20f5d9e8e33e75814d182efbd30407d4a8d7b97a49c935ebbdc002569208",
     "english": "Breaking: US court blocks Trump administration plan to deport thousands of Somali refugees\nA federal judge issued an order halting the implementation of the Trump administration's plan to remove thousands of Somali refugees from the United States.",
+    "by": "n8n"
+  },
+  "w4798": {
+    "sourceHash": "bb5344ee14a62086df1bc0088412e6ac4286c3426824af157a2f62d99a2140df",
+    "english": "Breaking: UN prepares to approve appointment of Catherine Pollard as interim Secretary‑General\n\nThe United Nations is set to give its final approval today, Wednesday, for UN official Catherine Pollard to lead the organization as interim Secretary‑General.",
+    "by": "n8n"
+  },
+  "w4800": {
+    "sourceHash": "a9d4709ba7cbf664726e672c1032b748703a56e6819bcf0c76684b6e11e421b8",
+    "english": "Breaking: UN General Assembly appoints Catherine Pollard as acting Secretary‑General\n\nThe UN General Assembly has appointed Catherine Pollard as acting Secretary‑General for two months, starting 1 January 2027, making her the first woman to head the organization in its history.",
+    "by": "n8n"
+  },
+  "w4801": {
+    "sourceHash": "69d348651750e08766aae066490bd63eb33677c64cf99cd65d4002a39cd6d660",
+    "english": "Breaking: US President Donald Trump signs comprehensive agriculture law delaying food‑aid cuts\n\nThe New York Times reported that President Donald Trump intends to sign a massive spending bill after lawmakers agreed to postpone the cuts to food‑stamp programs (SNAP) that Republicans had led. He is also expected to sign an executive order aimed at combating fraud in those programs.",
+    "by": "n8n"
+  },
+  "w4802": {
+    "sourceHash": "629064b0ff716f59d837f5c3d620685769f98152afaf8019555560b358cfcae9",
+    "english": "Breaking: Russian President Vladimir Putin expects Russian economy to remain stable through 2027\n\nPutin said that despite current challenges, the trajectory of the Russian economy gives reasons to be confident of its continued stability through 2027 and beyond.",
+    "by": "n8n"
+  },
+  "w4793": {
+    "sourceHash": "52992cf8c9b678e715824fb09621860e6f2e656d02e912e91251ad7687d88ba9",
+    "english": "Breaking: Reserve soldiers in the Israeli army rebuke Knesset member during field meeting\n\nReserve soldiers from the Golani Brigade sharply criticized Knesset member Sharon Shiri of the governing coalition, expressing their refusal to have him among them and demanding his departure, amid rising political tension inside Israel.",
+    "by": "n8n"
+  },
+  "w4794": {
+    "sourceHash": "202ccb84803fc75727435ccde022e09bd66fd7aa712a8964e38097088e83470c",
+    "english": "Breaking: Gaza Health Ministry director accuses Israel of genocide in the Strip\n\nThe official said what is happening at Al‑Rantisi Hospital constitutes a humanitarian disaster amid a lack of medical alternatives, warning that the shutdown of the central oxygen plant threatens the lives of newborns in intensive‑care units. He accused Israeli authorities of deliberately blocking fuel and essential supplies, calling on international organisations and the Peace Council to pressure for aid entry.",
+    "by": "n8n"
+  },
+  "w4796": {
+    "sourceHash": "ab7e2760fa5c51b822a24e0cbe3f6317ffb16cfa6150d1f2c52d59e9a6dd0b8b",
+    "english": "Breaking: UN Secretary‑General Antonio Guterres: about 1.4 million people in Gaza face cold and rain in tents, infant deaths from hypothermia\n\nUN Secretary‑General Antonio Guterres said roughly 1.4 million people in Gaza are confronting cold and rain inside tents, and newborn infants are dying from hypothermia.",
+    "by": "n8n"
+  },
+  "w4790": {
+    "sourceHash": "b2ad2eb7df67b49ba9b4ff8318fe3f9c537a6b2ddcc3581e4ac4fdf92b394814",
+    "english": "Breaking: Clashes resume between security forces and Hezbollah supporters near the government palace in Beirut\n\nLebanese media reports say Hezbollah supporters set off firecrackers around the government palace in Beirut as clashes with security forces flared again.",
     "by": "n8n"
   },
   "x-2135791637536416100": {
@@ -948,26 +1003,6 @@
   "w4572": {
     "sourceHash": "9eb4dc57622fe085ea69badff6cfa8eea95bee83a9c937a277ac216c4823614b",
     "english": "Breaking: Iranian Revolutionary Guard says four oil tankers caught fire near Strait of Hormuz\n\nOfficial Iranian media reported that the Guard claimed the tankers were involved in unauthorized oil transport and caught fire after hitting mines on Wednesday near the Strait of Hormuz.",
-    "by": "n8n"
-  },
-  "w4574": {
-    "sourceHash": "63ff49957a0502c10aa0b133c24def3f3a0fabfefd9a83be159571b53b9bd38f",
-    "english": "Breaking: Human Rights organization Hind Rajab files criminal complaint in Argentina against Israeli youth for involvement in southern Lebanon war\n\nThe Wallah site reported that the organization expanded its actions against Israeli army soldiers, noting that this is the first complaint of its kind and marks the first step in a series of future complaints focusing on the war on the northern front.",
-    "by": "n8n"
-  },
-  "w4575": {
-    "sourceHash": "d5e5adeece31681caee86e31e03c438072664035dc9595634295bce3b6a4a2dd",
-    "english": "Breaking: MP Ahmed al‑Tibi elected chair of Knesset health committee\n\nAl‑Tibi’s election came after right‑wing blocs in the Knesset failed to block it.",
-    "by": "n8n"
-  },
-  "w4576": {
-    "sourceHash": "4435146fc2aebc9ff787c25b8716c6b22b6b0a9cd0a43d1dc4e5bf630e02ac14",
-    "english": "Breaking: Finnish Air Force chief says drone shot down in Finnish airspace entered from Russia\n\nThe Finnish Air Force chief stated that the unmanned aircraft intercepted over Finnish airspace had come from Russian territory.",
-    "by": "n8n"
-  },
-  "2026-12-23-ggp2lm-1jqbcwc-152": {
-    "sourceHash": "7daf9b5c3b7eb7a9fd31a10200408cd9c200656543889eccb8ec8a95a3ba1ecf",
-    "english": "Breaking: US Central Command chief tells Israeli officials of Washington's plan to cut forces in the Middle East\n\nReports said the US Central Command chief (Centcom) informed senior Israeli officials of this approach, amid ongoing debate over a possible attack on Iran",
     "by": "n8n"
   }
 }
