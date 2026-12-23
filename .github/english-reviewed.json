@@ -275,6 +275,16 @@
     "sourceHash": "f2b5209049013a94d56409cb9b932f014e7e94792b8fb212241929ed10a8d5cf",
     "english": "Breaking: Two people injured, one critically, in an Israeli military drone strike in western Gaza City.\n\nReports say the strike targeted a group of Palestinians in the city’s Beach Camp, injuring two people."
   },
+  "2026-12-23-1ykelof-1houcmv-105": {
+    "sourceHash": "9b1c03c30ef1942fdaf92d7966c48b94651e77b65af3178ea2d9033eb1df63ed",
+    "english": "Breaking: US President Donald Trump threatens Iran with \"ending the matter\" if it does not comply with good conduct\n\nPresident Donald Trump said Iran has reached \"the end of the road,\" expressing his hope that it will adhere to what he described as good conduct, while warning that he would end the matter if it does not happen.",
+    "by": "n8n"
+  },
+  "w4792": {
+    "sourceHash": "ab1bea32c26ea4fdfc7dae712f13fc4d42fda723ff362c62610daadda3a65858",
+    "english": "Breaking: Groundwater seepage floods displaced persons' tents in al-Mawasi area of Khan Younis, southern Gaza Strip\n\nDisplaced residents in the area said groundwater began seeping from underground into the tents, damaging their property and personal belongings.",
+    "by": "n8n"
+  },
   "w4760": {
     "sourceHash": "76ae79e82ee6635afaa229b60e59b6a95fa3220b50cddbe557237daa44ce6823",
     "english": "White House shares festive photo of Donald and Melania Trump\nThe White House posted a new photo of President Donald Trump and his wife Melania for Christmas, showing the couple in an elegant festive outfit amid decorations and Christmas trees inside the White House, and attached the caption: “Merry Christmas from President Donald Trump and First Lady Melania Trump”",
@@ -988,31 +998,6 @@
   "w4605": {
     "sourceHash": "f935b44957aa76fe896715849666864c233159618b6b2dcb265c092a623908b0",
     "english": "Breaking: Israeli Prime Minister Gadi Eisenkot says Iran seeks to develop non‑conventional capabilities alongside its nuclear program\n\nEisenkot told Israel's Channel 12 that the Iranian attempts constitute a dangerous development.",
-    "by": "n8n"
-  },
-  "w4606": {
-    "sourceHash": "55303bd371dcee91318a4903c37183a7d3b13264f6f3ad1fc1243c315a3b5064",
-    "english": "Breaking: Israeli Prime Minister Gadi Eisenkot warns of heavy price for use of non‑conventional weapons\n\nEisenkot told Channel 12 that Israel will work to neutralize any non‑conventional weapon and that anyone who attempts to use one will face a steep price.",
-    "by": "n8n"
-  },
-  "w4603": {
-    "sourceHash": "73bcb516977eccab49884492864810ad013d683742aee247165bfc3f97de0617",
-    "english": "Breaking: Israeli Defense Minister sets closing of battle fronts as central goal\n\nDefense Minister Avigdor Lieberman said his central objective is to close battle fronts, starting with Gaza, then Lebanon and Syria.",
-    "by": "n8n"
-  },
-  "w4600": {
-    "sourceHash": "88b92131ad97a290398b7cdfbb5129a40ae2c5c2ce0fd58cc324a03f6cc61a11",
-    "english": "Breaking: Ukrainian Foreign Minister Andriy Septyuk says Red Cross mission compound in central Kyiv hit by Russian strike\n\nThe minister said the strike caused severe damage to one building and confirmed no staff were injured.",
-    "by": "n8n"
-  },
-  "2026-12-23-1eb9p3b-1uesj6t-359": {
-    "sourceHash": "a29eed1735a1b6d00943c578fa5fa04c6d487e9e1f2e19184a2f46ba5acf3f7e",
-    "english": "Breaking: Israeli Prime Minister Gadi Eisenkot and US President Donald Trump agree on red lines toward Iran\n\nSources told Channel 12 in Israel that the red lines include Iran's development of chemical weapons or warheads, and enrichment of uranium to 90%, noting that crossing these lines could trigger a military attack. Sources also quoted Eisenkot as saying that Iran's attempt to develop non‑conventional capabilities is a serious development, confirming that Israel will work to neutralize these capabilities, and that anyone who uses them will pay a high price.",
-    "by": "n8n"
-  },
-  "w4594": {
-    "sourceHash": "5cff6a71e8f96150521ff6a4d8ca7f08fc1fed656e98cb4712935b093ca11c6e",
-    "english": "Breaking: Israeli Defense Minister Avigdor Lieberman calls for trial of opposition leader Benjamin Netanyahu\n\nLieberman demanded that Netanyahu be tried, claiming he was ready to sacrifice hundreds of soldiers and civilians to save himself.",
     "by": "n8n"
   }
 }
