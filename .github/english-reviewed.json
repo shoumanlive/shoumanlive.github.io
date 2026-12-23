@@ -275,6 +275,26 @@
     "sourceHash": "f2b5209049013a94d56409cb9b932f014e7e94792b8fb212241929ed10a8d5cf",
     "english": "Breaking: Two people injured, one critically, in an Israeli military drone strike in western Gaza City.\n\nReports say the strike targeted a group of Palestinians in the city’s Beach Camp, injuring two people."
   },
+  "w4696": {
+    "sourceHash": "a5737249ce51bc7b1e15d3ec6eaff3f64e5fed65b96c18ef9a2f0ce0e4ca6853",
+    "english": "Breaking: Russian defence minister Andrei Belousov inspects “North” forces and reviews their offensive operations\n\nThe Russian defence ministry said Minister Belousov reviewed the progress of Russian troops toward the Ukrainian city of Sumy and efforts to expand the security zone along the border between the two countries.",
+    "by": "n8n"
+  },
+  "w4695": {
+    "sourceHash": "9ec714b66f9d7b650f6b19faa96d6829c092e3cc4f172b7e9b82fb3c62ce2af4",
+    "english": "Breaking: EU and Israel set roadmap for normalising relations under new government\n\nThe EU said it welcomed the “tangible” steps taken by Israeli Prime Minister Gadi Eisenkot on regional peace and dealing with settler violence, noting an end to years of tension that prevailed during opposition leader Benjamin Netanyahu’s tenure as prime minister.",
+    "by": "n8n"
+  },
+  "w4692": {
+    "sourceHash": "599d1e4e58de41eb602eb6bd3378e5620e7b66d9f15b3d99cc1dadb0807b0619",
+    "english": "Breaking: Drone explosion near the town of Meivdon in southern Lebanon",
+    "by": "n8n"
+  },
+  "w4691": {
+    "sourceHash": "ee69e9595dc95a6e6d393a247b491325fab9927e012c0961fe9fac5373bcaa9e",
+    "english": "Breaking: Israeli Prime Minister Gadi Eisenkot to formulate a new national security strategy in the coming period",
+    "by": "n8n"
+  },
   "2026-12-23-o9gop0-xld9ie-106": {
     "sourceHash": "54046207a8cccce6fb2897cbad46ad91aedd4ede7b88ebee6ae2500edf0dff74",
     "english": "Breaking: Martyred 26 soldiers from Yemen's government forces in Saudi-led coalition airstrike in Taiz\n\nReports said the Saudi-led coalition's air force mistakenly bombed government troops as they withdrew from positions in the Sabir area of Taiz, Yemen, resulting in the martyrdom of 26 of them.",
@@ -338,11 +358,6 @@
   "w4664": {
     "sourceHash": "c62ed75b2eb2f16f849997b3330729e5a9cfc6497a67ccfe3ab60a9072193c0d",
     "english": "Breaking: Israeli army conducts military training on Mount Sheik on Thursday morning\n\nThe Israeli army said the training will involve security forces, police, fire brigades and medical services, and will include scenarios for evacuating the tourist site, confirming that there is no security incident.",
-    "by": "n8n"
-  },
-  "w4661": {
-    "sourceHash": "312aee68afe119f42b4b36bc53ed1751393b30fe830d5b6366fb7c1aa43aa2d0",
-    "english": "Breaking: Israeli Prime Minister Gadi Eisenkot insists on a security zone in Syria and rules out meeting Erdogan\n\nEisenkot said he responded to US President Donald Trump's request to hold talks with Damascus, while Trump said Israel will eventually withdraw.",
     "by": "n8n"
   },
   "w4663": {
@@ -928,81 +943,6 @@
   "w4468": {
     "sourceHash": "5760d88b36ae9680929a1c393ac409ef8f8164caf0e5d6547201a2616ef3ed21",
     "english": "Breaking: Five trucks loaded with cooking gas enter the Gaza Strip and are distributed to about nine thousand eight hundred beneficiaries\n\nThe Petroleum Authority in the Gaza Strip announced on Wednesday the entry of five trucks loaded with cooking gas to distribute the quantity to those listed under the December 21 list for the categories of ten-kilogram cylinders and twelve-kilogram cylinders across various governorates of the Strip to approximately 9,846 beneficiaries.",
-    "by": "n8n"
-  },
-  "w4457": {
-    "sourceHash": "09cd2a81457ffe3e30557517b8accd0c2fb5904e60d4653729a8d9119efbda4a",
-    "english": "Breaking: Israeli security forces evacuate an illegal outposts near Salfit in the West Bank\n\nDozens of protesters attempted to obstruct the operation by blocking roads, pouring oil and starting fires near the city of Ariel, which caused traffic disruptions. The authorities issued orders against three individuals barring them from entering areas associated with violence in the West Bank for 45 days.",
-    "by": "n8n"
-  },
-  "2026-12-23-6kccza-1wa3dlg-2228": {
-    "sourceHash": "fd79cfb5ae3a63d2e1e689f9b9f792942435debdbfcb2983498860496780aab7",
-    "english": "Breaking: Lawyers for an American activist challenge his Dublin home raid requested by the Trump administration\n\nLawyers for the activist and supporter of the Palestinian cause James \"Varghese\" Chambers have petitioned the High Court in Ireland to declare that the raid on his home in Dublin last month, conducted at the request of US President Donald Trump's administration, is illegal and violates the Irish Constitution and the European Convention on Human Rights, while demanding the return of seized items. His lawyer, Ciarán Mulholland, explained that FBI agents participated in the raid that took place on November 18, pointing out a violation of the confidentiality of correspondence between the client and his lawyer, as the United States is currently seeking his extradition from Spain in a case involving alleged financial support for Hamas.",
-    "by": "n8n"
-  },
-  "2026-12-23-1qmhssz-1yvd7jt-376": {
-    "sourceHash": "3c335c235a680bf42e1a88b229db65d0217b86890c096108869c7d05e6c7366f",
-    "english": "Breaking: A Palestinian nurse is martyred and four of her colleagues are wounded in an Israeli army bombardment in Gaza City\n\nNurse Hiyam Zamlout was martyred by gunfire and shelling by the Israeli army near the Sheikh Radwan health center in Gaza City, Palestine, on Tuesday, December 22, while returning home after the end of her shift, which also resulted in the injury of four of her colleagues working in the health sector, according to the Ministry of Health in Gaza.",
-    "by": "n8n"
-  },
-  "w4452": {
-    "sourceHash": "ab7c825bdbd26c16bedab3ae8ddb18f52bf0d63a99afa672431c6fc1bfdcc4cd",
-    "english": "Breaking: European and UN warnings over the risk of famine and the worsening humanitarian crisis for more than one million trapped in Yemen's Taiz\n\nReports indicated that more than one million people are trapped in Yemen's Taiz Governorate due to the siege imposed by the Houthis, amid mounting European and UN warnings over the risk of famine and the worsening humanitarian crisis in the region.",
-    "by": "n8n"
-  },
-  "w4450": {
-    "sourceHash": "5c48282dc46d8fbdc03bfd5334e1a4dda4b9ae9b4665bf46c54701857fbbf68a",
-    "english": "Breaking: World Central Kitchen founder pressures the Israeli government to ease import restrictions on the Gaza Strip\n\nChef José Andrés called on new Israeli Prime Minister Gadi Eisenkot to ease the sweeping import restrictions that are exacerbating the deteriorating humanitarian situation in the Strip. The Guardian quoted Andrés as saying following his third visit to Gaza that the harsh winter is compounding the suffering of hundreds of thousands of displaced people living in closely packed tents on the beaches amid strict restrictions that include banning vital materials under the pretext of dual use.",
-    "by": "n8n"
-  },
-  "w4283": {
-    "sourceHash": "063f70917c4702490c4ac5201895a181e815d7619d78287ae6d718f4a066c5f8",
-    "english": "Breaking: Former Israeli defense minister warns Prime Minister Gadi Eisenkot against withdrawing from Mount Hermon peak in Syria\n\nThe former Israeli defense minister stressed that the security zone controlled by the Israeli army in Syria provides protection for residential communities in the Golan and the Galilee.",
-    "by": "n8n"
-  },
-  "w4164": {
-    "sourceHash": "63fc77632e8d464a7338af2f7f7b6bb92cc5481d4bf1ec25f8a4d44c9dcd40f5",
-    "english": "Breaking: The final bridge connecting the banks of the Dnipro River in the Ukrainian-controlled city of Zaporizhzhia collapses\n\nThe final bridge connecting the banks of the Dnipro River in the Ukrainian-controlled city of Zaporizhzhia has collapsed, and the city is now divided into two parts.",
-    "by": "n8n"
-  },
-  "2026-12-23-1kz44es-1wtzyao-426": {
-    "sourceHash": "ef1c9033db1d1df7ded066205e2365812c55be085a50a19fd562ab8f9c5319a4",
-    "english": "Breaking: Funeral held for a martyred child in Tubas as the military campaign continues in Anata in Jerusalem\n\nLarge crowds in the city of Tubas in the northern West Bank on Wednesday held the funeral procession for the body of a child who was martyred by the bullets of the occupation forces. In the same context, the occupation forces continued their military operations in the town of Anata in Jerusalem for the third consecutive day, accompanied by a policy of intensifying the occupation of homes and turning them into military barracks, which was repeated in the city of Hebron concurrently with an escalating campaign targeting the town of Deir Istiya.",
-    "by": "n8n"
-  },
-  "2026-12-23-4yhoef-1bn44dl-883": {
-    "sourceHash": "ba5491a2cdd6ca9755d172e0a8cf6df118620999db167b1f45552915b3e9556e",
-    "english": "Breaking: 18 Palestinian prisoners released from Israeli prisons on Wednesday afternoon\n\nThe list of those released in the north and south of the Gaza Strip included: Yahya Musleh Al-Suwaiki, Saif Abdul Karim Al-Astal, Amal Ghazi Al-Rifi, Mansour Tawfiq Saad, Ahmed Hassan Abdul Aal, Ziyad Mohammed Abu Zaid, Hassan Jumaa Obaid, Mohammed Ibrahim Naim, Akram Nafez Muraish, Sami Hussein Al-Najjar, Mohammed Muhaisen Al-Mashharawi, Mohammed Abdul Rahman Shitat, Iyad Khaled Al-Amyatal, Hamada Mohammed Badawi, Muammar Mohammed Abu Jazar, Mohammed Mustafa Abu Takfa, Ziyad Nabil Abu Dan, and Alaa Samir Al-Harazin.",
-    "by": "n8n"
-  },
-  "w4442": {
-    "sourceHash": "171eb0fa06d17ed61d04f097c08c86bebc6ae80cb626e60eeeccb158f0d6dc1d",
-    "english": "Breaking: 105 people detained in Jordan during coordinated security campaigns\nReports stated that public security in Jordan detained 105 people during coordinated security campaigns in various regions of the country.",
-    "by": "n8n"
-  },
-  "w4438": {
-    "sourceHash": "6397ae3ab696f83a507e1ff35c9ff5d0e86a52241179dc1d74ca369e15f084d9",
-    "english": "Breaking: Israeli army sets up first security post in the Negev near the Egyptian border\n\nThe Israeli army has begun establishing the first \"security settlement\" in the Nitzana area in the Negev desert near the Egyptian border, upon the initiative of the \"Hashomer HaHadash\" organization and the army as part of a pilot project aimed at strengthening the security presence and combating smuggling. Haaretz newspaper reported that the security post began operating over the past two weeks with the settling of a young couple from the reserve forces of the \"Border Guard\" in two temporary buildings, within a plan launched by the previous government to establish a series of security points in the area.",
-    "by": "n8n"
-  },
-  "w4440": {
-    "sourceHash": "aa3d7477cca3aac1c9def7e7fad0bb2d8cf8054485695a88e36fdb6fb38549f6",
-    "english": "Breaking: Iraqi army hints at responding to any attacks targeting oil tankers in the country\n\nIraqi Ministry of Defense Spokesperson Major General Yahya Rasool affirmed on Wednesday that all options are available to the military leadership to deal with the attacks that targeted oil tankers, stressing the readiness of the armed forces to defend the country's wealth and economic interests.",
-    "by": "n8n"
-  },
-  "w4441": {
-    "sourceHash": "ecfa5fa11ea7af4cfb7d3c42fa6c99b91a0f5baaea29cc1ec8b91bc47514cd2d",
-    "english": "Breaking: Jordanian researcher Ihsan Barakat participates in the Arab Parliament's Palestine Committee meeting in Egypt\n\nArab Parliament Deputy Speaker and Palestine Committee Member Senator Ihsan Barakat participated in the Egyptian capital, Cairo, in the committee meetings within the framework of the current session's work.",
-    "by": "n8n"
-  },
-  "w4431": {
-    "sourceHash": "b7ae916f7e8b607c6970624be204cb67147335b55133db637c6bf627260b224a",
-    "english": "Breaking: Critical injury after a crane collapses on a person in Jerusalem\n\nReports stated that a crane collapsed on a person on Tzundak Street in the Ramot neighborhood in Jerusalem, resulting in his critical injury.",
-    "by": "n8n"
-  },
-  "2026-12-23-1w0iu4t-18ilg6h-882": {
-    "sourceHash": "56069487049e257cafd2c282c1c2452c583cfa74281932513d6346f7a28b1480",
-    "english": "Breaking: Six Palestinians martyred in the Gaza Strip due to ongoing Israeli army attacks and the bombing of displaced persons' tents\n\n Hamas stated that the ceasefire agreement is faltering under the weight of starvation and continuous killing, explaining that the occupation is deliberately worsening the humanitarian situation by preventing the entry of shelter and heating materials, and demanding that mediators and concerned parties intervene immediately to compel it to abide by the requirements of the agreement.",
     "by": "n8n"
   }
 }
