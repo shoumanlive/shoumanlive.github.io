@@ -310,11 +310,6 @@
     "english": "Breaking: Clashes resume between Hezbollah supporters and security forces around the government palace in Beirut",
     "by": "n8n"
   },
-  "w4778": {
-    "sourceHash": "e8822d395612bf2671439184748608ee0949bf5dc7b81f7ae402ad546aa19066",
-    "english": "Breaking: Ukraine shells Russian city of Rostov",
-    "by": "n8n"
-  },
   "2026-12-23-1x2xcnb-138dpvd-51": {
     "sourceHash": "5775bbdb6177fd690cec5237d78af8e17f34a75e81a97c7cdc77bb469d2890c2",
     "english": "Breaking: Israeli army conducts airstrikes on southern Lebanon\n\nThe raids came after a meeting between US President Donald Trump and Israeli Prime Minister Gadi Eisenkot.",
@@ -403,11 +398,6 @@
   "2026-12-23-39zowu-74ds0w-430": {
     "sourceHash": "8134a12b5c77912c85945fdbb85ec6aadfb349419bfe29509fbb6d0bbd299e5b",
     "english": "Breaking: Saudi-led coalition says it intercepted and destroyed five drones launched by the Houthis toward Riyadh\n\nThe Saudi-led coalition announced on Wednesday that its air defences intercepted and destroyed five unmanned aircraft launched by the Houthi group toward the Riyadh area.",
-    "by": "n8n"
-  },
-  "w4754": {
-    "sourceHash": "b991a00582c5de118a5acdcfece45a2adf05fa5a2ebeb722ee6ad6be26426809",
-    "english": "Breaking: Family of Gaza hospital director demands his immediate release\n\nThe family of Palestinian pediatrician Dr. Hossam Abu Safiya, director of Kamal Adwan Hospital in northern Gaza, renewed its demand for his release following a closed session held by Israel's Supreme Court on Dec. 23 to consider extending his detention by six months. His lawyer Nasser Awda said Israeli authorities continue to rely on secret evidence, while depriving him of necessary medical care, family visits and contact with the International Committee of the Red Cross, noting his health has deteriorated and he has been mistreated by prison guards.",
     "by": "n8n"
   },
   "w4752": {
@@ -918,111 +908,6 @@
   "w4564": {
     "sourceHash": "58f092def65ab15c7910a2be58db80e3635c662e2729f21cc65acdefb2694c28",
     "english": "Breaking: Reports say Houthi forces near actual control of Qal'at al-Qahira in Yemen's Taiz city",
-    "by": "n8n"
-  },
-  "2026-12-23-1qhytfh-80jr9f-63": {
-    "sourceHash": "79d2724ced4402e447f80f44a9776474953d049156eabc0f91144d96eae46d9c",
-    "english": "Breaking: US President Donald Trump considers possible attack on Iran\n\nPresident Donald Trump told Axios that he is considering the possibility of an attack on Iran, while noting that there is no urgent action required at this time.",
-    "by": "n8n"
-  },
-  "w4565": {
-    "sourceHash": "71ee2bde254cdc0e5a8ba5d89e8270880467c5ea538b3ec366c665df79a42fbb",
-    "english": "Breaking: Iraq halts oil exports over Iranian attacks on its ports\n\nIraqi authorities announced today that oil export operations have been halted, citing repeated Iranian shelling of Iraqi ports.",
-    "by": "n8n"
-  },
-  "2026-12-23-16vimyh-cnfrd3-99": {
-    "sourceHash": "6c3791a89a3f078beb5ba05b305ca94ad13b234da761e14642a4545bc739e76a",
-    "english": "Breaking: US State Department welcomes indictment by Judge Tariq al-Bitar over Beirut port blast\n\nA spokesperson for the US State Department said Washington welcomed the indictment issued by Judge Tariq al-Bitar concerning the Beirut port explosion in Lebanon.",
-    "by": "n8n"
-  },
-  "2026-12-23-1vkkq7f-1ewy203-80": {
-    "sourceHash": "683027bafe4c65d72518f41f41eb1ad17d9348970e894ad7b0bba13e9c5c8916",
-    "english": "Breaking: Palestinian martyr and another injured after Israeli army drone exploded in Rafah\n\nA Palestinian was martyred and another was injured when an Israeli army suicide drone exploded near the Al-Akwakh area in the Rafah district of Gaza.",
-    "by": "n8n"
-  },
-  "2026-12-23-1ptsv4a-1nfhtqo-137": {
-    "sourceHash": "9b2a77b01983b775465eac1bd3e46de6a3b2780899654d5197670c0db8f3905c",
-    "english": "Breaking: Palestinian martyr and two injured in Israeli army shelling of vehicle in Khan Younis\n\nThe shelling set the vehicle on fire, and residents extinguished the flames with sand.",
-    "by": "n8n"
-  },
-  "w4563": {
-    "sourceHash": "20182140c2a10df831ce6c4b3d6bd790ca6e71dcc45fc180033ea6d89da9ed48",
-    "english": "Breaking: Security force blocks installation of leader portraits on Palestine Street in Baghdad\n\nReports say a security force prevented the posting of portraits of leaders in the Karim al-Nada area on Palestine Street in Baghdad, following orders from security official Al-Zaydi.",
-    "by": "n8n"
-  },
-  "2026-12-23-6lidm0-9yt65w-93": {
-    "sourceHash": "2542b8a962cd6ca032db0aa9f2655b42d10830a7f62e2f4f3357d3148e08996e",
-    "english": "Breaking: Oil tanker targeted in the Gulf\n\nThe British navy reported that an oil tanker was hit by an unknown projectile south of Basra, Iraq, in the northern Gulf area.",
-    "by": "n8n"
-  },
-  "2026-12-23-16utg0l-lnmr23-74": {
-    "sourceHash": "ebba6c9d9b6321d7624956cf3ce5ba27aa8d90ec2fd5bb2c36eabda6f4428432",
-    "english": "Breaking: New vessel targeted in the Red Sea\n\nThe British Maritime Trade Operations Authority said a new ship was subjected to a maritime attack.",
-    "by": "n8n"
-  },
-  "w4293": {
-    "sourceHash": "114942f2626e0fa797184a1844b0047baf7d7bb51be9f5c1f8d9030cfb1d3d5c",
-    "english": "Breaking: Two killed in US military strike on Caribbean boat\n\nThe Guardian reported that the US army said two people were killed in an air strike that hit a small boat on Tuesday, claiming it was operating within drug‑smuggling routes in the Caribbean. The paper said the operation raises the death toll from similar strikes to at least 259 people since the start of President Donald Trump's campaign in September 2025 against those he calls 'drug terrorists.' While the US president justifies the attacks as part of an 'armed conflict' against drug cartels, the approach faces broad legal and human‑rights criticism, with lawsuits challenging the legality and effectiveness of the strikes, which opponents describe as extrajudicial killings.",
-    "by": "n8n"
-  },
-  "2026-12-23-emp1hp-ntzr7r-179": {
-    "sourceHash": "dfe0c06a4b5e4a8ce2a13ea30ebfc70f69220c239ad315de067408fe2e5f402c",
-    "english": "Breaking: Sources close to Israeli Prime Minister Gadi Eisenkot deny that withdrawal from Syria was discussed during his meeting with US President Donald Trump\n\nSources said the Syrian withdrawal issue was not raised at all during the meeting between the two sides",
-    "by": "n8n"
-  },
-  "2026-12-23-1iqw449-yyw30l-194": {
-    "sourceHash": "2092bb794e4e715f29e793f70453c5265b46c7fd9582c57af518c6ac9c5b2bb0",
-    "english": "Breaking: Turkey and Saudi Arabia study joint production of the stealth fighter \"Kaan\" and drones\n\nTurkey and the Kingdom of Saudi Arabia are examining the possibility of cooperation in joint military production, including the Turkish stealth fighter \"Kaan\" and drones, as part of a military rapprochement between the two countries",
-    "by": "n8n"
-  },
-  "w4547": {
-    "sourceHash": "0c650e2f100177623b1273db77916e4668f6d7e429861297c3fb57ddabe0f584",
-    "english": "Breaking: Hezbollah supporters block major roads in Beirut and surroundings in protest over government decisions\n\nLebanon's capital Beirut and its surroundings saw road blockages on Wednesday by Hezbollah supporters, in moves described as the widest since the beginning of the month. The protests are a rejection of the Lebanese government's decision to refer the \"Zahr al-Bidar\" explosives case to the Judicial Council, amid government directives to deal firmly with the demonstrators",
-    "by": "n8n"
-  },
-  "w4539": {
-    "sourceHash": "21b6fe4907a73af095fee01e7c94f0ee4e14d3fe54e99544b1bb2c8ad8992238",
-    "english": "Breaking: Canada summons Russian ambassador after diplomatic building in Kyiv damaged by strike\n\nThe move was reported by the French news agency",
-    "by": "n8n"
-  },
-  "w4541": {
-    "sourceHash": "ab8c115b4faa179da0a4b41e0f063efc7d0f1bbceeaee64c0e6696d017b1d5ef",
-    "english": "Breaking: Israeli deputy interior minister admits scabies outbreak among hundreds of Palestinian prisoners\n\nThe official in the Israeli government confirmed the disease spread among detainees due to prison conditions",
-    "by": "n8n"
-  },
-  "w4543": {
-    "sourceHash": "c2cc20d1819d404cdef24a0c93a9fe7354b1672203c9dd3abbdd33807471249c",
-    "english": "Breaking: Florida adds Ireland, Belgium and the Netherlands to blacklist over restrictions on settlement goods\n\nThe state decided to bar its public pension fund, worth $229 billion, from holding government bonds of those countries, following the 2025 expansion of Florida's anti‑boycott of Israel legislation. The move comes as Israeli parties work to counter international economic pressure related to the occupation of Palestinian territories, while Britain, Canada, France and Norway are under review for possible inclusion on the same list",
-    "by": "n8n"
-  },
-  "w4546": {
-    "sourceHash": "b940e30ee7bdd24dfec5455be4ac4b16e1bf92ca7dafd2afc77448623f7572d3",
-    "english": "Breaking: Israel releases writer Sari Arabi after a year in administrative detention\n\nIsraeli authorities freed writer Sari Arabi from the village of Rafat north of Jerusalem in the West Bank after he had spent a full year in administrative detention",
-    "by": "n8n"
-  },
-  "2026-12-23-2ws8ij-1lhy7o7-862": {
-    "sourceHash": "7d60fd01ac8043db66ce20c248007d3c8036db7022123cf0aef3e3716c1b7b0b",
-    "english": "Breaking: Hundreds of Palestinian children killed in Gaza amid Israeli army attacks and harsh weather\n\nUNICEF reported that 387 Palestinian children have been killed in Israeli army attacks since the ceasefire agreement began, including 31 children since early November, and that five infants died from low temperatures. The agency said shelters were damaged or destroyed at 510 displacement sites, affecting about 48,000 families, while roughly 956,000 Palestinians face flood risk, as 1.4 million displaced people continue to live in tents and temporary shelters due to Israeli army restrictions on the entry of essential humanitarian aid. According to official Palestinian figures, more than 21,900 Palestinian children, including over 1,100 infants, have been killed since October 2023",
-    "by": "n8n"
-  },
-  "2026-12-23-1qxm6sb-1tiisph-110": {
-    "sourceHash": "35ae7272808bbf8572bc66d685799a9e2da9eca5d199802b1cb47d5662e1a183",
-    "english": "Breaking: A gas tanker was disabled in a missile attack in the Strait of Hormuz\n\nReports indicated that a gas tanker was targeted by a missile attack while attempting to pass through an unauthorized corridor in the Strait of Hormuz, resulting in it being disabled and brought to a standstill.",
-    "by": "n8n"
-  },
-  "w4536": {
-    "sourceHash": "d7fd6fd8b3d6597507c8451d4d8a3aa39a87adf3fc451e085e9c1c63945f0f2e",
-    "english": "Breaking: Security officials in Israel express concern over the leak of intelligence through internal political discourse\n\nSecurity sources reported that senior officials, in talks with Israeli Prime Minister Gadi Eisenkot, Defense Minister Avigdor Lieberman, and opposition leader Benjamin Netanyahu, warned that the current political rhetoric regarding military plans and relations with the United States exposes Israel's decision-making mechanisms to the enemy and provides free intelligence to Iran, threatening Israel's security.",
-    "by": "n8n"
-  },
-  "w4534": {
-    "sourceHash": "dfd7c8c4ac023dc7b6b213e038dbd0f99b0421767979b954646f0e48dfdace7e",
-    "english": "Breaking: The Basra Provincial Council affirms that attacks on tankers were not launched from Iraqi territory\n\nBasra Provincial Council in Iraq reported that the investigative committee confirmed that the attacks targeting foreign vessels transporting dark oil since the tenth of this December were not launched from inside Iraqi territory.",
-    "by": "n8n"
-  },
-  "2026-12-23-18urfjj-1imeuzj-90": {
-    "sourceHash": "4ab0883a54849194313debc8a8969ec7a32e80f35a49726de8d13f9d8361e3aa",
-    "english": "Breaking: Seven Palestinians are martyred in seven strikes launched by the Israeli army on the Gaza Strip since this morning\n\nPalestinian reports stated that 7 Palestinians were martyred as a result of a series of airstrikes carried out by the Israeli army on various areas in the Gaza Strip since the morning hours.",
     "by": "n8n"
   }
 }
