@@ -275,6 +275,26 @@
     "sourceHash": "f2b5209049013a94d56409cb9b932f014e7e94792b8fb212241929ed10a8d5cf",
     "english": "Breaking: Two people injured, one critically, in an Israeli military drone strike in western Gaza City.\n\nReports say the strike targeted a group of Palestinians in the city’s Beach Camp, injuring two people."
   },
+  "2026-12-23-pxvwmx-s0uvql-55": {
+    "sourceHash": "6978f628f465057f3d915772135136e7a19d530be5f8f1a9c9aa69ad78a56708",
+    "english": "Breaking: Houthi group announces air strike on Al-Makha port in Yemen's Taiz governorate\n\nHouthi-affiliated media reported that a strike hit the port, while other sources said the group was conducting field movements in the city of Taiz.",
+    "by": "n8n"
+  },
+  "w4901": {
+    "sourceHash": "1fab2e021ede984312964d53975412a22d97afbfa869c0668f0d6a73eed5f976",
+    "english": "Breaking: Ukrainian President Volodymyr Zelensky announces first successful strike by a \"Grim-7\" missile on a Russian military target\n\nZelensky said the missile hit a base of a Russian drone unit in the Kherson region of southern Ukraine. According to the manufacturer Firepoint, the missile has a range of about 250 kilometres and is produced by the company, which expanded into ballistic and cruise missile production after 2022.",
+    "by": "n8n"
+  },
+  "w4898": {
+    "sourceHash": "3dc78b4b717ba9e1a4a9a6955f7055c39670a2d2f56ef7d9bf653af88d385d73",
+    "english": "Breaking: Swarm of drones flies over Yemen's capital Sana'a",
+    "by": "n8n"
+  },
+  "w4897": {
+    "sourceHash": "8a4edee684ad5e07a8ad2b34607ca6880d70493ecfa6c89d94ebf358689c5bc6",
+    "english": "Breaking: United Nations records a record rise in settler attacks in the West Bank in 2026\n\nUN reports say the pace of attacks carried out by settlers in the occupied West Bank has reached unprecedented levels during the current year.",
+    "by": "n8n"
+  },
   "2026-12-23-1h5997h-1fwzanf-39": {
     "sourceHash": "e2290a79e26d326470c7e4bebf1d122dd1bc1d47e2fd00a2ccc1a9592ce45df4",
     "english": "Breaking: Renewed bombing of Al-Makha port in Yemen's Taiz governorate\n\nReports say Al-Makha port, located in western Yemen, was hit by new bombing.",
@@ -998,11 +1018,6 @@
   "w4645": {
     "sourceHash": "e1e7de65245ebe3ba631f5f656194eabd1b1e5e33e714b9580350398c89bce46",
     "english": "Breaking: Yemeni government forces seize Mahazaf and Al-Jaran villages, advance toward Dhamrin\n\nField reports said Yemeni government forces have established full control over the villages of Mahazaf and Al-Jaran, amid a field advance and a retreat of Saudi-backed forces toward the vicinity of Zayed Park.",
-    "by": "n8n"
-  },
-  "w4643": {
-    "sourceHash": "25c7461ad9a9e46e936fcc2ab6a27c8e589f2b1a9e5e9bd149c09e312f780d82",
-    "english": "Breaking: Israel's security establishment strongly opposes any possible withdrawal from the Golan Heights\n\nMedia reports said the security establishment warned that strategic gains achieved in the war could erode, following reports of a meeting between US President Donald Trump and Israeli Prime Minister Gadi Eisenkot about a possible withdrawal from the plateau.",
     "by": "n8n"
   }
 }
