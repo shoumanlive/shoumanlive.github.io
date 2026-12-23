@@ -160,7 +160,7 @@
     root.classList.toggle('x-light', light);
     store.set('sl:theme', light ? 'light' : 'dark');
     themeBtn.replaceChildren(svg(light ? moon : sun));
-    document.querySelector('meta[name=theme-color]')?.setAttribute('content', light ? '#f3f4f6' : '#08090c');
+    document.querySelector('meta[name=theme-color]')?.setAttribute('content', light ? '#f5f5f4' : '#171b22');
   };
   // Text size
   const sizeBtn = toolButton('تكبير الخط', el('span', 'x-aa', 'أ+'));
