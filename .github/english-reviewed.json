@@ -275,6 +275,31 @@
     "sourceHash": "f2b5209049013a94d56409cb9b932f014e7e94792b8fb212241929ed10a8d5cf",
     "english": "Breaking: Two people injured, one critically, in an Israeli military drone strike in western Gaza City.\n\nReports say the strike targeted a group of Palestinians in the city’s Beach Camp, injuring two people."
   },
+  "2026-12-23-1rgxijj-pfmfc1-555": {
+    "sourceHash": "5aa4c2dcf820db2150d4d1860099953e92a91c85cf4ed3418847fbbffd77534d",
+    "english": "Breaking: Prime Minister of Israel Gadi Eisenkot discusses regional issues with British Prime Minister\n\nIsrael's Prime Minister Gadi Eisenkot held a telephone conversation with the British Prime Minister, saying he intends to deepen strategic relations between the two sides. The two discussed regional issues including the Iranian threat, the situation in the Gaza Strip and the West Bank, and the northern front, with Eisenkot stressing that the security of Israel's citizens requires dismantling Hamas's authoritarian and military capabilities and preventing Iran from acquiring non‑conventional capabilities.",
+    "by": "n8n"
+  },
+  "w4720": {
+    "sourceHash": "31eb0f2423195486315f01cd86dbf780a31227b9c350648a6e3b33d00413ce40",
+    "english": "Breaking: SpaceX agrees to limit Starlink speeds in Ukraine in two phases this autumn\n\nThe move was reported by the Wall Street Journal.",
+    "by": "n8n"
+  },
+  "w4719": {
+    "sourceHash": "2455b4b98a8c918f801ac283d80a1264a9dc7827678113382fdeb03a45af13ed",
+    "english": "Breaking: Afghan Defense Ministry announces airstrikes inside Pakistani territory\n\nThe Afghan Defense Ministry said its forces carried out airstrikes targeting Pakistani intelligence sites and armed groups in Pakistan's Khyber Pakhtunkhwa province.",
+    "by": "n8n"
+  },
+  "w4649": {
+    "sourceHash": "af3fc90370c3e43febb23b9167fbfbd28f6484d546592c3f0674b80ac477f079",
+    "english": "Breaking: Former Israeli Defense Minister Israel Katz warns against withdrawal from Mount Hermon and Syria\n\nFormer Israeli Defense Minister Israel Katz warned Prime Minister Gadi Eisenkot against any attempt to withdraw from Mount Hermon and the security zone in Syria, saying the areas protect the Golan and Galilee settlements. Katz, quoted by Ma'arif newspaper, said that U.S. President Donald Trump spoke about Israel's withdrawal from Syria, claiming Eisenkot had agreed to return to negotiations with Damascus, which demands a pull‑out to the 1974 borders.",
+    "by": "n8n"
+  },
+  "w4623": {
+    "sourceHash": "6c2fdd73d91e44fa803bd23b2d1534011f2796c148654783a7dd42bfc8a7323f",
+    "english": "Breaking: 18 Palestinian prisoners released from Israeli prisons arrive at Nasser Medical Complex in Gaza\n\nThe released prisoners arrived this evening at the Nasser Medical Complex in the Gaza Strip after being freed from Israeli prisons.",
+    "by": "n8n"
+  },
   "2026-12-23-1fdohct-1yl10gj-220": {
     "sourceHash": "61e6a7721043ceceb903a5ff829df5dcdd9ae176715a5d30bc004d4319853dd5",
     "english": "Breaking: Coalition says it intercepted and destroyed four drones launched by the Houthis toward Riyadh",
@@ -348,6 +373,11 @@
   "w4704": {
     "sourceHash": "da29ac290be27873a2e3182b44d921aa6dd94e5127b9bc0c282afe971ae400f1",
     "english": "Breaking: UN launches appeal for $4.6 billion to aid 3 million Palestinians in Gaza and the West Bank by 2027\nThe United Nations said more than 88% of the requested funds are earmarked for Gaza to support the most vulnerable groups in the Palestinian territories.",
+    "by": "n8n"
+  },
+  "w4705": {
+    "sourceHash": "ef9a91df7b5dbb017b1edbd266a308a6ee419bcf9e8788c847279fc7a8f9bea8",
+    "english": "Breaking: World Food Programme: 72% of Gaza families unable to reach markets\n\nThe programme said purchasing power has collapsed, prices have risen and unemployment is widespread in the Gaza Strip, warning of the risk of malnutrition.",
     "by": "n8n"
   },
   "w4696": {
@@ -978,21 +1008,6 @@
   "2026-12-23-2r0i5y-1pqwgoo-315": {
     "sourceHash": "3fa10fcd5ea47b9d5d107ee3fc5872f11176c68f4ad6633aed5927d5e5b4e26c",
     "english": "Breaking: US senator decorates a bomb like a Christmas tree inside his office in the United States\n\nReports stated that US Republican Senator James Lankford wrapped a 500-pound MK-82 bomb —used by the Israeli army in the bombardment of the Gaza Strip— with lights and decorations, placed an angel figure on it and gifts underneath it inside his office. The senator defended his action as a tribute to munitions workers in his state, asking his critics to move past the matter.",
-    "by": "n8n"
-  },
-  "2026-12-23-16vwawp-1b9kkab-247": {
-    "sourceHash": "51cc5ae89b6853759e44fd9f6b1de96c0aad61eaeac82d64e9bbc62d55845d6a",
-    "english": "Breaking: Two oil tankers explode in Gulf waters after colliding with sea mines\n\nThe Iranian Islamic Revolutionary Guard Corps navy reported that two oil tankers that were in violation and participating in an illegal ship-to-ship transfer mission suffered explosions and severe fires after colliding with sea mines, noting that the first incident occurred east of the Strait of Hormuz and the second to its west.",
-    "by": "n8n"
-  },
-  "w4471": {
-    "sourceHash": "97a91a0c4e22d22854f32a8238a41f3483e8d4fe3c073c83b5abd366b86cc793",
-    "english": "Breaking: Arrest of a tribal leader in Port Sudan, eastern Sudan, sparks security tension\n\nTension escalated in the city of Port Sudan in eastern Sudan over the past few hours, following the security authorities' arrest of a prominent tribal and political leader loyal to the Sudanese army.",
-    "by": "n8n"
-  },
-  "w4473": {
-    "sourceHash": "03576be7e9a41fc33dbc9f477bbe7d365288bd41c41772923c30d336f2490fc1",
-    "english": "Breaking: Spain announces its withdrawal from the Eurovision Song Contest due to the war on Gaza\n\nReports indicated that Spain is the third country to boycott the contest for the second consecutive year, following Ireland and the Netherlands.",
     "by": "n8n"
   }
 }
