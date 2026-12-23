@@ -126,3 +126,58 @@ html:root #player .close:focus-visible{outline-color:#f5f5f4}
 html:root :is(.sl-dr-follow [data-social="X"],.sl-follow-us nav a[href*="x.com"],.channels [data-platform=x],.x-share .xx):focus-visible{
   outline-color:var(--sl-muted);border-radius:12px;
 }
+
+/* Article reader: independent close row, full-width headline, shared brand surfaces. */
+html[lang=ar]:root #reader{
+ background:var(--sl-surface);color:var(--sl-ink);border:1px solid var(--sl-border);
+ border-radius:22px;box-shadow:0 24px 80px #0007;padding:clamp(16px,3vw,30px);
+}
+html[lang=ar]:root #reader>.close{
+ position:static;display:grid;place-items:center;margin:0 auto 4px 0;
+ width:44px;height:44px;font:400 25px/1 Arial;color:var(--sl-ink)!important;
+ background:transparent!important;border:0!important;border-radius:12px;
+}
+html[lang=ar]:root #reader>.close:hover{background:var(--sl-raised)!important}
+html[lang=ar]:root #reader .body>h2{
+ padding:0;margin:0 0 12px;line-height:1.48;font-size:clamp(24px,4vw,36px);
+ font-weight:850;color:var(--sl-ink);overflow-wrap:anywhere;
+}
+html[lang=ar]:root #reader .body>h2:focus{outline:none}
+html[lang=ar]:root #reader .body>time{color:var(--sl-muted)}
+html[lang=ar]:root #reader .body>p{color:var(--sl-ink)}
+html:root #reader .premium-controls,html:root #reader .listen-panel{
+ background:var(--sl-raised);color:var(--sl-ink);border:1px solid var(--sl-border);
+ box-shadow:none;border-radius:14px;
+}
+html:root #reader .premium-controls :is(output,.size-label),html:root #reader .listen-rate-label,
+html:root #reader .listen-status{color:var(--sl-muted)!important}
+html:root #reader .listen-title{color:var(--sl-ink)!important}
+html:root #reader :is(.listen-rate,.listen-stop,.premium-controls button){
+ background:var(--sl-surface);color:var(--sl-ink);border-color:var(--sl-border);color-scheme:inherit;
+}
+html:root #reader :is(.listen-play,.premium-controls button[aria-pressed=true]){
+ background:var(--sl-crimson);border-color:var(--sl-crimson);color:#fff;
+}
+html:root #reader :is(.listen-rate,.listen-controls button):focus-visible{outline-color:var(--sl-muted)}
+html:root #reader .reader-source-media{margin:16px 0;max-width:100%}
+html:root #reader .reader-source-media img{display:block;max-width:100%;height:auto;object-fit:contain}
+@media(max-width:760px){
+ html[lang=ar]:root #reader{
+  width:calc(100% - 20px);max-width:calc(100% - 20px);padding:14px 16px 18px;
+  border-radius:20px;max-height:calc(100dvh - 24px);scrollbar-width:thin;
+ }
+ html[lang=ar]:root #reader .body>h2{font-size:clamp(22px,5.8vw,28px);line-height:1.48;margin-bottom:10px}
+ html[lang=ar]:root #reader .body>time{font-size:13px}
+ html:root #reader .premium-controls{padding:5px 7px;gap:5px;margin:14px 0 10px}
+ html:root #reader .premium-controls button{min-height:40px;padding:6px 9px;font-size:13px}
+ html:root #reader .premium-controls output{min-width:24px}
+ html:root #reader .premium-controls .size-label{font-size:12px}
+ html:root #reader .listen-panel{padding:10px;gap:6px;margin:0 0 15px}
+ html:root #reader .listen-title{font-size:15px!important}
+ html:root #reader .listen-controls{gap:6px}
+ html:root #reader .listen-controls button{min-height:44px;padding:7px 10px;font-size:14px}
+ html:root #reader .listen-controls .listen-play{min-width:78px}
+ html:root #reader .listen-rate{min-height:44px;width:62px;font-size:13px}
+ html:root #reader .listen-rate-label{gap:4px;font-size:12px}
+ html:root #reader .listen-status{font-size:12px!important}
+}
