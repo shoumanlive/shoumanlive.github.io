@@ -162,6 +162,13 @@
     themeBtn.replaceChildren(svg(light ? moon : sun));
     document.querySelector('meta[name=theme-color]')?.setAttribute('content', light ? '#f5f5f4' : '#171b22');
   };
+  window.addEventListener('pageshow', () => {
+    const light = store.get('sl:theme') === 'light';
+    root.classList.toggle('x-light', light);
+    themeBtn.replaceChildren(svg(light ? moon : sun));
+    document.querySelector('meta[name=theme-color]')?.setAttribute('content', light ? '#f5f5f4' : '#171b22');
+    mobLabels();
+  });
   // Text size
   const sizeBtn = toolButton('تكبير الخط', el('span', 'x-aa', 'أ+'));
   sizeBtn.classList.add('x-size');
