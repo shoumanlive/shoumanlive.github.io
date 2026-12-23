@@ -101,6 +101,7 @@ html:root .hero .panel :is(#lead a,#playlist a):hover{background:#a41a3c19}
 html:root .hero .panel .thumb{border-radius:9px}
 html:root .hero #live .channels{min-height:52px;padding:7px;gap:6px;background:#161f2d;border-color:#b81037}
 html:root .hero #live .channels a{border:1px solid #ffffff1b;border-radius:10px;padding:9px 7px}
+html[lang=ar]:root main.wrap>.studio-opening{order:2}
 html:root main.wrap>.deck{margin-block:clamp(24px,3vw,44px) 13px}
 html:root .rail #stories>article:first-child{border-color:#835169;box-shadow:0 12px 35px #0004}
 html:root .rail #stories>article:first-child .thumb{overflow:hidden}
@@ -115,6 +116,13 @@ html[lang=en]:root .hero#watch>aside{grid-area:program;border-radius:22px;backgr
 html[lang=en]:root .hero#watch #stage{height:clamp(365px,35vw,555px);border-radius:17px}
 html[lang=en]:root .hero#watch .studio-player-strip{margin:-14px -14px 12px;border-radius:24px 24px 0 0}
 html[lang=en]:root .hero#watch h1{color:#f5f5f4;font-size:clamp(19px,1.8vw,27px);margin:12px 0}
+html[lang=en]:root .hero#watch:has(#stage em)>div{border-color:#e7517d;box-shadow:0 18px 48px #b810374a}
+@media(prefers-reduced-motion:no-preference){
+ html:root .studio-ring:first-child{animation:studio-drift 18s ease-in-out infinite alternate}
+ html:root .studio-ring:nth-child(2){animation:studio-drift-reverse 23s ease-in-out infinite alternate}
+}
+@keyframes studio-drift{from{transform:rotate(-12deg) rotateX(56deg)}to{transform:rotate(25deg) rotateX(62deg)}}
+@keyframes studio-drift-reverse{from{transform:rotate(25deg) rotateX(62deg)}to{transform:rotate(-10deg) rotateX(60deg)}}
 @media(max-width:1150px){
  html:root .hero{grid-template-columns:repeat(2,minmax(0,1fr));
   grid-template-areas:"broadcast broadcast" "spotlight program"}
