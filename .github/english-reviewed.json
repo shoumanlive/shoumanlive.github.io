@@ -275,6 +275,11 @@
     "sourceHash": "f2b5209049013a94d56409cb9b932f014e7e94792b8fb212241929ed10a8d5cf",
     "english": "Breaking: Two people injured, one critically, in an Israeli military drone strike in western Gaza City.\n\nReports say the strike targeted a group of Palestinians in the city’s Beach Camp, injuring two people."
   },
+  "w4903": {
+    "sourceHash": "af2e0f8ff27cd194ac2f1ec15d80606826a0d38e3f912e58012e3f6ba97f5503",
+    "english": "Breaking: Rabbi Ori Cohen arrested in Israel over incitement statements\n\nIsraeli police arrested Rabbi Ori Cohen from the city of Harish, after calls he made during a conversation demanding \"ignite the state\", noting the need for protests to intensify.",
+    "by": "n8n"
+  },
   "2026-12-23-pxvwmx-s0uvql-55": {
     "sourceHash": "6978f628f465057f3d915772135136e7a19d530be5f8f1a9c9aa69ad78a56708",
     "english": "Breaking: Houthi group announces air strike on Al-Makha port in Yemen's Taiz governorate\n\nHouthi-affiliated media reported that a strike hit the port, while other sources said the group was conducting field movements in the city of Taiz.",
@@ -300,11 +305,6 @@
     "english": "Breaking: Renewed bombing of Al-Makha port in Yemen's Taiz governorate\n\nReports say Al-Makha port, located in western Yemen, was hit by new bombing.",
     "by": "n8n"
   },
-  "w4895": {
-    "sourceHash": "5d0303953848bc947df878eaad712248db719429ebfd5895bc145b2440fc3d68",
-    "english": "Breaking: Airstrike targets Yemen's capital Sana'a\n\nReports say an airstrike carried out by the Saudi-led coalition hit areas in the Yemeni capital Sana'a.",
-    "by": "n8n"
-  },
   "w4894": {
     "sourceHash": "a0bc02b1168f16b22edbcc098c87f8ac445dd45f63b88baf103a4617f83a615a",
     "english": "Breaking: Protesters gather in Berlin in solidarity with Gaza civilians\n\nOn Wednesday evening, demonstrators assembled on Karl Marx Street in the Neukölln district of Berlin, raising Palestinian flags and lighting candles in solidarity with civilians in the Gaza Strip.",
@@ -328,11 +328,6 @@
   "w4884": {
     "sourceHash": "0dd1f5351275adfff243e473f7238c8c0a9289647dc1fe7299a1af003f9811f4",
     "english": "Breaking: Two explosions heard northwest of Yemen's capital Sana'a\n\nGround‑to‑air missiles were fired in Sana'a in an attempt to intercept several suicide drones flying over the city.",
-    "by": "n8n"
-  },
-  "w4885": {
-    "sourceHash": "4045f63ac8d63e5f695c4602495342c5558f0c07d27765a7720be32c426481d1",
-    "english": "Breaking: Drone attack in Yemen's Dhamar governorate",
     "by": "n8n"
   },
   "w4886": {
