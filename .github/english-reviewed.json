@@ -275,6 +275,36 @@
     "sourceHash": "f2b5209049013a94d56409cb9b932f014e7e94792b8fb212241929ed10a8d5cf",
     "english": "Breaking: Two people injured, one critically, in an Israeli military drone strike in western Gaza City.\n\nReports say the strike targeted a group of Palestinians in the city’s Beach Camp, injuring two people."
   },
+  "w4383": {
+    "sourceHash": "4d52a3cc9f70e23ba9a88ffd1ff4131817c2571d29e18f2dc761bdcd5930e1e4",
+    "english": "Breaking: The Palestinian Authority expresses its discontent with being sidelined in Gaza Strip plans\n\nReports stated that the Palestinian Authority expressed its anger at US President Donald Trump and the Peace Council due to its exclusion and the marginalization of its role in plans concerning the future of the Gaza Strip.",
+    "by": "n8n"
+  },
+  "w4382": {
+    "sourceHash": "8eda58e97e40e6467643f18a1247b5e40d410d183e89fe12dfb49bf234a80931",
+    "english": "Breaking: 16 people killed in Russian strikes in Ukraine shortly before a ceasefire begins\nLocal authorities in Ukraine reported that Russian strikes resulted in the deaths of at least 16 people, shortly before a two-day ceasefire for Christmas Eve came into effect.",
+    "by": "n8n"
+  },
+  "w4375": {
+    "sourceHash": "2353ad3d3e21fb65ff86f94027528ef851bce7a8b5c0b8d65ca3fd80d34c6659",
+    "english": "Breaking: Warnings in Poland regarding the risks of cyberattacks ahead of Christmas\n\nReports in Poland indicated that authorities called on residents to keep some cash at home and fill their cars with fuel ahead of the Christmas and New Year holiday, pointing to the risk of disruptions resulting from cyberattacks. This comes after Orlen, the fuel company, faced previous attacks that affected fuel distribution and card payments at some stations, amid official indicators of escalating attacks targeting banks and critical infrastructure.",
+    "by": "n8n"
+  },
+  "w4372": {
+    "sourceHash": "8f8bfe53264cdac7c565f333a8791dde502b287cc384a461140a52cec496c614",
+    "english": "Breaking: Termination of an Iraqi official's assignment at the Foreign Ministry\nIraqi Prime Minister Mohammed Shia al-Sudani issued a decision terminating the assignment of Shawish Khaled as Undersecretary of the Ministry of Foreign Affairs for Multilateral and Legal Affairs, and appointing Muzaffar Mustafa as his replacement.",
+    "by": "n8n"
+  },
+  "w4213": {
+    "sourceHash": "0f441b67e7a4704ee0b19961c6d05ccee259a6f71b3b676fa7248deee849c298",
+    "english": "Breaking: The Iranian file tops the talks of US President Donald Trump and Israeli Prime Minister Gadi Eisenkot in Florida\n\nThe two sides discussed security and political files in Mar-a-Lago, Florida, including Iran and Syria, in addition to the future of US military support for Israel.",
+    "by": "n8n"
+  },
+  "w4196": {
+    "sourceHash": "565e89607ef6834028a0f88b0fb7e47745bfef5d364850a2ed983c6866c629a2",
+    "english": "Breaking: The European Union agrees with the Israeli government on a roadmap to regulate relations conditionally\n\nThe European Union announced reaching an agreement with the Israeli government, headed by Gadi Eisenkot, on a roadmap to reset relations and enhance cooperation, linking its implementation to steps regarding the Gaza Strip and the financial stability of the Palestinian Authority.",
+    "by": "n8n"
+  },
   "w4401": {
     "sourceHash": "757e48c78476460068f0315d72eadbe4e06beef07bcd19e47370c2813485c462",
     "english": "Breaking: Formation of two Iraqi committees to investigate the targeting of oil tankers",
@@ -943,56 +973,6 @@
   "w4154": {
     "sourceHash": "202178a72cd868e38efcd3a65d3e2b5eec9a0adc2a391201b715395044001cf6",
     "english": "Breaking: Large fire breaks out following a fuel tanker explosion at a station in Iraq's Duhok governorate\n\nReports indicated an explosion occurred in a fuel tanker inside a gas station in Duhok governorate, leading to a large fire at the site.",
-    "by": "n8n"
-  },
-  "w4153": {
-    "sourceHash": "ff1b5be253e5eadf88c922d8ec6e042fb2fcec984d1f7c5fe2a2146d004876c0",
-    "english": "Breaking: Explosion sounds in Balad district of Iraq's Saladin governorate\n\nInitial reports indicated an explosion occurred in a weapons depot inside the district.",
-    "by": "n8n"
-  },
-  "2026-12-23-16b08s5-1t5dxyd-141": {
-    "sourceHash": "23d2d3164554d77682d0fb965f25814b6477ba0e62b699551e93cc6e65762c79",
-    "english": "Breaking: Five Palestinian infants are martyred due to the severe cold in the Gaza Strip\n\nThe five children died as a result of the harsh weather conditions suffered by displaced people in the Strip, amid the continued deterioration of the humanitarian situation and the lack of suitable shelter.",
-    "by": "n8n"
-  },
-  "2026-12-23-1w38zfa-os3iaq-123": {
-    "sourceHash": "fd3f5148c35d40e4cc958f61e26b6b5c65581eea96a2bb6ea7af3939fad4fe4f",
-    "english": "Breaking: Residents in the city of Rahat in Israel take to the streets to celebrate the meeting between Israeli Prime Minister Gadi Eisenkot and US President Donald Trump",
-    "by": "n8n"
-  },
-  "2026-12-23-unv17x-cz1m31-123": {
-    "sourceHash": "c5a26a00ff396826f42fac4bdaa536cfa2b99125de161b204cfec65bb5e18ff6",
-    "english": "Breaking: The Israeli army continues its military operations in the West Bank and Jerusalem\n\nThe operations include home raids and arrest campaigns, on the eleventh day since the government of Israeli Prime Minister Gadi Eisenkot assumed office.",
-    "by": "n8n"
-  },
-  "2026-12-23-ctljiv-zllrb9-203": {
-    "sourceHash": "e948db2c47790c9e077deb749836eb210737a882281753f665a02c1c0e89ecf5",
-    "english": "Breaking: An elderly Palestinian walks among the rubble of destroyed buildings in the Gaza Strip\n\nThe footage shows an elderly Palestinian leaning on his cane, carrying what remains of his belongings amid the devastation left by the Israeli army's operations in the Gaza Strip.",
-    "by": "n8n"
-  },
-  "w4136": {
-    "sourceHash": "92709c9ac44860456e41fc6b1223548ca50474fdeb961340caaf7ce004e4a19f",
-    "english": "Breaking: Russia is working on an agreement regarding its two military bases in Syria\n\nThe Russian Foreign Ministry stated that Syrian official Al-Shaibani is visiting Moscow today to prepare for an agreement concerning the two Russian bases in Syria, according to the Russian Deputy Foreign Minister.",
-    "by": "n8n"
-  },
-  "2026-12-23-7o147b-1sfqwcl-337": {
-    "sourceHash": "e8eaea9f889c0df11b791f7c64b6d411f34c7d5bf7c9c9b713f96f1436789fa0",
-    "english": "Breaking: A Palestinian is martyred in an Israeli army strike on the Al-Mawasi area in the southern Gaza sector\n\nThe Palestinian Youssef Salem Abu Abed, 32, was martyred in an Israeli army airstrike targeting the Asdaa area in Al-Mawasi, northwest of Khan Younis city in the southern Gaza sector.",
-    "by": "n8n"
-  },
-  "w4135": {
-    "sourceHash": "c90d4e8056167157a18b9683da25f8d0b862470e1212c9f29c4faaf47f33affd",
-    "english": "The Saudi Crown Prince receives the head of the presidential apparatus in Uzbekistan and they review aspects of bilateral relations between the two countries\n\nThe Saudi Crown Prince receives the head of the presidential apparatus in Uzbekistan and they review aspects of bilateral relations between the two countries",
-    "by": "n8n"
-  },
-  "w4123": {
-    "sourceHash": "3c65e91858c9a54d7fba44c22d4813dd4414f586e9cc79c6a7185be22627674d",
-    "english": "Breaking: Iraqi Airways temporarily suspends its flights to India\n\nThe General Company for Iraqi Airways announced the temporary suspension of its flights heading to India, without mentioning the underlying reasons behind this decision or the specific time frame for resumption.",
-    "by": "n8n"
-  },
-  "w4124": {
-    "sourceHash": "298f06a925b90225afcc3304129fe300771fb50af75b8b4d91f218b0e9610cac",
-    "english": "Breaking: The Iranian army announces that the number of oil tankers that were hit by mines and caught fire has risen to six tankers.",
     "by": "n8n"
   }
 }
