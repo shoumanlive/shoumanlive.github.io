@@ -275,6 +275,26 @@
     "sourceHash": "f2b5209049013a94d56409cb9b932f014e7e94792b8fb212241929ed10a8d5cf",
     "english": "Breaking: Two people injured, one critically, in an Israeli military drone strike in western Gaza City.\n\nReports say the strike targeted a group of Palestinians in the city’s Beach Camp, injuring two people."
   },
+  "2026-12-23-x2kk6x-hidcnx-161": {
+    "sourceHash": "60722b4f4bc8e1762beb938971fc41b829d908821c25412b24338a5be0ec5561",
+    "english": "Breaking: The heads of Galatasaray, Fenerbahce, Besiktas and Trabzonspor call for a solidarity march with Gaza in Istanbul.\n\nThe heads of the four Turkish clubs called on their fans to participate in a march starting on the morning of next January 1 on the Galata Bridge in Istanbul, under the slogan \"Even if everyone remains silent, we will not remain silent,\" in expression of solidarity with the Gaza Strip.",
+    "by": "n8n"
+  },
+  "2026-12-23-6cl352-1imrwys-266": {
+    "sourceHash": "356a11e4fbb7747fc6b715416c0e89f6dcf9586a0d48788c86a9ac18c8fce25d",
+    "english": "Breaking: Israeli Prime Minister Gadi Eisenkot announces his agreement to a proposal by US President Donald Trump to begin dialogue with Syria.\n\nEisenkot stated that US President Donald Trump proposed during their meeting to push for dialogue between Israel and Syria, pointing out that the two parties have not yet agreed on a formula for the talks. Eisenkot explained to the US president that Israel wishes to maintain a security zone in Syria for the time being, but he stressed that Israel is not demanding any Syrian territory.",
+    "by": "n8n"
+  },
+  "2026-12-23-1442i69-gkxmbb-384": {
+    "sourceHash": "87df4ab4be4b982d1caf27696c093e4085c10aae8ea57c6ef2947e8165d36c30",
+    "english": "Breaking: French Foreign Minister Jean-Noël Barrot calls on the Israeli government to adhere to its commitments.\n\nThe French foreign minister condemned the expansion of settlements in the West Bank, the restrictions imposed on the entry of humanitarian aid into the Gaza Strip, and the acts of violence committed by settlers in the West Bank, stressing that Paris has clearly conveyed these positions to the new government in Israel, which had pledged to make progress on these files.",
+    "by": "n8n"
+  },
+  "w4292": {
+    "sourceHash": "a934e9c8d15f511f98983e0e18bdd004c6c65ab5650e13952df2d1c1dfdbc85a",
+    "english": "Breaking: Reports monitored aerial movements of foreign military aircraft over Iraq on Tuesday, December 22, 2026.\n\nThe reports stated that the flight of 6 MQ-9 aircraft, one MQ-1 aircraft, two drones of unspecified type, and two Rafale aircraft was monitored.",
+    "by": "n8n"
+  },
   "w4277": {
     "sourceHash": "bed71e5ff9384a44c0fda8ba05419c9ffcdd9a98d8bd1a9655f2993f00174ea1",
     "english": "Breaking: Oil tanker suffers heavy damage after being targeted by a drone while heading to Fujairah port\n\nSources reported that the targeted vessel is named \"Wildebeest\" and sustained major damage as a result of the attack.",
@@ -315,11 +335,6 @@
     "english": "Breaking: Israeli army chief of staff Eyal Zamir announces delivering strong blows to enemies on all fronts\n\nThe chief of staff confirmed in his statements that the army remains on high alert to thwart any future attacks.",
     "by": "n8n"
   },
-  "w4264": {
-    "sourceHash": "60c171d9f48f4b13140a52e7a039c2ec05a834f37e4e0e57c7e382cf76addec0",
-    "english": "Breaking: The Israeli army announces the arrest of about 240 Palestinians in the West Bank during 2026 on charges of incitement\n\nThe Israeli army reported that the total number of detainees on charges of incitement since the beginning of the war has reached nearly 700 Palestinians.",
-    "by": "n8n"
-  },
   "w4262": {
     "sourceHash": "5f155d13315a712943c42f8e47f092a6d59380fa8d2fa26e31a7a1a602fc846c",
     "english": "Breaking: 100 doctors issue a warning to the Minister of Health and the Medical Syndicate regarding the \"Qualified for Specialization\" system\n\n100 doctors issued an official warning to the Minister of Health and the Medical Syndicate, protesting what they described as the disruption of the \"Qualified for Specialization\" system for 5 years.",
@@ -348,11 +363,6 @@
   "w4252": {
     "sourceHash": "2014ddc9856826bfd433f06c3a9880f09a5e57c460746cba4f1747a7286c421d",
     "english": "Breaking: The death toll from the targeting of the Podilsky Bridge in the Ukrainian capital Kyiv rises to 5",
-    "by": "n8n"
-  },
-  "w4253": {
-    "sourceHash": "b26b37771b22cec5bdfd57d7d19e5faa31f94c3259ad73ce41e6d31a9dff7bef",
-    "english": "Breaking: Ukrainian President Volodymyr Zelenskyy announces that Ukraine has been subjected to a massive Russian attack with 76 missiles and more than 240 drones\n\nZelenskyy clarified that the Russian attacks targeted energy infrastructure, water supply facilities, and bridges in Kyiv, noting that the dam of the Kyiv Hydroelectric Power Plant was among the targets.",
     "by": "n8n"
   },
   "w4254": {
@@ -968,41 +978,6 @@
   "w4007": {
     "sourceHash": "d8751163da0b5de1c42e049d2ecea463d2388e5eb68b9115dea53bd02e2c47a9",
     "english": "Breaking: Iraq's Integrity Commission seizes three suspects over the theft of materials valued at approximately 4 million dollars in Nineveh province",
-    "by": "n8n"
-  },
-  "w4009": {
-    "sourceHash": "25cda6c154902457fb7ac92e1cca881131c63d0642fd9c95b8ba28fe1fbb1d77",
-    "english": "Breaking: Israeli soldiers terrorize a group of children in the West Bank town of Al-Mughayyir",
-    "by": "n8n"
-  },
-  "w4010": {
-    "sourceHash": "b9933c5d8efdc72d964b2d7604e86fc4eff24fd05b0ecf8feb82198ea748f3a6",
-    "english": "Breaking: Renewed activist calls to boycott Zara over ties to Israel\n\nThese calls come amid accusations that the company is complicit in the ongoing war in the Gaza Strip.",
-    "by": "n8n"
-  },
-  "w4000": {
-    "sourceHash": "a0a9357af5841e476075e0d669d8de98b93c9af4191b9827b854ac9c6e432125",
-    "english": "Breaking: UN Office for the Coordination of Humanitarian Affairs requests 4.6 billion dollars for humanitarian response next year\n\nThe office explained that 88% of the total requested amount has been allocated to fund the humanitarian response in the Gaza Strip.",
-    "by": "n8n"
-  },
-  "2026-12-23-fdxbeh-16czoop-91": {
-    "sourceHash": "53514a3ae122db160653a8b5df67547ce5cedb30cd547f90449015ef1b6c6dbc",
-    "english": "Iranian Parliament Speaker Mohammad Baqer Ghalibaf visits the shrine of the leader of the revolution, the martyr Sayyid Ali Khamenei",
-    "by": "n8n"
-  },
-  "2026-12-23-1hmbnxp-1yu7k27-154": {
-    "sourceHash": "e288f072fed043e08f55588a3e98d63a9920b682749c5dc8586f486733ebc52a",
-    "english": "Breaking: Lebanese MP Amin Sheri holds a press conference today in Martyrs' Square in Beirut.\n\nLoyalty to the Resistance bloc MP Amin Sheri is holding a press conference at 11:00 AM in front of the Christmas tree in Martyrs' Square in the Lebanese capital, Beirut.",
-    "by": "n8n"
-  },
-  "2026-12-23-1sulrw8-17q21g6-78": {
-    "sourceHash": "d2b90f34f0303076faf742dcd38c7c6541abda621faeb519366c2b7ebdb7dc62",
-    "english": "Breaking: Pakistan announces strikes targeting two locations inside Afghan territory.\n\nPakistani authorities reported that their army carried out airstrikes targeting two locations in the eastern regions of Afghanistan.",
-    "by": "n8n"
-  },
-  "2026-12-23-1svaki7-1h37ncd-67": {
-    "sourceHash": "240cea126af151dc1a8ef5c204f05cd3d40dc6ce1f301746c669fbc6250da1c9",
-    "english": "Breaking: A Palestinian is martyred from wounds sustained in an Israeli strike on the city of Deir al-Balah in the central Gaza Strip.\n\nReports also indicated an airstrike by an Israeli drone targeting the al-Mawasi area north of the city of Khan Younis in the southern Gaza Strip.",
     "by": "n8n"
   }
 }
