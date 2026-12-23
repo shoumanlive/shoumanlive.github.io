@@ -155,18 +155,32 @@
   const moon = '<path d="M20.5 14.2A8.5 8.5 0 0 1 9.8 3.5a8.5 8.5 0 1 0 10.7 10.7z"/>';
   const themeBtn = toolButton('وضع النهار / الليل', svg(root.classList.contains('x-light') ? moon : sun));
   themeBtn.classList.add('x-theme');
+  const mobileThemeBtn = $('#sl-mobile-theme');
+  function refreshThemeButtons() {
+    const light = root.classList.contains('x-light');
+    const label = light ? 'الوضع الليلي' : 'وضع النهار';
+    for (const button of [themeBtn, mobileThemeBtn]) {
+      if (!button) continue;
+      button.replaceChildren(svg(light ? moon : sun));
+      button.title = label;
+      button.setAttribute('aria-label', label);
+    }
+    document.querySelector('meta[name=theme-color]')?.setAttribute('content', light ? '#f5f5f4' : '#171b22');
+  }
   themeBtn.onclick = () => {
-    const light = !root.classList.contains('x-light');
-    root.classList.toggle('x-light', light);
+    const light = root.classList.toggle('x-light');
     store.set('sl:theme', light ? 'light' : 'dark');
-    themeBtn.replaceChildren(svg(light ? moon : sun));
-    document.querySelector('meta[name=theme-color]')?.setAttribute('content', light ? '#f5f5f4' : '#171b22');
+    refreshThemeButtons();
+    mobLabels();
   };
+  if (mobileThemeBtn) {
+    mobileThemeBtn.onclick = () => themeBtn.click();
+    mobileThemeBtn.hidden = false;
+  }
+  refreshThemeButtons();
   window.addEventListener('pageshow', () => {
-    const light = store.get('sl:theme') === 'light';
-    root.classList.toggle('x-light', light);
-    themeBtn.replaceChildren(svg(light ? moon : sun));
-    document.querySelector('meta[name=theme-color]')?.setAttribute('content', light ? '#f5f5f4' : '#171b22');
+    root.classList.toggle('x-light', store.get('sl:theme') === 'light');
+    refreshThemeButtons();
     mobLabels();
   });
   // Text size
