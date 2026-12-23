@@ -275,6 +275,36 @@
     "sourceHash": "f2b5209049013a94d56409cb9b932f014e7e94792b8fb212241929ed10a8d5cf",
     "english": "Breaking: Two people injured, one critically, in an Israeli military drone strike in western Gaza City.\n\nReports say the strike targeted a group of Palestinians in the city’s Beach Camp, injuring two people."
   },
+  "w4453": {
+    "sourceHash": "87b6267bc055f778723a82d28f8004b91ecce55221a027f062d317623d7c6472",
+    "english": "Breaking: A third oil tanker is targeted off the port of Basra Governorate in Iraq.",
+    "by": "n8n"
+  },
+  "2026-12-23-1cye7cc-1ciw2zm-431": {
+    "sourceHash": "6477e6852d62c539972c8ea8a2d9be6c65dfc71f1840acef3a60627a7ec12e99",
+    "english": "Breaking: Kuwait announces thwarting two terrorist plots and arresting suspects from two organizations in the country.\n\nThe Kuwaiti Ministry of Interior announced the thwarting of a terrorist plot to target religious events of a specific sect and the arrest of a suspect belonging to the \"ISIS\" organization, in addition to the arrest of another suspect belonging to the \"Al-Qaeda\" organization, in two separate statements by the State Security Department.",
+    "by": "n8n"
+  },
+  "2026-12-23-1payz3w-1r1bz28-439": {
+    "sourceHash": "b8e0d0228f37795c81ec85871ce7072feffe74bf4c94552629c689d057046895",
+    "english": "Breaking: Satellite images show the Israeli army has established 44 kilometers of earthen berms in the Gaza Strip.\n\nAn Al-Jersey analysis reported that more than half of the berms are located outside the area designated for Israeli forces in the ceasefire agreement, with the furthest point exceeding the line by about 1.4 kilometers north of Rafah. The analysis indicated that the area between the line and the berms exceeds 9 square kilometers, mostly in Khan Younis and Rafah, at a time when Israeli Prime Minister Gadi Eisenkot said his army controls 63% of the Strip while the agreement specified about 53%.",
+    "by": "n8n"
+  },
+  "2026-12-23-pvtbb8-517vh2-106": {
+    "sourceHash": "1ee518a9edb52479f578190b19259ada04b0508d22b0b252296490df2a2daf6d",
+    "english": "Breaking: Satellite images showed damage to the Hawiyah gas plant in the Eastern Province of Saudi Arabia.\nThis came as a result of the plant being subjected to a Yemeni targeting.",
+    "by": "n8n"
+  },
+  "w4419": {
+    "sourceHash": "74310ac96942ac92c51a7938d458338aee619711bb580719b4a95725c7cfb223",
+    "english": "Breaking: Roads blocked in the Lebanese capital Beirut in protest against efforts to disarm Hezbollah.\n\nReports stated that Hezbollah supporters blocked roads across the Lebanese capital Beirut for several hours on Wednesday, in protest against government efforts to disarm the group.",
+    "by": "n8n"
+  },
+  "w4414": {
+    "sourceHash": "dbaf3a5d2d153c8f57773273f15cb3b610fd94f224ee2acfe236bc89e44da416",
+    "english": "Breaking: Israeli Prime Minister Gadi Eisenkot returns to Tel Aviv after talks with Trump.\n\nIsraeli Prime Minister Gadi Eisenkot reported upon his return that he discussed several important issues with US President Donald Trump, the details of which have not yet been announced.",
+    "by": "n8n"
+  },
   "2026-12-23-y7r6ow-1hxm4iu-104": {
     "sourceHash": "00c6693efc5527479fae484fd1f811e922f5f63b9e9d9c420983c2f4b6a8035f",
     "english": "Breaking: Palestinian citizen martyred in Israeli drone strike west of Khan Younis city in the Gaza Strip\n\nCitizen Mohammed Youssef Abu Hujairas was martyred after an Israeli army drone targeted a civilian vehicle west of the Al-Qadisiyah area, west of Khan Younis city.",
@@ -953,46 +983,6 @@
   "w4173": {
     "sourceHash": "86c58fd5857e56c7d83d7af885c9aaefeaa8269732fb0aaa6aa6168848023ae3",
     "english": "Breaking: Kuwaiti Ministers Court: 7 years imprisonment for Sheikh Ahmad Al-Fahad in the Ministry of Defense secret expenses case",
-    "by": "n8n"
-  },
-  "w4174": {
-    "sourceHash": "77253130fac5eebf92b2aa055990a0e8347873eb02ef212250b8ddfe30b9fc7a",
-    "english": "Breaking: Erdogan moments ago: We plan to make our visit to Syria as soon as possible.",
-    "by": "n8n"
-  },
-  "w4167": {
-    "sourceHash": "2f092b01f88a6bb322277182c99c5eed1aa830cc5b7912c9ab6397fd8aa521c8",
-    "english": "Breaking: Israeli Prime Minister Gadi Eisenkot holds a series of security meetings immediately upon his return from the United States\n\nReporting from the Israeli Prime Minister's office, Eisenkot will head straight from the landing of his plane to the Kirya headquarters in Tel Aviv to hold a meeting with the Defense Minister and a series of other meetings.",
-    "by": "n8n"
-  },
-  "w4168": {
-    "sourceHash": "6f002855a6eebc889bd27ec7249d68eac1910e3369f128bba5f2a39a3323f0e1",
-    "english": "Breaking: The Democratic Front for the Liberation of Palestine accuses US President Donald Trump of adopting Eisenkot's plan to continue the war\n\nThe Democratic Front for the Liberation of Palestine affirmed that US President Donald Trump overthrew the Peace Council roadmap and adopted instead Israeli Prime Minister Gadi Eisenkot's plan to continue the war on the Gaza Strip for no less than 18 months. The Front warned of the repercussions of these understandings on the future of the Strip, calling for the formation of a national unity government and international action to implement the roadmap.",
-    "by": "n8n"
-  },
-  "w4164": {
-    "sourceHash": "63fc77632e8d464a7338af2f7f7b6bb92cc5481d4bf1ec25f8a4d44c9dcd40f5",
-    "english": "Breaking: Collapse of the last bridge connecting the two banks of the Dnipro River in the Ukrainian-controlled city of Zaporizhzhia, and the city is now divided into two parts.",
-    "by": "n8n"
-  },
-  "w4160": {
-    "sourceHash": "2e9108b1da4ec3286aa1d83460a5d5637bc8826fbeec12e888b8baf73b17fc78",
-    "english": "Breaking: Former Israeli Minister of War Yisrael Katz warns Prime Minister Gadi Eisenkot against withdrawing from Mount Hermon\n\nFormer Israeli Minister of War Yisrael Katz warned Prime Minister Gadi Eisenkot against any attempt to withdraw from the Mount Hermon area and the security zone in Syria, considering that these areas provide protection for the Golan and Galilee settlements.",
-    "by": "n8n"
-  },
-  "w4155": {
-    "sourceHash": "b524630da19c792eed78bdd5a0e821de54bdbc37fb7a66267513ae62ace5c5e4",
-    "english": "Breaking: Saudi Arabia provides a new financial installment to support the Yemeni budget with more than 224 million Riyals\n\nThis support aims to contribute to the regularity of government financial flows and the payment of salaries, in addition to ensuring the continuation of basic services and the regularity of family incomes in Yemen.",
-    "by": "n8n"
-  },
-  "w4157": {
-    "sourceHash": "12641ad2c3e6a11b2d2c89d432660b7cda75473dd260b25d70984089f6ac8547",
-    "english": "Breaking: Israeli Defense Minister affirms readiness to act anywhere in accordance with security interests\n\nIsrael's Defense Minister announced readiness for the most difficult scenarios, stressing the maintenance of military preparedness.",
-    "by": "n8n"
-  },
-  "w4171": {
-    "sourceHash": "907b62a6f13aee5597235dae376865465d80e3b70e875d63d4d0435aefc7f425",
-    "english": "Breaking: Israel bombs a facility for manufacturing combat means belonging to Hezbollah in southern Lebanon",
     "by": "n8n"
   }
 }
