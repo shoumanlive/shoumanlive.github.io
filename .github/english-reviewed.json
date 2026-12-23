@@ -275,6 +275,16 @@
     "sourceHash": "f2b5209049013a94d56409cb9b932f014e7e94792b8fb212241929ed10a8d5cf",
     "english": "Breaking: Two people injured, one critically, in an Israeli military drone strike in western Gaza City.\n\nReports say the strike targeted a group of Palestinians in the city’s Beach Camp, injuring two people."
   },
+  "2026-12-23-olyr1q-h5dcqo-49": {
+    "sourceHash": "4045f63ac8d63e5f695c4602495342c5558f0c07d27765a7720be32c426481d1",
+    "english": "Breaking: Drone attack in Yemen's Dhamar governorate",
+    "by": "n8n"
+  },
+  "2026-12-23-1iaz968-1w65g04-52": {
+    "sourceHash": "5d0303953848bc947df878eaad712248db719429ebfd5895bc145b2440fc3d68",
+    "english": "Breaking: Airstrike targets Yemen's capital Sana'a\n\nReports said an airstrike carried out by the Saudi-led coalition hit areas in the Yemeni capital Sana'a.",
+    "by": "n8n"
+  },
   "w4903": {
     "sourceHash": "af2e0f8ff27cd194ac2f1ec15d80606826a0d38e3f912e58012e3f6ba97f5503",
     "english": "Breaking: Rabbi Ori Cohen arrested in Israel over incitement statements\n\nIsraeli police arrested Rabbi Ori Cohen from the city of Harish, after calls he made during a conversation demanding \"ignite the state\", noting the need for protests to intensify.",
@@ -333,11 +343,6 @@
   "w4886": {
     "sourceHash": "79131b7e9d52ad02166ee62cc7a0972cf254c9a95d0be881e35fdbac6d8b3b2a",
     "english": "Breaking: Russian attack on Kyiv kills five\n\nThe strike occurred hours before the holiday ceasefire came into effect.",
-    "by": "n8n"
-  },
-  "w4882": {
-    "sourceHash": "cf4eeae9edf4ee8096db5876912741be1274f15f1c4ad6f34fa2edef21da55fd",
-    "english": "Breaking: Arrest of 14 protesters and fines for 7 others in protests inside Israel\nReports said 14 people were arrested in the city of Ofakim and 7 others were fined in Jerusalem during protests, a police officer was lightly injured, and the city of Nahariya saw a temporary closure of an intersection during the day before it was reopened to traffic.",
     "by": "n8n"
   },
   "w4881": {
@@ -953,66 +958,6 @@
   "w4684": {
     "sourceHash": "9a582a0c408baf7d299710faf5a8871f651c72cfe2d797a8630cd20c4df3783c",
     "english": "Breaking: Economist warns that targeting Iraqi oil tankers could cut exports and widen budget deficit\n\nAn economist said that the targeting of Iraqi oil tankers reduces exports by about one million barrels per day, threatening to worsen the general budget deficit.",
-    "by": "n8n"
-  },
-  "2026-12-23-dgbfiq-gbxec4-55": {
-    "sourceHash": "260ffdd1de7ac94362c7067295cc2487a8f2e49aa37172ea88b126385b6b9e7d",
-    "english": "Breaking: Intensive flights of Israeli warplanes over occupied Palestinian territories",
-    "by": "n8n"
-  },
-  "w4664": {
-    "sourceHash": "c62ed75b2eb2f16f849997b3330729e5a9cfc6497a67ccfe3ab60a9072193c0d",
-    "english": "Breaking: Israeli army conducts military training on Mount Sheik on Thursday morning\n\nThe Israeli army said the training will involve security forces, police, fire brigades and medical services, and will include scenarios for evacuating the tourist site, confirming that there is no security incident.",
-    "by": "n8n"
-  },
-  "w4663": {
-    "sourceHash": "c3baecb700eb862f4b1c2ef391895a1baf09da5782115f73e908e6b84bc16769",
-    "english": "Breaking: Senior adviser to the Peace Council Josh Greenbaum says new Israeli government backs President Donald Trump's plan",
-    "by": "n8n"
-  },
-  "2026-12-23-327kf6-1nwhkaq-111": {
-    "sourceHash": "9a3f5339db088d9171fdb6e6529260c6685ac2aeb96cfc3a4e8a0801fb00a5eb",
-    "english": "Breaking: Six Palestinians martyred and others wounded in Israeli fire in Gaza\n\nThe casualties occurred amid ongoing field developments in the enclave.",
-    "by": "n8n"
-  },
-  "w4654": {
-    "sourceHash": "834e010852ca1c2185bbb0cb88fa6e6d34ac93d40f8d039fed09aca9fe8f6e4d",
-    "english": "Breaking: Yemeni government‑loyal forces retreat in Jabal Sabir, Taiz governorate\n\nField reports said the government‑loyal forces withdrew to the outskirts of Taiz city to redeploy, following Yemeni forces’ capture of the Al‑Ma‘qab and Mahazf areas in Jabal Sabir.",
-    "by": "n8n"
-  },
-  "w4653": {
-    "sourceHash": "7118101f88ba8d2ba6a6a35dd28d0cf76b18b0c9e1318513988b78c9830c96c0",
-    "english": "Breaking: Opponents of Eisenkot's government block a junction in Beersheba, southern Israel",
-    "by": "n8n"
-  },
-  "w4640": {
-    "sourceHash": "9612b7279bb30d44e836c5d088ef9e3700b787e4dfee8401cb47efde8ae64341",
-    "english": "Breaking: U.S. President Donald Trump and Israeli Prime Minister Gadi Eisenkot discuss coordination of positions and joint opportunities\n\nReports said the two leaders held talks focused on overcoming existing challenges and coordinating political visions between the sides.",
-    "by": "n8n"
-  },
-  "2026-12-23-12zi7p6-1xgcbsy-479": {
-    "sourceHash": "4df042c795aef406a7b44bbab643ab45e2e52349f75d5568f51ba6545a61ee1e",
-    "english": "Breaking: New York Times claims US Secretary of State Marco Rubio oversees Venezuela's sovereign decisions\n\nThe newspaper reported that US Secretary of State Marco Rubio is deeply intervening from Washington in Venezuela's governmental, financial and natural resource decisions, including control over a large share of oil revenues and daily coordination with officials in Caracas.",
-    "by": "n8n"
-  },
-  "2026-12-23-5z886h-4rf07z-538": {
-    "sourceHash": "b5d32356c903cba030dc103fcc7c142bde1fa33cef0bd3bf34f4c111f348513d",
-    "english": "Breaking: Iran accuses Washington of drone strike in Iraq's Dhi Qar province\n\nIranian authorities said a drone attack carried out by Washington in Dhi Qar province in southern Iraq resulted in the martyrdom of three Iranians and an Iraqi, and demanded that Baghdad provide clarification on the incident.\n\nSeparately, US President Donald Trump, after meeting Israeli Prime Minister Gadi Eisenkot in Florida, said there is no immediate plan for military action against Iran, describing its military and economic situation as poor. Eisenkot claimed the two sides agreed to tighten cooperation to prevent Iran from acquiring nuclear capabilities, noting that Tehran possesses about 440 kilograms of highly enriched uranium, and affirming that economic pressure alone will not stop it.",
-    "by": "n8n"
-  },
-  "2026-12-23-1ehmm3e-106fzz6-335": {
-    "sourceHash": "12ee6c30b52c224a68daf95ebfb9672d747b822683c7b4eb8ecb8d7733177f98",
-    "english": "Breaking: New head appointed to Israel's health committee overseeing wartime medical preparedness\n\nThe new committee chair in Israel will oversee fortifying hospitals and preparing them for emergencies, manage emergency stockpiles of medicines and medical equipment, handle chemical and biological threats, and coordinate the rehabilitation of war casualties while maintaining direct links with military medical services.",
-    "by": "n8n"
-  },
-  "2026-12-23-1p5xwtt-hjhpvv-83": {
-    "sourceHash": "1e68825d89ffa9872f2809f58b8cf90ba18aed51f97530b0855ef3efd7086e19",
-    "english": "Breaking: Israeli Prime Minister Gadi Eisenkot says Israel wants to restore warm ties with Turkey\n\nThe comments were reported by Jerusalem Post, where Eisenkot indicated Israel's desire to improve relations with Ankara.",
-    "by": "n8n"
-  },
-  "w4645": {
-    "sourceHash": "e1e7de65245ebe3ba631f5f656194eabd1b1e5e33e714b9580350398c89bce46",
-    "english": "Breaking: Yemeni government forces seize Mahazaf and Al-Jaran villages, advance toward Dhamrin\n\nField reports said Yemeni government forces have established full control over the villages of Mahazaf and Al-Jaran, amid a field advance and a retreat of Saudi-backed forces toward the vicinity of Zayed Park.",
     "by": "n8n"
   }
 }
