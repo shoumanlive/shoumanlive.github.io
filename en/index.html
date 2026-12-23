@@ -43,12 +43,26 @@
 @media(max-width:800px){#stage{height:clamp(300px,50svh,440px)}#watch{margin-top:10px}#lineup button:nth-child(n+4){display:none}}
 </style><link rel="stylesheet" href="/assets/app-theme.css?v=20261223-5">
 <link rel="stylesheet" href="/assets/app-parity-2.css?v=20261223-1">
+<link rel="stylesheet" href="/assets/cinematic-studio.css?v=20261223-c1">
 </head>
 <body><a class="skip" href="#latest">Skip to news</a>
 <header class="mast"><div class="wrap head"><a class="brand" href="/en/"><img src="/assets/mark.svg" alt=""><span>SHOUMAN <b>LIVE</b><small>English edition</small></span></a><button id="sl-theme-toggle" type="button" aria-label="Switch to light mode" title="Switch theme"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/><circle cx="12" cy="12" r="4"/></svg></button><a class="language" href="/" lang="ar" dir="rtl" aria-label="Switch to Arabic">العربية <span>↔</span></a></div>
 <nav class="wrap" aria-label="Sections"><a href="#latest">News</a><a href="#watch">Live</a><a href="#mustafa">Mustafa</a><button id="sections-toggle" type="button" aria-expanded="false">More ▾</button><a href="#analysis">Analysis</a><a href="#library">Library</a><a href="#videos">Videos</a><button id="saved" type="button">Saved</button></nav></header>
 <main class="wrap"><p id="status" role="status" hidden></p>
-<section class="hero" id="watch"><div><div id="stage"><a href="https://www.facebook.com/reel/4566931676888116/" target="_blank" rel="noopener">▶ Watch Mustafa Shouman</a></div><h1 id="feature-title">Mustafa Shouman</h1><div class="actions"><a id="fb-source" href="https://www.facebook.com/reel/4566931676888116/" target="_blank" rel="noopener">Facebook</a><a href="https://www.tiktok.com/@mustafa.shouman8/live" target="_blank" rel="noopener">TikTok</a><a href="https://x.com/ShoumanLive" target="_blank" rel="noopener">X</a><a href="https://t.me/shoumanm" target="_blank" rel="noopener">Telegram</a></div></div><aside><h2>Video lineup</h2><div id="lineup"></div><a href="#videos">All videos →</a> · <a href="#mustafa">Interviews →</a></aside></section>
+<section class="studio-opening" aria-labelledby="studio-heading">
+  <div class="studio-copy">
+   <p class="studio-eyebrow">SHOUMAN LIVE <small>NEWSROOM · LIVE BROADCASTS</small></p>
+   <h2 id="studio-heading"><span>Beyond the headline.</span><em>Inside the story.</em></h2>
+   <p class="studio-deck">News that matters, Mustafa Shouman's perspective, and live broadcasts—all in one distinctive experience.</p>
+   <div class="studio-actions"><a href="#watch">Watch live <span aria-hidden="true">▶</span></a><a href="#latest">Explore the news</a></div>
+  </div>
+  <div class="studio-art" aria-hidden="true">
+   <span class="studio-ring"></span><span class="studio-ring"></span><span class="studio-ring"></span>
+   <div class="studio-monogram"><b>SHOUMAN</b><strong>LIVE</strong><small>THE SIGNAL</small></div>
+  </div>
+  <span class="studio-trace" aria-hidden="true">STUDIO · 01 / SHOUMAN LIVE</span>
+ </section>
+ <section class="hero" id="watch"><div><div class="studio-player-strip"><span class="studio-player-name">Mustafa Shouman · Live &amp; video</span><span class="studio-player-mode">SHOUMAN LIVE / BROADCAST</span></div><div id="stage"><a href="https://www.facebook.com/reel/4566931676888116/" target="_blank" rel="noopener">▶ Watch Mustafa Shouman</a></div><h1 id="feature-title">Mustafa Shouman</h1><div class="actions"><a id="fb-source" href="https://www.facebook.com/reel/4566931676888116/" target="_blank" rel="noopener">Facebook</a><a href="https://www.tiktok.com/@mustafa.shouman8/live" target="_blank" rel="noopener">TikTok</a><a href="https://x.com/ShoumanLive" target="_blank" rel="noopener">X</a><a href="https://t.me/shoumanm" target="_blank" rel="noopener">Telegram</a></div></div><aside><h2>Video lineup</h2><div id="lineup"></div><a href="#videos">All videos →</a> · <a href="#mustafa">Interviews →</a></aside></section>
 <section id="live"><h2>Top story</h2><div id="lead"></div></section>
 <section id="latest"><div class="sectionhead"><h2>Latest news</h2><label>Search news <input type="search" id="search" placeholder="Search headlines and reports"></label></div><div id="filters" class="filters" role="group" aria-label="Filter news"></div><div class="cards" id="news"></div><button class="more" id="more" hidden>Load more news</button></section><section class="sl-follow-us" aria-label="Follow Shouman Live"><div><b>Follow Shouman Live</b><small>Breaking news reaches Telegram first</small></div><nav><a class="tg" target="_blank" rel="noopener" href="https://t.me/shoumanm">Telegram</a><a target="_blank" rel="noopener" href="https://x.com/ShoumanLive">X</a><a target="_blank" rel="noopener" href="https://www.facebook.com/678153468725816">Facebook</a><a target="_blank" rel="noopener" href="https://www.tiktok.com/@mustafa.shouman8">TikTok</a></nav></section>
 <section id="videos"><h2>News videos</h2><div class="cards" id="news-videos"></div></section>
