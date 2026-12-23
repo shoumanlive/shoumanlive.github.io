@@ -15,6 +15,17 @@
  const prevHook=window.shoumanAfterRead;
  window.shoumanAfterRead=(p,body)=>{
    if(typeof prevHook==='function')prevHook(p,body);
+   // Give initial focus to the headline, not the close button. The close button
+   // remains in normal tab order for keyboard users.
+   const headline=body.querySelector('h2');
+   if(headline){
+     headline.tabIndex=-1;
+     headline.setAttribute('autofocus','');
+     queueMicrotask(()=>{
+       if(headline.isConnected&&document.querySelector('#reader')?.open)
+         headline.focus({preventScroll:true});
+     });
+   }
    const all=Array.isArray(window.shoumanPosts)?window.shoumanPosts:[];
    const index=all.findIndex(item=>String(item.id)===String(p.id));
    if(index<0||all.length<2)return;
@@ -33,7 +44,7 @@
      b.addEventListener('click',()=>{
        if(typeof window.shoumanRead==='function'){
          window.shoumanRead(item);
-         document.querySelector('#reader .close')?.focus({preventScroll:true});
+
        }
      });
      return b;
