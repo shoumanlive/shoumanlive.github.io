@@ -10,6 +10,18 @@
   // Standing presentation standard: native playback, original source aspect and quality,
   // no duplicate server polling; a removed/private/non-embeddable source gets a concise fallback.
   const players = [];
+  // A real source thumbnail only. When absent, keep a compact watch button.
+  function poster(button,url){
+    if(!url||button.querySelector('img'))return;
+    const img=el('img');img.alt='';img.loading='lazy';img.decoding='async';img.referrerPolicy='no-referrer';
+    img.onload=()=>{if(img.naturalWidth<300){img.remove();return;}button.classList.add('has-poster');};
+    img.onerror=()=>{img.remove();button.classList.remove('has-poster');};
+    button.prepend(img);img.src=url;
+  }
+  function exactPoster(button,it){const update=()=>{if(button.isConnected)poster(button,window.shoumanSourceMedia?.photo(it)||'');};
+    poster(button,window.shoumanSourceMedia?.photo(it)||'');
+    window.addEventListener('shouman:source-media',update,{once:true});
+  }
   function fallback(stage, it) {
     if (!stage.isConnected) return;
     const panel = el('div','iv-fallback');
@@ -53,8 +65,8 @@
       if(yt){
         const restore=()=>{
           const b=el('button','sl-video-preview');b.type='button';b.setAttribute('aria-label','تشغيل '+(it.title||'لقاء مصطفى شومان'));
-          const img=el('img');img.alt='';img.loading='lazy';img.decoding='async';img.src='https://i.ytimg.com/vi/'+yt+'/hqdefault.jpg';img.onerror=()=>img.remove();
-          b.append(img,el('span','sl-preview-play','▶'),el('span','sl-preview-text','شاهد اللقاء'));
+          b.append(el('span','sl-preview-play'),el('span','sl-preview-text','شاهد اللقاء'));
+          if(yt==='zFE5HR_W2-E')exactPoster(b,it);else poster(b,'https://i.ytimg.com/vi/'+yt+'/hqdefault.jpg');
           b.onclick=()=>{
             const f=el('iframe','iv-native');f.title=it.title||'لقاء مصطفى شومان';f.allow='accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen';
             f.allowFullscreen=true;f.referrerPolicy='strict-origin-when-cross-origin';
@@ -76,7 +88,7 @@
             th.style.removeProperty('aspect-ratio');th.style.removeProperty('overflow');th.style.removeProperty('display');
             const b=el('button','sl-video-preview');b.type='button';
             b.setAttribute('aria-label','تشغيل '+(it.title||'لقاء مصطفى شومان'));
-            b.append(el('span','sl-preview-play','▶'),el('span','sl-preview-text','شاهد اللقاء'));
+            b.append(el('span','sl-preview-play'),el('span','sl-preview-text','شاهد اللقاء'));exactPoster(b,it);
             b.onclick=()=>{
               // Use the official public-channel post widget, loaded only on demand.
               // Its player and content are served by Telegram, not our server.

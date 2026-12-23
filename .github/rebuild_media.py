@@ -29,6 +29,9 @@ class ExactPostMedia(HTMLParser):
     def handle_starttag(self,tag,attrs):
         a=dict(attrs);active=self.stack[-1][1] if self.stack else False
         if "data-post" in a:active=a["data-post"].lower().strip()==self.target
+        if active and tag=="video":
+            url=safe_url(a.get("poster"))
+            if url and url not in self.items:self.items.append(url)
         if active and set((a.get("class") or "").split())&MEDIA_CLASSES:
             style=a.get("style") or ""
             m=re.search(r"background-image\s*:\s*url\(\s*(['\"]?)(https://[^'\"\)\s]+)\1\s*\)",style,re.I)
@@ -58,6 +61,12 @@ def recover(root=ROOT):
     state=json_read(state_path,{})
     current={str(p.get("msg")):p for p in rows if isinstance(p,dict) and re.fullmatch(r"\d+",str(p.get("msg","")))}
     if not current:raise RuntimeError("No current Telegram posts; keeping media index unchanged.")
+    # Reuse the same capped workflow for interview previews, without extra polling.
+    for it in json_read(root/"interviews.json",{}).get("items",[])[:8]:
+        if not isinstance(it,dict):continue
+        msg=str(it.get("msg",""))
+        if re.fullmatch(r"\d+",msg) and (not it.get("yt") or it.get("yt")=="zFE5HR_W2-E"):
+            current.setdefault(msg,{**it,"video":True,"interview":True})
     def supplied(p):return p.get("real") is not False and bool(p.get("photo") or p.get("thumbnail") or p.get("poster"))
     used={p.get(field) for p in rows if isinstance(p,dict) and supplied(p) for field in ("photo","thumbnail","poster") if p.get(field)}
     kept={}
@@ -67,7 +76,7 @@ def recover(root=ROOT):
             kept[k]=e;used.add(url)
     state={k:v for k,v in state.items() if k in current and isinstance(v,dict)}
     candidates=[(k,p) for k,p in current.items() if not supplied(p) and k not in kept and now-int(state.get(k,{}).get("checkedAt",0))>(6*3600 if state.get(k,{}).get("status") in ("absent","duplicate") else 45*60)]
-    candidates.sort(key=lambda q:(bool(q[1].get("video")),q[0] not in state,str(q[1].get("at",""))),reverse=True)
+    candidates.sort(key=lambda q:(bool(q[1].get("video")),q[0] not in state,bool(q[1].get("interview")),str(q[1].get("at",""))),reverse=True)
     attempted=0;found=0
     for k,p in candidates[:MAX_REQUESTS]:
         if attempted:time.sleep(1.2)
