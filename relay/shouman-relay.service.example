@@ -1,0 +1,28 @@
+# Example ONLY; not installed by this PR.
+# Adapt paths and user to the real Oracle server before activation.
+[Unit]
+Description=Shouman Live public TikTok mirror (local HLS)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=shouman-relay
+Group=shouman-relay
+WorkingDirectory=/opt/shoumanlive/relay
+Environment=PATH=/usr/local/bin:/usr/bin:/bin
+ExecStart=/usr/bin/python3 /opt/shoumanlive/relay/relay_manager.py --output /var/lib/shouman-relay/hls --port 8765
+Restart=on-failure
+RestartSec=20
+UMask=0077
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+ReadWritePaths=/var/lib/shouman-relay
+MemoryMax=768M
+TasksMax=100
+TimeoutStopSec=15
+
+[Install]
+WantedBy=multi-user.target
