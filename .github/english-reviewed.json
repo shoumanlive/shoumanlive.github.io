@@ -275,6 +275,51 @@
     "sourceHash": "f2b5209049013a94d56409cb9b932f014e7e94792b8fb212241929ed10a8d5cf",
     "english": "Breaking: Two people injured, one critically, in an Israeli military drone strike in western Gaza City.\n\nReports say the strike targeted a group of Palestinians in the city’s Beach Camp, injuring two people."
   },
+  "w4882": {
+    "sourceHash": "cf4eeae9edf4ee8096db5876912741be1274f15f1c4ad6f34fa2edef21da55fd",
+    "english": "Breaking: Arrest of 14 protesters and fines for 7 others in protests inside Israel\nReports said 14 people were arrested in the city of Ofakim and 7 others were fined in Jerusalem during protests, a police officer was lightly injured, and the city of Nahariya saw a temporary closure of an intersection during the day before it was reopened to traffic.",
+    "by": "n8n"
+  },
+  "w4881": {
+    "sourceHash": "210ef4209c5f64cd14d12afd5d12e128b572a01347bc36fb89830f7440d92088",
+    "english": "Breaking: US President Donald Trump says his country will not return to war and expects Iran's surrender\nPresident Donald Trump declared that the United States will not go back to war and he expects Iran to surrender.",
+    "by": "n8n"
+  },
+  "w4878": {
+    "sourceHash": "86fa4858d0420ac6e6a19051562cb5448756069dc2182a5fe79547af5d62f0a3",
+    "english": "Breaking: International Peace Council official announces deployment of international force in Gaza by next February\nSenior adviser to the council, Grunbaum, explained that the plan includes a concrete timetable for the diplomatic track, emphasizing the need to disarm Hamas.",
+    "by": "n8n"
+  },
+  "w4880": {
+    "sourceHash": "47abed1636ac6fbfd8c9ef09c2f1e47f38db1c007682efe0bc96f7056456740f",
+    "english": "Breaking: Israeli Defense Minister Avigdor Lieberman seeks to launch trial proceedings against opposition leader Benjamin Netanyahu\nThe move comes after Netanyahu issued an order to strike Iran one day before the new Israeli government was approved.",
+    "by": "n8n"
+  },
+  "w4872": {
+    "sourceHash": "a1b1fc69b290829756ebccb3cde9f89fc453cfe3a04337530f17028ed68dba24",
+    "english": "Breaking: US President Donald Trump says nearly 40% of US judges were appointed during his presidency\nPresident Donald Trump asserted that this figure is something no one can believe.",
+    "by": "n8n"
+  },
+  "w4873": {
+    "sourceHash": "5a1e7da103084be677729aae5db420307dc5f1e5e90f0e0121a785ae41c444e2",
+    "english": "Breaking: Excavation at al-Qassam cemetery in Haifa and use of Islamic cemetery in Tirat Carmel to collect dig debris",
+    "by": "n8n"
+  },
+  "w4874": {
+    "sourceHash": "c843c5e0782ce25268f6a9a2543be6cbb02af4a0b29e9828ce8bacf544498cd7",
+    "english": "Breaking: US President Donald Trump announces his administration's plan to manufacture semiconductors in the United States\nTrump said American policy aims to keep the most advanced chips, such as 'Blackwell', for domestic use, while exporting other high‑quality semiconductor types to global markets.",
+    "by": "n8n"
+  },
+  "w4876": {
+    "sourceHash": "a4671896ca43368d4aac2e85e7fd32fb5e62cd51af16df6e5425440e7571f31a",
+    "english": "Breaking: US President Donald Trump threatens to halt aid to countries that do not buy American products\nTrump stated he will not provide support to nations that do not purchase US goods, noting that he had previously tested those countries and confirmed they would not stand with the United States in the event of a war.",
+    "by": "n8n"
+  },
+  "w4877": {
+    "sourceHash": "b3aa3f0e2adbb3597f0a2054bea2fc72581f4accc13053ebe481e995963fe3fc",
+    "english": "Breaking: Israeli Security Minister Yael Gallant threatens ban on masks at demonstrations\nSecurity Minister Yael Gallant announced that authorities will no longer allow masks to be worn during protests, claiming that face covering is evidence of intent to commit a crime.",
+    "by": "n8n"
+  },
   "2026-12-23-lftp3x-v3kacl-55": {
     "sourceHash": "42314b5a888f8705f066c2a12180d5b58d05ac7130436a80aa4a999ce89d0f5d",
     "english": "Breaking: Huge explosion heard in Gaza city from Israeli demolition operation in eastern sector\n\nIsraeli forces carried out a second demolition operation in the eastern areas of Gaza city, according to field reports.",
@@ -943,41 +988,6 @@
   "w4634": {
     "sourceHash": "463ef3bc041ffc7a1332577e2e77046a4d316b745fa377a5fddb6f2068b0227d",
     "english": "Breaking: Sectarian slogans painted on walls of church in Damascus countryside\n\nActivists circulated photos of sectarian, anti‑Christian slogans written on the walls of St. George’s Orthodox Church in the town of New Artouz in the Damascus countryside, prompting security authorities to launch an investigation. In a related comment, Syrian parliament member Nawar Najma dismissed the possibility of real threats to Christians’ holiday celebrations, calling the incident an attempt to stir sectarian tension.",
-    "by": "n8n"
-  },
-  "w4635": {
-    "sourceHash": "a3a2228a293182cc7d00173725c7dd3cd380a37330986287b4be6c1235cff863",
-    "english": "Breaking: New round of talks with Palestinian factions on Gaza ceasefire expected next week\n\nPalestinian resistance factions are awaiting a new round of negotiations with mediators to develop a cease‑fire agreement, with expectations that talks will take place next week. Reports say a U.S. official attached to Jared Kushner’s team held an undisclosed meeting with Hamas leadership days earlier to discuss the same issue.",
-    "by": "n8n"
-  },
-  "w4636": {
-    "sourceHash": "78e1011511fcbc1cd2f74ea57deb3f798bf51701b8d1e844df16e22776750d63",
-    "english": "Breaking: Saudi deputy foreign minister warns of regional security risks from Houthis' military escalation\n\nSaudi deputy foreign minister Walid Al-Khariji warned at the Arab‑Russian Forum in Moscow that the Houthis’ continued attacks on the Yemeni government and threats to international navigation undermine peace efforts. Al‑Khariji reaffirmed the kingdom’s support for the Yemeni government and the restoration of state institutions, stressing the priority of ending the Palestinian people’s suffering, rejecting settlement expansion, emphasizing the need for a withdrawal from Gaza and enabling the Palestinian Authority to fulfil its responsibilities. He also stressed the importance of de‑escalation in the region, protecting state sovereignty, and prioritising diplomatic solutions, while praising Saudi‑Russian cooperation within OPEC Plus for energy‑market stability.",
-    "by": "n8n"
-  },
-  "w4632": {
-    "sourceHash": "89b3dea2f1a3b0449dfd5fe33921356d66cea4c3d61b0fb01399014a754f0a54",
-    "english": "Breaking: French newspaper Le Monde urges Israel to abandon 'all‑out' policy in Gaza\n\nThe appeal appeared in the paper’s editorial, which covered the talks between Israeli Prime Minister Gadi Eisenkot and U.S. President Donald Trump in Florida.",
-    "by": "n8n"
-  },
-  "w4625": {
-    "sourceHash": "54b12e5ec9e33c0220eba17801707f8d0de8fc48fe4c82807f77e24a58819360",
-    "english": "Breaking: Humanitarian situation in Gaza worsens due to severe cold and low pressure system\n\nThe winter emergency committee reported a deterioration in living conditions for displaced Palestinians in the enclave, warning that the low‑pressure system threatens the safety of families lacking adequate shelter.",
-    "by": "n8n"
-  },
-  "w4627": {
-    "sourceHash": "c544d63cb7ba8ecb6620821765778374e6cc71e3e360df3cefc8a663f8e8592a",
-    "english": "Breaking: Clashes erupt between youths and Israeli forces in Beit Furik east of Nablus\n\nIsraeli forces entered the town, sparking confrontations with Palestinian youths in the area.",
-    "by": "n8n"
-  },
-  "w4628": {
-    "sourceHash": "9d98a346e35daac4d6acb92fa64dce6428436e03699ee451905444f25e4e0caf",
-    "english": "Breaking: 18 Palestinians released by Israel arrive at Nasser Hospital in Khan Younis\n\nThe Palestinian detainees reached the hospital in southern Gaza after being freed from Israeli prisons via the Karm Abu Salem crossing.",
-    "by": "n8n"
-  },
-  "w4629": {
-    "sourceHash": "5ad779f75ec9e35100ac26a5e5ca14c8b46ae8e694b73148fc4e7b878da07f87",
-    "english": "Breaking: Palestinian elder Amal al‑Rifi released and reaches Gaza\n\nIsraeli authorities released the elderly Amal al‑Rifi, who had been arrested during her return to Gaza in October, while her daughter remains detained in Israeli prisons.",
     "by": "n8n"
   }
 }
