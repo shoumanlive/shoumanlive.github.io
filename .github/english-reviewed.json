@@ -275,6 +275,36 @@
     "sourceHash": "f2b5209049013a94d56409cb9b932f014e7e94792b8fb212241929ed10a8d5cf",
     "english": "Breaking: Two people injured, one critically, in an Israeli military drone strike in western Gaza City.\n\nReports say the strike targeted a group of Palestinians in the city’s Beach Camp, injuring two people."
   },
+  "2026-12-23-t976wd-1rr8hn9-218": {
+    "sourceHash": "7445acf1e2c1da8e712497f561563f7e910dc86ed916a40a9ce17e51cad5242e",
+    "english": "Breaking: Israeli Prime Minister Gadi Eisenkot announces commitment to dismantle Hamas's governing and military capabilities\n\nEisenkot said Israel's government will act firmly to end settler attacks in the West Bank, adding that it will work to prevent Iran from threatening Israel again.",
+    "by": "n8n"
+  },
+  "w4745": {
+    "sourceHash": "353508b9c65ce5a1be552ebc43a001690c462bc2276c7d1125847372177491b9",
+    "english": "Breaking: Iranian coast launches missiles toward the Strait of Hormuz",
+    "by": "n8n"
+  },
+  "w4742": {
+    "sourceHash": "313f483bb74d9c4b51199be330b8da649342349d8ef7c00a2d486f3bade7e700",
+    "english": "Breaking: Reports of Egypt's poverty rate rising to 36.6 percent topped public discussions\n\nThe news comes on the eve of the Egyptian government's announcement of details of its new economic transformation program, scheduled for Thursday.",
+    "by": "n8n"
+  },
+  "w4736": {
+    "sourceHash": "79c1c6a797f099e92f55eaaeb6346d4eb712dfbd52d0ba9c425817b8604b775c",
+    "english": "Breaking: Israeli forces seize a Palestinian bulldozer in the town of Beit Fajar south of Bethlehem\n\nIsrael's army seized a Palestinian bulldozer while it was operating in Beit Fajar, Bethlehem Governorate, in the West Bank.",
+    "by": "n8n"
+  },
+  "w4740": {
+    "sourceHash": "27bebbd2cf9de132fdc23d1912096645aeaa4a0380ba8436c31ebf8874b53371",
+    "english": "Breaking: Children in Gaza suffer due to harsh living conditions and lack of basic necessities\n\nChildren in the Gaza Strip face a severe humanitarian situation in an environment that lacks even the most basic childhood needs.",
+    "by": "n8n"
+  },
+  "w4735": {
+    "sourceHash": "cc5fbb0ef9f19cfaab33f15c1dafcdb94c8cf307a1cfda05a0db6f40f6419df9",
+    "english": "Breaking: Iraqi National Security Media Cell chief says protecting the economy is a priority with no compromise",
+    "by": "n8n"
+  },
   "2026-12-23-kq5vq2-i174a8-109": {
     "sourceHash": "cc787fa63644faaa8c68690af67be87e12ec56746e484beed9906757b5925844",
     "english": "Breaking: Two Palestinians martyred after Israeli army hits civilian car in al-Mawasi area of Khan Younis, southern Gaza Strip\n\nResidents tried to extinguish the fire that broke out in the targeted vehicle in the area that shelters displaced people.",
@@ -963,36 +993,6 @@
   "w4498": {
     "sourceHash": "87b6a6f444900009c5189579cdbe6b93dbceb8dc3e0a1c6c724bd3dc7d0aec63",
     "english": "Breaking: The oxygen station and heating devices in the neonatal unit at Al-Rantisi Hospital in the Gaza Strip shut down\n\nIn the Gaza Strip, the Ministry of Health announced the shutdown of the oxygen station and heating devices in the neonatal department at the Al-Rantisi Specialized Hospital for Children, following the complete shutdown of the second main generator.",
-    "by": "n8n"
-  },
-  "w4499": {
-    "sourceHash": "c74ec97bff4f26d7cc07c8bae742d69f1caa4c3f8a656e5105c7da7aa9644099",
-    "english": "Breaking: Three administrative detainees are banished from violence hotspots in the Israeli West Bank\n\nReports stated that the Central Command chief of the Israeli army signed administrative orders including restriction and monitoring to banish three detainees for forty-five days from violence hotspots in the West Bank, less than two weeks after Avigdor Lieberman assumed his position.",
-    "by": "n8n"
-  },
-  "w4502": {
-    "sourceHash": "3fce33fc9821519222fe71462192127f116f8849d9a68e9032eab9db82be508e",
-    "english": "Breaking: Turkish President Recep Tayyip Erdogan said Turkey stands firm amidst a ring of fire\n\nIn Turkey, he pointed to the Russian-Ukrainian war, Israel's actions, attacks on Iran, and ongoing conflicts across the Middle East.",
-    "by": "n8n"
-  },
-  "w4503": {
-    "sourceHash": "7aa1f444b2058f0f3a639406938cf819e5245523d8bcb3bce8fa8ed8cae61be4",
-    "english": "Breaking: Three settlers are arrested and banished in the West Bank after attacking a Palestinian\n\nReports stated that three settlers were arrested and banished from violence hotspots in the West Bank for 45 days, after attacking a Palestinian, pouring oil on roads, and starting fires during the evacuation of a settlement outpost in the Salfit area of the West Bank, while Israeli army forces confiscated two ammunition stores, assault tools, and fuel containers.",
-    "by": "n8n"
-  },
-  "2026-12-23-1yyl34f-1sroyo5-189": {
-    "sourceHash": "3e301f514fd495c7e0979f4006895b53817c695bcdb210b4b6e61ea4af6c2d7f",
-    "english": "Breaking: Russian foreign minister in Moscow calls for implementation of Trump plan on Gaza and Palestinian unity\n\nReports said the foreign minister issued an invitation from Russia's capital, Moscow, to implement U.S. President Donald Trump's plan concerning the Gaza Strip, emphasizing the importance of preserving Palestinian territorial unity.",
-    "by": "n8n"
-  },
-  "w4512": {
-    "sourceHash": "ec698a421f9bd5b7e7cf1016d755eb78e25f3a5299fb2950f9430c1a03b18201",
-    "english": "Breaking: Oil tankers targeted south of Basra, Iraq",
-    "by": "n8n"
-  },
-  "2026-12-23-4anu9b-v6caxz-161": {
-    "sourceHash": "c2e746b417d1796b1d5f201ccb2493b215d37fdad50013f89117c6ff7c585082",
-    "english": "Breaking: Palestinian martyr killed by Israeli drone in Khan Younis, southern Gaza Strip\n\nReports say an Israeli drone targeted a vehicle near the Al‑Qadisiyah site west of Khan Younis, killing Muhammad Abu al‑Jaras, the seventh martyr that day in the sector.",
     "by": "n8n"
   }
 }
