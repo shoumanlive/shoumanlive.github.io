@@ -275,6 +275,16 @@
     "sourceHash": "f2b5209049013a94d56409cb9b932f014e7e94792b8fb212241929ed10a8d5cf",
     "english": "Breaking: Two people injured, one critically, in an Israeli military drone strike in western Gaza City.\n\nReports say the strike targeted a group of Palestinians in the city’s Beach Camp, injuring two people."
   },
+  "2026-12-23-jta0kv-11zijut-219": {
+    "sourceHash": "9b22e62a692562ccf7dbd4e27daf8fb8733b3bc2ae4ccdfcdd30679c6aec472b",
+    "english": "Breaking: Palestinians martyred after civilian car hit in al-Mawasi, Khan Younis, southern Gaza Strip.\n\nCivilians are trying to extinguish a fire that broke out in the struck vehicle as a result of the Israeli army's bombardment in the area.",
+    "by": "n8n"
+  },
+  "w4755": {
+    "sourceHash": "8ad51dab87ad9d6c7ffc086d28749ae2c2d4bce605e317d4e2080be8955982c3",
+    "english": "Breaking: 18 freed prisoners arrive at Nasser Medical Complex in Khan Younis, southern Gaza Strip.\n\nThe released detainees reached the medical complex via the Karem Abu Salem crossing, including a patient suffering from cancer.",
+    "by": "n8n"
+  },
   "w4763": {
     "sourceHash": "daf8836fe2ee767e7583c76b73d581b0ed716030b0319537847966e2479becd3",
     "english": "Breaking: Jordanian civil defence deals with vehicle crash in King Abdullah Canal\n\nRescue teams of the civil defence are responding to the incident that occurred in the water canal in Irbid governorate, northern Jordan.",
@@ -293,6 +303,11 @@
   "w4752": {
     "sourceHash": "189e2b7300217f36b8eb1cce1f3e860cdb2f0fb6e2b09012c3921fe68b29f0a9",
     "english": "Breaking: Clashes erupt near the government palace in Beirut\n\nProtesters and security forces clashed in the vicinity of the government palace in Lebanon's capital, Beirut.",
+    "by": "n8n"
+  },
+  "w4753": {
+    "sourceHash": "a798f4d67a44688238ee7892a4aeb9fc5dcbcc1c7a2d071676f56befdd43e796",
+    "english": "Breaking: Iraqi courts hand down life sentences to 10 foreigners on terrorism charges.\n\nThe Iraqi judiciary sentenced ten convicted individuals of foreign nationality—five Moroccans, two Saudis, a Jordanian, a Tajik and an Uzbek—to life imprisonment.",
     "by": "n8n"
   },
   "w4749": {
@@ -943,71 +958,6 @@
   "w4516": {
     "sourceHash": "3866f2bdd14253a7a1743a99d4c5d5a7dd2efb16d84857a2bd9e9d79b0305691",
     "english": "Breaking: Amending the specifications of service taxis in Jordan and raising the maximum passenger limit\n\nThe Official Gazette in Jordan published a joint decision issued by Interior Minister Mazen Al-Faraya and Transport Minister Nidal Al-Qatamin, stipulating the amendment of the approved specifications for service taxis covered by exemptions. The decision included raising the maximum number of passengers from 6 to 7 people including the driver, while canceling the phrase \"up to 6 passengers\" from the specifications of the second category.",
-    "by": "n8n"
-  },
-  "w4518": {
-    "sourceHash": "3d3ec708ee46e90fb3fd3be456b225800d4a9e10c21b03e6ddd50bdfd7871a55",
-    "english": "Breaking: American efforts have reduced Iranian crude oil sales almost completely.\n\nThe New York Times reported that US measures have cut off billions of dollars in Iranian oil revenues, while Iran has continued to export extremely small quantities of oil products.",
-    "by": "n8n"
-  },
-  "w4519": {
-    "sourceHash": "e135a2a2bca85da931575dbb5cd536d77817f4a252efc45b5b2cbd0ee2693265",
-    "english": "Breaking: Ethiopia escalated its water dispute with Egypt by demanding billions of dollars in compensation.\n\nEthiopia demanded massive financial compensation for what it described as economic losses resulting from Cairo obstructing water projects in the Nile River basin.",
-    "by": "n8n"
-  },
-  "w4514": {
-    "sourceHash": "7823e6bd9f3a889dccc4e495f5f4841f2157afc67f795f26efb5722f46a06467",
-    "english": "Breaking: Finland's fighter jet shot down an unidentified aerial object.",
-    "by": "n8n"
-  },
-  "w4515": {
-    "sourceHash": "f11a48fb4c7b4d0ec8f647af81b2bf089229f66f98f88b8637e9f6fc956a7201",
-    "english": "Breaking: Death sentence for the former commander of the Syrian military police in a torture case at Sednaya prison\n\nSyria",
-    "by": "n8n"
-  },
-  "w4504": {
-    "sourceHash": "c39e934d214447fdedffb536a2d70d6d24c7eb8dfddb2737114508f8b557dc58",
-    "english": "Breaking: New:\n\nMarco Rubio is overseeing major government decisions in Venezuela, its finances, and its natural resources, effectively acting as the country's leader, according to The New York Times.\n\nAccording to interviews with officials and people close to both governments, he is deeply involved from Washington in financial affairs (including control over a large portion of oil revenues), natural resources, government decisions, and daily coordination with Rodriguez (including frequent contact).",
-    "by": "n8n"
-  },
-  "w4505": {
-    "sourceHash": "6ec986d0741635eddb12431eb93cb649b5299dce60aef58597e20d8df8a44c20",
-    "english": "Breaking: Iran has already targeted at least two unidentified ships in the Strait of Hormuz today",
-    "by": "n8n"
-  },
-  "w4506": {
-    "sourceHash": "bc88119e9c741f2ffb9174e000d217c02c4ff69eba285bf785d4673913e7d433",
-    "english": "Breaking: China is considering another ban on rare earth materials, according to Bloomberg\n\nChina is considering broad new restrictions on the export of rare earth elements in response to sweeping US legislation restricting China's access to advanced AI chips.",
-    "by": "n8n"
-  },
-  "w4507": {
-    "sourceHash": "45a694f97a08225666e20b1b26838999b9083ee9a7ab81de171fbc01bf536050",
-    "english": "Breaking: Hillary Clinton said the United States will attack Cuba in the coming weeks\n\n\"I'll say it. I think they're going to move against Cuba, and I think they're going to move against Cuba in the next two to four weeks.\"",
-    "by": "n8n"
-  },
-  "w4508": {
-    "sourceHash": "d1f850f37532a64d349038fc1e36885d1b13fcc581bacbe4d983ce41e9ba6898",
-    "english": "Breaking: Despite the horror of the image, what was not filmed, reached or even leaked is much harsher\n\nThis is how Israel deals with Palestinian women, the elderly and the sick during its raids on homes in the West Bank; this is the face that a picture reveals.\nBut there is another face hidden from view in Israeli torture camps; as a recent report revealed that six female Palestinian hostages (3 of whom are pregnant) share only two beds in a small cell infested with scabies.\nA Palestinian hostage named Baraa Abu Khadija is five months pregnant, has lost 8 kilograms of her weight, and her life is in grave danger.\n\n95 Palestinian hostages in Israeli torture camps are subjected to daily physical and psychological torture, starvation, prolonged solitary confinement, sleep deprivation, denial of medical treatment, night raids, tear gas...\n\nAmong the hostages is also an elderly woman suffering from end-stage cancer, who was kidnapped at the Rafah crossing while trying to return to Gaza from Egypt to die surrounded by her family. The Israeli army's pretext for kidnapping her was finding headphones in her possession, and she has been detained for over 60 days without any medicine.",
-    "by": "n8n"
-  },
-  "w4509": {
-    "sourceHash": "e74c3577713a1f4abea37c26458961e622c9ecc5c60e7fa1e161abb117767048",
-    "english": "Breaking: The pace of de-industrialization is accelerating in Germany\n\nGerman airline Lufthansa plans to reduce its main fleet to about 215 aircraft by 2030, eliminate 1,000 jobs, freeze pilots' wages, and outsource short-haul flights to low-cost subsidiaries due to uncompetitive profitability.",
-    "by": "n8n"
-  },
-  "w4496": {
-    "sourceHash": "d37b4aa0bb30aa6da1009f4e3c5e9aa76dd97ff7f14894e89f0a2a7884d62882",
-    "english": "Breaking: The Iranian Revolutionary Guard Corps announced five incidents resulting in US military casualties in the Strait of Hormuz.",
-    "by": "n8n"
-  },
-  "w4497": {
-    "sourceHash": "0c4da9f5aa67b5e9d14253f97dffe14f990b4ce7e0ddcfb610470188e5fd4a17",
-    "english": "Breaking: The trial of pro-Palestine activists in Germany continues after more than 15 months of detention\n\nReports stated that the authorities in Germany are continuing the trial of five pro-Palestine activists, known as the \"Ulm 5\", after holding them for more than 15 months.",
-    "by": "n8n"
-  },
-  "w4498": {
-    "sourceHash": "87b6a6f444900009c5189579cdbe6b93dbceb8dc3e0a1c6c724bd3dc7d0aec63",
-    "english": "Breaking: The oxygen station and heating devices in the neonatal unit at Al-Rantisi Hospital in the Gaza Strip shut down\n\nIn the Gaza Strip, the Ministry of Health announced the shutdown of the oxygen station and heating devices in the neonatal department at the Al-Rantisi Specialized Hospital for Children, following the complete shutdown of the second main generator.",
     "by": "n8n"
   }
 }
