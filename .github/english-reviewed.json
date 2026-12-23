@@ -275,6 +275,51 @@
     "sourceHash": "f2b5209049013a94d56409cb9b932f014e7e94792b8fb212241929ed10a8d5cf",
     "english": "Breaking: Two people injured, one critically, in an Israeli military drone strike in western Gaza City.\n\nReports say the strike targeted a group of Palestinians in the city’s Beach Camp, injuring two people."
   },
+  "w4401": {
+    "sourceHash": "757e48c78476460068f0315d72eadbe4e06beef07bcd19e47370c2813485c462",
+    "english": "Breaking: Formation of two Iraqi committees to investigate the targeting of oil tankers",
+    "by": "n8n"
+  },
+  "2026-12-23-h9jhzo-1709e3e-158": {
+    "sourceHash": "bffb107984828a63efe45b77e8922db03b3b1407736e8efa37136ec9c83415b3",
+    "english": "Breaking: Closure of the al-Zaim checkpoint in Jerusalem following the suspicion of an explosive device in a vehicle\nReports indicated that the al-Zaim checkpoint toward Jerusalem witnessed the summoning of bomb disposal experts following the suspicion of an explosive device in a vehicle that attempted to break through the checkpoint, as the crossing was closed in both directions and a controlled detonation is expected to be carried out.",
+    "by": "n8n"
+  },
+  "2026-12-23-1ttn7hy-1h4y7u6-67": {
+    "sourceHash": "b69ae795e943bafef6f22b03ff4a117cf1c14328ba4f7d39e6b3538f58cbfabf",
+    "english": "Breaking: The vicinity of the al-Sinaa area north of the city of Khan Younis in the Gaza Strip is subjected to a bombing by an Israeli drone",
+    "by": "n8n"
+  },
+  "w4345": {
+    "sourceHash": "1c9c497a9a11953cfcc940382e2077b6526d2afe04949b400f12aade686f3b7e",
+    "english": "The Kenyan Ministry of Health announced on Wednesday the end of the Ebola virus outbreak in the country, 42 days after the recording of any new confirmed cases, in a step that means Kenya is free from the current outbreak of the virus.\nThe outbreak of the disease, caused by the Bundibugyo strain, began last October after an infected traveler arrived in Kenya coming from the Democratic Republic of the Congo via Uganda, which revealed gaps in border screening systems.\nKenya recorded 9 confirmed cases and 2 deaths, and the authorities managed to contain the infection within a single group, without recording new transmission cases outside it.\n\nThe full news via the link",
+    "by": "n8n"
+  },
+  "2026-12-23-n3xge4-7rhaq-364": {
+    "sourceHash": "131c9844711c40b861a65803f5616bedf42931cc3a0bc9b4df380afdc128a1b3",
+    "english": "Breaking: Polish warning to residents to store cash and fuel in anticipation of cyberattacks\n\nReports in Poland indicated that the authorities called on residents to keep some cash at home and fill their car tanks before the Christmas and New Year holiday, against the backdrop of the risk of infrastructure being subjected to potential cyberattacks. Data indicated that a cyberattack targeting the fuel company Orlen during the past week led to the disruption of fuel distribution and card payments at some stations, amid official warnings of escalating attacks targeting banks and other vital facilities.",
+    "by": "n8n"
+  },
+  "2026-12-23-74jsix-9vfia1-156": {
+    "sourceHash": "3c1cb2c676ffc23c602b30b62d016b0e224b65a9f1b97c4d1648f33cc0fc8e57",
+    "english": "Breaking: 16 people martyred in Russian shelling in Ukraine on the eve of Christmas\n\nLocal authorities in Ukraine stated that Russian shelling resulted in the martyrdom of at least 16 people, shortly before the start of the implementation of a two-day ceasefire on the occasion of Christmas.",
+    "by": "n8n"
+  },
+  "2026-12-23-d2pues-2oqcvo-268": {
+    "sourceHash": "905bc02cb06c3bef06cecbc86fb74952f851e239ced5b613c0c51537c9a6c62b",
+    "english": "Breaking: China is considering imposing new restrictions on rare earths exports in response to US measures\n\nBeijing is considering imposing broad restrictions on the export of rare earths, as part of its response to US legislation limiting China's access to advanced artificial intelligence chips.",
+    "by": "n8n"
+  },
+  "w4363": {
+    "sourceHash": "4f2ebe900356282cb10c621e43820e1f37537727dcf084a8eba0a0345f358eda",
+    "english": "Breaking: A Palestinian girl survives Israeli army gunfire in Deir al-Balah in the central Gaza Strip\n\nA bullet fired by the Israeli army hit the school bag of a Palestinian girl while she was leaving the al-Mazraa school in the city of Deir al-Balah in the central Gaza Strip, without her being harmed.",
+    "by": "n8n"
+  },
+  "w4226": {
+    "sourceHash": "f8967dd242425ce69cb2a085ee7d9ff972c26ec689a3c12df685f156b8495b8d",
+    "english": "Breaking: Spain announces boycotting the 2027 Eurovision Song Contest in protest against Israel's participation\n\nThe Spanish decision came within the framework of a series of political and economic measures taken by Madrid in support of Palestinians and in denunciation of the military operations in the Gaza Strip.",
+    "by": "n8n"
+  },
   "2026-12-23-1ah3uur-v4t7br-184": {
     "sourceHash": "3a1e72b9ff2f460c851596f7ae63eaee95032ac9c44f03a7b34c394050eafd09",
     "english": "Breaking: Hezbollah member martyred in Israeli strike in eastern Lebanon\n\nReports stated that a Hezbollah member named Alaa Iskandar was martyred today as a result of a strike carried out by Israeli warplanes against a site linked to the movement in the Bekaa region of eastern Lebanon.",
@@ -318,6 +363,11 @@
   "w4354": {
     "sourceHash": "3973da4e80bca940dcf36482d3df165bffe54540e662cd766f10355428538cab",
     "english": "Breaking: A bullet fired by Israeli forces hits a Palestinian girl's school bag in the Gaza Strip\n\nThe bullet penetrated the girl's bag as she left the Al-Mazra'a school in Deir al-Balah in the central Gaza Strip, amid the threats children are exposed to as a result of gunfire from vehicles and armed drones belonging to the Israeli army.",
+    "by": "n8n"
+  },
+  "w4349": {
+    "sourceHash": "a4d4de8484c1534f9db9e2b46c50aada83347155c7b96ac80e460f0ac26b76d7",
+    "english": "Breaking: Flight data for the plane of Israeli Prime Minister Gadi Eisenkot tracked from Florida\n\nFlight tracking data showed the takeoff of the Israeli Prime Minister's plane from West Palm Beach in the US state of Florida at 05:54 Israeli time, as it was about 10,000 kilometers away at 16:47 Israeli time.",
     "by": "n8n"
   },
   "w4350": {
@@ -943,36 +993,6 @@
   "w4124": {
     "sourceHash": "298f06a925b90225afcc3304129fe300771fb50af75b8b4d91f218b0e9610cac",
     "english": "Breaking: The Iranian army announces that the number of oil tankers that were hit by mines and caught fire has risen to six tankers.",
-    "by": "n8n"
-  },
-  "w4125": {
-    "sourceHash": "9097e905da90f6c70a84521a9bfb8fc2ddc83bab0ae16949b7ed5d7fd6dda2b9",
-    "english": "Breaking: Israeli army forces advance into the village of Al-Hurriyah in the countryside of Quneitra, Syria.\n\nIsraeli army forces set up a military checkpoint to search passersby inside the village.",
-    "by": "n8n"
-  },
-  "w4127": {
-    "sourceHash": "679ae1933cd3b792e78050a53893e98ab8cdae408ef80d4532014ed129c77ff1",
-    "english": "Breaking: The World Food Programme intends to reduce its aid in Gaza and the West Bank at the beginning of January 2027\n\nThe World Food Programme announced that it will be forced to cut food, cash, and nutrition-related aid due to funding shortages, noting its need for 436 million dollars to continue its operations until March 2027. According to the programme, aid to eligible families will be limited to one food parcel and a bag of flour, with hot meals distributed every other day, amid ongoing Israeli restrictions on the entry of aid into the Gaza sector.",
-    "by": "n8n"
-  },
-  "2026-12-23-1wph16d-tn8n39-197": {
-    "sourceHash": "9e4bc72bda1c4a89c143e57186f2aa9a9852fb48b8a4c2e0bb5279c802ae9921",
-    "english": "Breaking: Israel's restrictions on the entry of aid raise the cost of the humanitarian response in the Gaza Strip\n\nThese restrictions lead to complicating relief operations and increasing the financial and logistical burdens required to deliver aid to the population in the Strip.",
-    "by": "n8n"
-  },
-  "2026-12-23-iv9dnn-1ya8p2p-71": {
-    "sourceHash": "2ef0ba3328dc462baef4c7f74270588f711abf7c64ac2860a0f34477d87da7fe",
-    "english": "Breaking: Kremlin: A ceasefire during the holiday period will succeed if Ukraine adheres to it",
-    "by": "n8n"
-  },
-  "2026-12-23-1o4i1u3-1bxtcxd-443": {
-    "sourceHash": "c6640e016b1d61f78d5e3559952be5c44b72ddd5dca4745df217cd47d7b44ac4",
-    "english": "Breaking: Israeli opposition leader Gadi Eisenkot asks Netanyahu not to make the decision to go to war with Iran a referendum on his views\n\nIsraeli opposition leader Gadi Eisenkot called on Israeli Prime Minister Benjamin Netanyahu to stop making strategic decisions regarding launching an attack on Iran based on personal political calculations. Al-Quds Al-Arabi newspaper noted that Netanyahu's instructions to the army to prepare for an attack on Iran, with or without US participation, sparked a wave of widespread condemnation amid warnings against prioritizing political interests over security considerations.",
-    "by": "n8n"
-  },
-  "w4108": {
-    "sourceHash": "b7c361d88b5ba591d82cf29b73a2e49dabfabe26bac8acb5c303b7142e24d1d1",
-    "english": "Breaking: The naval forces of the Iranian army announce that the number of oil tankers that collided with naval mines east of the Strait of Hormuz has risen to 6 tankers\n\n- The naval forces of the Iranian army reported that three additional oil tankers collided with naval mines this morning in a restricted area east of the Strait of Hormuz, causing them to catch fire, following a similar incident involving three other tankers since last night. The forces confirmed in their statement that the stability of maritime security in the region cannot be ignored.",
     "by": "n8n"
   }
 }
