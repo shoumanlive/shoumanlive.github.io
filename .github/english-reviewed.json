@@ -275,6 +275,31 @@
     "sourceHash": "f2b5209049013a94d56409cb9b932f014e7e94792b8fb212241929ed10a8d5cf",
     "english": "Breaking: Two people injured, one critically, in an Israeli military drone strike in western Gaza City.\n\nReports say the strike targeted a group of Palestinians in the city’s Beach Camp, injuring two people."
   },
+  "2026-12-23-lftp3x-v3kacl-55": {
+    "sourceHash": "42314b5a888f8705f066c2a12180d5b58d05ac7130436a80aa4a999ce89d0f5d",
+    "english": "Breaking: Huge explosion heard in Gaza city from Israeli demolition operation in eastern sector\n\nIsraeli forces carried out a second demolition operation in the eastern areas of Gaza city, according to field reports.",
+    "by": "n8n"
+  },
+  "2026-12-23-1973xb0-5ohy1o-80": {
+    "sourceHash": "63bfdffaa18f16bc8f6753f42ff82e4e636380f0bdd0ce633ad083a61d41c749",
+    "english": "Breaking: Israeli army forces storm the village of Awrata south of Nablus in the West Bank\n\nThe raid coincided with an attack launched by settlers on the village.",
+    "by": "n8n"
+  },
+  "2026-12-23-1cwcwtj-9x1qdh-151": {
+    "sourceHash": "9f5b18c727cc54bb5597db640cf8826ebfc5b4d6cb4c6b8c883ddc0b586fc38e",
+    "english": "Breaking: British government announces Bourneham and Eisenkot agreement on need to confront Iranian threat\n\nThe British government said that British foreign minister David Bourneham and Israeli Prime Minister Gadi Eisenkot agreed during their talks on the need to counter what they described as the Iranian threat.",
+    "by": "n8n"
+  },
+  "w4866": {
+    "sourceHash": "9a450b647f365cea555c0db05c51dcc69ee78a403e64b57e485e850a136025f0",
+    "english": "Breaking: Saudi-led coalition launches air raids on Yemen's Dhamar and Sana'a governorates",
+    "by": "n8n"
+  },
+  "w4865": {
+    "sourceHash": "57eb3e920e53b91584c944e80c5b8edcaec59231e4a14f82b80f3fd6fa4f93f6",
+    "english": "Breaking: Questions arise over Israeli Prime Minister Gadi Eisenkot's academic qualifications in the United States\n\nReports raised questions about the nature of Israeli Prime Minister Gadi Eisenkot's studies at the US Army War College in Pennsylvania, noting the program's strict admission requirements, including English proficiency and passing specific academic tests.",
+    "by": "n8n"
+  },
   "2026-12-23-1ykelof-1houcmv-105": {
     "sourceHash": "9b1c03c30ef1942fdaf92d7966c48b94651e77b65af3178ea2d9033eb1df63ed",
     "english": "Breaking: US President Donald Trump threatens Iran with \"ending the matter\" if it does not comply with good conduct\n\nPresident Donald Trump said Iran has reached \"the end of the road,\" expressing his hope that it will adhere to what he described as good conduct, while warning that he would end the matter if it does not happen.",
@@ -953,51 +978,6 @@
   "w4629": {
     "sourceHash": "5ad779f75ec9e35100ac26a5e5ca14c8b46ae8e694b73148fc4e7b878da07f87",
     "english": "Breaking: Palestinian elder Amal al‑Rifi released and reaches Gaza\n\nIsraeli authorities released the elderly Amal al‑Rifi, who had been arrested during her return to Gaza in October, while her daughter remains detained in Israeli prisons.",
-    "by": "n8n"
-  },
-  "w4630": {
-    "sourceHash": "baff4927f4ceb8432eae0b05069d55c8e34f029922ce9b1ef9aac5031d0feef1",
-    "english": "Breaking: Houthis' military spokesman says Sana'a and six Yemeni provinces hit by 156 air and missile strikes in 24 hours",
-    "by": "n8n"
-  },
-  "w4631": {
-    "sourceHash": "7ca3019aa1ce9ce083920cc17246ae746210da345dd974ecc12032134fdcfa74",
-    "english": "Breaking: Israeli forces arrest a youth during raid on Al‑Isawiya neighborhood in occupied Jerusalem",
-    "by": "n8n"
-  },
-  "w4621": {
-    "sourceHash": "5e3bd8be1e535290b6861692d6f855bc13b73809983ca9849e0596906e169cec",
-    "english": "Breaking: Yemeni government forces repel Houthis' attacks on Sabir Al‑Mawadim front in Taiz",
-    "by": "n8n"
-  },
-  "w4619": {
-    "sourceHash": "fb99c9eb337aa7cfb858fea08f03697d09ff4ffbda41fd0989c75355ed4b1550",
-    "english": "Breaking: US Defense Secretary pushes for strikes on Iranian energy facilities\n\nReporter Tucker Carlson said US Defense Secretary Pete Hegseth urged, during a meeting with Israeli Prime Minister Gadi Eisenkot, the launch of strikes against civilian energy facilities in Iran before Jan. 3. Carlson cited sources saying Hegseth is calling for a military escalation, while estimates warn Iran could retaliate by targeting oil facilities in the Gulf states.",
-    "by": "n8n"
-  },
-  "w4362": {
-    "sourceHash": "ff19bb0c99101d73ba2d555defa4704e28096a6769be44311c4818505a603034",
-    "english": "Breaking: Finnish Air Force shoots down hostile target near Pihteebodas in central Finland\n\nAuthorities said F/A‑18 fighters tracked and intercepted the target in a sparsely populated area after it crossed the country's eastern border, and Finnish Defense Minister Antti Hakaniemi said he authorized the air force to open fire.",
-    "by": "n8n"
-  },
-  "2026-12-23-17fb9bs-tttz3g-155": {
-    "sourceHash": "94ef746d7d93f11d5455e1999dc28b68942539b9d5907929cdbb7e4ba47f0554",
-    "english": "Breaking: Israeli official calls for targeting Arabs inside Israel\n\nMedia reports said a local official in the Khan Yunis area called for killing Arabs inside Israel.",
-    "by": "n8n"
-  },
-  "2026-12-23-1a7x64b-t9sjwv-139": {
-    "sourceHash": "16627d7a6162d283e7d6779816a37b6018541e2b557613bf1de2cf02f0282f41",
-    "english": "Breaking: Funeral held for martyr Muhammad Hassan Abu Awda in Gaza\n\nAbu Awda was martyred, succumbing to wounds he sustained a week earlier when Israeli forces shelled near the Palestine Stadium in Gaza City.",
-    "by": "n8n"
-  },
-  "w4610": {
-    "sourceHash": "a20a4841fafc9df3f3b2e98e25b2094bef755a8ba7141f04d95ec9eeca71e06e",
-    "english": "Breaking: Reconnaissance aircraft spotted over al-Hartha area north of Basra, Iraq\n\nReports said the aircraft has been flying over the area for more than 15 minutes.",
-    "by": "n8n"
-  },
-  "w4605": {
-    "sourceHash": "f935b44957aa76fe896715849666864c233159618b6b2dcb265c092a623908b0",
-    "english": "Breaking: Israeli Prime Minister Gadi Eisenkot says Iran seeks to develop non‑conventional capabilities alongside its nuclear program\n\nEisenkot told Israel's Channel 12 that the Iranian attempts constitute a dangerous development.",
     "by": "n8n"
   }
 }
