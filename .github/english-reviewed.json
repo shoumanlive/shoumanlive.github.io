@@ -275,6 +275,16 @@
     "sourceHash": "f2b5209049013a94d56409cb9b932f014e7e94792b8fb212241929ed10a8d5cf",
     "english": "Breaking: Two people injured, one critically, in an Israeli military drone strike in western Gaza City.\n\nReports say the strike targeted a group of Palestinians in the city’s Beach Camp, injuring two people."
   },
+  "w4154": {
+    "sourceHash": "202178a72cd868e38efcd3a65d3e2b5eec9a0adc2a391201b715395044001cf6",
+    "english": "Breaking: Large fire breaks out following a fuel tanker explosion at a station in Iraq's Duhok governorate\n\nReports indicated an explosion occurred in a fuel tanker inside a gas station in Duhok governorate, leading to a large fire at the site.",
+    "by": "n8n"
+  },
+  "w4153": {
+    "sourceHash": "ff1b5be253e5eadf88c922d8ec6e042fb2fcec984d1f7c5fe2a2146d004876c0",
+    "english": "Breaking: Explosion sounds in Balad district of Iraq's Saladin governorate\n\nInitial reports indicated an explosion occurred in a weapons depot inside the district.",
+    "by": "n8n"
+  },
   "2026-12-23-16b08s5-1t5dxyd-141": {
     "sourceHash": "23d2d3164554d77682d0fb965f25814b6477ba0e62b699551e93cc6e65762c79",
     "english": "Breaking: Five Palestinian infants are martyred due to the severe cold in the Gaza Strip\n\nThe five children died as a result of the harsh weather conditions suffered by displaced people in the Strip, amid the continued deterioration of the humanitarian situation and the lack of suitable shelter.",
@@ -328,11 +338,6 @@
   "w4127": {
     "sourceHash": "679ae1933cd3b792e78050a53893e98ab8cdae408ef80d4532014ed129c77ff1",
     "english": "Breaking: The World Food Programme intends to reduce its aid in Gaza and the West Bank at the beginning of January 2027\n\nThe World Food Programme announced that it will be forced to cut food, cash, and nutrition-related aid due to funding shortages, noting its need for 436 million dollars to continue its operations until March 2027. According to the programme, aid to eligible families will be limited to one food parcel and a bag of flour, with hot meals distributed every other day, amid ongoing Israeli restrictions on the entry of aid into the Gaza sector.",
-    "by": "n8n"
-  },
-  "w4128": {
-    "sourceHash": "7ccf79de111cafcd61100c6924a7c26ca7754c1ac56fc0804231f6c0e6d0cfad",
-    "english": "Breaking: A Knesset member demands halting the appointment of MK Ahmad Tibi as head of the Health Committee\n\nKnesset member Limor Son Har-Melech of the Otzma Yehudit party, along with 15 other MKs, submitted an urgent letter to the Prime Minister, the Knesset Speaker, and the Legal Adviser, demanding to prevent Tibi from assuming the chairmanship of the committee. The MK justified her request by citing concerns regarding access to sensitive information, accusing Tibi of past positions toward the Israeli army and the Hamas movement.",
     "by": "n8n"
   },
   "2026-12-23-1wph16d-tn8n39-197": {
@@ -993,26 +998,6 @@
   "2026-12-23-ov74nv-wu3s91-147": {
     "sourceHash": "3805002b12dc86d6f0f84a77fed9e75e25c7337e60640b0d9496587fa1aff971",
     "english": "Breaking: Israeli Prime Minister Gadi Eisenkot plans meeting with opposition leader Benjamin Netanyahu\n\nThe move follows remarks by US President Donald Trump, with Eisenkot aiming to raise a specific question during the anticipated meeting.",
-    "by": "n8n"
-  },
-  "w3836": {
-    "sourceHash": "275c6f2d4e310ea0e6e2f82aa0f3528bc2cd626b6edddfadbc2e710df9e0983c",
-    "english": "Breaking: Lebanese MP Hassan Az al-Din accuses government of meddling in judiciary and says protests will continue\n\nHe, a Hezbollah MP, charged the Lebanese government with interfering in judicial affairs, confirming that protests will persist and take an escalating turn.",
-    "by": "n8n"
-  },
-  "w3837": {
-    "sourceHash": "150770e9df2a21aaf8a5a819167f4258065e26d6fda5a86657ebb0cd362ccca2",
-    "english": "Breaking: Trump administration gives Somali refugees deadline until mid‑February to leave\n\nThe Trump administration announced a deadline of Feb. 15 for more than 4,400 Somali refugees who entered the United States since 2021 to depart voluntarily in exchange for $3,000 and a return ticket, or face forced removal. State Secretary Marco Rubio said the decision was due to what he called “serious repercussions for foreign policy” and alleged a “continuous terrorist threat” from Somalia, while human‑rights groups filed a lawsuit in a federal court in Boston seeking to block the decision as unconstitutional.",
-    "by": "n8n"
-  },
-  "2026-12-23-xlsj2j-16zb5pb-1334": {
-    "sourceHash": "803df4e30865578aa0b580bc5f528081d38cf9a79341fe5c15539a7227b31286",
-    "english": "Breaking: Israel threatens Lebanon with war if Hezbollah crosses red lines.\n\nA Lebanese official source said Lebanese President Joseph Aoun received threats from Israel conveyed by international mediators, warning of a harsh military move if Hezbollah attempts to seize Lebanese state facilities. The source indicated that the threats, which included the possibility of targeting the southern suburbs of Beirut, sparked widespread concern among Lebanese officials, confirming that negotiations with Israel will resume in January after the new government assumes its duties.",
-    "by": "n8n"
-  },
-  "w3831": {
-    "sourceHash": "9f2c9fe177beff04ad927052b8d38a814bb379f119783092ba4d0f5e2c804cd2",
-    "english": "Breaking: Ukraine says it successfully hit a Russian military target with a domestically produced ballistic missile.\n\nPresident Volodymyr Zelensky announced that Ukraine achieved for the first time the targeting of a Russian military site using a domestically produced ballistic missile of the FB-7 type.",
     "by": "n8n"
   }
 }
