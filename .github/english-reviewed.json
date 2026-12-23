@@ -275,6 +275,21 @@
     "sourceHash": "f2b5209049013a94d56409cb9b932f014e7e94792b8fb212241929ed10a8d5cf",
     "english": "Breaking: Two people injured, one critically, in an Israeli military drone strike in western Gaza City.\n\nReports say the strike targeted a group of Palestinians in the city’s Beach Camp, injuring two people."
   },
+  "2026-12-23-1h5997h-1fwzanf-39": {
+    "sourceHash": "e2290a79e26d326470c7e4bebf1d122dd1bc1d47e2fd00a2ccc1a9592ce45df4",
+    "english": "Breaking: Renewed bombing of Al-Makha port in Yemen's Taiz governorate\n\nReports say Al-Makha port, located in western Yemen, was hit by new bombing.",
+    "by": "n8n"
+  },
+  "w4895": {
+    "sourceHash": "5d0303953848bc947df878eaad712248db719429ebfd5895bc145b2440fc3d68",
+    "english": "Breaking: Airstrike targets Yemen's capital Sana'a\n\nReports say an airstrike carried out by the Saudi-led coalition hit areas in the Yemeni capital Sana'a.",
+    "by": "n8n"
+  },
+  "w4894": {
+    "sourceHash": "a0bc02b1168f16b22edbcc098c87f8ac445dd45f63b88baf103a4617f83a615a",
+    "english": "Breaking: Protesters gather in Berlin in solidarity with Gaza civilians\n\nOn Wednesday evening, demonstrators assembled on Karl Marx Street in the Neukölln district of Berlin, raising Palestinian flags and lighting candles in solidarity with civilians in the Gaza Strip.",
+    "by": "n8n"
+  },
   "w4896": {
     "sourceHash": "972b67386b73cc5a7e138df436c95dd464110ab4ea028b40387159e73d6cd263",
     "english": "Breaking: Clashes and exchange of fire erupt in Yemen's city of Taiz\n\nIntense clashes and shelling broke out between Yemeni government forces and Saudi‑led coalition loyalist troops at the air‑defence sites, the airport, the dam, and 30th Street in Taiz.",
@@ -988,26 +1003,6 @@
   "w4643": {
     "sourceHash": "25c7461ad9a9e46e936fcc2ab6a27c8e589f2b1a9e5e9bd149c09e312f780d82",
     "english": "Breaking: Israel's security establishment strongly opposes any possible withdrawal from the Golan Heights\n\nMedia reports said the security establishment warned that strategic gains achieved in the war could erode, following reports of a meeting between US President Donald Trump and Israeli Prime Minister Gadi Eisenkot about a possible withdrawal from the plateau.",
-    "by": "n8n"
-  },
-  "w4573": {
-    "sourceHash": "05fb43efd373464c3371e9a4a4b8bd45bd1f24d1eb5450fe41871cb4d5a378e6",
-    "english": "Breaking: US reconnaissance aircraft spotted over northern Iraq\n\nReports observed US Army surveillance planes flying over areas in northern Iraq.",
-    "by": "n8n"
-  },
-  "2026-12-23-993u8t-kt6jv7-316": {
-    "sourceHash": "ca48c2dd3856f061a1fe9a19e924d4748a05c4976139924d1ea8a4f926373dee",
-    "english": "Breaking: Verbal clashes and mutual threats between members of Israel's Knesset and MP Ahmed Al-Tibi\n\nDuring a Knesset session, members launched a verbal attack against MP Ahmed Al-Tibi, accusing him of supporting Hamas and threatening him with imprisonment, while Al-Tibi responded to member Ilkana Fiederman by calling him \"the scum\".",
-    "by": "n8n"
-  },
-  "w4639": {
-    "sourceHash": "cd6eedf5da07f7a2b854a1a530ae4dcf2db549f65d1c2ab2b5d91201d42f4cae",
-    "english": "Breaking: Humanitarian crisis in Yemen's city of Taiz worsens due to imposed siege\n\nThe siege has driven water prices up to about four times higher, forcing families to use firewood for cooking because gas is unaffordable, while kidney‑failure patients face a risk of death due to shortages of medicines and medical supplies. More than 16,000 displaced families inside the city also struggle severely to obtain food, shelter and health care.",
-    "by": "n8n"
-  },
-  "w4633": {
-    "sourceHash": "a8dac4fdef917d8bc857d61efec7a7f17841b76098d9af367c35aedcb4c670b9",
-    "english": "Breaking: EU urges Houthis to lift siege of Yemen's city of Taiz immediately\n\nThe European Union called on the Houthis to open vital roads to civilians, humanitarian aid and commercial supplies, warning that the continued siege puts over a million people at risk of famine and disease. The EU also demanded the immediate and unconditional release of all humanitarian workers detained by the group, stressing that using civilian starvation as a method of warfare is prohibited under international law.",
     "by": "n8n"
   }
 }
