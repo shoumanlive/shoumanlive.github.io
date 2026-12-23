@@ -275,6 +275,26 @@
     "sourceHash": "f2b5209049013a94d56409cb9b932f014e7e94792b8fb212241929ed10a8d5cf",
     "english": "Breaking: Two people injured, one critically, in an Israeli military drone strike in western Gaza City.\n\nReports say the strike targeted a group of Palestinians in the city’s Beach Camp, injuring two people."
   },
+  "w4512": {
+    "sourceHash": "ec698a421f9bd5b7e7cf1016d755eb78e25f3a5299fb2950f9430c1a03b18201",
+    "english": "Breaking: Oil tankers targeted south of Basra, Iraq",
+    "by": "n8n"
+  },
+  "2026-12-23-4anu9b-v6caxz-161": {
+    "sourceHash": "c2e746b417d1796b1d5f201ccb2493b215d37fdad50013f89117c6ff7c585082",
+    "english": "Breaking: Palestinian martyr killed by Israeli drone in Khan Younis, southern Gaza Strip\n\nReports say an Israeli drone targeted a vehicle near the Al‑Qadisiyah site west of Khan Younis, killing Muhammad Abu al‑Jaras, the seventh martyr that day in the sector.",
+    "by": "n8n"
+  },
+  "w4484": {
+    "sourceHash": "d2ab325f5afcf48bfa53ddee9909d2d7f5b97c222a1a9d1810d25e9bbde92c5d",
+    "english": "Breaking: Oil shipping companies raise marine transport insurance to four times\n\nThe increase is attributed to the security situation at transport ports.",
+    "by": "n8n"
+  },
+  "w4482": {
+    "sourceHash": "8882be9424bb91050958247b34566e965fc5bb919908559e2f24162742d20ece",
+    "english": "Breaking: Hezbollah Brigades in Iraq plan deployment of 2,000 vehicles to paralyze Baghdad\n\nThe Middle East newspaper reported that the Iraqi Hezbollah Brigades intend to mobilize about 2,000 vehicles to circulate in various parts of the Iraqi capital Baghdad as part of a plan coordinated with other factions, coinciding with preparations for commemorative events for former deputy of the Popular Mobilization Forces chief Abu Mahdi al‑Muhandis and Iranian Quds Force commander Qasem Soleimani. The paper quoted a security official saying the plan could open the streets to serious risks, while a senior official in the Iraqi prime minister’s team said the government has prepared a flexible plan to deal with escalation attempts.",
+    "by": "n8n"
+  },
   "2026-12-23-bgswew-f3c2b2-132": {
     "sourceHash": "36e59aa704a891375d679e0036f59c0128b346dbe410ecf122085242ce920fa2",
     "english": "Breaking: Satellite images reveal damage at a gas plant in Saudi Arabia following a Yemeni strike\n\nSatellite images showed damage to the Hawiyah gas plant in the Eastern Province of the Kingdom of Saudi Arabia, after it was targeted by the Yemeni armed forces.",
@@ -993,11 +1013,6 @@
   "2026-12-23-1e185jm-1j60z4i-79": {
     "sourceHash": "ef02ec3b2ee285767cb0a13bf1b66dd3b3456d6b2a28e10f85d0502ea59d9711",
     "english": "Breaking: Representative of the Supreme Leader in the Iranian Revolutionary Guard vows a heavier response than the enemy can imagine to assassinations",
-    "by": "n8n"
-  },
-  "2026-12-23-dyheaw-1ll0yjq-89": {
-    "sourceHash": "21553b402fab1b5f7b2283cbec1a91759cdba88b2786bd246c37a7e9061ae04b",
-    "english": "Breaking: Saudi bombardment targets four commercial factories under construction in the Rayan area of Bani Matar district in Sanaa Governorate, Yemen",
     "by": "n8n"
   }
 }
