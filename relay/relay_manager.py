@@ -50,6 +50,9 @@ def signal_is_public_tiktok_live() -> bool:
 
 class SafeHlsHandler(http.server.SimpleHTTPRequestHandler):
     """Only playlist and transport-stream segments from a dedicated directory."""
+    extensions_map = {**http.server.SimpleHTTPRequestHandler.extensions_map,
+                      ".m3u8": "application/vnd.apple.mpegurl",
+                      ".ts": "video/mp2t"}
     def do_GET(self):
         path = urlsplit(self.path).path
         if path != "/index.m3u8" and not (
