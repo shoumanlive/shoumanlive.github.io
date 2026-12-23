@@ -275,6 +275,41 @@
     "sourceHash": "f2b5209049013a94d56409cb9b932f014e7e94792b8fb212241929ed10a8d5cf",
     "english": "Breaking: Two people injured, one critically, in an Israeli military drone strike in western Gaza City.\n\nReports say the strike targeted a group of Palestinians in the city’s Beach Camp, injuring two people."
   },
+  "2026-12-23-6kccza-1wa3dlg-2228": {
+    "sourceHash": "fd79cfb5ae3a63d2e1e689f9b9f792942435debdbfcb2983498860496780aab7",
+    "english": "Breaking: Lawyers for an American activist challenge his Dublin home raid requested by the Trump administration\n\nLawyers for the activist and supporter of the Palestinian cause James \"Varghese\" Chambers have petitioned the High Court in Ireland to declare that the raid on his home in Dublin last month, conducted at the request of US President Donald Trump's administration, is illegal and violates the Irish Constitution and the European Convention on Human Rights, while demanding the return of seized items. His lawyer, Ciarán Mulholland, explained that FBI agents participated in the raid that took place on November 18, pointing out a violation of the confidentiality of correspondence between the client and his lawyer, as the United States is currently seeking his extradition from Spain in a case involving alleged financial support for Hamas.",
+    "by": "n8n"
+  },
+  "2026-12-23-6lidm0-9yt65w-93": {
+    "sourceHash": "2542b8a962cd6ca032db0aa9f2655b42d10830a7f62e2f4f3357d3148e08996e",
+    "english": "Breaking: An oil tanker is targeted in the Gulf\n\n-The British navy reported that an oil tanker was targeted by an unknown projectile south of the city of Basra in Iraq within the northern Gulf region.",
+    "by": "n8n"
+  },
+  "2026-12-23-1qmhssz-1yvd7jt-376": {
+    "sourceHash": "3c335c235a680bf42e1a88b229db65d0217b86890c096108869c7d05e6c7366f",
+    "english": "Breaking: A Palestinian nurse is martyred and four of her colleagues are wounded in an Israeli army bombardment in Gaza City\n\nNurse Hiyam Zamlout was martyred by gunfire and shelling by the Israeli army near the Sheikh Radwan health center in Gaza City, Palestine, on Tuesday, December 22, while returning home after the end of her shift, which also resulted in the injury of four of her colleagues working in the health sector, according to the Ministry of Health in Gaza.",
+    "by": "n8n"
+  },
+  "w4452": {
+    "sourceHash": "ab7c825bdbd26c16bedab3ae8ddb18f52bf0d63a99afa672431c6fc1bfdcc4cd",
+    "english": "Breaking: European and UN warnings over the risk of famine and the worsening humanitarian crisis for more than one million trapped in Yemen's Taiz\n\nReports indicated that more than one million people are trapped in Yemen's Taiz Governorate due to the siege imposed by the Houthis, amid mounting European and UN warnings over the risk of famine and the worsening humanitarian crisis in the region.",
+    "by": "n8n"
+  },
+  "w4450": {
+    "sourceHash": "5c48282dc46d8fbdc03bfd5334e1a4dda4b9ae9b4665bf46c54701857fbbf68a",
+    "english": "Breaking: World Central Kitchen founder pressures the Israeli government to ease import restrictions on the Gaza Strip\n\nChef José Andrés called on new Israeli Prime Minister Gadi Eisenkot to ease the sweeping import restrictions that are exacerbating the deteriorating humanitarian situation in the Strip. The Guardian quoted Andrés as saying following his third visit to Gaza that the harsh winter is compounding the suffering of hundreds of thousands of displaced people living in closely packed tents on the beaches amid strict restrictions that include banning vital materials under the pretext of dual use.",
+    "by": "n8n"
+  },
+  "w4283": {
+    "sourceHash": "063f70917c4702490c4ac5201895a181e815d7619d78287ae6d718f4a066c5f8",
+    "english": "Breaking: Former Israeli defense minister warns Prime Minister Gadi Eisenkot against withdrawing from Mount Hermon peak in Syria\n\nThe former Israeli defense minister stressed that the security zone controlled by the Israeli army in Syria provides protection for residential communities in the Golan and the Galilee.",
+    "by": "n8n"
+  },
+  "w4164": {
+    "sourceHash": "63fc77632e8d464a7338af2f7f7b6bb92cc5481d4bf1ec25f8a4d44c9dcd40f5",
+    "english": "Breaking: The final bridge connecting the banks of the Dnipro River in the Ukrainian-controlled city of Zaporizhzhia collapses\n\nThe final bridge connecting the banks of the Dnipro River in the Ukrainian-controlled city of Zaporizhzhia has collapsed, and the city is now divided into two parts.",
+    "by": "n8n"
+  },
   "2026-12-23-1kz44es-1wtzyao-426": {
     "sourceHash": "ef1c9033db1d1df7ded066205e2365812c55be085a50a19fd562ab8f9c5319a4",
     "english": "Breaking: Funeral held for a martyred child in Tubas as the military campaign continues in Anata in Jerusalem\n\nLarge crowds in the city of Tubas in the northern West Bank on Wednesday held the funeral procession for the body of a child who was martyred by the bullets of the occupation forces. In the same context, the occupation forces continued their military operations in the town of Anata in Jerusalem for the third consecutive day, accompanied by a policy of intensifying the occupation of homes and turning them into military barracks, which was repeated in the city of Hebron concurrently with an escalating campaign targeting the town of Deir Istiya.",
@@ -983,11 +1018,6 @@
   "w4191": {
     "sourceHash": "f6a686bd84b01516b4ea0294ac9f24fa2758d2d74e110638610c14db057df724",
     "english": "Breaking: French foreign minister demands Israeli government implement the peace plan and allow aid into Gaza\n\nFrench Foreign Minister Jean-Noël Barrot emphasized that his country's talks with the new government in Israel focused on the necessity of the immediate and massive entry of humanitarian aid into the Gaza Strip, and halting settlement expansion and settler violence in the West Bank. Barrot also called for the release of the Palestinian Authority's funds frozen for years, and adopting a more constructive approach in Lebanon and Syria to enhance regional stability.",
-    "by": "n8n"
-  },
-  "w4178": {
-    "sourceHash": "9dafe68c0307f454570ef803b848a4ddb8b6f2e36b2cff38e906f6a306a84e77",
-    "english": "Breaking: Body of an Israeli army soldier found inside a military base in southern Israel\n\nIsraeli media reported that the soldier's body was found inside the military base, without providing additional details about the circumstances of death.",
     "by": "n8n"
   }
 }
