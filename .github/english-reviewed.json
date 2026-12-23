@@ -275,6 +275,16 @@
     "sourceHash": "f2b5209049013a94d56409cb9b932f014e7e94792b8fb212241929ed10a8d5cf",
     "english": "Breaking: Two people injured, one critically, in an Israeli military drone strike in western Gaza City.\n\nReports say the strike targeted a group of Palestinians in the city’s Beach Camp, injuring two people."
   },
+  "2026-12-23-16b08s5-1t5dxyd-141": {
+    "sourceHash": "23d2d3164554d77682d0fb965f25814b6477ba0e62b699551e93cc6e65762c79",
+    "english": "Breaking: Five Palestinian infants are martyred due to the severe cold in the Gaza Strip\n\nThe five children died as a result of the harsh weather conditions suffered by displaced people in the Strip, amid the continued deterioration of the humanitarian situation and the lack of suitable shelter.",
+    "by": "n8n"
+  },
+  "2026-12-23-1w38zfa-os3iaq-123": {
+    "sourceHash": "fd3f5148c35d40e4cc958f61e26b6b5c65581eea96a2bb6ea7af3939fad4fe4f",
+    "english": "Breaking: Residents in the city of Rahat in Israel take to the streets to celebrate the meeting between Israeli Prime Minister Gadi Eisenkot and US President Donald Trump",
+    "by": "n8n"
+  },
   "2026-12-23-unv17x-cz1m31-123": {
     "sourceHash": "c5a26a00ff396826f42fac4bdaa536cfa2b99125de161b204cfec65bb5e18ff6",
     "english": "Breaking: The Israeli army continues its military operations in the West Bank and Jerusalem\n\nThe operations include home raids and arrest campaigns, on the eleventh day since the government of Israeli Prime Minister Gadi Eisenkot assumed office.",
@@ -1003,16 +1013,6 @@
   "w3831": {
     "sourceHash": "9f2c9fe177beff04ad927052b8d38a814bb379f119783092ba4d0f5e2c804cd2",
     "english": "Breaking: Ukraine says it successfully hit a Russian military target with a domestically produced ballistic missile.\n\nPresident Volodymyr Zelensky announced that Ukraine achieved for the first time the targeting of a Russian military site using a domestically produced ballistic missile of the FB-7 type.",
-    "by": "n8n"
-  },
-  "2026-12-23-1qyeoup-1gt5u3p-141": {
-    "sourceHash": "9bdf8fb82530eead030a649534844abf37c86b097d43cef4b9788287c9651e0e",
-    "english": "Breaking: US President Donald Trump hints Saudi Arabia and other countries may soon join normalization path with Israel",
-    "by": "n8n"
-  },
-  "2026-12-23-1w6ueyp-1hgl2x9-77": {
-    "sourceHash": "9b25193a0bd412fe503adc76da73650b383cbfd03d8cc9c5df76d55a9f8b1e3c",
-    "english": "Breaking: Renewed clashes between protesters and Lebanese security forces in Beirut\n\nThe clashes occurred near the government palace in the Lebanese capital Beirut.",
     "by": "n8n"
   }
 }
