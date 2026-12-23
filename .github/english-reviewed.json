@@ -275,6 +275,36 @@
     "sourceHash": "f2b5209049013a94d56409cb9b932f014e7e94792b8fb212241929ed10a8d5cf",
     "english": "Breaking: Two people injured, one critically, in an Israeli military drone strike in western Gaza City.\n\nReports say the strike targeted a group of Palestinians in the city’s Beach Camp, injuring two people."
   },
+  "w4896": {
+    "sourceHash": "972b67386b73cc5a7e138df436c95dd464110ab4ea028b40387159e73d6cd263",
+    "english": "Breaking: Clashes and exchange of fire erupt in Yemen's city of Taiz\n\nIntense clashes and shelling broke out between Yemeni government forces and Saudi‑led coalition loyalist troops at the air‑defence sites, the airport, the dam, and 30th Street in Taiz.",
+    "by": "n8n"
+  },
+  "2026-12-23-1ppjm7y-1k3shas-69": {
+    "sourceHash": "64b5dc0194cb839705a829a115cb98fb9e23ecd4d75ef616bc85a5c12a1144af",
+    "english": "Breaking: Fire breaks out on vessel near Khorfakkan port in the UAE\n\nThe ship caught fire after being targeted near the Khorfakkan anchorage in the United Arab Emirates.",
+    "by": "n8n"
+  },
+  "w4887": {
+    "sourceHash": "a7aa29595fd30986351222a0e86414ae1d0f9444f9371aea9896cd7cad90db3f",
+    "english": "Breaking: Trump administration extends trade truce with China until July 2027\n\nThe Washington Post reported that the U.S. administration has decided to extend the commercial truce with China until July 10, 2027, after it was set to expire in January.",
+    "by": "n8n"
+  },
+  "w4884": {
+    "sourceHash": "0dd1f5351275adfff243e473f7238c8c0a9289647dc1fe7299a1af003f9811f4",
+    "english": "Breaking: Two explosions heard northwest of Yemen's capital Sana'a\n\nGround‑to‑air missiles were fired in Sana'a in an attempt to intercept several suicide drones flying over the city.",
+    "by": "n8n"
+  },
+  "w4885": {
+    "sourceHash": "4045f63ac8d63e5f695c4602495342c5558f0c07d27765a7720be32c426481d1",
+    "english": "Breaking: Drone attack in Yemen's Dhamar governorate",
+    "by": "n8n"
+  },
+  "w4886": {
+    "sourceHash": "79131b7e9d52ad02166ee62cc7a0972cf254c9a95d0be881e35fdbac6d8b3b2a",
+    "english": "Breaking: Russian attack on Kyiv kills five\n\nThe strike occurred hours before the holiday ceasefire came into effect.",
+    "by": "n8n"
+  },
   "w4882": {
     "sourceHash": "cf4eeae9edf4ee8096db5876912741be1274f15f1c4ad6f34fa2edef21da55fd",
     "english": "Breaking: Arrest of 14 protesters and fines for 7 others in protests inside Israel\nReports said 14 people were arrested in the city of Ofakim and 7 others were fined in Jerusalem during protests, a police officer was lightly injured, and the city of Nahariya saw a temporary closure of an intersection during the day before it was reopened to traffic.",
@@ -328,11 +358,6 @@
   "2026-12-23-1973xb0-5ohy1o-80": {
     "sourceHash": "63bfdffaa18f16bc8f6753f42ff82e4e636380f0bdd0ce633ad083a61d41c749",
     "english": "Breaking: Israeli army forces storm the village of Awrata south of Nablus in the West Bank\n\nThe raid coincided with an attack launched by settlers on the village.",
-    "by": "n8n"
-  },
-  "2026-12-23-1cwcwtj-9x1qdh-151": {
-    "sourceHash": "9f5b18c727cc54bb5597db640cf8826ebfc5b4d6cb4c6b8c883ddc0b586fc38e",
-    "english": "Breaking: British government announces Bourneham and Eisenkot agreement on need to confront Iranian threat\n\nThe British government said that British foreign minister David Bourneham and Israeli Prime Minister Gadi Eisenkot agreed during their talks on the need to counter what they described as the Iranian threat.",
     "by": "n8n"
   },
   "w4866": {
@@ -983,11 +1008,6 @@
   "w4633": {
     "sourceHash": "a8dac4fdef917d8bc857d61efec7a7f17841b76098d9af367c35aedcb4c670b9",
     "english": "Breaking: EU urges Houthis to lift siege of Yemen's city of Taiz immediately\n\nThe European Union called on the Houthis to open vital roads to civilians, humanitarian aid and commercial supplies, warning that the continued siege puts over a million people at risk of famine and disease. The EU also demanded the immediate and unconditional release of all humanitarian workers detained by the group, stressing that using civilian starvation as a method of warfare is prohibited under international law.",
-    "by": "n8n"
-  },
-  "w4634": {
-    "sourceHash": "463ef3bc041ffc7a1332577e2e77046a4d316b745fa377a5fddb6f2068b0227d",
-    "english": "Breaking: Sectarian slogans painted on walls of church in Damascus countryside\n\nActivists circulated photos of sectarian, anti‑Christian slogans written on the walls of St. George’s Orthodox Church in the town of New Artouz in the Damascus countryside, prompting security authorities to launch an investigation. In a related comment, Syrian parliament member Nawar Najma dismissed the possibility of real threats to Christians’ holiday celebrations, calling the incident an attempt to stir sectarian tension.",
     "by": "n8n"
   }
 }
