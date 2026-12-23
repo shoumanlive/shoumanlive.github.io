@@ -275,6 +275,11 @@
     "sourceHash": "f2b5209049013a94d56409cb9b932f014e7e94792b8fb212241929ed10a8d5cf",
     "english": "Breaking: Two people injured, one critically, in an Israeli military drone strike in western Gaza City.\n\nReports say the strike targeted a group of Palestinians in the city’s Beach Camp, injuring two people."
   },
+  "w4279": {
+    "sourceHash": "333d65e837af7b82a53673255ae30e054c0c72f2c3d98760d186b2e94258dc0f",
+    "english": "Breaking: Diyala police command in Iraq denies military headquarters belonging to the Popular Mobilization Forces were bombed inside the governorate",
+    "by": "n8n"
+  },
   "2026-12-23-15daez9-153vn6b-254": {
     "sourceHash": "4c803ebfe7360d5b843c798e72364c039c9774f2ccc163a42b0ea5789f14f475",
     "english": "Breaking: Kuwait's State Security apparatus arrests an ISIS-affiliated suspect and thwarts a plot to target religious events\n\nThe State Security apparatus in Kuwait announced the arrest of the suspect and the thwarting of his plot, which targeted religious events of one of the sects in the country.",
@@ -1008,16 +1013,6 @@
   "2026-12-23-138sq8o-174bk9s-729": {
     "sourceHash": "5cdf0ceef49d34fa477814dafc7142cf391487d8dbd7959ac5d568371134dd9b",
     "english": "Breaking: US President Donald Trump expects Israel to return land to Syria.\n\nUS President Donald Trump expressed confidence in reaching an understanding between Israel and Syria, following his meeting with Israeli Prime Minister Gadi Eisenkot at the Mar-a-Lago resort in Florida. Trump praised Syrian President Ahmed al-Sharaa, describing him as \"one of the great success stories in the Middle East,\" without specifying which lands he expects to be returned. For his part, US Envoy Thomas Barak stated that Washington wishes to resume negotiations between Syria and Israel under the new government.",
-    "by": "n8n"
-  },
-  "2026-12-23-1fbnuip-myllgl-309": {
-    "sourceHash": "93ee7d6ab941d65e7d3e0dba087dbeb79dc407e63b7ccb1bb67532048a463d92",
-    "english": "Breaking: Israeli army raids continue across the Gaza Strip despite the ceasefire agreement.\n\nThe Palestinian Health Ministry announced that 1,800 Palestinians have been martyred as a result of ongoing raids across various areas in the Gaza Strip since the start of the agreement.",
-    "by": "n8n"
-  },
-  "2026-12-23-1mjkq9-xn6axx-137": {
-    "sourceHash": "1e7d1f168e68a1284e0d7e9ce5ae0e22a68ad1ed9d0c4b6d7725cb7fedb3edf3",
-    "english": "Breaking: 63 Palestinians are martyred in the Gaza Strip over 11 days.\n\nMedia reports stated that 63 Palestinians have been martyred in the Gaza Strip over the past eleven days, amid ongoing military operations launched by the Israeli army.",
     "by": "n8n"
   }
 }
