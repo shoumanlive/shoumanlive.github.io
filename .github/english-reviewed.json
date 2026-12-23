@@ -275,6 +275,26 @@
     "sourceHash": "f2b5209049013a94d56409cb9b932f014e7e94792b8fb212241929ed10a8d5cf",
     "english": "Breaking: Two people injured, one critically, in an Israeli military drone strike in western Gaza City.\n\nReports say the strike targeted a group of Palestinians in the city’s Beach Camp, injuring two people."
   },
+  "2026-12-23-1v3b6vh-19ccb1z-162": {
+    "sourceHash": "7541f771c3f0f9cc063a6fa612bfe992afb2a68103663ec40bb96208e11eba65",
+    "english": "Breaking: NATO military committee chief Giuseppe Cavo Dragone says a NATO attack is possible but unlikely now\n\nThe military official added that confidence in Russian President Vladimir Putin remains a difficult issue.",
+    "by": "n8n"
+  },
+  "2026-12-23-1bqb7yp-rbat6d-98": {
+    "sourceHash": "c6ff00de0ccb2548e4c3bdd0f0a6541d31527d054486755bb84afee4ac1bd213",
+    "english": "Breaking: Intense fighting erupts between Yemeni government forces and Saudi‑led coalition allies in Taiz\n\nClashes are taking place in the air‑defence sector and in the northwest of the Yemeni city of Taiz.",
+    "by": "n8n"
+  },
+  "w4831": {
+    "sourceHash": "0645e489a3ca485ec211cb17421202ee8af2e45c0b6bd6e8f18c4c20503802f1",
+    "english": "Breaking: Knesset member Ofer Kassif calls for trial of Israeli army leaders in The Hague\n\nMember Ofer Kassif said he hopes Israeli army leaders will appear before the International Criminal Court in The Hague on war‑crimes charges.",
+    "by": "n8n"
+  },
+  "w4828": {
+    "sourceHash": "b4631f14b36492af9d659ed25b3a6701c62234ad9c42c4ed72a74d1c34e3e270",
+    "english": "Breaking: 48‑hour ceasefire in Ukraine takes effect by Russian president's order\n\nThe ceasefire in the special military operation zone came into force at 00:01 Moscow time on Thursday, according to a decree issued by President Vladimir Putin.",
+    "by": "n8n"
+  },
   "2026-12-23-1femeee-pp7mj8-606": {
     "sourceHash": "23301abdcfe475731cc7f967ab099b7f7d95deba39a2e203be727e1efd33ff7d",
     "english": "Breaking: Evacuation of 43 Palestinians from Gaza to France and discussion of developments between Macron and Abbas\n\nFrench foreign minister Jean-Noël Barrot announced the evacuation of 43 Palestinians from Gaza to France during a visit to the Karem Abu Salem crossing. Meanwhile, Palestinian President Mahmoud Abbas discussed the latest regional developments in a phone call with French President Emmanuel Macron, saying he hoped the formation of a new government in Israel would speed up the implementation of UN Security Council Resolution 2803 on a ceasefire in Gaza.",
@@ -963,46 +983,6 @@
   "w4586": {
     "sourceHash": "f12b5a855489edd82118e381417adb26683e9c861e16443e86a98184a7f93038",
     "english": "Breaking: Jordanian field hospital in southern Gaza conducts specialized surgeries\n\nThe Jordanian field hospital team (Gaza/12) continues to provide medical services and perform specialized surgical interventions for injured and ill Palestinians in the enclave.",
-    "by": "n8n"
-  },
-  "w4581": {
-    "sourceHash": "983d4b2297bb8ff7cc63381cdb0a8af9298112adfa18b72ce6840d26aabd5316",
-    "english": "Breaking: Jordan executes nine terrorism convicts to reinforce state authority\n\nJordanian media reports said the execution of nine terrorism convicts was intended as a message to strengthen the state's authority and to harden penalties, deterring any future criminal plots amid broad public support. The reports noted that all those executed came from families and tribes, and the episode witnessed an unprecedented tribal consensus in favor of the punishments and backing the state, at a time when the phenomenon known as “family lone wolves” has emerged as one of the most dangerous current trends.",
-    "by": "n8n"
-  },
-  "w4582": {
-    "sourceHash": "6d06ef6d0e8b55b51b1679dd5f298f04d180042a6512499a0eafbe67eb361150",
-    "english": "Breaking: Morocco's inflation rises 2.9% year‑on‑year\n\nMorocco's High Commission for Planning said the increase in the consumer price index was driven by a 12.3% jump in transport costs, putting pressure on the government over purchasing power and economic balances.",
-    "by": "n8n"
-  },
-  "w4583": {
-    "sourceHash": "2e97669b34c2d2afa48d41128c080c8d4acfac23823519600828012087ef385d",
-    "english": "Breaking: European Central Bank advises residents to keep cash at home\n\nThe recommendation came in response to multiple cyber‑attacks that targeted the financial sector in Europe over recent months.",
-    "by": "n8n"
-  },
-  "w4584": {
-    "sourceHash": "d13026269800d99b4271094564bfc26ddf821e274aa0b789892ee050ab251480",
-    "english": "Breaking: New Egyptian rules on Yemeni entry and residence spark calls for diplomatic action\n\nInformation about new restrictions and procedures for Yemeni citizens entering and staying in Egypt raised concerns about the fate of thousands of Yemeni families who consider Egypt a refuge.",
-    "by": "n8n"
-  },
-  "w4585": {
-    "sourceHash": "1deef9513dfc5c12ab9b81eeefc61457b5251293ac96d54257f71ad584b107b9",
-    "english": "Breaking: Iranian currency collapses sharply as prices surge in Tehran\n\nMarkets in Tehran are experiencing accelerating economic deterioration, with an unprecedented collapse in the local currency’s value and a sharp rise in prices, eroding citizens’ purchasing power a year after the country’s protests.",
-    "by": "n8n"
-  },
-  "w4580": {
-    "sourceHash": "61bcece2768245e498481ece2216ba85e93fad7100bd95f9acb3801707960191",
-    "english": "Breaking: Media reports deny former Israeli PM Benjamin Netanyahu offered coalition to Gadi Eisenkot\n\nReports said rumors circulated that Netanyahu had presented a political alliance offer to Eisenkot, which was denied, with data indicating the reality is completely different from those claims.",
-    "by": "n8n"
-  },
-  "w4571": {
-    "sourceHash": "e22ed1122eb66c10bc6bc98159828034b75aa1a673e5dc5141d7b6eab539bfd4",
-    "english": "Breaking: Groundwater leaks into displaced‑persons’ tents in al‑Mawasi, Khan Younis\n\nThe water intrusion damaged the refugees’ belongings and worsened their hardship amid the difficult living conditions they face.",
-    "by": "n8n"
-  },
-  "w4572": {
-    "sourceHash": "9eb4dc57622fe085ea69badff6cfa8eea95bee83a9c937a277ac216c4823614b",
-    "english": "Breaking: Iranian Revolutionary Guard says four oil tankers caught fire near Strait of Hormuz\n\nOfficial Iranian media reported that the Guard claimed the tankers were involved in unauthorized oil transport and caught fire after hitting mines on Wednesday near the Strait of Hormuz.",
     "by": "n8n"
   }
 }
