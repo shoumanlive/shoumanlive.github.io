@@ -275,9 +275,49 @@
     "sourceHash": "f2b5209049013a94d56409cb9b932f014e7e94792b8fb212241929ed10a8d5cf",
     "english": "Breaking: Two people injured, one critically, in an Israeli military drone strike in western Gaza City.\n\nReports say the strike targeted a group of Palestinians in the city’s Beach Camp, injuring two people."
   },
-  "w4383": {
-    "sourceHash": "4d52a3cc9f70e23ba9a88ffd1ff4131817c2571d29e18f2dc761bdcd5930e1e4",
-    "english": "Breaking: The Palestinian Authority expresses its discontent with being sidelined in Gaza Strip plans\n\nReports stated that the Palestinian Authority expressed its anger at US President Donald Trump and the Peace Council due to its exclusion and the marginalization of its role in plans concerning the future of the Gaza Strip.",
+  "2026-12-23-1pmswvn-99t1fp-143": {
+    "sourceHash": "22537c5b997df00878317de45e7884315ad16895acf26edb152705a7490cbdb5",
+    "english": "387 children martyred in the Gaza Strip since the announcement of the ceasefire",
+    "by": "n8n"
+  },
+  "2026-12-23-1dxiv3p-y0hlwr-209": {
+    "sourceHash": "1b08369b527eef861835c80b500d617d14f23d8a8801b07f3caefd56da4408f6",
+    "english": "Breaking: A verbal altercation breaks out in the Knesset Finance Committee in Israel between MK Ahmad Tibi and MK Alexander Federman.\n\nThe Finance Committee witnessed a sharp altercation during which Ahmad Tibi described Nova attack survivor and reservist MK Alexander Federman as \"halawat al-adm,\" amid mutual accusations over the formation of the previous government of opposites.",
+    "by": "n8n"
+  },
+  "2026-12-23-1xqj4gq-1680cgy-130": {
+    "sourceHash": "72ffba81be32eca609b6abd218ca69719c425a83c8c033795436f96eadb15074",
+    "english": "Breaking: Settlers storm a Palestinian home and set fire to a vehicle east of the town of Al-Samou, south of Hebron in the West Bank.",
+    "by": "n8n"
+  },
+  "w4391": {
+    "sourceHash": "d83c59aa3fa5c3f7f5fd5866f09ddfe84feff85b10b7b495b5cd49ce41e225e5",
+    "english": "Breaking: Canada's University of Toronto rejects a report monitoring discrimination against Muslims, Arabs, and Palestinians.\n\nCiting a report prepared by researcher Yasmine Sebbagh, the British website Middle East Eye reported that the University of Toronto in Canada rejected the findings of a report commissioned to monitor discrimination against Muslim, Arab, and Palestinian students, which the university had ordered following the Gaza war and the 2024 student protest encampments to study the experiences of students and faculty members.",
+    "by": "n8n"
+  },
+  "w4393": {
+    "sourceHash": "7d4202848df1973840e6db4b41a2d7cd4d62cf5aef76703758a656a2c0fb58ae",
+    "english": "Breaking: An acquisition in the UAE: Emirates NBD acquires Dubai Investment Corporation's entire stake in Dubai Islamic Bank.\n\nThe Investment Corporation of Dubai and Emirates NBD jointly announced the signing of a share purchase agreement, following the approval of the board of directors of each, under which Emirates NBD acquires the corporation's entire stake in Dubai Islamic Bank, amounting to 2,024,955,636 ordinary shares, bringing the acquisition rate to 51.4 percent.",
+    "by": "n8n"
+  },
+  "w4394": {
+    "sourceHash": "0ef5243cf010f7c509f897f9590a317b6446bd3ff93e72891b8530ba6f315728",
+    "english": "Breaking: Russian Foreign Minister Sergey Lavrov discusses the situation regarding Iran with his Iraqi counterpart Fuad Hussein.\n\nDuring a phone call, Russian Foreign Minister Sergey Lavrov and his Iraqi counterpart Fuad Hussein stressed the need to prevent the resumption of large-scale hostilities in the Gulf region, and discussed developments concerning Iran.",
+    "by": "n8n"
+  },
+  "w4395": {
+    "sourceHash": "e30cbaa626822783d12b9287230045130485c15a3a6c6ce88d7844fae6493f2d",
+    "english": "Breaking: Jordanian Prime Minister Jafar Hassan stresses the government will not tolerate the spread of hatred and sedition.\n\nDuring his participation in the Christmas tree lighting ceremony at the Greek Orthodox Church of Saint George in the town of Hammoud in Karak Governorate, Prime Minister Dr. Jafar Hassan stressed that an attack on any church or mosque represents an attack on all Jordanians, their values, and their history.",
+    "by": "n8n"
+  },
+  "w4385": {
+    "sourceHash": "e7757584d76310f5173752ec9a424fd0b7f931ef8b7f233f0b97f5da268fc6ef",
+    "english": "Breaking: Date of the presidential election in France\nThe Elysee Palace in France announced that the presidential election will be held on the eleventh of next April, with the runoff round to be held on the twenty-fifth of the same month.",
+    "by": "n8n"
+  },
+  "w4389": {
+    "sourceHash": "e62dd2a83211029bddb122b37f30027c36bce490f70bb5c3bee34e3215460b21",
+    "english": "Breaking: Warnings in Poland of AI-backed cyberattacks and recommendations to stockpile cash.\n\nReports indicated that Polish authorities have warned of an increase in AI-based cyberattacks, urging citizens to keep cash at home and fill their cars with fuel ahead of the Christmas holiday.",
     "by": "n8n"
   },
   "w4382": {
@@ -388,11 +428,6 @@
   "w4353": {
     "sourceHash": "6c591fb87a1aaabeb67503494027a5df3af4adbbc7a90f26bd2c935af600a2bf",
     "english": "Breaking: Nine hundred Palestinians arrested and investigated in the West Bank within two weeks\n\nThe Palestinian Prisoners Club reported recording about nine hundred cases of arrest and investigation in the West Bank within two weeks, amid escalating practices of torture and abuse against detainees by the Israeli army.",
-    "by": "n8n"
-  },
-  "w4354": {
-    "sourceHash": "3973da4e80bca940dcf36482d3df165bffe54540e662cd766f10355428538cab",
-    "english": "Breaking: A bullet fired by Israeli forces hits a Palestinian girl's school bag in the Gaza Strip\n\nThe bullet penetrated the girl's bag as she left the Al-Mazra'a school in Deir al-Balah in the central Gaza Strip, amid the threats children are exposed to as a result of gunfire from vehicles and armed drones belonging to the Israeli army.",
     "by": "n8n"
   },
   "w4349": {
@@ -953,26 +988,6 @@
   "x-2135722129467310388": {
     "sourceHash": "dadb277d84cab42e5594c8d9c15874cf46525d4dd118ea3c3be38455340a75ac",
     "english": "Breaking: Tucker Carlson announced that US Secretary of War Pete Hegseth is pushing for a radical escalation in the war with Iran.\n\nDuring a multi-hour meeting today in Mar-a-Lago with Israel's new prime minister, Gadi Eisenkot, Hegseth strongly called for targeting Iranian civilian energy infrastructure. The attacks proposed by Hegseth would take place within the next ten days, before the Democratic Congress is sworn in on January 3.",
-    "by": "n8n"
-  },
-  "2026-12-23-3uzkae-1w7z01o-157": {
-    "sourceHash": "ecbbecbd43000f836918642825892304f10e5ca4e900eb93b5f11085fdb30ea8",
-    "english": "Breaking: Israeli Prime Minister Gadi Eisenkot rules out turning Turkey into an enemy",
-    "by": "n8n"
-  },
-  "w4159": {
-    "sourceHash": "0082c1cf32dee3dac4c0de9ed275d424d571a8209cb7a919b2540355e9907116",
-    "english": "The Ukrainian Interior Ministry announces the suspension of traffic on all bridges of the capital, Kyiv, following a Russian ballistic attack",
-    "by": "n8n"
-  },
-  "2026-12-23-1u8byl-nus30b-668": {
-    "sourceHash": "7ccf79de111cafcd61100c6924a7c26ca7754c1ac56fc0804231f6c0e6d0cfad",
-    "english": "Breaking: A Knesset member demands stopping the appointment of MK Ahmad Tibi as head of the Health Committee.\n\nOtzma Yehudit MK Limor Son Har-Melech, along with 15 other MKs, submitted an urgent letter to the prime minister, the Knesset speaker, and the legal adviser, demanding that Tibi be prevented from assuming the chairmanship of the committee. The MK justified her request by citing concerns regarding access to sensitive information, accusing Tibi of past positions towards the Israeli army and the Hamas movement.",
-    "by": "n8n"
-  },
-  "w4154": {
-    "sourceHash": "202178a72cd868e38efcd3a65d3e2b5eec9a0adc2a391201b715395044001cf6",
-    "english": "Breaking: Large fire breaks out following a fuel tanker explosion at a station in Iraq's Duhok governorate\n\nReports indicated an explosion occurred in a fuel tanker inside a gas station in Duhok governorate, leading to a large fire at the site.",
     "by": "n8n"
   }
 }
