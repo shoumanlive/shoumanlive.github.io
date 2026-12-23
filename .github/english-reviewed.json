@@ -275,6 +275,41 @@
     "sourceHash": "f2b5209049013a94d56409cb9b932f014e7e94792b8fb212241929ed10a8d5cf",
     "english": "Breaking: Two people injured, one critically, in an Israeli military drone strike in western Gaza City.\n\nReports say the strike targeted a group of Palestinians in the city’s Beach Camp, injuring two people."
   },
+  "2026-12-23-12zi7p6-1xgcbsy-479": {
+    "sourceHash": "4df042c795aef406a7b44bbab643ab45e2e52349f75d5568f51ba6545a61ee1e",
+    "english": "Breaking: New York Times claims US Secretary of State Marco Rubio oversees Venezuela's sovereign decisions\n\nThe newspaper reported that US Secretary of State Marco Rubio is deeply intervening from Washington in Venezuela's governmental, financial and natural resource decisions, including control over a large share of oil revenues and daily coordination with officials in Caracas.",
+    "by": "n8n"
+  },
+  "2026-12-23-5z886h-4rf07z-538": {
+    "sourceHash": "b5d32356c903cba030dc103fcc7c142bde1fa33cef0bd3bf34f4c111f348513d",
+    "english": "Breaking: Iran accuses Washington of drone strike in Iraq's Dhi Qar province\n\nIranian authorities said a drone attack carried out by Washington in Dhi Qar province in southern Iraq resulted in the martyrdom of three Iranians and an Iraqi, and demanded that Baghdad provide clarification on the incident.\n\nSeparately, US President Donald Trump, after meeting Israeli Prime Minister Gadi Eisenkot in Florida, said there is no immediate plan for military action against Iran, describing its military and economic situation as poor. Eisenkot claimed the two sides agreed to tighten cooperation to prevent Iran from acquiring nuclear capabilities, noting that Tehran possesses about 440 kilograms of highly enriched uranium, and affirming that economic pressure alone will not stop it.",
+    "by": "n8n"
+  },
+  "2026-12-23-1ehmm3e-106fzz6-335": {
+    "sourceHash": "12ee6c30b52c224a68daf95ebfb9672d747b822683c7b4eb8ecb8d7733177f98",
+    "english": "Breaking: New head appointed to Israel's health committee overseeing wartime medical preparedness\n\nThe new committee chair in Israel will oversee fortifying hospitals and preparing them for emergencies, manage emergency stockpiles of medicines and medical equipment, handle chemical and biological threats, and coordinate the rehabilitation of war casualties while maintaining direct links with military medical services.",
+    "by": "n8n"
+  },
+  "2026-12-23-1p5xwtt-hjhpvv-83": {
+    "sourceHash": "1e68825d89ffa9872f2809f58b8cf90ba18aed51f97530b0855ef3efd7086e19",
+    "english": "Breaking: Israeli Prime Minister Gadi Eisenkot says Israel wants to restore warm ties with Turkey\n\nThe comments were reported by Jerusalem Post, where Eisenkot indicated Israel's desire to improve relations with Ankara.",
+    "by": "n8n"
+  },
+  "w4645": {
+    "sourceHash": "e1e7de65245ebe3ba631f5f656194eabd1b1e5e33e714b9580350398c89bce46",
+    "english": "Breaking: Yemeni government forces seize Mahazaf and Al-Jaran villages, advance toward Dhamrin\n\nField reports said Yemeni government forces have established full control over the villages of Mahazaf and Al-Jaran, amid a field advance and a retreat of Saudi-backed forces toward the vicinity of Zayed Park.",
+    "by": "n8n"
+  },
+  "w4643": {
+    "sourceHash": "25c7461ad9a9e46e936fcc2ab6a27c8e589f2b1a9e5e9bd149c09e312f780d82",
+    "english": "Breaking: Israel's security establishment strongly opposes any possible withdrawal from the Golan Heights\n\nMedia reports said the security establishment warned that strategic gains achieved in the war could erode, following reports of a meeting between US President Donald Trump and Israeli Prime Minister Gadi Eisenkot about a possible withdrawal from the plateau.",
+    "by": "n8n"
+  },
+  "w4573": {
+    "sourceHash": "05fb43efd373464c3371e9a4a4b8bd45bd1f24d1eb5450fe41871cb4d5a378e6",
+    "english": "Breaking: US reconnaissance aircraft spotted over northern Iraq\n\nReports observed US Army surveillance planes flying over areas in northern Iraq.",
+    "by": "n8n"
+  },
   "2026-12-23-993u8t-kt6jv7-316": {
     "sourceHash": "ca48c2dd3856f061a1fe9a19e924d4748a05c4976139924d1ea8a4f926373dee",
     "english": "Breaking: Verbal clashes and mutual threats between members of Israel's Knesset and MP Ahmed Al-Tibi\n\nDuring a Knesset session, members launched a verbal attack against MP Ahmed Al-Tibi, accusing him of supporting Hamas and threatening him with imprisonment, while Al-Tibi responded to member Ilkana Fiederman by calling him \"the scum\".",
@@ -318,6 +353,11 @@
   "w4627": {
     "sourceHash": "c544d63cb7ba8ecb6620821765778374e6cc71e3e360df3cefc8a663f8e8592a",
     "english": "Breaking: Clashes erupt between youths and Israeli forces in Beit Furik east of Nablus\n\nIsraeli forces entered the town, sparking confrontations with Palestinian youths in the area.",
+    "by": "n8n"
+  },
+  "w4628": {
+    "sourceHash": "9d98a346e35daac4d6acb92fa64dce6428436e03699ee451905444f25e4e0caf",
+    "english": "Breaking: 18 Palestinians released by Israel arrive at Nasser Hospital in Khan Younis\n\nThe Palestinian detainees reached the hospital in southern Gaza after being freed from Israeli prisons via the Karm Abu Salem crossing.",
     "by": "n8n"
   },
   "w4629": {
@@ -963,26 +1003,6 @@
   "w4385": {
     "sourceHash": "e7757584d76310f5173752ec9a424fd0b7f931ef8b7f233f0b97f5da268fc6ef",
     "english": "Breaking: Date of the presidential election in France\nThe Elysee Palace in France announced that the presidential election will be held on the eleventh of next April, with the runoff round to be held on the twenty-fifth of the same month.",
-    "by": "n8n"
-  },
-  "w4389": {
-    "sourceHash": "e62dd2a83211029bddb122b37f30027c36bce490f70bb5c3bee34e3215460b21",
-    "english": "Breaking: Warnings in Poland of AI-backed cyberattacks and recommendations to stockpile cash.\n\nReports indicated that Polish authorities have warned of an increase in AI-based cyberattacks, urging citizens to keep cash at home and fill their cars with fuel ahead of the Christmas holiday.",
-    "by": "n8n"
-  },
-  "w4382": {
-    "sourceHash": "8eda58e97e40e6467643f18a1247b5e40d410d183e89fe12dfb49bf234a80931",
-    "english": "Breaking: 16 people killed in Russian strikes in Ukraine shortly before a ceasefire begins\nLocal authorities in Ukraine reported that Russian strikes resulted in the deaths of at least 16 people, shortly before a two-day ceasefire for Christmas Eve came into effect.",
-    "by": "n8n"
-  },
-  "w4375": {
-    "sourceHash": "2353ad3d3e21fb65ff86f94027528ef851bce7a8b5c0b8d65ca3fd80d34c6659",
-    "english": "Breaking: Warnings in Poland regarding the risks of cyberattacks ahead of Christmas\n\nReports in Poland indicated that authorities called on residents to keep some cash at home and fill their cars with fuel ahead of the Christmas and New Year holiday, pointing to the risk of disruptions resulting from cyberattacks. This comes after Orlen, the fuel company, faced previous attacks that affected fuel distribution and card payments at some stations, amid official indicators of escalating attacks targeting banks and critical infrastructure.",
-    "by": "n8n"
-  },
-  "w4372": {
-    "sourceHash": "8f8bfe53264cdac7c565f333a8791dde502b287cc384a461140a52cec496c614",
-    "english": "Breaking: Termination of an Iraqi official's assignment at the Foreign Ministry\nIraqi Prime Minister Mohammed Shia al-Sudani issued a decision terminating the assignment of Shawish Khaled as Undersecretary of the Ministry of Foreign Affairs for Multilateral and Legal Affairs, and appointing Muzaffar Mustafa as his replacement.",
     "by": "n8n"
   }
 }
