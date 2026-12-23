@@ -1,0 +1,28 @@
+/* Shouman Live 2.0 — visual-only app parity pass. No feed or publishing changes. */
+:root{--sl2-radius:18px;--sl2-ease:cubic-bezier(.2,.75,.2,1)}
+html{scroll-padding-top:80px}
+html:root body{background:var(--sl-bg);color:var(--sl-ink)}
+html:root .panel,html:root .cards article,html:root .card,html:root #live,html:root .editorial-feature{overflow:hidden;border-radius:var(--sl2-radius);border:1px solid var(--sl-border);box-shadow:var(--sl-shadow)}
+html:root .panel h2{border-color:var(--sl-border)}
+html:root .ticker{border-radius:13px;overflow:hidden}
+html:root .screen,html:root .thumb{isolation:isolate}
+html:root :is(.cards article,.card,.panel,.editorial-feature,.iv,.bk){transition:transform .25s var(--sl2-ease),border-color .25s var(--sl2-ease),box-shadow .25s var(--sl2-ease)}
+@media(hover:hover) and (pointer:fine){
+ html:root :is(.cards article,.card,.iv,.bk):hover{transform:translateY(-3px);border-color:var(--sl-crimson);box-shadow:0 12px 28px #0004}
+ html:root :is(.cards article,.card,.iv,.bk):focus-within{border-color:var(--sl-accent-ink)}
+}
+html:root :is(.thumb img,.screen img){object-fit:cover;object-position:center;transition:transform .3s var(--sl2-ease)}
+html:root .thumb img{width:100%;height:100%}
+html:root :is(.tools a,.tools button,.language,.app-dock a,.app-dock button){touch-action:manipulation}
+html:root :is(.tools a,.tools button,.language){min-height:44px}
+html:root .app-dock{padding-bottom:max(5px,env(safe-area-inset-bottom))}
+html:root :is(.cards article,.card) :is(h2,h3){overflow-wrap:anywhere}
+@media(max-width:760px){
+ html:root .wrap{width:min(94%,100%)}
+ html:root :is(.panel,.cards article,.card,#live){border-radius:16px}
+ html:root :is(.cards article,.card,.iv,.bk):active{transform:scale(.99)}
+}
+@media(prefers-reduced-motion:reduce){
+ html{scroll-behavior:auto!important}
+ html:root :is(.cards article,.card,.panel,.editorial-feature,.iv,.bk,.thumb img,.screen img){transition:none!important;transform:none!important}
+}
