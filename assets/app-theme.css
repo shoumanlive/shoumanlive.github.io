@@ -70,3 +70,44 @@ html:root .thumb:not(.has-photo) .news-media-fallback small{color:#f5f5f4!import
 html:root .sl-dr-grid a{border-radius:9px;padding-inline:8px}
 html[lang=en]:root .head .sl-dr-open{order:0}
 html:root .sl-follow-us nav a.tg{color:#fff!important}
+
+/* Mobile brand refinement — keep the native app's signature interactions exclusive. */
+html:root #sl-mobile-theme{display:none}
+@media(max-width:760px){
+  html[lang=ar]:root #main-nav:has(#sl-mobile-theme:not([hidden])){
+    grid-template-columns:repeat(4,minmax(0,1fr)) 41px 44px;
+    padding:4px;gap:2px;border-radius:15px;align-items:stretch;
+  }
+  html[lang=ar]:root #main-nav:has(#sl-mobile-theme:not([hidden]))>a{min-width:0;font-size:clamp(11px,3.25vw,14px);height:44px;white-space:nowrap}
+  html[lang=ar]:root #main-nav:has(#sl-mobile-theme:not([hidden])) #sections{grid-column:5;grid-row:1;height:44px}
+  html[lang=ar]:root #main-nav #sl-mobile-theme:not([hidden]){
+    display:grid;place-items:center;grid-column:6;grid-row:1;width:100%;height:44px;
+    background:var(--sl-raised);color:var(--sl-accent-ink);border:1px solid var(--sl-border);border-radius:11px;cursor:pointer;
+  }
+  html[lang=ar]:root #main-nav #sl-mobile-theme svg{display:block;width:22px;height:22px;stroke-width:1.8}
+  html[lang=ar]:root #main-nav.expanded:has(#sl-mobile-theme:not([hidden]))>a:nth-child(n+5){white-space:normal;line-height:1.35}
+  html:root .app-dock{
+    background:var(--sl-surface);border-color:var(--sl-border);color:var(--sl-ink);
+    box-shadow:0 -6px 24px #0002;border-radius:19px 19px 0 0;
+  }
+  html:root .app-dock :is(a,button){background:transparent;color:var(--sl-muted);border-radius:12px}
+  html:root .app-dock [aria-current="location"]{background:var(--sl-raised);color:var(--sl-accent-ink);box-shadow:inset 0 -2px 0 var(--sl-crimson)}
+  html:root #live .channels{background:var(--sl-surface);border-color:var(--sl-border);color:var(--sl-ink);gap:3px;padding:4px}
+  html:root #live .channels a{border-radius:10px;color:var(--sl-ink)}
+  html:root #live .channels a:is(:hover,.is-live){color:#fff;background:var(--sl-crimson)}
+  html:root #live #onair-caption{background:var(--sl-surface);color:var(--sl-ink);text-shadow:none}
+  html:root #live .play{border-radius:17px;background:#171b22cc;box-shadow:0 4px 20px #0006}
+  html:root #topics{padding:5px;border-radius:15px}
+  html:root #topics button{border-radius:11px}
+  html:root :is(.cards article,.card,.panel,.bk,.iv,.hero aside,.dispatch){border-radius:18px;box-shadow:var(--sl-shadow)}
+  html:root .cards article .thumb{border-radius:14px 14px 0 0;overflow:hidden}
+  html[lang=en]:root .card img{border-radius:12px}
+  html:root :is(.filters button,.actions a,.more,.reader-actions button,.reader-actions a){border-radius:12px}
+  html:root :is(#main-nav a,#main-nav button,.app-dock a,.app-dock button,#topics button,#sl-theme-toggle){transition:color .18s ease,background-color .18s ease,border-color .18s ease}
+}
+@media(max-width:360px){
+  html[lang=ar]:root #main-nav:has(#sl-mobile-theme:not([hidden])){grid-template-columns:repeat(4,minmax(0,1fr)) 36px 41px;gap:1px;padding:3px}
+}
+@media(prefers-reduced-motion:reduce){
+  html:root :is(#main-nav a,#main-nav button,.app-dock a,.app-dock button,#topics button,#sl-theme-toggle){transition:none}
+}
