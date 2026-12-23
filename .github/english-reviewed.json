@@ -275,6 +275,56 @@
     "sourceHash": "f2b5209049013a94d56409cb9b932f014e7e94792b8fb212241929ed10a8d5cf",
     "english": "Breaking: Two people injured, one critically, in an Israeli military drone strike in western Gaza City.\n\nReports say the strike targeted a group of Palestinians in the city’s Beach Camp, injuring two people."
   },
+  "2026-12-23-bgswew-f3c2b2-132": {
+    "sourceHash": "36e59aa704a891375d679e0036f59c0128b346dbe410ecf122085242ce920fa2",
+    "english": "Breaking: Satellite images reveal damage at a gas plant in Saudi Arabia following a Yemeni strike\n\nSatellite images showed damage to the Hawiyah gas plant in the Eastern Province of the Kingdom of Saudi Arabia, after it was targeted by the Yemeni armed forces.",
+    "by": "n8n"
+  },
+  "2026-12-23-1pnycbp-d6xidd-351": {
+    "sourceHash": "bc91cb6f10b83657929755e6ea086788bc1af2c0abe3c3144c5855ea8853a42e",
+    "english": "Breaking: Iran threatens Iraq with treatment similar to Saudi Arabia, the Emirates, Kuwait and Bahrain\n\nReports indicated that Iranian media announced the content of messages sent by the Iranian Islamic Revolutionary Guard Corps to the head of the Nabni Alliance, Hadi al-Amiri, containing accusations that Iraq participated in the siege of Iran, stood with the United States, failed to treat it as a neighboring country, and failed to remain neutral by participating in the war by opening its airspace for bombardment, closing border crossings and blockading its aviation.",
+    "by": "n8n"
+  },
+  "2026-12-23-2r0i5y-1pqwgoo-315": {
+    "sourceHash": "3fa10fcd5ea47b9d5d107ee3fc5872f11176c68f4ad6633aed5927d5e5b4e26c",
+    "english": "Breaking: US senator decorates a bomb like a Christmas tree inside his office in the United States\n\nReports stated that US Republican Senator James Lankford wrapped a 500-pound MK-82 bomb —used by the Israeli army in the bombardment of the Gaza Strip— with lights and decorations, placed an angel figure on it and gifts underneath it inside his office. The senator defended his action as a tribute to munitions workers in his state, asking his critics to move past the matter.",
+    "by": "n8n"
+  },
+  "2026-12-23-16vwawp-1b9kkab-247": {
+    "sourceHash": "51cc5ae89b6853759e44fd9f6b1de96c0aad61eaeac82d64e9bbc62d55845d6a",
+    "english": "Breaking: Two oil tankers explode in Gulf waters after colliding with sea mines\n\nThe Iranian Islamic Revolutionary Guard Corps navy reported that two oil tankers that were in violation and participating in an illegal ship-to-ship transfer mission suffered explosions and severe fires after colliding with sea mines, noting that the first incident occurred east of the Strait of Hormuz and the second to its west.",
+    "by": "n8n"
+  },
+  "w4471": {
+    "sourceHash": "97a91a0c4e22d22854f32a8238a41f3483e8d4fe3c073c83b5abd366b86cc793",
+    "english": "Breaking: Arrest of a tribal leader in Port Sudan, eastern Sudan, sparks security tension\n\nTension escalated in the city of Port Sudan in eastern Sudan over the past few hours, following the security authorities' arrest of a prominent tribal and political leader loyal to the Sudanese army.",
+    "by": "n8n"
+  },
+  "w4473": {
+    "sourceHash": "03576be7e9a41fc33dbc9f477bbe7d365288bd41c41772923c30d336f2490fc1",
+    "english": "Breaking: Spain announces its withdrawal from the Eurovision Song Contest due to the war on Gaza\n\nReports indicated that Spain is the third country to boycott the contest for the second consecutive year, following Ireland and the Netherlands.",
+    "by": "n8n"
+  },
+  "w4474": {
+    "sourceHash": "1a9f7ffd67dd18e290fadb40c8c30405a99a8ea05e468a0326d57e561da091dd",
+    "english": "Breaking: An Emirati company withdraws its investment from a cryptocurrency project belonging to the family of US President Donald Trump\n\nThe New York Times reported that Sheikh Tahnoun bin Zayed, a member of the ruling family in the UAE, has withdrawn his investment from the World Liberty Financial platform, as the country prepares to face potential intensive scrutiny from the US Congress next year.",
+    "by": "n8n"
+  },
+  "w4460": {
+    "sourceHash": "b18492fb6293d5db536da17a81db618c0770f5750ebfdec941f169930f253b08",
+    "english": "Breaking: Israel's Supreme Court increases the prison sentence for an Iranian spy\n\nIsrael's Supreme Court decided to increase the prison term handed down to the spy for Iran, Elimelech Stern, from three and a half years to four and a half years, with the aim of enhancing deterrence. Since the outbreak of the war, about 60 indictments have been filed against 90 people on charges of spying for Iran.",
+    "by": "n8n"
+  },
+  "w4466": {
+    "sourceHash": "6ad52817df905ce4b55398dd4fbc207e57fe753ec254a7123b752dd8886f19c8",
+    "english": "Breaking: UN Secretary-General António Guterres expresses concern over political protests in Israel turning into acts of racist violence against Arab citizens\n\nGuterres stressed that illegal settlement expansion and settler violence in the West Bank and East Jerusalem undermine the prospects for peace.",
+    "by": "n8n"
+  },
+  "w4468": {
+    "sourceHash": "5760d88b36ae9680929a1c393ac409ef8f8164caf0e5d6547201a2616ef3ed21",
+    "english": "Breaking: Five trucks loaded with cooking gas enter the Gaza Strip and are distributed to about nine thousand eight hundred beneficiaries\n\nThe Petroleum Authority in the Gaza Strip announced on Wednesday the entry of five trucks loaded with cooking gas to distribute the quantity to those listed under the December 21 list for the categories of ten-kilogram cylinders and twelve-kilogram cylinders across various governorates of the Strip to approximately 9,846 beneficiaries.",
+    "by": "n8n"
+  },
   "w4457": {
     "sourceHash": "09cd2a81457ffe3e30557517b8accd0c2fb5904e60d4653729a8d9119efbda4a",
     "english": "Breaking: Israeli security forces evacuate an illegal outposts near Salfit in the West Bank\n\nDozens of protesters attempted to obstruct the operation by blocking roads, pouring oil and starting fires near the city of Ariel, which caused traffic disruptions. The authorities issued orders against three individuals barring them from entering areas associated with violence in the West Bank for 45 days.",
@@ -948,31 +998,6 @@
   "2026-12-23-dyheaw-1ll0yjq-89": {
     "sourceHash": "21553b402fab1b5f7b2283cbec1a91759cdba88b2786bd246c37a7e9061ae04b",
     "english": "Breaking: Saudi bombardment targets four commercial factories under construction in the Rayan area of Bani Matar district in Sanaa Governorate, Yemen",
-    "by": "n8n"
-  },
-  "w4215": {
-    "sourceHash": "a504cb6947441532db64bc6c303b7849de50d1df16842466aec4c71d35af6f8d",
-    "english": "Breaking: Russia vows a massive response against Ukraine in the event of a Christmas truce violation\n\nRussia vowed an immediate and large-scale response to any Ukrainian violation of the scheduled 48-hour Christmas truce, following Russian missile attacks that left at least 7 people martyred in Ukraine hours before the ceasefire came into effect.",
-    "by": "n8n"
-  },
-  "w4211": {
-    "sourceHash": "458138b1995edd69ee56aae760a1b4d4723d3bc97d2bb695d5cc7249d8f0f16d",
-    "english": "Breaking: The Audit Bureau to submit its 74th annual report to the National Assembly next Monday\n\nThe Audit Bureau is scheduled to submit its seventy-fourth annual report to the National Assembly next Monday.",
-    "by": "n8n"
-  },
-  "w4209": {
-    "sourceHash": "1b0c40be7d42886688814f16a261d126c81cb467cae1cb600ece205d25005825",
-    "english": "Breaking: Unidentified warplanes flying over Iraqi airspace",
-    "by": "n8n"
-  },
-  "w4197": {
-    "sourceHash": "865747c19be15f90ff7ec4f2f332ebd73f16d3f70b0016ba6cfae8f452ad8c78",
-    "english": "Breaking: Jordanian court convicts a young man of the crime of indecent assault in Irbid\n\nThe Irbid Magistrates' Court convicted an 18-year-old young man of the crime of indecent assault, following an incident that took place inside a cemetery in the governorate, which resulted in a complaint being filed against him and legal prosecution.",
-    "by": "n8n"
-  },
-  "w4198": {
-    "sourceHash": "afddd64a5dcfb723a044f35e3b9b5002daf13e783353826ec7886a8ab54f561c",
-    "english": "Breaking: UN mission accuses Iranian authorities of exploiting the war to escalate repression against the opposition\n\nThe UN Independent International Fact-Finding Mission on Iran reported that the Iranian authorities are using hostilities with the United States and Israel as a pretext to crush the opposition through punitive laws and death sentences. In a statement, the mission pointed to the continuation of state violence that resulted in the martyrdom of thousands during the protests of early 2026, confirming that the authorities continue to obstruct access to the truth through concealment and threats against the families of martyrs and survivors.",
     "by": "n8n"
   }
 }
