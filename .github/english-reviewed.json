@@ -275,6 +275,21 @@
     "sourceHash": "f2b5209049013a94d56409cb9b932f014e7e94792b8fb212241929ed10a8d5cf",
     "english": "Breaking: Two people injured, one critically, in an Israeli military drone strike in western Gaza City.\n\nReports say the strike targeted a group of Palestinians in the city’s Beach Camp, injuring two people."
   },
+  "2026-12-23-kq5vq2-i174a8-109": {
+    "sourceHash": "cc787fa63644faaa8c68690af67be87e12ec56746e484beed9906757b5925844",
+    "english": "Breaking: Two Palestinians martyred after Israeli army hits civilian car in al-Mawasi area of Khan Younis, southern Gaza Strip\n\nResidents tried to extinguish the fire that broke out in the targeted vehicle in the area that shelters displaced people.",
+    "by": "n8n"
+  },
+  "w4733": {
+    "sourceHash": "fdd12c33b9f11705818bea4db71e90b2fec112e7c0e68f419019c2862f799cb2",
+    "english": "Breaking: Significant damage observed at Saudi port of Jeddah after Yemeni armed forces strike\n\nThe Al-Ufqaar satellite platform reported severe damage to the main operational area and the central north quay at Jeddah port in Saudi Arabia after it was targeted by the Yemeni armed forces.",
+    "by": "n8n"
+  },
+  "w4723": {
+    "sourceHash": "a95a4e4f47414ccfe19fdf5d2fa25140202eed968c74cb8afc1c16f94e1608a5",
+    "english": "Breaking: Senior peace council adviser Josh Greenbaum says Israeli Prime Minister Gadi Eisenkot committed to peace plan\n\nGreenbaum said Eisenkot is committed to the peace plan and to allowing the National Committee to enter the Gaza Strip.",
+    "by": "n8n"
+  },
   "2026-12-23-1rgxijj-pfmfc1-555": {
     "sourceHash": "5aa4c2dcf820db2150d4d1860099953e92a91c85cf4ed3418847fbbffd77534d",
     "english": "Breaking: Prime Minister of Israel Gadi Eisenkot discusses regional issues with British Prime Minister\n\nIsrael's Prime Minister Gadi Eisenkot held a telephone conversation with the British Prime Minister, saying he intends to deepen strategic relations between the two sides. The two discussed regional issues including the Iranian threat, the situation in the Gaza Strip and the West Bank, and the northern front, with Eisenkot stressing that the security of Israel's citizens requires dismantling Hamas's authoritarian and military capabilities and preventing Iran from acquiring non‑conventional capabilities.",
@@ -978,36 +993,6 @@
   "2026-12-23-4anu9b-v6caxz-161": {
     "sourceHash": "c2e746b417d1796b1d5f201ccb2493b215d37fdad50013f89117c6ff7c585082",
     "english": "Breaking: Palestinian martyr killed by Israeli drone in Khan Younis, southern Gaza Strip\n\nReports say an Israeli drone targeted a vehicle near the Al‑Qadisiyah site west of Khan Younis, killing Muhammad Abu al‑Jaras, the seventh martyr that day in the sector.",
-    "by": "n8n"
-  },
-  "w4484": {
-    "sourceHash": "d2ab325f5afcf48bfa53ddee9909d2d7f5b97c222a1a9d1810d25e9bbde92c5d",
-    "english": "Breaking: Oil shipping companies raise marine transport insurance to four times\n\nThe increase is attributed to the security situation at transport ports.",
-    "by": "n8n"
-  },
-  "w4482": {
-    "sourceHash": "8882be9424bb91050958247b34566e965fc5bb919908559e2f24162742d20ece",
-    "english": "Breaking: Hezbollah Brigades in Iraq plan deployment of 2,000 vehicles to paralyze Baghdad\n\nThe Middle East newspaper reported that the Iraqi Hezbollah Brigades intend to mobilize about 2,000 vehicles to circulate in various parts of the Iraqi capital Baghdad as part of a plan coordinated with other factions, coinciding with preparations for commemorative events for former deputy of the Popular Mobilization Forces chief Abu Mahdi al‑Muhandis and Iranian Quds Force commander Qasem Soleimani. The paper quoted a security official saying the plan could open the streets to serious risks, while a senior official in the Iraqi prime minister’s team said the government has prepared a flexible plan to deal with escalation attempts.",
-    "by": "n8n"
-  },
-  "w4480": {
-    "sourceHash": "f9057860eb81086e66bc396279a50de35d098b8a7a7121197d0603f161a86272",
-    "english": "Breaking: US Congress passes Mediterranean East Gate bill amid Turkish questions\n\nThe U.S. House and Senate passed the bill with support from both Democratic and Republican parties, aimed at enhancing cooperation on energy security and defense with Greece, Cyprus, Egypt and Israel without including Turkey in its text. Observers await U.S. President Donald Trump’s decision on ratifying the bill within 10 days, as Ankara intensifies its efforts to resolve the crisis over the Russian S-400 air defence system and the U.S. sanctions imposed under the Countering America’s Adversaries With Sanctions Act.",
-    "by": "n8n"
-  },
-  "2026-12-23-bgswew-f3c2b2-132": {
-    "sourceHash": "36e59aa704a891375d679e0036f59c0128b346dbe410ecf122085242ce920fa2",
-    "english": "Breaking: Satellite images reveal damage at a gas plant in Saudi Arabia following a Yemeni strike\n\nSatellite images showed damage to the Hawiyah gas plant in the Eastern Province of the Kingdom of Saudi Arabia, after it was targeted by the Yemeni armed forces.",
-    "by": "n8n"
-  },
-  "2026-12-23-1pnycbp-d6xidd-351": {
-    "sourceHash": "bc91cb6f10b83657929755e6ea086788bc1af2c0abe3c3144c5855ea8853a42e",
-    "english": "Breaking: Iran threatens Iraq with treatment similar to Saudi Arabia, the Emirates, Kuwait and Bahrain\n\nReports indicated that Iranian media announced the content of messages sent by the Iranian Islamic Revolutionary Guard Corps to the head of the Nabni Alliance, Hadi al-Amiri, containing accusations that Iraq participated in the siege of Iran, stood with the United States, failed to treat it as a neighboring country, and failed to remain neutral by participating in the war by opening its airspace for bombardment, closing border crossings and blockading its aviation.",
-    "by": "n8n"
-  },
-  "2026-12-23-2r0i5y-1pqwgoo-315": {
-    "sourceHash": "3fa10fcd5ea47b9d5d107ee3fc5872f11176c68f4ad6633aed5927d5e5b4e26c",
-    "english": "Breaking: US senator decorates a bomb like a Christmas tree inside his office in the United States\n\nReports stated that US Republican Senator James Lankford wrapped a 500-pound MK-82 bomb —used by the Israeli army in the bombardment of the Gaza Strip— with lights and decorations, placed an angel figure on it and gifts underneath it inside his office. The senator defended his action as a tribute to munitions workers in his state, asking his critics to move past the matter.",
     "by": "n8n"
   }
 }
