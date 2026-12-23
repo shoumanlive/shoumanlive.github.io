@@ -27,6 +27,8 @@ jobs:
           node --check assets/broadcast.js
           node --check assets/english-site.js
       - name: Validate relay CLI syntax
-        run: python3 -m py_compile relay/tiktok_live_relay.py
+        run: python3 -m py_compile relay/tiktok_live_relay.py relay/relay_manager.py
+      - name: Run private relay supervisor unit tests
+        run: python3 -m unittest discover -s relay -p 'test_*.py' -v
       - name: Verify URL restrictions and fallback wiring
         run: node relay/smoke-check.cjs
