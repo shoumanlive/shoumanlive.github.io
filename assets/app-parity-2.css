@@ -11,7 +11,9 @@ html:root :is(.cards article,.card,.panel,.editorial-feature,.iv,.bk){transition
  html:root :is(.cards article,.card,.iv,.bk):hover{transform:translateY(-3px);border-color:var(--sl-crimson);box-shadow:0 12px 28px #0004}
  html:root :is(.cards article,.card,.iv,.bk):focus-within{border-color:var(--sl-accent-ink)}
 }
-html:root :is(.thumb img,.screen img){object-fit:cover;object-position:center;transition:transform .3s var(--sl2-ease)}
+html:root .thumb img{object-fit:cover;object-position:center;transition:transform .3s var(--sl2-ease)}
+/* Preserve full faces and artwork in the live player, never crop the broadcast. */
+html:root .screen img{object-fit:contain;object-position:center}
 html:root .thumb img{width:100%;height:100%}
 html:root :is(.tools a,.tools button,.language,.app-dock a,.app-dock button){touch-action:manipulation}
 html:root :is(.tools a,.tools button,.language){min-height:44px}
