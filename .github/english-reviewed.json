@@ -275,6 +275,41 @@
     "sourceHash": "f2b5209049013a94d56409cb9b932f014e7e94792b8fb212241929ed10a8d5cf",
     "english": "Breaking: Two people injured, one critically, in an Israeli military drone strike in western Gaza City.\n\nReports say the strike targeted a group of Palestinians in the city’s Beach Camp, injuring two people."
   },
+  "2026-12-23-17fb9bs-tttz3g-155": {
+    "sourceHash": "94ef746d7d93f11d5455e1999dc28b68942539b9d5907929cdbb7e4ba47f0554",
+    "english": "Breaking: Israeli official calls for targeting Arabs inside Israel\n\nMedia reports said a local official in the Khan Yunis area called for killing Arabs inside Israel.",
+    "by": "n8n"
+  },
+  "2026-12-23-1a7x64b-t9sjwv-139": {
+    "sourceHash": "16627d7a6162d283e7d6779816a37b6018541e2b557613bf1de2cf02f0282f41",
+    "english": "Breaking: Funeral held for martyr Muhammad Hassan Abu Awda in Gaza\n\nAbu Awda was martyred, succumbing to wounds he sustained a week earlier when Israeli forces shelled near the Palestine Stadium in Gaza City.",
+    "by": "n8n"
+  },
+  "w4610": {
+    "sourceHash": "a20a4841fafc9df3f3b2e98e25b2094bef755a8ba7141f04d95ec9eeca71e06e",
+    "english": "Breaking: Reconnaissance aircraft spotted over al-Hartha area north of Basra, Iraq\n\nReports said the aircraft has been flying over the area for more than 15 minutes.",
+    "by": "n8n"
+  },
+  "w4605": {
+    "sourceHash": "f935b44957aa76fe896715849666864c233159618b6b2dcb265c092a623908b0",
+    "english": "Breaking: Israeli Prime Minister Gadi Eisenkot says Iran seeks to develop non‑conventional capabilities alongside its nuclear program\n\nEisenkot told Israel's Channel 12 that the Iranian attempts constitute a dangerous development.",
+    "by": "n8n"
+  },
+  "w4606": {
+    "sourceHash": "55303bd371dcee91318a4903c37183a7d3b13264f6f3ad1fc1243c315a3b5064",
+    "english": "Breaking: Israeli Prime Minister Gadi Eisenkot warns of heavy price for use of non‑conventional weapons\n\nEisenkot told Channel 12 that Israel will work to neutralize any non‑conventional weapon and that anyone who attempts to use one will face a steep price.",
+    "by": "n8n"
+  },
+  "w4603": {
+    "sourceHash": "73bcb516977eccab49884492864810ad013d683742aee247165bfc3f97de0617",
+    "english": "Breaking: Israeli Defense Minister sets closing of battle fronts as central goal\n\nDefense Minister Avigdor Lieberman said his central objective is to close battle fronts, starting with Gaza, then Lebanon and Syria.",
+    "by": "n8n"
+  },
+  "w4600": {
+    "sourceHash": "88b92131ad97a290398b7cdfbb5129a40ae2c5c2ce0fd58cc324a03f6cc61a11",
+    "english": "Breaking: Ukrainian Foreign Minister Andriy Septyuk says Red Cross mission compound in central Kyiv hit by Russian strike\n\nThe minister said the strike caused severe damage to one building and confirmed no staff were injured.",
+    "by": "n8n"
+  },
   "2026-12-23-1eb9p3b-1uesj6t-359": {
     "sourceHash": "a29eed1735a1b6d00943c578fa5fa04c6d487e9e1f2e19184a2f46ba5acf3f7e",
     "english": "Breaking: Israeli Prime Minister Gadi Eisenkot and US President Donald Trump agree on red lines toward Iran\n\nSources told Channel 12 in Israel that the red lines include Iran's development of chemical weapons or warheads, and enrichment of uranium to 90%, noting that crossing these lines could trigger a military attack. Sources also quoted Eisenkot as saying that Iran's attempt to develop non‑conventional capabilities is a serious development, confirming that Israel will work to neutralize these capabilities, and that anyone who uses them will pay a high price.",
@@ -968,26 +1003,6 @@
   "w4353": {
     "sourceHash": "6c591fb87a1aaabeb67503494027a5df3af4adbbc7a90f26bd2c935af600a2bf",
     "english": "Breaking: Nine hundred Palestinians arrested and investigated in the West Bank within two weeks\n\nThe Palestinian Prisoners Club reported recording about nine hundred cases of arrest and investigation in the West Bank within two weeks, amid escalating practices of torture and abuse against detainees by the Israeli army.",
-    "by": "n8n"
-  },
-  "w4349": {
-    "sourceHash": "a4d4de8484c1534f9db9e2b46c50aada83347155c7b96ac80e460f0ac26b76d7",
-    "english": "Breaking: Flight data for the plane of Israeli Prime Minister Gadi Eisenkot tracked from Florida\n\nFlight tracking data showed the takeoff of the Israeli Prime Minister's plane from West Palm Beach in the US state of Florida at 05:54 Israeli time, as it was about 10,000 kilometers away at 16:47 Israeli time.",
-    "by": "n8n"
-  },
-  "w4350": {
-    "sourceHash": "1bac821a6509df8895b69ab0051efa3e15eaae309e04535537af1422be9b0d95",
-    "english": "Breaking: Israeli Prime Minister Gadi Eisenkot meets Defense Minister Avigdor Lieberman at the Israeli Ministry of Defense headquarters in Tel Aviv\n\nThe meeting came immediately upon Eisenkot's return from the United States following a meeting lasting about two hours with US President Donald Trump in Mar-a-Lago that focused exclusively on Iran and the next steps regarding it, in an intensive working visit focused on technical issues and decision-making.",
-    "by": "n8n"
-  },
-  "2026-12-23-vhuj25-jygril-81": {
-    "sourceHash": "c3943fbc19f19b899a7120ca3be7d13249b39897916001011617693aa9bf2212",
-    "english": "Breaking: The Palestinian child Mohammed Hamid is released from Israeli prisons after his leg was amputated\n\nIsraeli authorities released the Palestinian child Mohammed Hamid after a period of detention, as he appeared following his release suffering from an amputation of his leg as a result of his detention conditions.",
-    "by": "n8n"
-  },
-  "2026-12-23-1ei2sl6-hcmyfo-93": {
-    "sourceHash": "6260e60d0eadca303d94ab29248e47f2d6bec26a616017fe8fdbdb22dc5b03b1",
-    "english": "Breaking: Photos of the wreckage of drones downed in central Finland are published\n\nThe Finnish Air Force published photos of the wreckage site after fighter jets downed drones over the center of the country.",
     "by": "n8n"
   }
 }
