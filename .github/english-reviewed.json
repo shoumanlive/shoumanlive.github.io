@@ -299,6 +299,71 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
+  "2026-12-24-1fpjthc-1sk3m8y-99": {
+    "sourceHash": "b4fd30fa2095319f5a7cff30caf212b92fae906b5a357bd3edee56d46718693d",
+    "english": "Two drones target Houthi sites in Taba al‑Salal east of Taiz, Yemen\n\nReports said heavy shelling hit the area, followed by secondary explosions believed to be from a weapons depot, and fires remain burning at the site.",
+    "by": "n8n"
+  },
+  "w6005": {
+    "sourceHash": "d8c8da0efa6550314dcc934d9ea1f992720ace73df3e26acb31ff810eb1e4b10",
+    "english": "Gunfire heard and masked gunmen appear at event attended by Knesset member Ahmad al‑Tibi\n\nReports said gunfire was fired into the air by masked gunmen during a public activity in which Knesset member for the United Arab List Ahmad al‑Tibi participated, with no reports of injuries.",
+    "by": "n8n"
+  },
+  "w6001": {
+    "sourceHash": "ab5c33f615b7e8463d4436719915d96de9a954c1e4b0886386c6f520210feb6b",
+    "english": "Israel seizes cryptocurrency wallets linked to Iran\n\nIsraeli authorities said Thursday they seized 53 crypto wallets worth $6 million, claiming they were connected to the Iranian Revolutionary Guard, Lebanon's Hezbollah and Gaza's Hamas movement.",
+    "by": "n8n"
+  },
+  "w6003": {
+    "sourceHash": "8b224fcc18874e2e7a23544675fb9162573a12fd88622e846e34de12421f88b6",
+    "english": "US President Donald Trump agrees to bill restricting China's access to AI chips\n\nPresident Donald Trump said he will sign a congressional bill that imposes limits on China's access to advanced US chip technology, noting he is doing so reluctantly. The decision is part of the administration's push to tighten control over sensitive technology exports, with further decisions on possible military moves in Cuba expected in the coming weeks.",
+    "by": "n8n"
+  },
+  "w6000": {
+    "sourceHash": "d87b862424382e0117251e64f44570c8973ec1f4865437633a36ebd285491640",
+    "english": "Iranian Revolutionary Guard criticises US policy toward Tehran\n\nThe Revolutionary Guard addressed the American public, questioning why US political leaders refuse what it called the legitimate conditions Iran proposed to end the war. The Guard claimed Washington's ruling elite relies on what it described as fictitious and exaggerated reports from Israel and is swayed by unrealistic expectations from Iranian actors abroad, deeming the US gamble on triggering economic crises inside Iran to force surrender a wrong bet.",
+    "by": "n8n"
+  },
+  "w5991": {
+    "sourceHash": "f1f3a578dd5cfa7bbdf7d97f92bfe0afead02ee9ef117c68cc543d97ac5a713d",
+    "english": "Settlers breach perimeter of Palestinian family's home in Masfar Yatta south of Hebron, West Bank\n\nReports said a group of settlers entered the front area of a Palestinian family's house in Masfar Yatta in the occupied West Bank.",
+    "by": "n8n"
+  },
+  "w5992": {
+    "sourceHash": "bc014bcf4eaf9e6261994cc0cdfe0f12ff4e8f1ea39ecd5d5138f7fe9fc4c338",
+    "english": "US envoy to Iraq Tom Brass affirms Washington's support for Iraqi sovereignty\n\nThe US envoy said Iraq's destiny is decided solely by Iraqis, noting that the incidents near Jurf al‑Nasr should be viewed in the context of attempts to stir unrest, accusing other parties of working to destabilise the situation.",
+    "by": "n8n"
+  },
+  "w5994": {
+    "sourceHash": "2151af3b76d8d24ae3faee477a0baad78683cbc11c913cc268a7063e570e53c3",
+    "english": "US President Donald Trump says Russia and Ukraine suffer heavy losses in war\n\nPresident Donald Trump said both Russia and Ukraine have been badly hurt and have incurred huge losses during the ongoing conflict between them.",
+    "by": "n8n"
+  },
+  "w5988": {
+    "sourceHash": "d5e2a716d49d693392fc40bdecb2485ade8da5e55c84450dfd265abcd682d525",
+    "english": "President Donald Trump downplays cost of war in Iran versus Venezuela earnings\n\nPresident Donald Trump said the cost of a war in Iran is negligible, describing it as very small compared with the money the United States earns from Venezuela.",
+    "by": "n8n"
+  },
+  "w5989": {
+    "sourceHash": "fa6106b7381e336f3420b95fea145ac1832493bdb6ddd6be5b48a1c95194a8ec",
+    "english": "President Donald Trump claims US control over Iran's oil\n\nPresident Donald Trump said his country could profit from Iran if it chose that path, claiming the United States controls oil there.",
+    "by": "n8n"
+  },
+  "w5990": {
+    "sourceHash": "b6450e564145b6ed549699f494c80b3b795ed6a43a8d09845138cf7b36e6ffea",
+    "english": "President Donald Trump warns Iran it will not last long if it does not change its behavior\n\nPresident Donald Trump said Iran will not endure for long unless it changes its conduct, noting the remark came around Christmas.",
+    "by": "n8n"
+  },
+  "w5986": {
+    "sourceHash": "b538f5e357fcfb228feb9366320ce9ff910e6fc1210e82c6ed3568419d02e2af",
+    "english": "Widespread destruction hits Al‑Karama and Ansar north of Gaza city amid war\n\nComparison footage shows the extent of damage to infrastructure and buildings in Al‑Karama and Ansar north of Gaza city following ongoing military operations in the strip.",
+    "by": "n8n"
+  },
+  "w5866": {
+    "sourceHash": "bb627a3ee95eda01917f482c43c0072fb88250a1c167810dbe262abeb0e3b7e3",
+    "english": "Iraqi news agency denies presence of warplanes over Jurf al‑Nasr, Babil\n\nThe agency said the sounds heard in the area were caused by wind and atmospheric storms.",
+    "by": "n8n"
+  },
   "2026-12-24-gmv4pf-ebuhaz-154": {
     "sourceHash": "cc17d390a7ce204ef8fe6d7440ecb394a73a52aef72b6ccb66a505fb9fc08892",
     "english": "Six Palestinians injured after Israeli army drone strikes civilian gathering west of Gaza City\n\nReports said the strike occurred on Wednesday evening near the port area west of Gaza City, resulting in six Palestinians sustaining varying injuries.",
@@ -957,31 +1022,6 @@
   "w5794": {
     "sourceHash": "622fc9ea9156daca3473fdb49cb98f58c6beab9cf68efafb5028932083c75e81",
     "english": "Two cars targeted by drones in the Jarf al‑Sakhr area of central Iraq",
-    "by": "n8n"
-  },
-  "2026-12-24-zryw1t-16h98dh-165": {
-    "sourceHash": "d6ca21123c4d06be74e303147a75a86007729a6fbd8c189fec1a2fde202dc920",
-    "english": "Widespread destruction in Gaza city shops after an air raid hit a house in the city centre.\n\nThe air raid carried out by the Israeli army caused extensive damage to commercial premises adjacent to the targeted house in Gaza city centre.",
-    "by": "n8n"
-  },
-  "2026-12-24-1eotukm-afyw6s-1345": {
-    "sourceHash": "651599d6daaefefe3241d2391fedf99ca07f39de8845b2d8fc34c408ab41c54f",
-    "english": "Iranian army reveals production lines for FPV suicide drones.\n\nState television reported that the Iranian army disclosed for the first time production lines for small combat suicide drones, including underground workshops. Ground forces commander Ali Jahanshahi said the drones are produced locally and used for reconnaissance, combat and suicide attacks, claiming they have radar‑evading capabilities and speeds up to 300 km per hour.",
-    "by": "n8n"
-  },
-  "2026-12-24-o3yll6-1k67n6o-72": {
-    "sourceHash": "8e8e696638254d3bbf4721cdd2607d9f4c119f0d4336fc88561a9af0a424f8d8",
-    "english": "Israeli army raid targets al‑Safatawi neighbourhood north of Gaza city.\n\nField reports said an Israeli airstrike hit a site in al‑Safatawi neighbourhood north of Gaza city, for which prior warnings had been issued.",
-    "by": "n8n"
-  },
-  "2026-12-24-fhk01u-qjk8ck-47": {
-    "sourceHash": "b385c11e955aada37448cc4f68693a870af91da9a0dc2cb2276b5cd7a1dc7bbc",
-    "english": "Israeli army shelling hits residential building in al‑Daraj neighbourhood of Gaza city.\n\nReports said the building was struck after it had been evacuated of residents.",
-    "by": "n8n"
-  },
-  "w5761": {
-    "sourceHash": "2ae6c628819f6ebbf74a3ad3c665c5bc719ad1b2d98d43b5b7e7972e86cb710c",
-    "english": "Temporary ceasefire holds in Ukraine despite limited violations under U.S. President Donald Trump.\n\nThe New York Times reported that the first of three short‑holiday truces, brokered by President Donald Trump, has taken effect in Ukraine, with frontlines relatively calm despite some limited field violations, noting that the step has not yet altered the overall picture of the Russia‑Ukraine war.",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
