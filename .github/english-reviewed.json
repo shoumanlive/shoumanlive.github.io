@@ -275,6 +275,51 @@
     "sourceHash": "f2b5209049013a94d56409cb9b932f014e7e94792b8fb212241929ed10a8d5cf",
     "english": "Breaking: Two people injured, one critically, in an Israeli military drone strike in western Gaza City.\n\nReports say the strike targeted a group of Palestinians in the city’s Beach Camp, injuring two people."
   },
+  "w5215": {
+    "sourceHash": "7307a2596452152bf17156089e95966fdc716a5512879a289e2b5f90e9ad1b75",
+    "english": "Breaking: Russia and Ukraine exchange the bodies of military personnel in Belarus's Gomel region\n\nThe operation is taking place on Thursday as a Christmas truce enters into force between the two sides.",
+    "by": "n8n"
+  },
+  "2026-12-24-1aykrse-6i1j6a-75": {
+    "sourceHash": "ed2ef312e19d2ca3564fc8ed1bc17bd77dbebea49cb4dd66d57b16e11b8dbe26",
+    "english": "Breaking: Two people killed in Ukrainian drone attacks targeting Russia's Rostov and Bryansk regions\n\nRussian authorities announced the attacks that hit the two regions, confirming the deaths of two people as a result of the drone bombardment.",
+    "by": "n8n"
+  },
+  "2026-12-24-12s27ju-1ix06jm-57": {
+    "sourceHash": "b51d41dac8a3123e2eab54e46fc14e1cb88a038cabe03e69dc3ea456f203d12a",
+    "english": "Breaking: A ship targeted near the Strait of Hormuz off the coast of the Sultanate of Oman\n\nFootage shows the moment the ship was targeted in the aforementioned area.",
+    "by": "n8n"
+  },
+  "2026-12-24-1rgpf9p-18787qt-72": {
+    "sourceHash": "fc4c1df77afee9b0b04fb1b5576d6edfdb9c3b9163a0f3dc34bd942368587c0d",
+    "english": "Breaking: A couple martyred and their two children injured in an Israeli army strike on the city of Khan Younis in the southern Gaza Strip\n\nLocal sources reported that a husband and wife were martyred and their two children were injured as a result of an airstrike launched by the Israeli army at dawn on Thursday on the city of Khan Younis.",
+    "by": "n8n"
+  },
+  "w5202": {
+    "sourceHash": "d72c8aa1c12302684acb854bed7c99b73320af5b79f4a1cf2bcbe9e902b22346",
+    "english": "Breaking: Jordanian Public Security reveals the circumstances of a murder crime in Zarqa Governorate\n\n-The Jordanian Public Security Directorate announced solving the mystery of a murder crime that took place in Zarqa Governorate, where a minor stabbed a person and burned his vehicle, with the help of his father and relatives who participated in concealing the evidence of the crime, and all those involved have been arrested.",
+    "by": "n8n"
+  },
+  "w5193": {
+    "sourceHash": "e615b51750910fdb05875f6c2016a6437e70458a509d3ac3f1a09c22e232812b",
+    "english": "Breaking: Emirati military cargo planes transport weapons to Ethiopia",
+    "by": "n8n"
+  },
+  "w5197": {
+    "sourceHash": "664cf838c85042a9ad468827369917e0498b0820f486ad50564712f807203116",
+    "english": "Breaking: Negotiations between the Kurdistan Region and the Iraqi government falter regarding reaching an agreement\n\nKurdish media reported that no agreement was reached with the central government in Baghdad.",
+    "by": "n8n"
+  },
+  "w5198": {
+    "sourceHash": "01ca31ac98246febedae3a73f4f572d9e71c5e5b08a9249ea6561e6d827b7958",
+    "english": "Breaking: Israeli defense minister announces imposing sanctions and confiscating 53 cryptocurrency wallets linked to Iran\n\nIsraeli defense minister Avigdor Lieberman reported that he signed orders to confiscate these wallets, valued at approximately $6 million, claiming they are linked to the Iranian Revolutionary Guard and factions supported by it. The Israeli ministry of defense stated that these funds were used to finance activities described as terrorist, including weapons purchase operations.",
+    "by": "n8n"
+  },
+  "w5200": {
+    "sourceHash": "9747ed79940403ec656555d4ad2bb21d8601764b6c8226f9393d5504086f1047",
+    "english": "Breaking: Il-76TD cargo planes arrive in Tel Aviv to transport military equipment to Bahrain\n\nReports stated that two Il-76TD cargo planes landed in Tel Aviv for the third time in days, as part of an operation to transport military equipment to Bahrain.",
+    "by": "n8n"
+  },
   "w5182": {
     "sourceHash": "20087915523d3950a0b82e5fef2e27d128675316468e29095baa47c7cbd30795",
     "english": "Breaking: Sudanese army: Targeting our territories from inside Ethiopia is an assault and aggression on Sudan's sovereignty.\n\nThe Sudanese army affirmed that the targeting operations hitting its territories originating from inside Ethiopian lands are a violation of the country's sovereignty.",
@@ -968,16 +1013,6 @@
   "w4879": {
     "sourceHash": "d75b5278ccf2b46baaf98469c044f0c5660f8b57c487074ae6320b598ec0d66e",
     "english": "Breaking: British broadcaster turns to UN after Iranian threats label it a \"military target\"\n\nThe broadcaster appealed to the international organization after an Iranian military official designated it as an \"adversarial media network\" and a \"legitimate military target,\" amid escalating threats and harassment aimed at its Persian-language journalists and their families, including death threats the broadcaster described as unprecedented.",
-    "by": "n8n"
-  },
-  "w4970": {
-    "sourceHash": "f45d209514611256d4849d9d4883fb34051961bed62186daa551ca95aedc5cab",
-    "english": "Trump says he expects Ukraine and Russia to fully respect the ceasefire",
-    "by": "n8n"
-  },
-  "2026-12-24-619iwu-wu88q-112": {
-    "sourceHash": "dc853e7dd61f4ece1afbdb4d293a288c7f93d904ef6d7c06ea86ac3f21ec5831",
-    "english": "Breaking: US activity detected for five aircraft refueling over the Gulf region.\n\nThe activity comes as reports of Iranian attacks on Bahrain and Yemeni attacks on Saudi Arabia.",
     "by": "n8n"
   }
 }
