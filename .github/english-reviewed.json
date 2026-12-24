@@ -994,35 +994,5 @@
     "sourceHash": "a1b1fc69b290829756ebccb3cde9f89fc453cfe3a04337530f17028ed68dba24",
     "english": "Breaking: US President Donald Trump says nearly 40% of US judges were appointed during his presidency\nPresident Donald Trump asserted that this figure is something no one can believe.",
     "by": "n8n"
-  },
-  "w4873": {
-    "sourceHash": "5a1e7da103084be677729aae5db420307dc5f1e5e90f0e0121a785ae41c444e2",
-    "english": "Breaking: Excavation at al-Qassam cemetery in Haifa and use of Islamic cemetery in Tirat Carmel to collect dig debris",
-    "by": "n8n"
-  },
-  "w4874": {
-    "sourceHash": "c843c5e0782ce25268f6a9a2543be6cbb02af4a0b29e9828ce8bacf544498cd7",
-    "english": "Breaking: US President Donald Trump announces his administration's plan to manufacture semiconductors in the United States\nTrump said American policy aims to keep the most advanced chips, such as 'Blackwell', for domestic use, while exporting other high‑quality semiconductor types to global markets.",
-    "by": "n8n"
-  },
-  "w4877": {
-    "sourceHash": "b3aa3f0e2adbb3597f0a2054bea2fc72581f4accc13053ebe481e995963fe3fc",
-    "english": "Breaking: Israeli Security Minister Yael Gallant threatens ban on masks at demonstrations\nSecurity Minister Yael Gallant announced that authorities will no longer allow masks to be worn during protests, claiming that face covering is evidence of intent to commit a crime.",
-    "by": "n8n"
-  },
-  "2026-12-23-lftp3x-v3kacl-55": {
-    "sourceHash": "42314b5a888f8705f066c2a12180d5b58d05ac7130436a80aa4a999ce89d0f5d",
-    "english": "Breaking: Huge explosion heard in Gaza city from Israeli demolition operation in eastern sector\n\nIsraeli forces carried out a second demolition operation in the eastern areas of Gaza city, according to field reports.",
-    "by": "n8n"
-  },
-  "2026-12-23-1973xb0-5ohy1o-80": {
-    "sourceHash": "63bfdffaa18f16bc8f6753f42ff82e4e636380f0bdd0ce633ad083a61d41c749",
-    "english": "Breaking: Israeli army forces storm the village of Awrata south of Nablus in the West Bank\n\nThe raid coincided with an attack launched by settlers on the village.",
-    "by": "n8n"
-  },
-  "w4866": {
-    "sourceHash": "9a450b647f365cea555c0db05c51dcc69ee78a403e64b57e485e850a136025f0",
-    "english": "Breaking: Saudi-led coalition launches air raids on Yemen's Dhamar and Sana'a governorates",
-    "by": "n8n"
   }
 }
