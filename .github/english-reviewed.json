@@ -275,6 +275,11 @@
     "sourceHash": "f2b5209049013a94d56409cb9b932f014e7e94792b8fb212241929ed10a8d5cf",
     "english": "Breaking: Two people injured, one critically, in an Israeli military drone strike in western Gaza City.\n\nReports say the strike targeted a group of Palestinians in the city’s Beach Camp, injuring two people."
   },
+  "w4973": {
+    "sourceHash": "70891e3dc228678d09650ac737eda971ac70835bda948b8b4a9f16fbc78ad499",
+    "english": "Breaking: Fire breaks out at Aramco's Shadqam gas plant in Baqiyah, Saudi Arabia\n\nPreliminary reports indicate the fire started at one of the company's largest fields in the Eastern Province.",
+    "by": "n8n"
+  },
   "w4979": {
     "sourceHash": "a219340da2f8ce406fbeb02945ea9bdcff84c7d54b456cee43210ca2fcccae82",
     "english": "Breaking: US judge temporarily halts Trump administration plan to deport over 4,400 Somali refugees\n\nUnited States, Trump",
@@ -393,11 +398,6 @@
   "w4941": {
     "sourceHash": "3899040f2d1a5093103c652ce2972cba28fa02ead8ad346c989f4a7900784f54",
     "english": "Breaking: Lebanese MP from Hezbollah denies burning Christmas tree protesters in Beirut",
-    "by": "n8n"
-  },
-  "w4942": {
-    "sourceHash": "7b9740255791e3e113d107d268047dcdbab72b2dc0917aabc293e721eec8ff0e",
-    "english": "Breaking: Solidarity rally in Birmingham denounces Israel's crimes in Gaza\n\nThe rally was held on Christmas Eve in Birmingham, United Kingdom, to express solidarity with the Palestinians and condemn Israel's military operations in the Gaza Strip.",
     "by": "n8n"
   },
   "2026-12-23-smbw2j-15fhjd1-167": {
@@ -1013,11 +1013,6 @@
   "w4740": {
     "sourceHash": "27bebbd2cf9de132fdc23d1912096645aeaa4a0380ba8436c31ebf8874b53371",
     "english": "Breaking: Children in Gaza suffer due to harsh living conditions and lack of basic necessities\n\nChildren in the Gaza Strip face a severe humanitarian situation in an environment that lacks even the most basic childhood needs.",
-    "by": "n8n"
-  },
-  "w4735": {
-    "sourceHash": "cc5fbb0ef9f19cfaab33f15c1dafcdb94c8cf307a1cfda05a0db6f40f6419df9",
-    "english": "Breaking: Iraqi National Security Media Cell chief says protecting the economy is a priority with no compromise",
     "by": "n8n"
   }
 }
