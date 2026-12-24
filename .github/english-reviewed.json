@@ -299,6 +299,26 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
+  "2026-12-24-wdcio7-16fxr07-138": {
+    "sourceHash": "0b7970d377e7468a136e21e190d9d94655239aa121f6b95334955debfc85a122",
+    "english": "Parents of Palestinian girl martyred and her brother injured in Israel strike on Khan Younis camp\n\nWafaa Hamdan recounted how she survived the strike that hit her family's home in Khan Younis camp in the Gaza Strip, which resulted in the martyrdom of her parents and injury to her brother.",
+    "by": "n8n"
+  },
+  "w5980": {
+    "sourceHash": "5e874db03ff0d39ebd69b4b2b0e217942d365bcdd9193fb7d5e8929803e11ed0",
+    "english": "Intense fighting on the outskirts of Taiz as Yemeni government forces say they have retaken areas around Qat al‑Arus",
+    "by": "n8n"
+  },
+  "2026-12-24-1nat92z-hner2p-157": {
+    "sourceHash": "94b14ea5e8d63d1a442bb3443e7c9a196a47b1a80f22e4d347445840061b8ca1",
+    "english": "US President Donald Trump downplays effectiveness of Iranian drones containing Nvidia chips\n\nHe made the comment in response to a New York Times report that found Nvidia‑made chips inside Iranian drones, saying the chips are not high‑quality because they do not cause significant damage.",
+    "by": "n8n"
+  },
+  "2026-12-24-13n71sb-412ppb-188": {
+    "sourceHash": "2437d95ab5e8fb2ef7eebdcdf65a0336767a14368702f17ff8306c6a1986af09",
+    "english": "US President Donald Trump comments on reports of Nvidia chips in Iranian drones\n\nTrump said the chips are not highly efficient and do not cause much damage, following a New York Times disclosure of the chips being found inside some Iranian drones.",
+    "by": "n8n"
+  },
   "2026-12-24-11qlsqj-18try8j-104": {
     "sourceHash": "7288530c126afe3d5a29719698be0763b8bb1f58cd20457eb35e0e1d2cf84c49",
     "english": "US President Donald Trump says he hopes ceasefire in Ukraine will not be broken\n\nHe made the comment in response to a question about possible consequences if the ceasefire agreement were breached.",
@@ -997,36 +1017,6 @@
   "2026-12-24-19i590w-18pvifa-74": {
     "sourceHash": "d39e195ba96c1f18b42226849c951a7c7bc2596b825ae07b8cd5765608d5a59b",
     "english": "Fires continue to burn in a house that was hit in the Old Town of the Gaza Strip",
-    "by": "n8n"
-  },
-  "2026-12-24-i64mrj-2n0v7p-163": {
-    "sourceHash": "7980d069e09455ce7a590afafb9d68216adf67db61b295722fb2caf7bf9fcd9d",
-    "english": "A fire broke out in a residential building on Al-Wahda Street in central Gaza City after an Israeli strike",
-    "by": "n8n"
-  },
-  "2026-12-24-hd10z1-hknm43-90": {
-    "sourceHash": "c8b67ccd42e86fd700f1bcfbf9f92e554a4ed019d47ed58ee498683b3a0e9214",
-    "english": "Two cars targeted in Jurf al-Nasr area of Babil province, Iraq.\n\nReports say two cars were hit in Jurf al-Nasr amid reports of US forces carrying out assassinations in Iraq.",
-    "by": "n8n"
-  },
-  "w5735": {
-    "sourceHash": "fa256796ebc288339ecff4b00972a64df589221813c4074e36d281264a4a63d9",
-    "english": "Preliminary reports say Iran activated air defenses.\n\nReports indicate air defenses were activated on Qeshm Island in southern Iran amid early reports of the development.",
-    "by": "n8n"
-  },
-  "w5732": {
-    "sourceHash": "028c6b23315e6f2b22255ea303eed08de0a24a39592cb7ac577507cecd211f76",
-    "english": "Opposition leader in Israel Benjamin Netanyahu says he would have taken action alone against Iran",
-    "by": "n8n"
-  },
-  "2026-12-24-wmdu5f-1ta4cqn-83": {
-    "sourceHash": "562cbe34ae4f944348ea11b4cb5e17afaafc5ecdd1a06acf100230d7b72b7076",
-    "english": "Airstrike hits Hezbollah vehicle in Jurf al-Nasr, Babil\n\nReports said the strike occurred near a fuel station in the district and hit a vehicle belonging to the Popular Mobilization Forces.",
-    "by": "n8n"
-  },
-  "w5744": {
-    "sourceHash": "15ae7a1292a2f44d4ec3d94cd4fad852312a32a956acebbd26155fa085c4e1f8",
-    "english": "Airstrike reportedly targets two drones in Jurf al-Nasr, northern Babil",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
