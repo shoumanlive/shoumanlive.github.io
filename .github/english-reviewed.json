@@ -275,6 +275,36 @@
     "sourceHash": "f2b5209049013a94d56409cb9b932f014e7e94792b8fb212241929ed10a8d5cf",
     "english": "Breaking: Two people injured, one critically, in an Israeli military drone strike in western Gaza City.\n\nReports say the strike targeted a group of Palestinians in the city’s Beach Camp, injuring two people."
   },
+  "w4902": {
+    "sourceHash": "f34527d5a84ce9d36c543caa62c610d2c041773fcdf5bb9c687be5ddf56f2a41",
+    "english": "| US President announces Washington and Beijing agreement to extend the trade truce under the Bosan agreement by six months",
+    "by": "n8n"
+  },
+  "w4937": {
+    "sourceHash": "1bdb71db4d8a878c34e936fde3b9a7cea73ce1dcfdac1843abeed93ab8f634cc",
+    "english": "Breaking: 🚨 Urgent | US President Donald Trump says the United States will no longer accept being a \"sleeper\".\n\nPresident Donald Trump affirmed in his remarks that his country had been that way for many years.",
+    "by": "n8n"
+  },
+  "w4935": {
+    "sourceHash": "7c385311c4447d764021efa47222f926e4bf490e13bf2633b00d387c759e6061",
+    "english": "Breaking: 🚨 Urgent: The Knesset of Israel approves the appointment of MP Ahmed al‑Tibi as chair of the Health Committee.\n\nAccording to the newspaper \"Yedioth Ahronoth\", the committee's first session saw loud protests from opposition lawmakers who banged tables and shouted \"shame\", and some of them stood and sang Israel's national anthem after the vote.",
+    "by": "n8n"
+  },
+  "w4929": {
+    "sourceHash": "fb899b132f987e56e3b39fe69e8e017b528c04c35eadbe6ff72c7f3c78b5ee06",
+    "english": "Breaking: 🚨 Urgent: The main and backup generators go out of service at the Rantisi Children’s Hospital in Gaza.\n\nThe shutdown of generators at the only specialized children's hospital in the enclave is warned to cause an imminent humanitarian and health disaster.",
+    "by": "n8n"
+  },
+  "w4930": {
+    "sourceHash": "fc4c827ed29749da0ee0d3487eac8b620c3634c48ee526936a62dbb7948be1aa",
+    "english": "Breaking: 🚨 Urgent: Israeli authorities plan to expand the Shira settlement west of the city of Salfit in the West Bank.\n\nIsrael intends to enlarge the settlement’s footprint to an area of up to 7,830 dunams, a move that would strengthen control over Palestinian lands in the area.",
+    "by": "n8n"
+  },
+  "w4931": {
+    "sourceHash": "c372af9d7aa28b8dff27928e5925f3e4953f6b8f5a6220dfc7f2f2f6fcbb4d39",
+    "english": "Breaking: 🚨 Urgent: Israeli authorities acknowledge a scabies outbreak in their prisons that hold Palestinian detainees.\n\nThe Israeli Prison Service confirmed cases of scabies among the Palestinian prisoners it detains, amid repeated human‑rights reports warning of deteriorating health conditions and living standards inside the detention centers.",
+    "by": "n8n"
+  },
   "2026-12-23-1xtfqm8-1vv3muq-520": {
     "sourceHash": "1fab2e021ede984312964d53975412a22d97afbfa869c0668f0d6a73eed5f976",
     "english": "Breaking: Ukrainian President Volodymyr Zelensky announces success of first \"Grem-7\" missile strike against a Russian military target\n\nZelensky said the missile hit a base of a Russian UAV unit in the Kherson region of southern Ukraine. According to the manufacturer \"Firepoint\", the missile has a range of about 250 kilometres and is produced by the company that expanded into ballistic and cruise missile production after 2022.",
@@ -398,11 +428,6 @@
   "w4898": {
     "sourceHash": "3dc78b4b717ba9e1a4a9a6955f7055c39670a2d2f56ef7d9bf653af88d385d73",
     "english": "Breaking: Swarm of drones flies over Yemen's capital Sana'a",
-    "by": "n8n"
-  },
-  "w4897": {
-    "sourceHash": "8a4edee684ad5e07a8ad2b34607ca6880d70493ecfa6c89d94ebf358689c5bc6",
-    "english": "Breaking: United Nations records a record rise in settler attacks in the West Bank in 2026\n\nUN reports say the pace of attacks carried out by settlers in the occupied West Bank has reached unprecedented levels during the current year.",
     "by": "n8n"
   },
   "2026-12-23-1h5997h-1fwzanf-39": {
@@ -983,16 +1008,6 @@
   "w4695": {
     "sourceHash": "9ec714b66f9d7b650f6b19faa96d6829c092e3cc4f172b7e9b82fb3c62ce2af4",
     "english": "Breaking: EU and Israel set roadmap for normalising relations under new government\n\nThe EU said it welcomed the “tangible” steps taken by Israeli Prime Minister Gadi Eisenkot on regional peace and dealing with settler violence, noting an end to years of tension that prevailed during opposition leader Benjamin Netanyahu’s tenure as prime minister.",
-    "by": "n8n"
-  },
-  "w4692": {
-    "sourceHash": "599d1e4e58de41eb602eb6bd3378e5620e7b66d9f15b3d99cc1dadb0807b0619",
-    "english": "Breaking: Drone explosion near the town of Meivdon in southern Lebanon",
-    "by": "n8n"
-  },
-  "w4691": {
-    "sourceHash": "ee69e9595dc95a6e6d393a247b491325fab9927e012c0961fe9fac5373bcaa9e",
-    "english": "Breaking: Israeli Prime Minister Gadi Eisenkot to formulate a new national security strategy in the coming period",
     "by": "n8n"
   }
 }
