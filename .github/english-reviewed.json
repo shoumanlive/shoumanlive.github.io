@@ -275,6 +275,16 @@
     "sourceHash": "f2b5209049013a94d56409cb9b932f014e7e94792b8fb212241929ed10a8d5cf",
     "english": "Breaking: Two people injured, one critically, in an Israeli military drone strike in western Gaza City.\n\nReports say the strike targeted a group of Palestinians in the city’s Beach Camp, injuring two people."
   },
+  "2026-12-24-wwfvbm-13wwwd8-665": {
+    "sourceHash": "83f5b8124ff8dfd7875ca5e61fa7e6c26ad2461f67180a77c83ad19e28b321fb",
+    "english": "Breaking: Iran threatens to respond to assassinations of chemical industry officials and Revolutionary Guard members\n\nDefense Ministry spokesperson Reza Talaei said Iran is determined to punish those involved in the killing of a chemical industry official west of Tehran, and the death of three Revolutionary Guard members in a US strike in southern Iraq. Meanwhile, Israeli Prime Minister Gadi Eisenkot warned Iran of a “high price” if it uses non‑conventional weapons, noting his agreement with US President Donald Trump to oppose the development of chemical weapons, while Trump said there is no “immediate plan” for military action.",
+    "by": "n8n"
+  },
+  "2026-12-24-1qj4cjd-1cpvdz1-46": {
+    "sourceHash": "7daca53337fcf1161481c1f829bcaae1a550c71f129525241ade3ac037e54bd4",
+    "english": "Breaking: Airstrike targets Qa‘ al‑Qaydi area in Sanhan district, Sana’a governorate, Yemen\n\nReports say the strike was carried out by the Saudi‑led coalition, with no further details on casualties.",
+    "by": "n8n"
+  },
   "2026-12-23-1erv49g-163m9zi-118": {
     "sourceHash": "7b9740255791e3e113d107d268047dcdbab72b2dc0917aabc293e721eec8ff0e",
     "english": "Breaking: Solidarity rally in Birmingham denounces Israel's crimes in Gaza\n\nA rally was held on Christmas Eve in Birmingham, United Kingdom, to express solidarity with the Palestinians and condemn Israel's military operations in Gaza.",
@@ -1008,11 +1018,6 @@
   "w4742": {
     "sourceHash": "313f483bb74d9c4b51199be330b8da649342349d8ef7c00a2d486f3bade7e700",
     "english": "Breaking: Reports of Egypt's poverty rate rising to 36.6 percent topped public discussions\n\nThe news comes on the eve of the Egyptian government's announcement of details of its new economic transformation program, scheduled for Thursday.",
-    "by": "n8n"
-  },
-  "w4736": {
-    "sourceHash": "79c1c6a797f099e92f55eaaeb6346d4eb712dfbd52d0ba9c425817b8604b775c",
-    "english": "Breaking: Israeli forces seize a Palestinian bulldozer in the town of Beit Fajar south of Bethlehem\n\nIsrael's army seized a Palestinian bulldozer while it was operating in Beit Fajar, Bethlehem Governorate, in the West Bank.",
     "by": "n8n"
   }
 }
