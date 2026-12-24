@@ -275,6 +275,21 @@
     "sourceHash": "f2b5209049013a94d56409cb9b932f014e7e94792b8fb212241929ed10a8d5cf",
     "english": "Breaking: Two people injured, one critically, in an Israeli military drone strike in western Gaza City.\n\nReports say the strike targeted a group of Palestinians in the city’s Beach Camp, injuring two people."
   },
+  "2026-12-24-jdfxy7-612nwl-183": {
+    "sourceHash": "54487dc70d37bc6a69d2b7d263811737411452ba0239182fe76e43b1fec89874",
+    "english": "Breaking: Funerals held for a couple martyred in an Israeli army airstrike targeting their home in Khan Younis, southern Gaza Strip",
+    "by": "n8n"
+  },
+  "w5305": {
+    "sourceHash": "e88957985093a07e7e7323edf12e889ce7431949fa5b69c72952d76b8a3db9dc",
+    "english": "Breaking: UN reports confirm the Houthis are blocking humanitarian aid from entering Yemen's Taiz city\n\nAsharq Al-Awsat newspaper reported that the Houthi group is imposing a siege on Yemen's Taiz city that deprives civilians of food, medicine, and fuel, in contradiction to their declared rhetoric regarding supporting Gaza. UN Resident Coordinator in Yemen Samer Abdel Jaber confirmed the suspension of nutrition services in 194 health facilities, while other hospitals and health centers face the risk of closure, with food and medicine supplies dropping by 90 percent according to UN data.",
+    "by": "n8n"
+  },
+  "2026-12-24-gurpyi-m2i7s-54": {
+    "sourceHash": "0196d70902fe94528068d63f2ca78443cb84f219c853506ca3568bf3f16a75e0",
+    "english": "Breaking: An Il-76 military transport plane returns to Jerusalem",
+    "by": "n8n"
+  },
   "w5322": {
     "sourceHash": "755c9171834774d33f6d73fe8e5a1520475f40ba0e5abf53815d44e2523d08fc",
     "english": "Breaking: UN Secretary-General Antonio Guterres warns of the worsening humanitarian crisis in Sudan.\n\nGuterres stressed that the ongoing fighting and lethal drone attacks in Sudan are leading to a deterioration of economic conditions and deepening the humanitarian crisis in the country.",
@@ -968,46 +983,6 @@
   "2026-12-24-1479l3u-1kgp9nk-107": {
     "sourceHash": "f44780257b19e05ceb9a0fc5a61a2ddaac18a4a1c813ac89c634e7b504ebe13a",
     "english": "Breaking: Iranian Revolutionary Guard says it shot down a US MQ‑9 drone south of Jask\n\nThe Iranian Revolutionary Guard announced the downing of the American drone in the south of Jask in Hormozgan province, describing the incident as another day of losses for the US army.",
-    "by": "n8n"
-  },
-  "w5072": {
-    "sourceHash": "bcf0062a3152db7e93065dde669193515472870d2f9c3d6646b673db7131c10e",
-    "english": "Breaking: Attacks resume in Gaza, battles continue in Yemen and protests erupt in Lebanon\n\nScattered areas in the Gaza Strip are witnessing ongoing attacks, alongside continued ground fighting in Yemen and the emergence of protests in Lebanon.",
-    "by": "n8n"
-  },
-  "w5071": {
-    "sourceHash": "685cf0d6b532a39566aa8c28d3be209a450ba70ff70ff4390ddc2a49d375a8ef",
-    "english": "Breaking: Chef Jose Andres warns of worsening humanitarian conditions in Gaza as winter approaches\n\nChef Jose Andres described the living conditions of Palestinians in the Gaza Strip as becoming more difficult amid preparations to face winter, in an interview with CNN host Jim Shotou.",
-    "by": "n8n"
-  },
-  "w5046": {
-    "sourceHash": "9d0c79416a8e99c6ce86b8742001ad878d031c1465993798fb373c215c453898",
-    "english": "Breaking: Trump administration considers options to pressure Cuba, including military actions\n\nReports indicate that the Trump administration is exploring new avenues to pressure Cuba, with US officials proposing options ranging from targeting senior officials to destroying weapons held by the country to bring about political and economic changes.",
-    "by": "n8n"
-  },
-  "2026-12-24-atgv3u-1stawtg-246": {
-    "sourceHash": "cdb300481d2ce94e2e11a5f7d35aeed11f7b076ecd953126e11bc94761cad80f",
-    "english": "Breaking: US President Donald Trump considers resuming large‑scale military operations against Iran\n\nPresident Donald Trump said he is still weighing the option of resuming large‑scale military operations against Iran, noting that he is not in a hurry to make a decision on the matter.\nIsraeli Prime Minister Gadi Eisenkot said he had reached an agreement with Trump on what he described as \"red lines\" regarding Tehran.",
-    "by": "n8n"
-  },
-  "2026-12-24-12vtdgo-1oec2vc-117": {
-    "sourceHash": "d7d885b1c94c799b9b4e47f03e3b1a1f4fbd4a2b880c5c781fc6f9ded5a05753",
-    "english": "Breaking: Two spouses killed and their children injured in Israeli army strike on a house in Khan Younis camp\n\nThe couple were killed when Israeli airstrikes hit the Hamdan family home on Al‑Barabkha Street in the Khan Younis camp in southern Gaza, also wounding their children.",
-    "by": "n8n"
-  },
-  "w5064": {
-    "sourceHash": "c89482a44761c3c55c065ecb001080f0898b4e9842cb0646e0849c74f56af021",
-    "english": "Breaking: Holiday ceasefire goes into effect between Russia and Ukraine\n\nThe ceasefire took effect amid preparations in Kyiv to extend it beyond Jan. 8.",
-    "by": "n8n"
-  },
-  "w5062": {
-    "sourceHash": "7b4c06c6529c6c517d9e3335e4703706e4f0890ac9a7d79bec68380142d43cc2",
-    "english": "Breaking: Gunfire continues in the Al-Jarf area with cause unknown\n\nReports indicate that shooting persists in the area, with no additional information on the nature of the incident or the parties involved.",
-    "by": "n8n"
-  },
-  "w5061": {
-    "sourceHash": "2d9840e3ae56668cfb27def056dba3eb5a353a54cda2e4e5630ecd950c526c10",
-    "english": "Breaking: Gunfire heard in Jarf al‑Sakhr town in Babil province, Iraq",
     "by": "n8n"
   }
 }
