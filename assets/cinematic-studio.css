@@ -169,3 +169,96 @@ html[lang=en]:root .hero#watch:has(#stage em)>div{border-color:#e7517d;box-shado
 @media(prefers-reduced-motion:reduce){
  html:root .studio-actions a{transition:none;transform:none!important}
 }
+
+/* 2026-12-24: Desktop newsroom layout. Mobile / feed / reader are unchanged. */
+@media (min-width: 1001px) {
+  html:root main.wrap { max-width: 1440px; width: min(94%, 1440px); }
+  html:root .studio-opening { min-height: 250px; padding-block: 28px; border-radius: 14px; }
+  html:root .studio-art { height: 220px; }
+  html:root .studio-copy h2 { font-size: clamp(35px, 3.7vw, 55px); }
+  html:root main.wrap > .deck { margin-block: 24px 12px; }
+  html:root main.wrap > section > h2.label { font-size: 24px; }
+  /* Compact editorial rows: no equal-height photo-sized placeholders. */
+  html:root .rail #stories,
+  html:root :is(#popular,#palestine,#jordan,#region) .cards {
+    grid-template-columns: repeat(2,minmax(0,1fr)); gap: 12px; align-items: stretch;
+  }
+  html:root .rail #stories > article:first-child {
+    grid-column: auto; grid-row: auto; border-color: var(--sl-border); box-shadow: none;
+  }
+  html:root main.wrap .cards article {
+    min-height: 0; min-width: 0; border-radius: 9px;
+    background: var(--sl-surface); border: 1px solid var(--sl-border); box-shadow: none;
+  }
+  html:root main.wrap .cards article.np {
+    background: var(--sl-surface); border: 1px solid var(--sl-border);
+    border-inline-start: 3px solid var(--sl-crimson); box-shadow: none;
+  }
+  html:root main.wrap .cards article.np::after,
+  html:root main.wrap .cards article.np > a:first-child::before { display: none; content: none; }
+  html:root main.wrap .cards article:hover,
+  html:root main.wrap .cards article:focus-within {
+    transform: none; box-shadow: none; border-color: var(--sl-crimson);
+  }
+  html:root main.wrap .cards article > a:first-child {
+    display: grid; grid-template-columns: minmax(0,1fr);
+    grid-template-rows: auto auto; align-content: start;
+    grid-template-areas: "title" "meta";
+    gap: 8px 14px; padding: 14px; height: auto; min-height: 0;
+  }
+  html:root main.wrap .cards article:has(> a > .thumb img) > a:first-child {
+    grid-template-columns: minmax(115px,34%) minmax(0,1fr);
+    grid-template-areas: "media title" "media meta";
+  }
+  html:root main.wrap .cards article .thumb {
+    grid-area: media; width: 100%; aspect-ratio: 16/9; height: auto;
+    min-height: 0; border-radius: 6px; align-self: start; background: #101216;
+  }
+  html:root main.wrap .cards article .thumb:not(:has(img)) { display: none; }
+  html:root main.wrap .cards article .thumb .news-media-fallback { display: none !important; }
+  html:root main.wrap .cards article .thumb img,
+  html:root .rail #stories > article:first-child .thumb img {
+    object-fit: contain; object-position: center; background: #101216; transform: none;
+  }
+  html:root main.wrap .cards article h3,
+  html:root main.wrap .rail #stories > article:first-child h3 {
+    grid-area: title; min-height: 0; margin: 0; font-size: 18px !important;
+    line-height: 1.5; font-weight: 700; text-shadow: none; overflow-wrap: anywhere;
+  }
+  html:root main.wrap .cards article time {
+    grid-area: meta; align-self: end; margin: 0; font-size: 12px;
+    color: var(--sl-muted); font-weight: 500;
+  }
+  /* Lead stays prominent without taking two rows or forcing tall empty panels. */
+  html:root .rail #stories > article:first-child { grid-column: 1 / -1; }
+  html:root main.wrap .rail #stories > article:first-child h3 { font-size: 23px !important; }
+  html:root main.wrap .rail #stories > article:first-child:has(> a > .thumb img) > a:first-child {
+    grid-template-columns: minmax(180px,29%) minmax(0,1fr); align-content: center;
+  }
+  /* A compact two-column video desk with real, uncropped 16:9 previews. */
+  html:root #video .cards {
+    grid-template-columns: repeat(2,minmax(0,1fr)); gap: 12px; align-items: stretch;
+  }
+  html:root #video .cards article:has(> a > .thumb img) > a:first-child {
+    grid-template-columns: minmax(120px,36%) minmax(0,1fr);
+  }
+  html:root main.wrap .cards article.movie:not(:has(> a > .thumb img)) h3::before {
+    content: "فيديو"; display: inline-block; background: var(--sl-crimson); color: white;
+    font-size: 11px; font-weight: 700; padding: 1px 7px; border-radius: 4px;
+    margin-inline-end: 7px; vertical-align: middle;
+  }
+  /* English edition uses a different renderer; retain its controls and links. */
+  html[lang=en]:root :is(#news,#news-videos) { gap: 14px; align-items: start; }
+  html[lang=en]:root :is(#news,#news-videos) .card {
+    border-radius: 9px; box-shadow: none; padding: 15px; min-height: 0;
+    background: var(--sl-surface); border-color: var(--sl-border);
+  }
+  html[lang=en]:root :is(#news,#news-videos) .card:not(:has(img)) {
+    background: var(--sl-surface); border-inline-start: 3px solid var(--sl-crimson);
+  }
+  html[lang=en]:root :is(#news,#news-videos) .card img { object-fit: contain; background: #101216; }
+  html[lang=en]:root :is(#news,#news-videos) .card h3 button { font-size: 17px; font-weight: 700; line-height: 1.5; }
+}
+@media (min-width: 1250px) {
+  html:root :is(#popular,#palestine,#jordan,#region) .cards { grid-template-columns: repeat(3,minmax(0,1fr)); }
+}
