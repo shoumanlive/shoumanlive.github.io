@@ -275,6 +275,11 @@
     "sourceHash": "f2b5209049013a94d56409cb9b932f014e7e94792b8fb212241929ed10a8d5cf",
     "english": "Breaking: Two people injured, one critically, in an Israeli military drone strike in western Gaza City.\n\nReports say the strike targeted a group of Palestinians in the city’s Beach Camp, injuring two people."
   },
+  "w5026": {
+    "sourceHash": "17b0f2dac7ffb0c8d3f29814845f35bb09e46e150120728ef55a2493fce138b7",
+    "english": "Breaking: American military drills off Cuba raise concerns among island residents\n\nThe drills carried out on Wednesday sparked anticipation and challenge among residents, and coincided with UN warnings about the risk of escalating military rhetoric in the region.",
+    "by": "n8n"
+  },
   "w5030": {
     "sourceHash": "37e9a1ae33a1f2aa4a8a06f94aa17aaef285a4e1e4d2f6a7464744fb6b857e7b",
     "english": "Breaking: China hints at possible restriction of precious metal exports amid trade tensions with the United States\n\nThe move comes amid what was described as a fragile trade truce between Washington and Beijing.",
@@ -760,11 +765,6 @@
     "english": "Breaking: Two explosions heard northwest of Yemen's capital Sana'a\n\nGround‑to‑air missiles were fired in Sana'a in an attempt to intercept several suicide drones flying over the city.",
     "by": "n8n"
   },
-  "w4881": {
-    "sourceHash": "210ef4209c5f64cd14d12afd5d12e128b572a01347bc36fb89830f7440d92088",
-    "english": "Breaking: US President Donald Trump says his country will not return to war and expects Iran's surrender\nPresident Donald Trump declared that the United States will not go back to war and he expects Iran to surrender.",
-    "by": "n8n"
-  },
   "w4878": {
     "sourceHash": "86fa4858d0420ac6e6a19051562cb5448756069dc2182a5fe79547af5d62f0a3",
     "english": "Breaking: International Peace Council official announces deployment of international force in Gaza by next February\nSenior adviser to the council, Grunbaum, explained that the plan includes a concrete timetable for the diplomatic track, emphasizing the need to disarm Hamas.",
@@ -788,11 +788,6 @@
   "w4874": {
     "sourceHash": "c843c5e0782ce25268f6a9a2543be6cbb02af4a0b29e9828ce8bacf544498cd7",
     "english": "Breaking: US President Donald Trump announces his administration's plan to manufacture semiconductors in the United States\nTrump said American policy aims to keep the most advanced chips, such as 'Blackwell', for domestic use, while exporting other high‑quality semiconductor types to global markets.",
-    "by": "n8n"
-  },
-  "w4876": {
-    "sourceHash": "a4671896ca43368d4aac2e85e7fd32fb5e62cd51af16df6e5425440e7571f31a",
-    "english": "Breaking: US President Donald Trump threatens to halt aid to countries that do not buy American products\nTrump stated he will not provide support to nations that do not purchase US goods, noting that he had previously tested those countries and confirmed they would not stand with the United States in the event of a war.",
     "by": "n8n"
   },
   "w4877": {
