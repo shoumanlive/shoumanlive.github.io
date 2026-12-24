@@ -299,6 +299,21 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
+  "2026-12-24-r5a04s-j8pfmo-64": {
+    "sourceHash": "6ed421fb2734d0a18dcd4fb7b6bc0735e606012131a545ca27bdd76560a99a36",
+    "english": "Oil tanker targeted off Oman's coast\n\nThe British navy said an oil tanker was targeted off the Omani coast, without providing further details on the nature of the attack or any resulting damage.",
+    "by": "n8n"
+  },
+  "w5733": {
+    "sourceHash": "c0761fef5665a9049206565b3af2f9e3c9b59cdbca39244f5e1ade4dae590b6a",
+    "english": "Sounds of two explosions in Iraq\nReports said two explosions were heard in al-Jarf district north of Babil province in Iraq, coinciding with heavy live fire.",
+    "by": "n8n"
+  },
+  "w5730": {
+    "sourceHash": "e421a10c4d9bb2fb8baf8a8b02d859ff0d9c6083c43af07e5412a247165501fb",
+    "english": "Explosion heard in al-Jarf north of Babil, Iraq",
+    "by": "n8n"
+  },
   "w5716": {
     "sourceHash": "352f91e95070c57346e78d18d30b84bd93c1611a240ffaef191b1ab4931fbaf1",
     "english": "Settlers attack Palestinian and try to run him over in Abu Ghosh, occupied Jerusalem\n\nReports said settlers attacked a Palestinian citizen and tried to run him over in the Abu Ghosh area of occupied Jerusalem.",
@@ -1002,36 +1017,6 @@
   "w5431": {
     "sourceHash": "afe9dd6e15a37349a1da26916a0da55d3d2099ec4afef963bdfed78b80f9dffc",
     "english": "The Belgian Defense Minister approves the transfer of 10 F-16 fighter jets to Ukraine\n\nBelgium's public broadcaster reported that six of the ten jets are currently ready to fly, following Belgium receiving authorization from the United States to transfer up to 12 fighter jets of this type in total.",
-    "by": "n8n"
-  },
-  "w5432": {
-    "sourceHash": "e79f9a53622d12227a11f21992f5b110c79e0a71841491a8b8b4eb1c03cd2837",
-    "english": "French President Emmanuel Macron demands that Iran halt what he described as hostile actions against France\n\nFrench President Emmanuel Macron announced that he held a phone call with Iranian President Masoud Pezeshkian, during which he condemned what he described as hostile acts carried out by Iran against France, calling for them to be stopped immediately.",
-    "by": "n8n"
-  },
-  "w5434": {
-    "sourceHash": "dd835dc7617339132c1c2d36dd29a72aa342ed2bb389d61d700f6107a8bb61fa",
-    "english": "A Royal Moroccan Air Force plane lands at a military base in Israel",
-    "by": "n8n"
-  },
-  "w5435": {
-    "sourceHash": "b6f446f5e4ab4f822b95cebebdfc8e0bbb6cc85d579ceef7ea4b80673e27b8d8",
-    "english": "Yemeni Foreign Minister Afrah Al-Zouba announces an agreement with Russia to activate bilateral cooperation\n\nDuring her visit to Moscow, Yemeni Foreign Minister and Expatriates Affairs Afrah Al-Zouba affirmed that Yemen-Russia relations are deeply rooted, noting the agreement to hold joint committee meetings in the spring of next year. In a separate context, Al-Zouba stated that the siege imposed by the Houthi group on the city of Taiz is a humanitarian issue whose repercussions affect more than one million citizens.",
-    "by": "n8n"
-  },
-  "w5438": {
-    "sourceHash": "204209ead6ce9325dd4ae551be46ce505ff7aed7ad368080aed758809cb574a7",
-    "english": "The chairman of the Article 90 Committee in the Iranian parliament threatens the UAE with a strong response\n\nNezarollah Fajmanfar warned that some neighboring countries will soon face the consequences of their actions, directly pointing to the United Arab Emirates, without clarifying the nature of the response or the measures to be taken.",
-    "by": "n8n"
-  },
-  "2026-12-24-bp94az-59je1t-51": {
-    "sourceHash": "c9b9b5799630b724743b7cad67f9e77a3d3e50eff555d79c4286f193649b663a",
-    "english": "An explosion occurs in the Syrian capital Damascus with reports of casualties.",
-    "by": "n8n"
-  },
-  "2026-12-24-zqqzqy-1bkk1r6-65": {
-    "sourceHash": "303fdbaef0b038ee7216e0aac5d84717e0d9cee9f133c0426debd338b1eb0541",
-    "english": "An explosive device detonates inside a car in the Mezzeh area of the Syrian capital Damascus.\n\nThe explosion took place near a security checkpoint at Al-Huda Square in the Mezzeh area.",
     "by": "n8n"
   }
 }
