@@ -299,6 +299,76 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
+  "2026-12-24-1mrnlt-3qsy8h-87": {
+    "sourceHash": "1beee5e377f9a7be5ddd7dffa54155e1748b7d474c5f4409df8ef135a7a54f99",
+    "english": "5 people martyred in attack on two vehicles of Hezbollah brigades in Iraq",
+    "by": "n8n"
+  },
+  "w5795": {
+    "sourceHash": "cd69433322448cd29aaa3a8fc41a1ccea1e695b144f27e2b2d5e23864cf9cec1",
+    "english": "Airstrike targets two cars in the Jarf al‑Sakhr area of Iraq",
+    "by": "n8n"
+  },
+  "w5794": {
+    "sourceHash": "622fc9ea9156daca3473fdb49cb98f58c6beab9cf68efafb5028932083c75e81",
+    "english": "Two cars targeted by drones in the Jarf al‑Sakhr area of central Iraq",
+    "by": "n8n"
+  },
+  "2026-12-24-zryw1t-16h98dh-165": {
+    "sourceHash": "d6ca21123c4d06be74e303147a75a86007729a6fbd8c189fec1a2fde202dc920",
+    "english": "Widespread destruction in Gaza city shops after an air raid hit a house in the city centre.\n\nThe air raid carried out by the Israeli army caused extensive damage to commercial premises adjacent to the targeted house in Gaza city centre.",
+    "by": "n8n"
+  },
+  "2026-12-24-1eotukm-afyw6s-1345": {
+    "sourceHash": "651599d6daaefefe3241d2391fedf99ca07f39de8845b2d8fc34c408ab41c54f",
+    "english": "Iranian army reveals production lines for FPV suicide drones.\n\nState television reported that the Iranian army disclosed for the first time production lines for small combat suicide drones, including underground workshops. Ground forces commander Ali Jahanshahi said the drones are produced locally and used for reconnaissance, combat and suicide attacks, claiming they have radar‑evading capabilities and speeds up to 300 km per hour.",
+    "by": "n8n"
+  },
+  "2026-12-24-o3yll6-1k67n6o-72": {
+    "sourceHash": "8e8e696638254d3bbf4721cdd2607d9f4c119f0d4336fc88561a9af0a424f8d8",
+    "english": "Israeli army raid targets al‑Safatawi neighbourhood north of Gaza city.\n\nField reports said an Israeli airstrike hit a site in al‑Safatawi neighbourhood north of Gaza city, for which prior warnings had been issued.",
+    "by": "n8n"
+  },
+  "2026-12-24-fhk01u-qjk8ck-47": {
+    "sourceHash": "b385c11e955aada37448cc4f68693a870af91da9a0dc2cb2276b5cd7a1dc7bbc",
+    "english": "Israeli army shelling hits residential building in al‑Daraj neighbourhood of Gaza city.\n\nReports said the building was struck after it had been evacuated of residents.",
+    "by": "n8n"
+  },
+  "w5766": {
+    "sourceHash": "a0f2e755e497573fabca9d62930c6cd2c48c693408e8911a409b871a45c64362",
+    "english": "Israeli defence minister claims Washington was a partner in planning military attacks.\n\nDefence minister Israel Katz accused Prime Minister Gadi Eisenkot of endangering Israeli security, asserting that Washington was aware of all details of the military targets. Katz also said the Israeli army was ready to carry out joint strikes, warning that Israel might have to act alone if U.S. support wanes.",
+    "by": "n8n"
+  },
+  "w5761": {
+    "sourceHash": "2ae6c628819f6ebbf74a3ad3c665c5bc719ad1b2d98d43b5b7e7972e86cb710c",
+    "english": "Temporary ceasefire holds in Ukraine despite limited violations under U.S. President Donald Trump.\n\nThe New York Times reported that the first of three short‑holiday truces, brokered by President Donald Trump, has taken effect in Ukraine, with frontlines relatively calm despite some limited field violations, noting that the step has not yet altered the overall picture of the Russia‑Ukraine war.",
+    "by": "n8n"
+  },
+  "w5762": {
+    "sourceHash": "8b50291a33a2b96a6956e753aae143e8ebe0b15f1a80d56152386206fafc9c38",
+    "english": "Three Palestinians martyred and 12 others injured in Israeli army attacks on the Gaza Strip.",
+    "by": "n8n"
+  },
+  "w5754": {
+    "sourceHash": "d9ff40490a2afb871adb69728dd9c6f8816214c34439a4aa10b829baab82106e",
+    "english": "Warplane and US drone spotted over the Jarf area of Iraq.\n\nReports said an F‑15E aircraft and an American unmanned aircraft were flying over the Jarf area before a strike took place there.",
+    "by": "n8n"
+  },
+  "w5751": {
+    "sourceHash": "80dbab5caea4cee44689d7985c973f188151fbf39b052c49e88de9182fc2077e",
+    "english": "Opposition leader in Israel Benjamin Netanyahu criticises calls to shut down Channel 14 and warns of actions against the media.\n\nNetanyahu accused Yair Gallant of seeking to violate fundamental rights, likening it to practices in Iran and North Korea. He also rebuked what he called the lack of condemnation by Prime Minister Gadi Eisenkot and his colleagues for the violence and threats directed at him and his family, urging the police to exercise restraint when dealing with protesters.",
+    "by": "n8n"
+  },
+  "w5750": {
+    "sourceHash": "402411fbb7548460489b0958f9e1e0748be61387d55ed8140e1bb0ec7721687f",
+    "english": "Arrest made in Zarqa governorate, Jordan after a stabbing murder and vehicle arson.\n\nJordanian security forces arrested a suspect accused of killing a person by stabbing before setting fire to the victim's vehicle in the city of Zarqa.",
+    "by": "n8n"
+  },
+  "x-2136120056493097096": {
+    "sourceHash": "64dfe5eb1a7aca90092cbf36d8045b7602ea5ed1b74f185094c873b317ee13d1",
+    "english": "Urgent\n\nUpdate:\n\nIran now mass‑produces drones and has displayed underground facilities for manufacturing first‑person‑view (FPV) aircraft.\n\nEven fiber‑optic‑equipped drones, which changed the course of the war in Ukraine, are now being produced in Tehran.",
+    "by": "n8n"
+  },
   "2026-12-24-1r173bc-c5p7me-435": {
     "sourceHash": "29b284c9bacf63f81cb1029c996eb08213f70bbc2971669c4482b0ace37b072a",
     "english": "Intense fighting erupts in Yemen's Taiz as displacement expands amid cross‑border attacks\n\nMilitary and local sources said violent clashes broke out on Thursday in the air‑defence zone northwest of Taiz, Yemen, coinciding with fighting on other fronts. The developments come as cross‑border attacks between Saudi Arabia and the Houthi group continue, worsening the humanitarian crisis and expanding displacement, while efforts are underway to raise the issue of the city's siege before the UN Security Council.",
@@ -967,16 +1037,6 @@
   "w5513": {
     "sourceHash": "6c7aafcd88bac4a81db3c62b746c39d63f61f8ee98503834d8052522c5e773c9",
     "english": "Israeli opposition leader Yair Lapid said that the international force for stabilizing the Gaza Strip will begin its work within three months\n\nLapid stated, in a conversation with a Moroccan journalistic delegation, that officers from the force are currently training in Morocco to collect Hamas weapons, pointing to an American-Israeli agreement regarding Gaza, and adding that the embassy and consulate in Morocco will open in August 2027.",
-    "by": "n8n"
-  },
-  "2026-12-24-1j8a4u1-114oymd-269": {
-    "sourceHash": "5c3e98ea5a2cfb5e8b3848eb2700e7e743667ec85299c929ccde17a3eed9dd99",
-    "english": "Intelligence information in Israel indicates the involvement of settlers in acts of violence against Arabs\n\nIsraeli army radio reported that the Israel Security Agency (Shin Bet) has information indicating that settlers involved in acts of violence against Palestinians in the West Bank, and known to the Jewish division in the agency, are also participating in acts of violence against Arabs during demonstrations and riots inside Israel.",
-    "by": "n8n"
-  },
-  "2026-12-24-1cal3bu-1o56clw-174": {
-    "sourceHash": "091a4287d6414fa3e80fe53ae65c50415e843e449d0be570c29a811f9b3af5f2",
-    "english": "The Wall Street Journal reported that US President Donald Trump is studying options including the assassination of the Cuban president\n\nThe newspaper reported that these options under discussion also include targeting those around the Cuban president.",
     "by": "n8n"
   }
 }
