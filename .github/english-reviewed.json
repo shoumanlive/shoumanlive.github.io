@@ -275,6 +275,31 @@
     "sourceHash": "f2b5209049013a94d56409cb9b932f014e7e94792b8fb212241929ed10a8d5cf",
     "english": "Breaking: Two people injured, one critically, in an Israeli military drone strike in western Gaza City.\n\nReports say the strike targeted a group of Palestinians in the city’s Beach Camp, injuring two people."
   },
+  "2026-12-24-1sdijru-q2p3eu-137": {
+    "sourceHash": "e267bbee3e3ce6ababd3eaf173155a24d50d79a3daad71586d7414b94f451891",
+    "english": "Breaking: US President Donald Trump announces ceasefire between Russia and Ukraine until Dec 26\n\nThe US president said he expects both sides to adhere to the ceasefire during this period.",
+    "by": "n8n"
+  },
+  "2026-12-23-1zn4ub-m2vh3l-247": {
+    "sourceHash": "f7eb687cb590073e5979a9187ba4ad675a0aac87b6652f2619c1388ecdd61b1c",
+    "english": "Breaking: 19 hospitals cease operations in Gaza Strip, others partially shut\n\nPatients in the Gaza Strip face escalating challenges that threaten their lives amid a severe shortage of beds, surgical procedures and essential medicines.",
+    "by": "n8n"
+  },
+  "2026-12-24-p2ucwi-11zipqk-170": {
+    "sourceHash": "961d9f70708c7a6018519ddf4a41496917392d03e22fe92436d85624cc195ab4",
+    "english": "Breaking: Preliminary reports of Iranian strike targeting US military bases in Bahrain",
+    "by": "n8n"
+  },
+  "2026-12-24-155f4l-696rb3-72": {
+    "sourceHash": "ba497f8561f18244a372d1c796eb4bd31802366845f7a8e7608da5041e00cb3c",
+    "english": "Breaking: Reports of drone and ballistic missile attack on sites in Bahrain\n\nReports say American targets in Bahrain were hit by drones and ballistic missiles.",
+    "by": "n8n"
+  },
+  "2026-12-23-1cwcwtj-9x1qdh-151": {
+    "sourceHash": "9f5b18c727cc54bb5597db640cf8826ebfc5b4d6cb4c6b8c883ddc0b586fc38e",
+    "english": "Breaking: UK government says Bormann and Eisenkot agree on need to confront Iranian threat\n\nThe UK government said British foreign secretary David Bormann and Israeli Prime Minister Gadi Eisenkot agreed in their talks that it is necessary to counter what they described as the Iranian threat.",
+    "by": "n8n"
+  },
   "2026-12-24-1he8vhb-1ayx3if-44": {
     "sourceHash": "b5e1951aba3b51f833f26d890a768262d4f2825bb07cb47bd62970de0e79af14",
     "english": "Breaking: Attack targets Saudi Arabia's Eastern Province\n\nReports say a Yemeni attack hit the Eastern Province of the Kingdom of Saudi Arabia.",
@@ -978,26 +1003,6 @@
   "2026-12-23-1frq7ps-1xu5kvk-172": {
     "sourceHash": "3e646db4ad7cb70153538b02602e5b60f9e35d763fa054ce03fa5114507af2f9",
     "english": "Breaking: Israeli Prime Minister Gadi Eisenkot insists on \"security zone\" in Syria and rules out meeting Erdogan\nEisenkot said he would respond to US President Donald Trump's request to hold talks with Damascus, while Trump said Israel will eventually withdraw.",
-    "by": "n8n"
-  },
-  "w4712": {
-    "sourceHash": "479e3016bd2daccc30e9367de9a92e8a5063191ffbda73416829d49e3e166285",
-    "english": "Breaking: Kathryn Bolard runs for UN secretary‑general\nReports say Kathryn Bolard has become the first woman to seek the top post at the United Nations, after a 37‑year career within the organization.",
-    "by": "n8n"
-  },
-  "w4707": {
-    "sourceHash": "30bd26b5fa4cfdc667843a379fc1be167dcbe847be1ccf1e6b04b48d28ed2576",
-    "english": "Breaking: Palestinian civilians face assaults and threats during pro‑Netanyahu protests in Israel\nReports say Palestinian civilians inside Israel were subjected to racist violations, threats and intimidation by participants in protests supporting opposition leader Benjamin Netanyahu.",
-    "by": "n8n"
-  },
-  "w4708": {
-    "sourceHash": "a6b0c10f62cfe325b97496fb2f11bc40e5b3418e525e5b65bc1f08ab4c204577",
-    "english": "Breaking: BBC submits UN petition after Iranian military official's threats\nThe broadcaster said in a statement that it has filed a petition with the United Nations following escalating threats against BBC Persian journalists and their families, after an Iranian military official earlier this year labeled them “military targets.”",
-    "by": "n8n"
-  },
-  "w4709": {
-    "sourceHash": "037e5ebe97fc879d49c7606bfc0f26f1562c25a5089f76ba226af1299499749a",
-    "english": "Breaking: Yemeni embassy in Cairo issues statement on rules for Yemenis entering and residing in Egypt\nThe Yemeni embassy in Cairo released a statement on Wednesday responding to social‑media reports about new regulations governing the entry and residence of Yemeni citizens in Egypt.",
     "by": "n8n"
   }
 }
