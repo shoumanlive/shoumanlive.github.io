@@ -275,6 +275,21 @@
     "sourceHash": "f2b5209049013a94d56409cb9b932f014e7e94792b8fb212241929ed10a8d5cf",
     "english": "Breaking: Two people injured, one critically, in an Israeli military drone strike in western Gaza City.\n\nReports say the strike targeted a group of Palestinians in the city’s Beach Camp, injuring two people."
   },
+  "2026-12-24-9ewuel-i72w09-83": {
+    "sourceHash": "b6f0fd5f330d1b017eb13f7d82af5b73962df98847fbc798991aafdde0945806",
+    "english": "Breaking: A Palestinian was martyred in an airstrike launched by an Israeli army drone in the central Gaza Strip\n\nField sources reported that a Palestinian was martyred after an Israeli army drone targeted the Al-Haker area south of the city of Deir al-Balah in the central Gaza Strip.",
+    "by": "n8n"
+  },
+  "2026-12-24-12p1jrn-1bqwzqn-131": {
+    "sourceHash": "2954de3bd461118a84e8ad561d870f05dab635a37970a537551d782d3e72155d",
+    "english": "Breaking: A Palestinian was martyred in shelling by the Israeli army in Khan Younis in the southern Gaza Strip\n\nMohammed Abu Hajarass was martyred as a result of shelling carried out by the Israeli army while his funeral procession was taking place in the city of Khan Younis.",
+    "by": "n8n"
+  },
+  "w5280": {
+    "sourceHash": "23b266028ef890c170c3f0ac9e44572f3ee74954ea6303823a94997e8507a43c",
+    "english": "Breaking: The Central Court in the city of Lod in Israel convicts a couple of spying for Iran\n\nThe court convicted the couple of harming Israel's security after they filmed strategic facilities for Iranian entities.",
+    "by": "n8n"
+  },
   "w5273": {
     "sourceHash": "661b72fc726878c2fef2e92e5696ea3508fc2e45af1b3ceb4368a3a5431c6317",
     "english": "Breaking: Former Bangladesh prime minister Sheikh Hasina vows to return to her country despite facing a death sentence\n\nSheikh Hasina announced her intention to return to Bangladesh between December 25 and 27, in a move that comes despite warnings from authorities that she will be arrested upon arrival, raising concerns over renewed security tensions and political clashes in the country.",
@@ -313,11 +328,6 @@
   "w5269": {
     "sourceHash": "1ce4cb050e96565e4e6a28d4c72e0f56e36a67c52693505de087744afc9c68cf",
     "english": "Breaking: Spain decides to boycott the 2027 Eurovision Song Contest in Bulgaria in protest against Israel's participation\n\nSpanish public broadcaster RTVE confirmed that the boycott decision came after a vote by its board of directors on Wednesday, December 23, 2026, for the second consecutive year, pointing to a lack of tangible progress in the humanitarian situation in the Gaza Strip, thereby joining Ireland, the Netherlands, Slovenia, and Iceland in the withdrawal decision.",
-    "by": "n8n"
-  },
-  "2026-12-24-kp53zg-vvvi6c-479": {
-    "sourceHash": "9cbfba9769f96638173c221ed4dd75f051f3d8548de165ebc3e21e2e9f02e574",
-    "english": "Breaking: Two Palestinians are martyred and others are injured in a fire that broke out in Hamad camp in the southern Gaza Strip city of Khan Younis\n\nReports stated that a fire broke out in the Qatari Hamad camp east of Khan Younis at dawn today, coinciding with intense gunfire from Israeli army vehicles stationed east of the city, which led to the burning of two tents, one belonging to citizen Mohammed Abdul Ati Abu Youssef, in addition to burning the only pharmacy in the camp that provided primary medical services.",
     "by": "n8n"
   },
   "2026-12-24-4eh63m-8eru7i-2995": {
@@ -413,11 +423,6 @@
   "2026-12-24-4eb642-14wfw0m-100": {
     "sourceHash": "b87b49b9c319da2c4718a85794b6a04637d677738ce761df47c4a905c48451ed",
     "english": "Breaking: Reports indicate a decline in the West Bank's priority on Washington's agenda and plans to undermine the Palestinian state\n\nReports indicated that the meeting between US President Donald Trump and Israeli Prime Minister Gadi Eisenkot showed a US tendency to drop the West Bank from the US administration's calculations, coinciding with plans by the Israeli government aimed at undermining prospects for establishing a Palestinian state.",
-    "by": "n8n"
-  },
-  "2026-12-24-gurpyi-m2i7s-54": {
-    "sourceHash": "0196d70902fe94528068d63f2ca78443cb84f219c853506ca3568bf3f16a75e0",
-    "english": "Breaking: An Il-76 military transport plane returns to Jerusalem",
     "by": "n8n"
   },
   "2026-12-24-1mmk9n6-j6sf4g-95": {
@@ -1003,11 +1008,6 @@
   "2026-12-24-2u77sa-n74vwu-75": {
     "sourceHash": "0470227a4c0b83510aeb63011bda329ced0f59148361920c1ec087f56034af86",
     "english": "Breaking: Palestinian martyr and injured in an Israeli drone strike that targeted the al-Mawasi area of Khan Younis in southern Gaza Strip\n\nMedical reports from Nasser Medical Complex said injuries resulted from the strike that hit the \"Good Land\" camp in the al-Mawasi area.",
-    "by": "n8n"
-  },
-  "2026-12-24-1cdl270-1kmeoi-198": {
-    "sourceHash": "e36c278191037c9f4022d5b4f918d3c73b0fd2247739d4a6d91b8c7f9aba1c25",
-    "english": "Breaking: US envoy Jared Kushner announces start of ceasefire between Russia and Ukraine\n\nJared Kushner said he hopes both sides will adhere to the agreed ceasefire, noting that US President Donald Trump is working to end the war to save lives and reunite families.",
     "by": "n8n"
   }
 }
