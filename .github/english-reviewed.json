@@ -275,6 +275,11 @@
     "sourceHash": "f2b5209049013a94d56409cb9b932f014e7e94792b8fb212241929ed10a8d5cf",
     "english": "Breaking: Two people injured, one critically, in an Israeli military drone strike in western Gaza City.\n\nReports say the strike targeted a group of Palestinians in the city’s Beach Camp, injuring two people."
   },
+  "w5182": {
+    "sourceHash": "20087915523d3950a0b82e5fef2e27d128675316468e29095baa47c7cbd30795",
+    "english": "Breaking: Sudanese army: Targeting our territories from inside Ethiopia is an assault and aggression on Sudan's sovereignty.\n\nThe Sudanese army affirmed that the targeting operations hitting its territories originating from inside Ethiopian lands are a violation of the country's sovereignty.",
+    "by": "n8n"
+  },
   "2026-12-24-xb9tud-xd2ild-418": {
     "sourceHash": "554c72d5c2017e4cf7b33759fa58c93edf1238a35b63be70e847d07cf142d717",
     "english": "Breaking: Turkey announces the start of procedures to abandon the Russian S-400 missile defense system\n\nThe Turkish Ministry of Defense explained that this step comes in preparation for transferring the system out of the country, with the aim of lifting US sanctions imposed on Ankara and discussing the possibility of acquiring F-35 fighter jets.",
@@ -973,46 +978,6 @@
   "2026-12-24-619iwu-wu88q-112": {
     "sourceHash": "dc853e7dd61f4ece1afbdb4d293a288c7f93d904ef6d7c06ea86ac3f21ec5831",
     "english": "Breaking: US activity detected for five aircraft refueling over the Gulf region.\n\nThe activity comes as reports of Iranian attacks on Bahrain and Yemeni attacks on Saudi Arabia.",
-    "by": "n8n"
-  },
-  "2026-12-24-wsezh3-gglt35-129": {
-    "sourceHash": "a704c2174ac63c6861123c590083d970cd80c598cc91a0d7633ce3efbc8821a2",
-    "english": "Breaking: Egypt continues to receive Palestinian patients and wounded from Gaza for treatment in Egyptian hospitals.",
-    "by": "n8n"
-  },
-  "2026-12-23-1c9oaah-bgmfbn-354": {
-    "sourceHash": "30f682067cbf772aea62bfc992216e32b183fce85388dac6621f4312aa11c462",
-    "english": "Breaking: Office of the British Prime Minister: Bernham emphasized in a call with Eisenkot the need for swift action to address the humanitarian situation in Gaza – Bernham told Eisenkot the necessity of confronting settler violence in the West Bank\n\nUrgent | Office of the British Prime Minister: Bernham emphasized in a call with Eisenkot the need for swift action to address the humanitarian situation in Gaza – Bernham told Eisenkot the necessity of confronting settler violence in the West Bank",
-    "by": "n8n"
-  },
-  "2026-12-24-1sdijru-q2p3eu-137": {
-    "sourceHash": "e267bbee3e3ce6ababd3eaf173155a24d50d79a3daad71586d7414b94f451891",
-    "english": "Breaking: US President Donald Trump announces ceasefire between Russia and Ukraine until Dec 26\n\nThe US president said he expects both sides to adhere to the ceasefire during this period.",
-    "by": "n8n"
-  },
-  "2026-12-23-1zn4ub-m2vh3l-247": {
-    "sourceHash": "f7eb687cb590073e5979a9187ba4ad675a0aac87b6652f2619c1388ecdd61b1c",
-    "english": "Breaking: 19 hospitals cease operations in Gaza Strip, others partially shut\n\nPatients in the Gaza Strip face escalating challenges that threaten their lives amid a severe shortage of beds, surgical procedures and essential medicines.",
-    "by": "n8n"
-  },
-  "2026-12-24-p2ucwi-11zipqk-170": {
-    "sourceHash": "961d9f70708c7a6018519ddf4a41496917392d03e22fe92436d85624cc195ab4",
-    "english": "Breaking: Preliminary reports of Iranian strike targeting US military bases in Bahrain",
-    "by": "n8n"
-  },
-  "2026-12-24-155f4l-696rb3-72": {
-    "sourceHash": "ba497f8561f18244a372d1c796eb4bd31802366845f7a8e7608da5041e00cb3c",
-    "english": "Breaking: Reports of drone and ballistic missile attack on sites in Bahrain\n\nReports say American targets in Bahrain were hit by drones and ballistic missiles.",
-    "by": "n8n"
-  },
-  "2026-12-23-1cwcwtj-9x1qdh-151": {
-    "sourceHash": "9f5b18c727cc54bb5597db640cf8826ebfc5b4d6cb4c6b8c883ddc0b586fc38e",
-    "english": "Breaking: UK government says Bormann and Eisenkot agree on need to confront Iranian threat\n\nThe UK government said British foreign secretary David Bormann and Israeli Prime Minister Gadi Eisenkot agreed in their talks that it is necessary to counter what they described as the Iranian threat.",
-    "by": "n8n"
-  },
-  "2026-12-24-1he8vhb-1ayx3if-44": {
-    "sourceHash": "b5e1951aba3b51f833f26d890a768262d4f2825bb07cb47bd62970de0e79af14",
-    "english": "Breaking: Attack targets Saudi Arabia's Eastern Province\n\nReports say a Yemeni attack hit the Eastern Province of the Kingdom of Saudi Arabia.",
     "by": "n8n"
   }
 }
