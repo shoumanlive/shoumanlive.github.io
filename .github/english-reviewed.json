@@ -275,11 +275,6 @@
     "sourceHash": "f2b5209049013a94d56409cb9b932f014e7e94792b8fb212241929ed10a8d5cf",
     "english": "Breaking: Two people injured, one critically, in an Israeli military drone strike in western Gaza City.\n\nReports say the strike targeted a group of Palestinians in the city’s Beach Camp, injuring two people."
   },
-  "w4983": {
-    "sourceHash": "ef05c5d26d9641edc70eb35fd3ec55efd3afd1119490bda51a52a4606b083a29",
-    "english": "Breaking: Maintenance worker Attia Abu Awad martyred by Israeli army fire in Gaza City\n\nAttia Abu Awad was martyred while heading to his work at Al‑Shifa Hospital in Gaza City.",
-    "by": "n8n"
-  },
   "2026-12-24-wwfvbm-13wwwd8-665": {
     "sourceHash": "83f5b8124ff8dfd7875ca5e61fa7e6c26ad2461f67180a77c83ad19e28b321fb",
     "english": "Breaking: Iran threatens to respond to assassinations of chemical industry officials and Revolutionary Guard members\n\nDefense Ministry spokesperson Reza Talaei said Iran is determined to punish those involved in the killing of a chemical industry official west of Tehran, and the death of three Revolutionary Guard members in a US strike in southern Iraq. Meanwhile, Israeli Prime Minister Gadi Eisenkot warned Iran of a “high price” if it uses non‑conventional weapons, noting his agreement with US President Donald Trump to oppose the development of chemical weapons, while Trump said there is no “immediate plan” for military action.",
@@ -983,46 +978,6 @@
   "w4755": {
     "sourceHash": "8ad51dab87ad9d6c7ffc086d28749ae2c2d4bce605e317d4e2080be8955982c3",
     "english": "Breaking: 18 freed prisoners arrive at Nasser Medical Complex in Khan Younis, southern Gaza Strip.\n\nThe released detainees reached the medical complex via the Karem Abu Salem crossing, including a patient suffering from cancer.",
-    "by": "n8n"
-  },
-  "w4763": {
-    "sourceHash": "daf8836fe2ee767e7583c76b73d581b0ed716030b0319537847966e2479becd3",
-    "english": "Breaking: Jordanian civil defence deals with vehicle crash in King Abdullah Canal\n\nRescue teams of the civil defence are responding to the incident that occurred in the water canal in Irbid governorate, northern Jordan.",
-    "by": "n8n"
-  },
-  "2026-12-23-39zowu-74ds0w-430": {
-    "sourceHash": "8134a12b5c77912c85945fdbb85ec6aadfb349419bfe29509fbb6d0bbd299e5b",
-    "english": "Breaking: Saudi-led coalition says it intercepted and destroyed five drones launched by the Houthis toward Riyadh\n\nThe Saudi-led coalition announced on Wednesday that its air defences intercepted and destroyed five unmanned aircraft launched by the Houthi group toward the Riyadh area.",
-    "by": "n8n"
-  },
-  "w4752": {
-    "sourceHash": "189e2b7300217f36b8eb1cce1f3e860cdb2f0fb6e2b09012c3921fe68b29f0a9",
-    "english": "Breaking: Clashes erupt near the government palace in Beirut\n\nProtesters and security forces clashed in the vicinity of the government palace in Lebanon's capital, Beirut.",
-    "by": "n8n"
-  },
-  "w4753": {
-    "sourceHash": "a798f4d67a44688238ee7892a4aeb9fc5dcbcc1c7a2d071676f56befdd43e796",
-    "english": "Breaking: Iraqi courts hand down life sentences to 10 foreigners on terrorism charges.\n\nThe Iraqi judiciary sentenced ten convicted individuals of foreign nationality—five Moroccans, two Saudis, a Jordanian, a Tajik and an Uzbek—to life imprisonment.",
-    "by": "n8n"
-  },
-  "w4749": {
-    "sourceHash": "f3c88d0d6b3f88930224456ae2276981c46de7f520373ff8025f738eb0c85553",
-    "english": "Breaking: Protesters block the Naameh highway toward Beirut demanding release of those detained over the Cola incident\n\nDemonstrators blocked the highway in the Naameh area of southern Lebanon to demand the release of individuals detained in connection with the Cola incident.",
-    "by": "n8n"
-  },
-  "2026-12-23-t976wd-1rr8hn9-218": {
-    "sourceHash": "7445acf1e2c1da8e712497f561563f7e910dc86ed916a40a9ce17e51cad5242e",
-    "english": "Breaking: Israeli Prime Minister Gadi Eisenkot announces commitment to dismantle Hamas's governing and military capabilities\n\nEisenkot said Israel's government will act firmly to end settler attacks in the West Bank, adding that it will work to prevent Iran from threatening Israel again.",
-    "by": "n8n"
-  },
-  "w4745": {
-    "sourceHash": "353508b9c65ce5a1be552ebc43a001690c462bc2276c7d1125847372177491b9",
-    "english": "Breaking: Iranian coast launches missiles toward the Strait of Hormuz",
-    "by": "n8n"
-  },
-  "w4742": {
-    "sourceHash": "313f483bb74d9c4b51199be330b8da649342349d8ef7c00a2d486f3bade7e700",
-    "english": "Breaking: Reports of Egypt's poverty rate rising to 36.6 percent topped public discussions\n\nThe news comes on the eve of the Egyptian government's announcement of details of its new economic transformation program, scheduled for Thursday.",
     "by": "n8n"
   }
 }
