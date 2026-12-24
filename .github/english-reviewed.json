@@ -275,6 +275,46 @@
     "sourceHash": "f2b5209049013a94d56409cb9b932f014e7e94792b8fb212241929ed10a8d5cf",
     "english": "Breaking: Two people injured, one critically, in an Israeli military drone strike in western Gaza City.\n\nReports say the strike targeted a group of Palestinians in the city’s Beach Camp, injuring two people."
   },
+  "w5330": {
+    "sourceHash": "45ae7ad78d141c74886b253ca74f8deff3b352575fbb7c841af3f91d8c17b9fe",
+    "english": "Breaking: Israeli forces detain an elderly Palestinian woman and a girl in the northern Jordan Valley area in the West Bank",
+    "by": "n8n"
+  },
+  "w5319": {
+    "sourceHash": "5074b13eb20a423ad74b9c1a3ca01194782a0a1146a9f61e915004ed08338987",
+    "english": "Breaking: Air defense systems transferred from Israel to the UAE and Bahrain via air shipments\n\nReports stated that over the past three days, aircraft transported 6 shipments containing air defense systems from Israel to both the UAE and Bahrain, with the shipments including 3 types of systems for the UAE and two types for Bahrain.",
+    "by": "n8n"
+  },
+  "w5321": {
+    "sourceHash": "f8bb37a6a958b85eeb57bf03931694dca486b92bccdadd1ab77699212df8ea51",
+    "english": "Breaking: Former Israeli foreign minister Gideon Sa'ar denies the existence of European sanctions on the Horizon program\n\nSa'ar affirmed that there were no European Union sanctions on the program, pointing out that an attempt to impose them took place in July 2025 but failed.",
+    "by": "n8n"
+  },
+  "w5323": {
+    "sourceHash": "1150add40dc24418d2a2e9ff4642a308371a05af25f56f374764466d950d9e62",
+    "english": "Breaking: Pro-Palestine activist files a lawsuit against Irish authorities to prevent the transfer of his data to the US Department of Justice\n\nActivist and former prisoner Vijay Chambers launched judicial review proceedings against Irish authorities, following an Irish police raid on his home in Dublin on November 18 at the request of the US Department of Justice, where through the lawsuit he seeks to prevent the transfer of seized devices and materials covered by professional privilege.",
+    "by": "n8n"
+  },
+  "w5313": {
+    "sourceHash": "ef69ada64c412570b114c9e535dd812640a053bb92f1eba825c6296039223b2a",
+    "english": "Breaking: Former Israeli foreign minister Gideon Sa'ar expresses concern over Trump's demand to withdraw from the buffer zone\n\nSa'ar affirmed that US President Donald Trump expressed during his meeting with the Israeli prime minister his desire for forces to withdraw from the buffer zone, noting that raising this demand publicly before the world carries significant implications. Sa'ar added that he did not hear any response or opposing stance from the Israeli prime minister or the accompanying delegation during the meeting, which raised his concern regarding this file.",
+    "by": "n8n"
+  },
+  "w5314": {
+    "sourceHash": "c44a479907b50d7221a9fdfd64625d73dbd0abac2d61b04b7a024c8a68b38937",
+    "english": "Breaking: Former Israeli foreign minister Gideon Sa'ar criticizes Netanyahu's silence toward Trump's demands to withdraw from Syria\n\nFormer Israeli foreign minister Gideon Sa'ar reported that US President Donald Trump demanded Israel withdraw from Syria, pointing out that Israeli opposition leader Benjamin Netanyahu had previously rejected this demand. Sa'ar added that Trump repeated his request publicly without meeting an announced response from Netanyahu, describing this as surprising.",
+    "by": "n8n"
+  },
+  "w5315": {
+    "sourceHash": "4175f8ff1453ed7b461e807ee3a8945ed005002413d2ab429a4fa5df55d2e57b",
+    "english": "Breaking: Israeli army launches a wide military campaign in Balata camp in the city of Nablus in the West Bank\n\nThis military operation came 11 days after Israeli Prime Minister Gadi Eisenkot assumed office.",
+    "by": "n8n"
+  },
+  "w5312": {
+    "sourceHash": "3261eab471e8531ed24d9e7aea6c9a2458c4baeb7f540e5c12611f006d89b336",
+    "english": "Breaking: Basra Security Committee: Tankers in Iraqi waters were targeted by drones\n\nThe security committee in Iraq's Basra Governorate announced that investigations are underway into the incident of targeting tankers in Iraqi waters, noting that the results will be announced today. The committee explained that the party responsible for launching the drones has not yet been identified.\n\nOn the other hand, UN Secretary-General Antonio Guterres stated that drone attacks in Sudan are further exacerbating humanitarian suffering.",
+    "by": "n8n"
+  },
   "2026-12-24-jdfxy7-612nwl-183": {
     "sourceHash": "54487dc70d37bc6a69d2b7d263811737411452ba0239182fe76e43b1fec89874",
     "english": "Breaking: Funerals held for a couple martyred in an Israeli army airstrike targeting their home in Khan Younis, southern Gaza Strip",
@@ -973,16 +1013,6 @@
   "w5074": {
     "sourceHash": "8e2695a678144d4f2a5ef967a44989702255c550c9b7f54952efe1080d7642d5",
     "english": "Breaking: Data from an information system indicate fires have broken out at energy facilities in Saudi Arabia's Eastern Province.",
-    "by": "n8n"
-  },
-  "w5075": {
-    "sourceHash": "d627dcf91a62aeb8f9fde7125061f247e1b58301ee867c65fb18d6f5d213a9c9",
-    "english": "Breaking: Intensive helicopter flights reported around the Strait of Hormuz.",
-    "by": "n8n"
-  },
-  "2026-12-24-1479l3u-1kgp9nk-107": {
-    "sourceHash": "f44780257b19e05ceb9a0fc5a61a2ddaac18a4a1c813ac89c634e7b504ebe13a",
-    "english": "Breaking: Iranian Revolutionary Guard says it shot down a US MQ‑9 drone south of Jask\n\nThe Iranian Revolutionary Guard announced the downing of the American drone in the south of Jask in Hormozgan province, describing the incident as another day of losses for the US army.",
     "by": "n8n"
   }
 }
