@@ -275,6 +275,11 @@
     "sourceHash": "f2b5209049013a94d56409cb9b932f014e7e94792b8fb212241929ed10a8d5cf",
     "english": "Breaking: Two people injured, one critically, in an Israeli military drone strike in western Gaza City.\n\nReports say the strike targeted a group of Palestinians in the city’s Beach Camp, injuring two people."
   },
+  "w5085": {
+    "sourceHash": "36d3651c533c0281fdb71b501a7cce151919781209d4b87943c8302b5fac3e0f",
+    "english": "Breaking: Former World Food Programme chief calls Gaza situation catastrophic\n\nDavid Beasley, former governor of the U.S. state of South Carolina, described the scene in Gaza after his December visit as 'real hell on earth,' noting that he saw levels of famine and devastating destruction.",
+    "by": "n8n"
+  },
   "2026-12-24-e0doxs-g5e9lm-150": {
     "sourceHash": "18b7a19d05d53d27b8274db3bf531e7b1b826cad7c7201142ce3ed4b89ef6a5d",
     "english": "Breaking: Houthi armed forces say they targeted a gas plant in Saudi Arabia's Eastern Province\n\nThe armed forces of the Houthi group announced that they carried out an operation targeting the Shadqam gas plant in the Eastern Province of Saudi Arabia, claiming the strike was precise and direct and caused large fires at the plant.",
@@ -323,11 +328,6 @@
   "w5071": {
     "sourceHash": "685cf0d6b532a39566aa8c28d3be209a450ba70ff70ff4390ddc2a49d375a8ef",
     "english": "Breaking: Chef Jose Andres warns of worsening humanitarian conditions in Gaza as winter approaches\n\nChef Jose Andres described the living conditions of Palestinians in the Gaza Strip as becoming more difficult amid preparations to face winter, in an interview with CNN host Jim Shotou.",
-    "by": "n8n"
-  },
-  "w5070": {
-    "sourceHash": "c5d7fc3dfd8dda4066cb3d7870d76d11529b6a4fc473456f2b8960af96159f9c",
-    "english": "Breaking: Israel army plans to redeploy its forces in Gaza and cut the number of active brigades\n\nThe Israeli army intends to change its deployment in the Gaza Strip so that the \"Gaza Division\" will again assume full command of the sector, in exchange for the withdrawal of the 162nd Division responsible for northern Gaza. According to reports, forces will be reduced to four regular brigades under a single division, as part of a 2027 plan aimed at lowering the number of active battalions and easing pressure on reserve forces, while maintaining a presence along the so‑called \"yellow line\" inside the sector.",
     "by": "n8n"
   },
   "w5046": {
@@ -988,36 +988,6 @@
   "w4866": {
     "sourceHash": "9a450b647f365cea555c0db05c51dcc69ee78a403e64b57e485e850a136025f0",
     "english": "Breaking: Saudi-led coalition launches air raids on Yemen's Dhamar and Sana'a governorates",
-    "by": "n8n"
-  },
-  "w4865": {
-    "sourceHash": "57eb3e920e53b91584c944e80c5b8edcaec59231e4a14f82b80f3fd6fa4f93f6",
-    "english": "Breaking: Questions arise over Israeli Prime Minister Gadi Eisenkot's academic qualifications in the United States\n\nReports raised questions about the nature of Israeli Prime Minister Gadi Eisenkot's studies at the US Army War College in Pennsylvania, noting the program's strict admission requirements, including English proficiency and passing specific academic tests.",
-    "by": "n8n"
-  },
-  "2026-12-23-1ykelof-1houcmv-105": {
-    "sourceHash": "9b1c03c30ef1942fdaf92d7966c48b94651e77b65af3178ea2d9033eb1df63ed",
-    "english": "Breaking: US President Donald Trump threatens Iran with \"ending the matter\" if it does not comply with good conduct\n\nPresident Donald Trump said Iran has reached \"the end of the road,\" expressing his hope that it will adhere to what he described as good conduct, while warning that he would end the matter if it does not happen.",
-    "by": "n8n"
-  },
-  "w4792": {
-    "sourceHash": "ab1bea32c26ea4fdfc7dae712f13fc4d42fda723ff362c62610daadda3a65858",
-    "english": "Breaking: Groundwater seepage floods displaced persons' tents in al-Mawasi area of Khan Younis, southern Gaza Strip\n\nDisplaced residents in the area said groundwater began seeping from underground into the tents, damaging their property and personal belongings.",
-    "by": "n8n"
-  },
-  "w4760": {
-    "sourceHash": "76ae79e82ee6635afaa229b60e59b6a95fa3220b50cddbe557237daa44ce6823",
-    "english": "White House shares festive photo of Donald and Melania Trump\nThe White House posted a new photo of President Donald Trump and his wife Melania for Christmas, showing the couple in an elegant festive outfit amid decorations and Christmas trees inside the White House, and attached the caption: “Merry Christmas from President Donald Trump and First Lady Melania Trump”",
-    "by": "n8n"
-  },
-  "2026-12-23-9ctnxk-cl9xno-152": {
-    "sourceHash": "964631213d41a485b14b95a6abf4296832db9ad5e20ef2b9f40b142d15ca74f8",
-    "english": "Breaking: Fire erupts in Zaporozhye residential building after Russian drone attack\nUrgent | A fire broke out in a residential building in Zaporozhye, Ukraine, following a Russian drone strike.\nThe attack comes hours before the start of the Christmas ceasefire that Russia's defence ministry said will last 48 hours between Moscow and Kyiv.",
-    "by": "n8n"
-  },
-  "w4849": {
-    "sourceHash": "be128492b9598e207b437d26202ba7df1dc4f1d3bd99ee55fee66bd64b50feb1",
-    "english": "Breaking: Horrific murder shocks Zarqa, Jordan\nUrgent | Security forces found the charred body of citizen Ahmed Al‑Qaddah inside his vehicle, with preliminary investigations showing he suffered more than 30 stab wounds and amputated fingers before his body was set on fire.",
     "by": "n8n"
   }
 }
