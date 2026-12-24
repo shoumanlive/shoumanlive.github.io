@@ -299,6 +299,51 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
+  "w5933": {
+    "sourceHash": "7cb47110486d34ac3969fc9d9c087efb7bc86a23438bcb0d4e66c9148f52c642",
+    "english": "59 military aircraft observed in the region in the past 24 hours\n\nThe movement included seven transport aircraft that arrived from outside the region, including four American, one French, one Italian and one unknown, in addition to three regional military transport aircraft, 21 refueling aircraft, 14 reconnaissance aircraft, and 14 military transport aircraft operating within the region.",
+    "by": "n8n"
+  },
+  "w5926": {
+    "sourceHash": "bf3bcaa88deaeb52e606b807b573bc41a9f4b546bba48dbed891c1371d224fbc",
+    "english": "Jordan condemns bombing in the Mazzeh district of Damascus\n\nJordan condemns the bombing that occurred in the Mazzeh area of the Syrian capital, Damascus.",
+    "by": "n8n"
+  },
+  "w5929": {
+    "sourceHash": "89976f3239b56ba4f3f5752ea6db8ceaf9156ea2c10b4a0f94f0938a93bf42b9",
+    "english": "Officials advise keeping cash at home and stockpiling 72‑hour supplies\n\nOfficial warnings in Europe and Canada caution against possible disruption of digital payment systems, urging people to keep cash at home and prepare supplies sufficient for 72 hours.",
+    "by": "n8n"
+  },
+  "w5930": {
+    "sourceHash": "dc824dc6b387fd840a28d59bfab76172fb7973d70c5cb6f941c46ae4c2ca8300",
+    "english": "Iraqi interior ministry seizes weapons in Maysan protest area\n\nThe ministry reported the seizure of ten Kalashnikov rifles, a sniper rifle, three pistols, 25 Kalashnikov magazines, nine pistol magazines, Kalashnikov equipment amounting to 1,100 rounds, and three PKC weapon belts in the protest area of Maysan today.",
+    "by": "n8n"
+  },
+  "w5932": {
+    "sourceHash": "7e0f4487be0622d19f744fb60c3b794afe9a77ac3245bb83743dc6e2c7d698fe",
+    "english": "Haftar hands Libyan army command to his son Saddam, calls for unity\n\nHaftar handed the command of the Libyan army to his son Saddam and called for a unified stance.\n\nLibya",
+    "by": "n8n"
+  },
+  "w5917": {
+    "sourceHash": "91c096cf2227300f8671424e257f7d9bca0726822344bd6302f9c20bfa96af9b",
+    "english": "Egyptian central bank sells local treasury bills worth $1.06 billion\n\nThe Egyptian central bank announced the sale of 182‑day local treasury bills valued at 57.185 billion Egyptian pounds, maturing on June 29.",
+    "by": "n8n"
+  },
+  "w5912": {
+    "sourceHash": "c8d0bb0e23251e57db79d74e33794a630309a255bffb6f73b013060b8100946f",
+    "english": "Israeli army forces assault Palestinians during raid on Kafr al‑Deek, west of Salfit\n\nReports say Israeli army forces attacked a number of Palestinians during the operation to storm the town.",
+    "by": "n8n"
+  },
+  "w5913": {
+    "sourceHash": "9ba755884468b04977232612dba6245c4f1572285d310e5a95c1611072745f8a",
+    "english": "Palestinian woman describes Israeli soldiers photographing her inside her home in Shafa'at camp\n\nSuham Tantash recounted the raid by Israeli army soldiers on her home in the Shafa'at camp in Jerusalem, noting she did not notice how the soldiers captured a photo of her and posted it after the raid.",
+    "by": "n8n"
+  },
+  "w5915": {
+    "sourceHash": "89a31845e9285c3cc6d33fb4b3a30a160f5f14d69416499171e50e51a0becbf2",
+    "english": "Syrian Centre Party leader criticizes renaming of the Revolutionary Youth group in northern Syria\n\nShalal Kaddou said that changing the group's name to the 'Communal Youth Movement' does not address the problems in northern and eastern Syria, noting the group's legacy includes violations against civilians and peaceful protests. He accused the group of encroaching on Kurdish National Council offices and burning dozens of them during the Syrian crisis, as well as arresting council leaders and members.",
+    "by": "n8n"
+  },
   "x-2136147314150392097": {
     "sourceHash": "00773dc0cb006d1c2ed734986d89128648945fd5ab2eed2965bd0e8b61e6bca3",
     "english": "Kuwaiti army says air defenses intercept hostile drone attacks\n\nThe Kuwaiti army: Kuwait's air defenses are currently countering hostile drone attacks.",
@@ -492,11 +537,6 @@
   "w5865": {
     "sourceHash": "a69d1e349d51d54acb1b723f0d7800f1b384ba5b0930dd6242204891c9d3bbf4",
     "english": "Protesters trample pictures of officials in Israel during anti‑government rally in Kiryat Gat\n\nThe city of Kiryat Gat in Israel saw an anti‑government demonstration during which protesters trampled images of Prime Minister Gadi Eisenkot and Interior Minister Yaïr Golani.",
-    "by": "n8n"
-  },
-  "w5863": {
-    "sourceHash": "d2eaf016db5e62971dc4ee4177030838ed4b062f7b8cd6d22c68ce47d92cad63",
-    "english": "Intense clashes between government forces and Houthis in Yemen's Taiz governorate\n\nFierce fighting continues on the Taiz fronts amid ongoing air strikes, while the humanitarian situation worsens due to an escalating displacement wave in the area.",
     "by": "n8n"
   },
   "w5864": {
@@ -987,21 +1027,6 @@
   "w5669": {
     "sourceHash": "9b8864faaa8902d5ff21803400198b93d9202e8446e9a8037cfa8226dfd2d1f0",
     "english": "Ministers Shehadeh and Al-Farrayeh arrive in West Bank city of Bethlehem as King's delegates\nMinister of State for Prime Ministry Affairs Muhannad Shehadeh and Minister of Interior Mazen Al-Farrayeh arrived in the city of Bethlehem to attend the midnight mass as delegates of King Abdullah II.",
-    "by": "n8n"
-  },
-  "w5663": {
-    "sourceHash": "322c8e5097cf6c93f1fe8b82d3ad2e8ed9b746d0e12480e0bdc0e4a3fcd84600",
-    "english": "Body of girl retrieved in Jordanian Irbid Governorate after falling into water well\nCivil Defense cadres retrieved the body of a girl in her twenties after she fell into a water well, and security agencies launched an investigation into the incident to determine its circumstances, according to a security source.",
-    "by": "n8n"
-  },
-  "w5664": {
-    "sourceHash": "3cd2b50cc1a94c433176a318b25ceafb4ae8f3c9dda9940a5a13681e8bc622a4",
-    "english": "Syrian Ministry of Defense moves to allocate substantial salaries for families of revolutionaries\nThe Syrian Ministry of Defense intends to launch a website at the beginning of the new year to conduct a special census of fighters who were martyred or injured in battles exclusively during the years of the revolution, with the aim of allocating substantial salaries and special cards for the families of martyrs and the wounded. Expectations indicate the possibility that the list will expand to include tens of thousands, alongside more than 30,000 martyr families and 13,200 wounded.",
-    "by": "n8n"
-  },
-  "w5665": {
-    "sourceHash": "a5716758c2ae16dd9b1ad44f28bb44a787f4a0645f59ca4fd6ff976568fc10c7",
-    "english": "Tunisian judge Monia Ammar appointed head of UN International Commission of Inquiry on Syria\nThe United Nations Human Rights Council announced on Thursday the appointment of Tunisian judge and human rights defender Monia Ammar as head of the Independent International Commission of Inquiry on the Syrian Arab Republic. Ammar succeeds Brazilian academic Paulo Pinheiro, who has headed the commission since its establishment 15 years ago to investigate violations of international law in Syria, including war crimes.",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
