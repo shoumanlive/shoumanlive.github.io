@@ -275,6 +275,21 @@
     "sourceHash": "f2b5209049013a94d56409cb9b932f014e7e94792b8fb212241929ed10a8d5cf",
     "english": "Breaking: Two people injured, one critically, in an Israeli military drone strike in western Gaza City.\n\nReports say the strike targeted a group of Palestinians in the city’s Beach Camp, injuring two people."
   },
+  "w5019": {
+    "sourceHash": "ae486639da84a0ca6fb78254dfaf6cab14c39677cb6c6196728edeff0927c0c9",
+    "english": "Breaking: Sharp clash between two senior officials at President Donald Trump's Mar-a-Lago resort\n\nThe confrontation erupted between two senior officials inside the president's resort in Florida, according to Politico, citing five informed sources.",
+    "by": "n8n"
+  },
+  "w5017": {
+    "sourceHash": "da98ffb9e18220520fbee8b10857282f6b3be04ae19f9f27ab6bbf8992f545a5",
+    "english": "Breaking: President Donald Trump signs agriculture law and adds anti‑fraud executive order\n\nPresident Donald Trump signed a new agriculture law and attached an executive order aimed at strengthening anti‑fraud measures in food‑voucher programs, while expressing his desire to negotiate with Democrats on related policies.",
+    "by": "n8n"
+  },
+  "2026-12-24-19r5a9d-1xr44q1-82": {
+    "sourceHash": "1a0fa31dfb99c769c5e9d4bcb0d3c5c4bc8ae5b0cb9e57bf0f4d8259159bcf08",
+    "english": "Breaking: Palestinian man and his wife martyred, children injured in Israeli strike on a home in Khan Younis camp\n\nMedical sources at Nasser Hospital reported that a Palestinian man and his wife were martyred and their children injured after a strike hit a house in the Khan Younis camp.",
+    "by": "n8n"
+  },
   "w5014": {
     "sourceHash": "49aa8d5d2a3ecc13fc206b3e02619b5984761840815563860b2fa1401271c677",
     "english": "Breaking: Saudi-led coalition says it intercepted a missile launched by the Houthis",
@@ -998,11 +1013,6 @@
   "w4637": {
     "sourceHash": "655e88184dec1b20d63e8a1cdf446061fadbd54e003916100ec96a71994cce71",
     "english": "Breaking: Palestinian Health Ministry warns of oxygen plant shutdown at Gaza's Rantisi Hospital\n\nThe ministry announced that the oxygen generation unit at the Rantisi Specialized Children's Hospital has stopped operating after its two main generators failed, warning that sick children could die in the coming hours.",
-    "by": "n8n"
-  },
-  "2026-12-23-180345e-cexq9m-524": {
-    "sourceHash": "06b86e21d7f9ea5f4df3b2bd1a575d3df3f03c854034e152e4ca80fd21db318e",
-    "english": "Breaking: Media office director for Iraq's al-Fatah coalition denies contact with Iranian officials over oil tanker targeting\n\nThe office said in a statement that reports of Iranian conditions in this matter are false, noting that Al‑Amri has not received an official mandate from the Iraqi National Security Council to form a committee to examine the file.",
     "by": "n8n"
   }
 }
