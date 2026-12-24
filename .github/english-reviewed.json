@@ -275,6 +275,26 @@
     "sourceHash": "f2b5209049013a94d56409cb9b932f014e7e94792b8fb212241929ed10a8d5cf",
     "english": "Breaking: Two people injured, one critically, in an Israeli military drone strike in western Gaza City.\n\nReports say the strike targeted a group of Palestinians in the city’s Beach Camp, injuring two people."
   },
+  "w5010": {
+    "sourceHash": "58b2cd012217faf1644e770544d424c0f52d69179f3a98437aceffd5f40a76b1",
+    "english": "Breaking: Cuban deputy prime minister emerges as potential leader amid pressure from US President Donald Trump's administration\n\nThe New York Times reported that Cuban deputy prime minister Oscar Perez Oliva has begun playing a pivotal role in the country, amid efforts by US President Donald Trump's administration to pressure Cuba to change its leadership, with him being pushed as a possible candidate to assume power in the future.",
+    "by": "n8n"
+  },
+  "w5006": {
+    "sourceHash": "1b8f974e3c9f75b76e6275d9a4191a46e9c95ee101ac37c58e6b7592dc5d9371",
+    "english": "Breaking: US President Donald Trump says the Federal Reserve is the biggest economic problem for the United States\n\nPresident Donald Trump said on the platform \"Truth Social\" that the problem facing his country is not China but the Federal Reserve's monetary policies and its excessive raising of interest rates. Trump called for interest rates to be lowered to the lowest in the world, noting that this would enable the United States to reduce its debt and costs quickly.",
+    "by": "n8n"
+  },
+  "w5001": {
+    "sourceHash": "dbc91366fe7a01f47a65f1f43079abe8c6338f4897a172f51022e5e37e41af3b",
+    "english": "Breaking: Saudi Arabia provides new financial support to Yemen's budget worth $60 million\n\nSaudi Arabia delivered a new tranche of budget support to Yemen of more than 224 million Saudi riyals, equivalent to about $59.7 million, to cover salaries.",
+    "by": "n8n"
+  },
+  "w5004": {
+    "sourceHash": "9e14e6ad980c6fd6237b87ef0cf1123da6ddcbf1bb771ca44bb446dd46b60bf3",
+    "english": "Breaking: Saudi defense minister arrives in Beijing on official visit\n\nPrince Khalid bin Salman, Saudi defense minister, and his accompanying delegation arrived today in Beijing on an official visit.",
+    "by": "n8n"
+  },
   "2026-12-24-1q6eb2x-wlq0qt-668": {
     "sourceHash": "d36a1752924dc492b5edecd735bf44ade852a61f9a5b58a6ab0edda576495db5",
     "english": "Breaking: Former British Labour Party leader Jeremy Corbyn calls for changing international policies that contribute to destroying Palestinian lives\n\nCorbyn said in media statements that Palestinians should not be portrayed solely as victims of occupation, bombing and the weapons supplied by countries such as Britain and the United States, emphasizing the need to support them politically and celebrate their history, culture and identity rather than merely providing charitable aid.",
@@ -998,11 +1018,6 @@
   "w4764": {
     "sourceHash": "4f186e7e5fdce2433895a9fdf4905dd4a88884675ffa99677aa8656220ff61f7",
     "english": "Breaking: Senior UAE official relinquishes 49% stake in digital‑currency project linked to US president’s family\n\nThe Guardian reported that an entity backed by UAE National Security Advisor Sheikh Tahnoun bin Zayed Al Nahyan donated its 49% share in the World Liberty Financial digital‑currency project to a new charitable fund. A UAE government spokesperson said the move was made with government encouragement, noting that the stake was transferred to the American Health and Education Fund chaired by former US Senator Tom Harkin. The step comes weeks before Democrats took control of the US Congress, pledging investigations into the Trump family’s commercial dealings, including the initial investment by the Tahnoun‑backed entity in the project.",
-    "by": "n8n"
-  },
-  "w4765": {
-    "sourceHash": "52dd587727c3ba6377fdb35c009087336b6a13b861a919744633957460287932",
-    "english": "Breaking: UN warns of unprecedented settler attacks and Palestinian displacement in West Bank\n\nThe United Nations reported record‑high levels of settler violence and Palestinian evictions in the West Bank during 2026, warning of worsening humanitarian and security conditions. The agency also noted the continued deterioration of living conditions in the Gaza Strip due to aid shortages and the impact of rain and cold on displaced persons.",
     "by": "n8n"
   }
 }
