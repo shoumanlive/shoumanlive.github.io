@@ -275,6 +275,11 @@
     "sourceHash": "f2b5209049013a94d56409cb9b932f014e7e94792b8fb212241929ed10a8d5cf",
     "english": "Breaking: Two people injured, one critically, in an Israeli military drone strike in western Gaza City.\n\nReports say the strike targeted a group of Palestinians in the city’s Beach Camp, injuring two people."
   },
+  "w5013": {
+    "sourceHash": "fb1bfe87c44093ae3f2ea0364d38d151bf459213139653909dad71de406be0f8",
+    "english": "Breaking: Thousands of students protest in Seoul against removal of Supreme Court chief\n\nProtest marches involving students from various universities took place in Seoul on Wednesday, expressing their opposition to the South Korean parliament's decision to remove Supreme Court chief \"Cho Hee‑de\". They called for preserving judicial independence and the separation of powers. The parliament had approved a motion to dismiss the chief on Dec. 10, a move that sparked widespread political and legal controversy in the country.",
+    "by": "n8n"
+  },
   "w5010": {
     "sourceHash": "58b2cd012217faf1644e770544d424c0f52d69179f3a98437aceffd5f40a76b1",
     "english": "Breaking: Cuban deputy prime minister emerges as potential leader amid pressure from US President Donald Trump's administration\n\nThe New York Times reported that Cuban deputy prime minister Oscar Perez Oliva has begun playing a pivotal role in the country, amid efforts by US President Donald Trump's administration to pressure Cuba to change its leadership, with him being pushed as a possible candidate to assume power in the future.",
@@ -1008,16 +1013,6 @@
   "w4770": {
     "sourceHash": "fe840f21aceeb7da40671912f763699aaffb1104f8c276f44589d2e6137b9318",
     "english": "Breaking: Israeli Prime Minister Gadi Eisenkot rules out adding the Unified List to the cabinet for now\n\nEisenkot told closed‑door talks that he has no intention of incorporating the Unified List led by Mansour Abbas into the government in the near future.",
-    "by": "n8n"
-  },
-  "w4768": {
-    "sourceHash": "f59572717b580bc9b696b4044e336f11aea8ad20a03601352f8b91d1ca4b4536",
-    "english": "Breaking: Over 76% of Gaza's housing units damaged or destroyed by October 2025\n\nReports say the number of homes damaged or destroyed in the Gaza Strip reached 371,888 units, representing more than three‑quarters of the total housing stock in the territory.",
-    "by": "n8n"
-  },
-  "w4764": {
-    "sourceHash": "4f186e7e5fdce2433895a9fdf4905dd4a88884675ffa99677aa8656220ff61f7",
-    "english": "Breaking: Senior UAE official relinquishes 49% stake in digital‑currency project linked to US president’s family\n\nThe Guardian reported that an entity backed by UAE National Security Advisor Sheikh Tahnoun bin Zayed Al Nahyan donated its 49% share in the World Liberty Financial digital‑currency project to a new charitable fund. A UAE government spokesperson said the move was made with government encouragement, noting that the stake was transferred to the American Health and Education Fund chaired by former US Senator Tom Harkin. The step comes weeks before Democrats took control of the US Congress, pledging investigations into the Trump family’s commercial dealings, including the initial investment by the Tahnoun‑backed entity in the project.",
     "by": "n8n"
   }
 }
