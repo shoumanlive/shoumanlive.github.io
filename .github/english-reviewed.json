@@ -275,6 +275,41 @@
     "sourceHash": "f2b5209049013a94d56409cb9b932f014e7e94792b8fb212241929ed10a8d5cf",
     "english": "Breaking: Two people injured, one critically, in an Israeli military drone strike in western Gaza City.\n\nReports say the strike targeted a group of Palestinians in the city’s Beach Camp, injuring two people."
   },
+  "2026-12-24-1yfq0em-mea5v8-239": {
+    "sourceHash": "62c764364d104d6ecb6a8375302fafbc0bd7e8f2063805c270f0f1b327669856",
+    "english": "Breaking: Israeli army carries out massive bomb blast east of Gaza City\n\nReports say two Palestinians were martyred and others injured after Israeli army shelling hit a house in Khan Younis camp in southern Gaza",
+    "by": "n8n"
+  },
+  "2026-12-24-myul5x-f7ds93-54": {
+    "sourceHash": "c08f459eadaf79bd6223cbb42c676cbda758cddb2b43fea3ef386d7aade8581a",
+    "english": "Breaking: Artillery shelling and gunfire target eastern Gaza City",
+    "by": "n8n"
+  },
+  "w5054": {
+    "sourceHash": "4c19aff677722b7ad57da4da7b374cc26a849889b830fd8f6463e3e5c8239f32",
+    "english": "Egyptian Civil Aviation Authority announces passenger service fees at Cairo Airport rise to $30",
+    "by": "n8n"
+  },
+  "w5053": {
+    "sourceHash": "262de4e9f9ef5d4703a44a2c9607310f1f5dce34dc6669c31e57758ce20b27e5",
+    "english": "U.S. President Donald Trump signs $1.4 trillion agriculture law that updates farm‑support programs\n\nThe law raises loan limits for farmers and is expected to provide certainty for farmers and food programs through 2031\n\nIt allows year‑round sale of gasoline blended with 15% ethanol and postpones a requirement that states bear a share of the cost of the food‑voucher program",
+    "by": "n8n"
+  },
+  "x-2135905695988162618": {
+    "sourceHash": "6a6e7028710f9b9161a2ed85822158f7b89851d6f1a42f6484bfbb57a24dacbb",
+    "english": "Breaking: Intense air raids target Houthi sites and gatherings in Taiz\n\nIntense air raids target Houthi sites and gatherings in Taiz",
+    "by": "n8n"
+  },
+  "w5051": {
+    "sourceHash": "08a7e9c80f7d28701fa770e5830a96aeb1a0646e20ef652eb5c8b36411c0430c",
+    "english": "Breaking: Saudi defense minister arrives in China\n\nSaudi defense minister arrives in China",
+    "by": "n8n"
+  },
+  "w5052": {
+    "sourceHash": "d3eae8456394e06040df1861656fec853852903d5cfaa99c336d9cce3c8bd9a0",
+    "english": "Breaking: Early warning system activated in the Eastern Province\n\nEarly warning system activated in the Eastern Province",
+    "by": "n8n"
+  },
   "2026-12-24-yomny4-w1cu5q-119": {
     "sourceHash": "41230fa962db4052e2145cf6a7f7debcdd2646e43432a515fdc74d6bc3599860",
     "english": "Breaking: Former Israeli security minister threatens escalation if forces withdraw from Mount Hermon in Syria\n\nFormer Israeli security minister Israel Katz threatened escalation if the government of Prime Minister Gadi Eisenkot withdrew forces from the Mount Hermon area inside Syrian territory.",
@@ -978,16 +1013,6 @@
   "2026-12-23-1lvwdr-146lw6t-49": {
     "sourceHash": "16c6843ac6a8e54f2d0ac4d89db8126a7f66e5708ae78c0e1355d077a6c6e521",
     "english": "Breaking: Trump rules out near‑term military attack on Iran\nThe comment was reported by media outlets quoting U.S. President Donald Trump.",
-    "by": "n8n"
-  },
-  "x-2135837898981421060": {
-    "sourceHash": "3dadb397fadbdcbb107abceb56640a7843b21c5e09ba28ec0b025e71404323a2",
-    "english": "Breaking: Right‑wing Knesset members react to election of Dr. Ahmed Al‑Tibi as health committee chair\n\"Shame, shame!\" they sang \"Hetkafah\", a Zionist anthem.",
-    "by": "n8n"
-  },
-  "w4819": {
-    "sourceHash": "7ca4a61462830ef8c27a4cb5c8a1037840afa40c65686a0d77ebbb1993dd61e2",
-    "english": "Breaking: 64 suspects arrested and 41 weapons seized in Iraq's Maysan province\nIraqi Interior Ministry said a security operation called 'Grip of Justice' in Maysan resulted in the arrest of 64 suspects and the seizure of 41 assorted weapons.",
     "by": "n8n"
   }
 }
