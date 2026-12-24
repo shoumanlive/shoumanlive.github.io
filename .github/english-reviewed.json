@@ -275,6 +275,16 @@
     "sourceHash": "f2b5209049013a94d56409cb9b932f014e7e94792b8fb212241929ed10a8d5cf",
     "english": "Breaking: Two people injured, one critically, in an Israeli military drone strike in western Gaza City.\n\nReports say the strike targeted a group of Palestinians in the city’s Beach Camp, injuring two people."
   },
+  "2026-12-24-1mwvk01-k02d9j-232": {
+    "sourceHash": "9573b88ecd28cb4c0ba0a68bb73df12423f1c729f77a3f6cbf35c58eb7b0bd4d",
+    "english": "Breaking: Hamas commander martyred in an Israeli airstrike in Gaza City\n\nThe Israeli army announced the martyrdom of Moamen Abdel Fattah Abdel Allah Abu Mahdi, whom it described as a Hamas company commander, in an airstrike targeting the Gaza City area, claiming his participation in the capture of three soldiers during the October 7, 2023 attacks.",
+    "by": "n8n"
+  },
+  "w5216": {
+    "sourceHash": "9cd53cb6369fd88bfbbe3c12e35c5be5bf457d67160cf684e657a9c4567e83a2",
+    "english": "Government forces announce repelling a Houthi attack on the eastern and western fronts of Taiz\n\nDetails with Al Araby TV correspondent Moaz Mounassar",
+    "by": "n8n"
+  },
   "w5215": {
     "sourceHash": "7307a2596452152bf17156089e95966fdc716a5512879a289e2b5f90e9ad1b75",
     "english": "Breaking: Russia and Ukraine exchange the bodies of military personnel in Belarus's Gomel region\n\nThe operation is taking place on Thursday as a Christmas truce enters into force between the two sides.",
@@ -983,36 +993,6 @@
   "2026-12-24-cktm94-13qxs1m-161": {
     "sourceHash": "ecba5241996af1e944ebb78cf8d5db9d72e1bca60bc8a24b24b09fca658afb7c",
     "english": "Breaking: Israeli Prime Minister Gadi Eisenkot discusses Gaza files with US President Donald Trump in Washington\n\nEisenkot traveled to Washington for his first meeting with President Trump since taking office, a window to dismantle Hamas capabilities and consider an alternative military option, while the West Bank was absent from public statements after the meeting.",
-    "by": "n8n"
-  },
-  "w4972": {
-    "sourceHash": "9af416c23923ad51ce07f448031a60e9db4ce5860ea7ed06ff2567a45525235a",
-    "english": "Breaking: Ukrainian President Volodymyr Zelensky tells Washington his country is ready to extend the holiday ceasefire after Jan. 8",
-    "by": "n8n"
-  },
-  "2026-12-24-8efdtm-fs7vc0-99": {
-    "sourceHash": "4e574a40be87aa33e66f94e6a15b430b03305a3ed129c207288a648bf618465a",
-    "english": "Breaking: Large fire breaks out at Saudi eastern Shadqam gas plant amid Yemeni attack\n\nReports said a fire erupted at the Shadqam gas plant in Saudi Arabia's Eastern Province, coinciding with an attack that targeted the same area.",
-    "by": "n8n"
-  },
-  "w4962": {
-    "sourceHash": "2f3bcfee1bb4c1a06179183e17d2f8beaebb626a60ae4a65f4a4579c52443621",
-    "english": "Breaking: Bahrain's interior ministry issues alert, urges public to stay calm and seek nearest safe place\n\nThe ministry said in a statement that citizens and residents should follow official channels for updates to ensure public safety.",
-    "by": "n8n"
-  },
-  "w4955": {
-    "sourceHash": "9e0558d0187305ec71f8b1b1634d3f7ccd892a934d726b5e67c8d14fbbbd3d14",
-    "english": "Breaking: Egyptian interior ministry denies woman's claims of detention and entry ban\n\nThe ministry said in a statement that an investigation proved the video the woman posted was false, confirming she had previously been expelled from Egypt to her country of origin after it was found she entered using a forged passport and visa.",
-    "by": "n8n"
-  },
-  "w4957": {
-    "sourceHash": "a917c1fcc27ffae7fe91ed40715bbd37daf31a12f63d6ab4fd92bad1d5e38c61",
-    "english": "Breaking: Saudi civil defense launches early warning system for emergencies in the Eastern Province",
-    "by": "n8n"
-  },
-  "w4879": {
-    "sourceHash": "d75b5278ccf2b46baaf98469c044f0c5660f8b57c487074ae6320b598ec0d66e",
-    "english": "Breaking: British broadcaster turns to UN after Iranian threats label it a \"military target\"\n\nThe broadcaster appealed to the international organization after an Iranian military official designated it as an \"adversarial media network\" and a \"legitimate military target,\" amid escalating threats and harassment aimed at its Persian-language journalists and their families, including death threats the broadcaster described as unprecedented.",
     "by": "n8n"
   }
 }
