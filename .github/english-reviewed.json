@@ -275,6 +275,16 @@
     "sourceHash": "f2b5209049013a94d56409cb9b932f014e7e94792b8fb212241929ed10a8d5cf",
     "english": "Breaking: Two people injured, one critically, in an Israeli military drone strike in western Gaza City.\n\nReports say the strike targeted a group of Palestinians in the city’s Beach Camp, injuring two people."
   },
+  "w5237": {
+    "sourceHash": "3822e8ac8f597fde31d5b8683d7164dda9bf381e0bafe0d83df9101ab5e95601",
+    "english": "Breaking: Satellite images show the destruction of a building housing electrical transformers at Saudi Arabia's Jizan power plant\n\nThe images showed the building was destroyed as a result of strikes carried out by the Houthi group in Yemen.",
+    "by": "n8n"
+  },
+  "w5230": {
+    "sourceHash": "7f1077543f5b3d15fbacd4ae43ddbdf0a0f8b87e4478c0a401b5398ec944165c",
+    "english": "Breaking: Russia accuses Ukraine of violating the holiday truce through drone attacks and artillery shelling",
+    "by": "n8n"
+  },
   "w5229": {
     "sourceHash": "08796ade8aa25815a438d6875283f69cd299df92869e3f3d1d82dae94f1db8d7",
     "english": "Breaking: US authorities close an investigation against a cafe that refused to host a pro-Israel US lawmaker\n\nAuthorities in the United States have closed an investigation opened against a cafe that refused to provide services to a US lawmaker due to his positions supporting Israel.",
@@ -333,11 +343,6 @@
   "w5210": {
     "sourceHash": "f7ff147278ab53712bda77817907bc57564989204fb71c8b8800f361eb2fa630",
     "english": "Breaking: The Central Bank raises the limit for citizens' electronic payment card transactions to 10,000 dollars monthly.\n\nThe Central Bank decided to raise the limit for financial transactions via electronic payment cards, whether debit or credit cards, to reach 10,000 US dollars monthly for citizens.",
-    "by": "n8n"
-  },
-  "w5211": {
-    "sourceHash": "0196d70902fe94528068d63f2ca78443cb84f219c853506ca3568bf3f16a75e0",
-    "english": "Breaking: An Il-76 military transport plane returns to Jerusalem.",
     "by": "n8n"
   },
   "w5213": {
@@ -973,26 +978,6 @@
   "w4996": {
     "sourceHash": "ecce013fba642392fbfdf91ecc4ffb85db263fafe9d6adf4a3fbb07af6ecc916",
     "english": "Breaking: Iraqi Hezbollah brigades plan to mobilize thousands of cars to disrupt traffic in Baghdad\n\nThe Iraqi Hezbollah brigades intend to mobilize around two thousand cars in the coming days to circulate in various parts of Baghdad, a step sources described as aimed at disrupting the capital's traffic.\n\nA senior official from the Iraqi prime minister's office said the government has prepared a plan to deal with the escalation, warning of strict measures against undisciplined elements, while a security official cautioned that the movements could lead to road closures and increase the likelihood of clashes with security forces.",
-    "by": "n8n"
-  },
-  "2026-12-24-1he3ou-1o2de5k-1061": {
-    "sourceHash": "ec1ce932135c0031b962f2e0d0a101822a679d85a68b9742ea253ae282bdcdcc",
-    "english": "Breaking: Widespread protests by Hezbollah supporters in Beirut block roads and burn trees and public facilities\n\nBeirut and its suburbs saw large protests that included blockades of main roads, forcing travelers to walk to Beirut International Airport. Protesters also set fire to trees around the government palace, on the seaside promenade and a Christmas tree in Martyrs' Square. Lebanese Prime Minister Nawaf Salam urged security and judicial authorities to deal firmly with rioters and pursue the perpetrators, while Force Party leader Samir Jaafari criticised the continued actions, saying they leave citizens at the mercy of what he called road bandits.",
-    "by": "n8n"
-  },
-  "2026-12-24-1zbah5-18w2md1-321": {
-    "sourceHash": "5e5f99d27b3dc15ae1325e675bc53563f606662825492b179382b4a75352149e",
-    "english": "Breaking: Italian activists hold solidarity rally for Palestine in Cagliari\n\nActivists in the Italian city of Cagliari organized a solidarity rally for Palestine on the 419th consecutive day, coinciding with Christmas Eve. The activists said they will continue to denounce what they described as genocide against the people of Gaza and to demand freedom for Palestine.",
-    "by": "n8n"
-  },
-  "w5000": {
-    "sourceHash": "ef2ac1bba1e331add15d391b624a5fb48834cc53b5da4e529aa7caa0b53a1fa4",
-    "english": "Breaking: Trump administration revokes visas for 20 Guatemalan politicians\n\nThe U.S. State Department announced on Wednesday that it has cancelled visas for 20 Guatemalan politicians, including four potential candidates for the presidential election scheduled for 2027.",
-    "by": "n8n"
-  },
-  "2026-12-24-1ab8y78-am4568-171": {
-    "sourceHash": "2440a1665193b8475be75d35f52a3b5bb7e7f96137b8f78af7b4852fbb82fe6a",
-    "english": "Breaking: Israeli forces arrest six Palestinians during raid on Qabatiya, south of Jenin\n\nThe detainees are: Alaa Al-Thuma, Hamoudi Al-Umr Al-Kindi, Youssef Ziad Abu Oda, Husni Abdul Sattar Al-Sahu, Wajih Nazzal, and Muhammad Jamal Abu Halala.",
     "by": "n8n"
   }
 }
