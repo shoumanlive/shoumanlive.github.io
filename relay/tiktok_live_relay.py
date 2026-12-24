@@ -11,14 +11,23 @@ Prerequisites on Oracle: Python 3.9+, current yt-dlp CLI, ffmpeg.
 from __future__ import annotations
 
 import argparse
+import json
 import pathlib
 import shutil
 import subprocess
 import sys
 import time
+import urllib.request
 from urllib.parse import urlsplit
 
 TIKTOK = "https://www.tiktok.com/@mustafa.shouman8/live"
+# Same public lookup the existing live alert already uses. No login or cookies.
+ROOM_API = ("https://www.tiktok.com/api-live/user/room/?aid=1988&app_name=tiktok_web"
+            "&app_language=en&uniqueId=mustafa.shouman8&sourceType=54")
+# TikTok may also offer H.265, which many browsers cannot play in HLS/TS.
+# FLV first: on the 2026-12-23 live TikTok's HLS address returned 504 while FLV worked.
+H264_ONLY = ("b[ext=flv][vcodec^=h264][format_id!$=ao]/b[ext=flv][vcodec^=avc][format_id!$=ao]"
+             "/b[vcodec^=h264][format_id!$=ao]/b[vcodec^=avc][format_id!$=ao]")
 
 
 def require_tools() -> None:
@@ -27,11 +36,41 @@ def require_tools() -> None:
             raise RuntimeError(f"Missing required command: {tool}")
 
 
-def get_public_stream_url() -> str | None:
-    """Ask yt-dlp for a publicly available live URL, without credentials."""
+def safe_https(value: object) -> str | None:
+    if not isinstance(value, str):
+        return None
+    u = urlsplit(value.strip())
+    if u.scheme == "https" and u.hostname and not u.username and not u.password:
+        return value.strip()
+    return None
+
+
+def h264_from_room(data: dict) -> str | None:
+    """Pick the H.264 rendition from TikTok's public room response, if live."""
+    room = ((data.get("data") or {}).get("liveRoom") or {})
+    if room.get("status") != 2:
+        return None
+    try:
+        streams = json.loads(room["streamData"]["pull_data"]["stream_data"])["data"]
+    except (KeyError, TypeError, ValueError):
+        return None
+    for name in ("hd", "origin", "uhd", "sd", "ld"):
+        main = (streams.get(name) or {}).get("main") or {}
+        try:
+            codec = str(json.loads(main.get("sdk_params") or "{}").get("VCodec", ""))
+        except ValueError:
+            continue
+        if codec.lower() in {"h264", "avc"}:
+            url = safe_https(main.get("flv")) or safe_https(main.get("hls"))
+            if url:
+                return url
+    return None
+
+
+def from_yt_dlp() -> str | None:
     try:
         result = subprocess.run(
-            ["yt-dlp", "--no-playlist", "--no-warnings", "--get-url", "-f", "best", TIKTOK],
+            ["yt-dlp", "--no-playlist", "--no-warnings", "--get-url", "-f", H264_ONLY, TIKTOK],
             text=True, stdout=subprocess.PIPE, stderr=subprocess.PIPE,
             timeout=45, check=False,
         )
@@ -39,15 +78,26 @@ def get_public_stream_url() -> str | None:
         print("TikTok public live lookup timed out.", file=sys.stderr)
         return None
     if result.returncode != 0:
-        print("TikTok live unavailable or publicly inaccessible: "
-              + result.stderr.strip()[-250:], file=sys.stderr)
+        print("yt-dlp found no public H.264 live: " + result.stderr.strip()[-250:],
+              file=sys.stderr)
         return None
-    for line in result.stdout.splitlines():
-        candidate = line.strip()
-        u = urlsplit(candidate)
-        if u.scheme == "https" and u.hostname and not u.username and not u.password:
-            return candidate
-    return None
+    return next((u for u in map(safe_https, result.stdout.splitlines()) if u), None)
+
+
+def from_room_api() -> str | None:
+    request = urllib.request.Request(ROOM_API, headers={
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)", "Referer": TIKTOK})
+    try:
+        with urllib.request.urlopen(request, timeout=15) as response:
+            return h264_from_room(json.load(response))
+    except (OSError, ValueError, AttributeError) as exc:
+        print(f"Public room lookup failed: {type(exc).__name__}", file=sys.stderr)
+        return None
+
+
+def get_public_stream_url() -> str | None:
+    """Find a publicly available H.264 live URL, without credentials."""
+    return from_yt_dlp() or from_room_api()
 
 
 def clean_hls(output: pathlib.Path) -> None:

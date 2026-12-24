@@ -8,6 +8,7 @@ from unittest.mock import patch
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 import relay_manager as mgr
+import tiktok_live_relay as src
 
 
 class Response:
@@ -54,11 +55,41 @@ class TestRelaySupervisor(unittest.TestCase):
         })
         self.assertFalse(mgr.signal_is_public_tiktok_live())
 
+    def test_flv_is_tried_before_hls(self):
+        choices = src.H264_ONLY.split("/")
+        self.assertTrue(all("ext=flv" in c for c in choices[:2]))
+        self.assertTrue(all("ao" in c for c in choices))
+
     def test_local_binding_and_cors(self):
         source = pathlib.Path(mgr.__file__).read_text()
         self.assertIn('"127.0.0.1"', source)
         self.assertIn('"https://shoumanlive.com"', source)
         self.assertIn('self.send_error(404)', source)
+
+    def room(self, codec, status=2):
+        stream = {"data": {"hd": {"main": {
+            "flv": "https://cdn.example/x_hd.flv",
+            "sdk_params": json.dumps({"VCodec": codec})}}}}
+        return {"data": {"liveRoom": {"status": status, "streamData": {
+            "pull_data": {"stream_data": json.dumps(stream)}}}}}
+
+    def test_only_h264_and_only_while_live(self):
+        self.assertEqual(src.h264_from_room(self.room("h264")), "https://cdn.example/x_hd.flv")
+        self.assertIsNone(src.h264_from_room(self.room("h265")))
+        self.assertIsNone(src.h264_from_room(self.room("h264", status=4)))
+        self.assertIsNone(src.h264_from_room({}))
+
+    def test_stalled_playlist_detected(self):
+        import os, tempfile, time
+        with tempfile.TemporaryDirectory() as folder:
+            out = pathlib.Path(folder)
+            now = time.time()
+            self.assertFalse(mgr.stalled(out, now))
+            self.assertTrue(mgr.stalled(out, now - 60))
+            (out / "index.m3u8").write_text("x")
+            self.assertFalse(mgr.stalled(out, now - 60))
+            os.utime(out / "index.m3u8", (now - 60, now - 60))
+            self.assertTrue(mgr.stalled(out, now - 90))
 
 
 if __name__ == "__main__":

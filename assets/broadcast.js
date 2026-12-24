@@ -109,6 +109,7 @@
     window.updateReplay(latest);
   }
   function show(data) {
+    window.ShoumanLiveRelay?.viewers(data?.viewers);
     if (data?.live !== true) return offline();
     let name = String(data.platform || '').trim().toLowerCase();
     if (name === 'twitter') name = 'x';
@@ -226,4 +227,5 @@
   poll();
   setInterval(poll, 30000);
   document.addEventListener('visibilitychange', poll);
+  window.addEventListener('sl-relay-back', () => { current = ''; poll(); });
 })();

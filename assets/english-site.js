@@ -170,11 +170,11 @@ function setupBroadcast(){
   try{
    const d=await get(api+(recorded?"videos":"live"));
    if(recorded){const v=d.facebook?.find(x=>valid({...x,platform:"facebook"}));if(v)replay={...v,platform:"facebook"}}
-   else{stamp=Date.now();live=d.live===true&&valid(d)?d:null}
+   else{stamp=Date.now();window.ShoumanLiveRelay?.viewers(d.viewers);live=d.live===true&&valid(d)?d:null}
   }catch{if(!recorded&&Date.now()-stamp>120000)live=null}
   draw();
  }
- draw();update(true);update(false);setInterval(()=>update(true),600000);setInterval(()=>update(false),30000);
+ draw();update(true);update(false);setInterval(()=>update(true),600000);setInterval(()=>update(false),30000);window.addEventListener('sl-relay-back',()=>{current='';draw()});
 }
 setupBroadcast();
 

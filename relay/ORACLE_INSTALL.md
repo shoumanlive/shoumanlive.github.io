@@ -1,5 +1,12 @@
 # Oracle relay installation (requires authorized server shell)
 
+> **Status, 2026-12-24:** installed on jarvis-hq with `relay/install.sh` (undo: `install.sh rollback`).
+> Stream address: `https://n8n-150-136-33-164.sslip.io/shouman-live/index.m3u8` (404 when nobody is live).
+> The gateway serves the HLS folder read-only; the relay itself listens on loopback only.
+> The live-status answer adds `relay_hls_url` only when that playlist is present, fresh and has segments.
+> Verified: 60-second private capture of a real live, and a test clip through the public HTTPS address.
+> NOT verified yet: a real live playing on the website, and iPhone Safari. Keep the PR a draft until then.
+
 This is a **runbook**, not an executed installation. Existing Oracle instance, website and Jarvis must remain operational. Do not run production broadcasting until we have permission to rebroadcast and verified Oracle egress/bandwidth limits.
 
 ## Requirements

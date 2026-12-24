@@ -26,9 +26,10 @@ from tiktok_live_relay import get_public_stream_url, require_tools
 
 STATUS_URL = "https://n8n-150-136-33-164.sslip.io/webhook/site-live"
 PUBLIC_ACCOUNT = "mustafa.shouman8"
-POLL_SECONDS = 30
+POLL_SECONDS = 15
 HTTP_TIMEOUT = 12
 FFMPEG_TIMEOUT_MICROS = "15000000"
+STALL_SECONDS = 25
 
 
 def signal_is_public_tiktok_live() -> bool:
@@ -97,12 +98,21 @@ def launch(stream: str, out: pathlib.Path) -> subprocess.Popen:
         "ffmpeg", "-hide_banner", "-nostdin", "-loglevel", "quiet",
         "-rw_timeout", FFMPEG_TIMEOUT_MICROS, "-i", stream,
         "-map", "0:v:0?", "-map", "0:a:0?", "-c", "copy",
-        "-f", "hls", "-hls_time", "3", "-hls_list_size", "5",
+        "-f", "hls", "-hls_time", "2", "-hls_list_size", "6",
         "-hls_flags", "delete_segments+omit_endlist+program_date_time+temp_file",
         "-hls_segment_filename", str(out / "segment_%06d.ts"),
         str(out / "index.m3u8"),
     ]
     return subprocess.Popen(cmd, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+
+
+def stalled(out: pathlib.Path, started: float) -> bool:
+    """True when the playlist has not advanced recently."""
+    try:
+        last = (out / "index.m3u8").stat().st_mtime
+    except FileNotFoundError:
+        last = 0.0
+    return time.time() - max(last, started) > STALL_SECONDS
 
 
 def stop(proc: subprocess.Popen | None, out: pathlib.Path) -> None:
@@ -143,6 +153,7 @@ def main() -> int:
     signal.signal(signal.SIGTERM, request_stop)
     signal.signal(signal.SIGINT, request_stop)
     proc = None
+    started = 0.0
     failures = 0
     offline = 0
     try:
@@ -163,6 +174,7 @@ def main() -> int:
                     public_source = get_public_stream_url()
                     if public_source:
                         proc = launch(public_source, out)
+                        started = time.time()
                         print("Public TikTok LIVE relay started on private loopback.", flush=True)
                     else:
                         cleanup(out)
@@ -176,6 +188,13 @@ def main() -> int:
                 if stopping:
                     break
                 time.sleep(1)
+                if proc is not None and (proc.poll() is not None or stalled(out, started)):
+                    # Remove a dead or frozen playlist at once, then look again.
+                    stop(proc, out)
+                    proc = None
+                    print("Source interrupted; playlist cleared, retrying.", flush=True)
+                    time.sleep(8)  # Never hammer the source when it keeps failing.
+                    break
     finally:
         stop(proc, out)
         server.shutdown()
