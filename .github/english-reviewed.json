@@ -275,6 +275,51 @@
     "sourceHash": "f2b5209049013a94d56409cb9b932f014e7e94792b8fb212241929ed10a8d5cf",
     "english": "Breaking: Two people injured, one critically, in an Israeli military drone strike in western Gaza City.\n\nReports say the strike targeted a group of Palestinians in the city’s Beach Camp, injuring two people."
   },
+  "2026-12-24-1he3ou-1o2de5k-1061": {
+    "sourceHash": "ec1ce932135c0031b962f2e0d0a101822a679d85a68b9742ea253ae282bdcdcc",
+    "english": "Breaking: Widespread protests by Hezbollah supporters in Beirut block roads and burn trees and public facilities\n\nBeirut and its suburbs saw large protests that included blockades of main roads, forcing travelers to walk to Beirut International Airport. Protesters also set fire to trees around the government palace, on the seaside promenade and a Christmas tree in Martyrs' Square. Lebanese Prime Minister Nawaf Salam urged security and judicial authorities to deal firmly with rioters and pursue the perpetrators, while Force Party leader Samir Jaafari criticised the continued actions, saying they leave citizens at the mercy of what he called road bandits.",
+    "by": "n8n"
+  },
+  "2026-12-24-1zbah5-18w2md1-321": {
+    "sourceHash": "5e5f99d27b3dc15ae1325e675bc53563f606662825492b179382b4a75352149e",
+    "english": "Breaking: Italian activists hold solidarity rally for Palestine in Cagliari\n\nActivists in the Italian city of Cagliari organized a solidarity rally for Palestine on the 419th consecutive day, coinciding with Christmas Eve. The activists said they will continue to denounce what they described as genocide against the people of Gaza and to demand freedom for Palestine.",
+    "by": "n8n"
+  },
+  "w5000": {
+    "sourceHash": "ef2ac1bba1e331add15d391b624a5fb48834cc53b5da4e529aa7caa0b53a1fa4",
+    "english": "Breaking: Trump administration revokes visas for 20 Guatemalan politicians\n\nThe U.S. State Department announced on Wednesday that it has cancelled visas for 20 Guatemalan politicians, including four potential candidates for the presidential election scheduled for 2027.",
+    "by": "n8n"
+  },
+  "2026-12-24-1ab8y78-am4568-171": {
+    "sourceHash": "2440a1665193b8475be75d35f52a3b5bb7e7f96137b8f78af7b4852fbb82fe6a",
+    "english": "Breaking: Israeli forces arrest six Palestinians during raid on Qabatiya, south of Jenin\n\nThe detainees are: Alaa Al-Thuma, Hamoudi Al-Umr Al-Kindi, Youssef Ziad Abu Oda, Husni Abdul Sattar Al-Sahu, Wajih Nazzal, and Muhammad Jamal Abu Halala.",
+    "by": "n8n"
+  },
+  "w4997": {
+    "sourceHash": "dfd055220a02f118e4697304c94f1f76d14ec1e9d0c3227289711064ce2dbd5a",
+    "english": "Breaking: Donald Trump considers military strikes on Cuba\n\nThe Wall Street Journal reported that U.S. President Donald Trump is weighing options for military strikes on Cuba, as senior advisers discuss the risks of such a move. In a newspaper interview, Trump said Cuba has a \"beautiful coastline\" but \"does not have oil\".",
+    "by": "n8n"
+  },
+  "2026-12-24-1fxkcoh-eswiz3-522": {
+    "sourceHash": "d1c36f41164e4ae9ade89d6b1385430411838cb00140bdee02df0147b781afc2",
+    "english": "Breaking: Houthi military spokesperson says three attacks carried out against Saudi targets\n\nThe spokesperson said the operations hit Power Plant No. 10 in Riyadh, the distillation tower at the Yanbu refinery, and the Riyadh refinery, noting the attacks were in response to Saudi airstrikes in Yemen.",
+    "by": "n8n"
+  },
+  "2026-12-24-tk0d9j-5gb3et-279": {
+    "sourceHash": "ef05c5d26d9641edc70eb35fd3ec55efd3afd1119490bda51a52a4606b083a29",
+    "english": "Breaking: Maintenance worker Attia Abu Awad martyred by Israeli fire in Gaza City\n\nAbu Awad was killed while on his way to work at Al-Shifa Hospital in Gaza City.",
+    "by": "n8n"
+  },
+  "2026-12-23-19e06yf-hzpw91-133": {
+    "sourceHash": "79131b7e9d52ad02166ee62cc7a0972cf254c9a95d0be881e35fdbac6d8b3b2a",
+    "english": "Breaking: Russian strike on Kyiv kills five\n\nThe attack occurred hours before the holiday ceasefire came into effect.",
+    "by": "n8n"
+  },
+  "2026-12-23-lxbw0q-17np428-267": {
+    "sourceHash": "afb5552fbb352bd7a935328f56d79b505af97d123e6a87dac267c0506a71d01c",
+    "english": "Breaking: Israeli police arrest young man after he crashes into a tree following a traffic stop in Kafr Manda\n\nVideo footage shows Israeli police officers stopping a young man riding a motorcycle in the town of Kafr Manda, after which he collided with a tree and was subsequently arrested for reasons not yet disclosed.",
+    "by": "n8n"
+  },
   "2026-12-24-wwfvbm-13wwwd8-665": {
     "sourceHash": "83f5b8124ff8dfd7875ca5e61fa7e6c26ad2461f67180a77c83ad19e28b321fb",
     "english": "Breaking: Iran threatens to respond to assassinations of chemical industry officials and Revolutionary Guard members\n\nDefense Ministry spokesperson Reza Talaei said Iran is determined to punish those involved in the killing of a chemical industry official west of Tehran, and the death of three Revolutionary Guard members in a US strike in southern Iraq. Meanwhile, Israeli Prime Minister Gadi Eisenkot warned Iran of a “high price” if it uses non‑conventional weapons, noting his agreement with US President Donald Trump to oppose the development of chemical weapons, while Trump said there is no “immediate plan” for military action.",
@@ -968,16 +1013,6 @@
   "w4759": {
     "sourceHash": "f5f51fa59f78afb5b8113d83d51c1ecc4e0084c80bcd3a1f7748a1c438c0f391",
     "english": "Breaking: Syrian presidential adviser says there is scope for agreements with Eisenkot government\n\nThe Syrian presidential adviser affirmed the possibility of reaching understandings with the Israeli government led by Gadi Eisenkot.",
-    "by": "n8n"
-  },
-  "2026-12-23-jta0kv-11zijut-219": {
-    "sourceHash": "9b22e62a692562ccf7dbd4e27daf8fb8733b3bc2ae4ccdfcdd30679c6aec472b",
-    "english": "Breaking: Palestinians martyred after civilian car hit in al-Mawasi, Khan Younis, southern Gaza Strip.\n\nCivilians are trying to extinguish a fire that broke out in the struck vehicle as a result of the Israeli army's bombardment in the area.",
-    "by": "n8n"
-  },
-  "w4755": {
-    "sourceHash": "8ad51dab87ad9d6c7ffc086d28749ae2c2d4bce605e317d4e2080be8955982c3",
-    "english": "Breaking: 18 freed prisoners arrive at Nasser Medical Complex in Khan Younis, southern Gaza Strip.\n\nThe released detainees reached the medical complex via the Karem Abu Salem crossing, including a patient suffering from cancer.",
     "by": "n8n"
   }
 }
