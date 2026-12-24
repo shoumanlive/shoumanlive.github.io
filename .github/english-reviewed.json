@@ -299,6 +299,61 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
+  "2026-12-24-qivcab-eufpe5-94": {
+    "sourceHash": "f350227752362f23b5a56228341a260438fc47d416d1121613cf80e3780f786c",
+    "english": "US official denies US responsibility for attack that targeted vehicles in Iraq\n\nChannel 15 Hebrew reported, citing a US official who claimed that the attack that targeted vehicles in Iraq was not carried out by the United States.",
+    "by": "n8n"
+  },
+  "w5865": {
+    "sourceHash": "a69d1e349d51d54acb1b723f0d7800f1b384ba5b0930dd6242204891c9d3bbf4",
+    "english": "Protesters trample pictures of officials in Israel during anti‑government rally in Kiryat Gat\n\nThe city of Kiryat Gat in Israel saw an anti‑government demonstration during which protesters trampled images of Prime Minister Gadi Eisenkot and Interior Minister Yaïr Golani.",
+    "by": "n8n"
+  },
+  "w5863": {
+    "sourceHash": "d2eaf016db5e62971dc4ee4177030838ed4b062f7b8cd6d22c68ce47d92cad63",
+    "english": "Intense clashes between government forces and Houthis in Yemen's Taiz governorate\n\nFierce fighting continues on the Taiz fronts amid ongoing air strikes, while the humanitarian situation worsens due to an escalating displacement wave in the area.",
+    "by": "n8n"
+  },
+  "w5864": {
+    "sourceHash": "33dc971104f81ab5dbb91c0f6d282df1728e763114c6c1b61099f826c75957e9",
+    "english": "Suspicions of doctors' involvement in killing of former Hyundai Group chairman\n\nThere are rumors that a number of medical personnel were involved in the death of Choi Suk-rai, former chairman of the South Korean industrial conglomerate Hyundai Group, using drugs described as 'lethal'.",
+    "by": "n8n"
+  },
+  "w5859": {
+    "sourceHash": "371bd6dfcf797d5a7097f47ea798fe6a5df46e0cc9b9cb3065ede1690d289f6a",
+    "english": "Israeli army raids West Bank areas and arrests Palestinians\n\nOn Thursday evening, the Israeli army entered the Far'a refugee camp south of Tubas and the village of Nabi Saleh north‑west of Ramallah in the occupied West Bank. Reports also said three Palestinians were arrested south of Hebron after settlers attacked Palestinian homes in the area.",
+    "by": "n8n"
+  },
+  "w5861": {
+    "sourceHash": "937471f1e5de9fd820ae6c491acc29c50c4b368c378b428c324c5a2603559838",
+    "english": "Palestinian crowds celebrate Christmas Eve in Bethlehem's Manger Square\n\nCrowds gathered on Thursday in Manger Square amid an atmosphere of joy and hope despite the humanitarian crisis in Gaza and difficulties in the West Bank. Bethlehem mayor Hanna Samir Hananaya said he hopes more tourists will return to the city, emphasizing that it enjoys safety and calm.",
+    "by": "n8n"
+  },
+  "w5856": {
+    "sourceHash": "2d7f663136f33fb59d676e35d4581e78cb49f0e5e0dc59d2891ac98ba60648f7",
+    "english": "US President Donald Trump says decision on possible military action against Cuba will come in weeks\n\nMedia reports said US President Donald Trump stated that the United States will make a decision within a few weeks on whether to implement military measures against Cuba.",
+    "by": "n8n"
+  },
+  "w5848": {
+    "sourceHash": "47bbaf998c9db84768b29d544679eabbba99d95010e740307807176b98497ae6",
+    "english": "Settlers storm village of Aqrata south of Nablus in West Bank under Israeli army protection\n\nGroups of settlers entered the village in the occupied West Bank with direct protection from Israeli army forces.",
+    "by": "n8n"
+  },
+  "w5849": {
+    "sourceHash": "7b1da4e4b5e767ce76b1a929a697907a75274644cf9d7ec23f4ef02df0eaa5f0",
+    "english": "Citizens gather in Al‑Taybeh, West Bank, in solidarity with MP Ahmad al‑Tayebi\n\nThe entrance to Al‑Taybeh saw a crowd of residents gathering in support of Ahmad al‑Tayebi, a member of the Israeli parliament, who was present in an effort to calm tensions between youths and Israeli forces.",
+    "by": "n8n"
+  },
+  "w5850": {
+    "sourceHash": "90aaa9527d2235c7697339ca3eea6c63f2c1ce50faaa47a52923fd55011943fb",
+    "english": "Israeli Defense Minister Avigdor Lieberman accuses Iran of meddling in anti‑government protests\n\nLieberman claimed that the Shin Bet's announcement of Iranian involvement in the protests proves that the Iranian Revolutionary Guard and Israel's opposition leader Benjamin Netanyahu share the goal of toppling the state.",
+    "by": "n8n"
+  },
+  "w5851": {
+    "sourceHash": "34d28a5ee830b35e325d918a218ab6e628bc52b72f77a7a75ed94e8e66cc8465",
+    "english": "Iraqi MP Mustafa Sand accuses a group of behind attacks in Jarf al‑Sakhr area\n\nMP Mustafa Sand pointed to a new assault in the Jarf al‑Sakhr area of Iraq's Babil governorate, noting that the region has seen a continued flow of victims since before 2014.",
+    "by": "n8n"
+  },
   "2026-12-24-1pe3wno-1tlqtgi-107": {
     "sourceHash": "bbe6f374ecb42fac2b9ab4b281a4b9ad804bb3239ac58747dd06e5e6f953bdbe",
     "english": "US media claim attack launched from Muwaffaq al‑Salti base in Jordan\n\nUS media reported that the attack on the Al‑Jarf area was launched from the Muwaffaq al‑Salti base in Jordan, noting the use of MQ‑9 drones and Hellfire missiles in the operation.",
@@ -972,26 +1027,6 @@
   "2026-12-24-8n1nvp-80zovj-77": {
     "sourceHash": "c9cfc77ca0f8d3e88dc34d19de27c025e2f5d2d3e6ea726848c0600f9640451d",
     "english": "Yemeni government forces announce thwarting an attack by the Houthi Ansar Allah group east of Al-Jarf",
-    "by": "n8n"
-  },
-  "w5499": {
-    "sourceHash": "97dd4d3d206b428716d68f05fc967b25b74c43a5bc34f28f379c6a300f81fdab",
-    "english": "The Chairman of Sudan's Transitional Sovereignty Council, Abdel Fattah al-Burhan, issued a constitutional decree amending the first article of the Armed Forces Law\n\nThis decree came on December 21, providing for the amendment of the first article of the Sudanese Armed Forces Law.",
-    "by": "n8n"
-  },
-  "2026-12-24-18a9bqj-xhzkv5-248": {
-    "sourceHash": "633c9aa6fc674da9393ef06a5711c5ab3ebd6b5dee387e87e727476645d54565",
-    "english": "Fire set near the home of the Al-Tubasi family in the West Bank village of Jaloud\nReports stated that the setting of the fire came hours after an Israeli army division commander informed the High Court that he felt ashamed of the army's failure to return the family to its home.",
-    "by": "n8n"
-  },
-  "w5600": {
-    "sourceHash": "0954f7bfe22410d64d6b6c5f1c0d599992802b460fec3b635df4ce2ea9d76608",
-    "english": "Israeli government head Gadi Eisenkot affirms to Mossad officials that the pursuit of so-called victory still lies ahead of them\n\nReports indicated that the fronts of the war have not closed and there are achievements on all fronts, but the goals of the wars have not been achieved.",
-    "by": "n8n"
-  },
-  "w5596": {
-    "sourceHash": "0f55ad2d96340c332ae25dfe5027138b364397978a89036da0ec55a82915aa64",
-    "english": "Jordanian Central Bank: Banning banking applications from abroad is a transitional measure to counter cyberattacks\n\nJordan's Central Bank clarified that restricting banking applications from outside the country comes as a temporary measure aimed at dealing with cyberattacks and protecting the financial system.",
     "by": "n8n"
   }
 }
