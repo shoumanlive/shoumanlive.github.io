@@ -299,6 +299,21 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
+  "w5798": {
+    "sourceHash": "e83dd5d3d545f657709784b6c550cbcb1f0a3e1e0591c774239eb654a7a22bab",
+    "english": "Airstrikes hit the Al-Jarf area\n\nAircraft belonging to Israel and the United States carried out airstrikes on the Al-Jarf area.",
+    "by": "n8n"
+  },
+  "w5797": {
+    "sourceHash": "81567b9788e95721a441c294db7c6c8007ba9f4f0a136fe72b2c0d821ab561b2",
+    "english": "Media reports note inconsistency in Israeli Prime Minister Gadi Eisenkot's stance on the term “Jewish majority”\n\nReports said Eisenkot recently criticized the use of the term “Jewish majority,” even though he had used it in earlier statements, and that the term is included in his party’s platform.",
+    "by": "n8n"
+  },
+  "w5796": {
+    "sourceHash": "07e95646b752b3f61b8de8842c860d26875603fe4fea86cef9812ea0e0feda5a",
+    "english": "Ukrainians doubt the value of the temporary Christmas ceasefire with Russia\n\nUkrainian citizens expressed doubts that the short‑term ceasefire would yield tangible results, while voicing hope for a permanent ceasefire. Ukraine and Russia had agreed on three ceasefires, each lasting 48 hours, the first of which went into effect on Wednesday evening local time.",
+    "by": "n8n"
+  },
   "w5777": {
     "sourceHash": "caf94f678fa126e345a3f14987d46b9521994ad31feb6829c2d8469b91f43ef7",
     "english": "6 killed and others injured in initial toll in Jurf al-Nasr area north of Babil province in Iraq\n\nPreliminary sources said the incident occurred in the area, without providing additional details on the nature of the targeting or the responsible party.",
@@ -344,19 +359,9 @@
     "english": "Israeli army shelling hits residential building in al‑Daraj neighbourhood of Gaza city.\n\nReports said the building was struck after it had been evacuated of residents.",
     "by": "n8n"
   },
-  "w5766": {
-    "sourceHash": "a0f2e755e497573fabca9d62930c6cd2c48c693408e8911a409b871a45c64362",
-    "english": "Israeli defence minister claims Washington was a partner in planning military attacks.\n\nDefence minister Israel Katz accused Prime Minister Gadi Eisenkot of endangering Israeli security, asserting that Washington was aware of all details of the military targets. Katz also said the Israeli army was ready to carry out joint strikes, warning that Israel might have to act alone if U.S. support wanes.",
-    "by": "n8n"
-  },
   "w5761": {
     "sourceHash": "2ae6c628819f6ebbf74a3ad3c665c5bc719ad1b2d98d43b5b7e7972e86cb710c",
     "english": "Temporary ceasefire holds in Ukraine despite limited violations under U.S. President Donald Trump.\n\nThe New York Times reported that the first of three short‑holiday truces, brokered by President Donald Trump, has taken effect in Ukraine, with frontlines relatively calm despite some limited field violations, noting that the step has not yet altered the overall picture of the Russia‑Ukraine war.",
-    "by": "n8n"
-  },
-  "w5762": {
-    "sourceHash": "8b50291a33a2b96a6956e753aae143e8ebe0b15f1a80d56152386206fafc9c38",
-    "english": "Three Palestinians martyred and 12 others injured in Israeli army attacks on the Gaza Strip.",
     "by": "n8n"
   },
   "w5754": {
@@ -969,11 +974,6 @@
     "english": "Iran produces drones in massive quantities and reveals underground manufacturing facilities\n\nReports indicated that the Iranian capital, Tehran, has begun producing drones equipped with fiber-optic technology that have contributed to changing the course of military operations in Ukraine, within recently revealed underground facilities.",
     "by": "n8n"
   },
-  "w5552": {
-    "sourceHash": "afc1261b39c3e00d7783de11c381b8e6626ff9e19656a309083e609b58235e5b",
-    "english": "Three people are martyred in an explosion in the Mezzeh area in Syria\n\nReports indicated that the explosion occurred in the Mezzeh area in the Syrian capital, Damascus, resulting in three martyrs.",
-    "by": "n8n"
-  },
   "2026-12-24-mfd5xf-ax3pc5-175": {
     "sourceHash": "086a7012c55cbb079ca0ef7e59aefdb825b16d4c531252a3423a8e20fb93bdac",
     "english": "Two Palestinians are martyred in shelling targeting the Palestinian city of Gaza\n\nReports indicated that shelling by the Israeli army targeted Palestinians in the vicinity of Haidar roundabout, west of Gaza City.",
@@ -1012,26 +1012,6 @@
   "w5430": {
     "sourceHash": "7f952ebed8a89d01e67489384f2e9ac4f316d154be01a62ce05ed5a2ee0f6a88",
     "english": "27 people killed in a suicide attack in northwestern Pakistan",
-    "by": "n8n"
-  },
-  "2026-12-24-85d7a1-w2fnkd-42": {
-    "sourceHash": "e3bc2554dfad3d89b2e5c453724a2014401ef5bad773185dac31e2bfcd399d7b",
-    "english": "Three people are martyred in a car explosion in Damascus\nThe Syrian Ministry of Interior reported the deployment of internal security forces at the site of a taxi explosion in the Mazzeh neighborhood of the Syrian capital, Damascus, under the supervision of the deputy commander of internal security for security affairs in the governorate to secure the site and verify the causes and circumstances of the explosion, amid reports that the death toll from the incident has risen to 3 people.",
-    "by": "n8n"
-  },
-  "2026-12-24-yqtqm2-nb3mni-135": {
-    "sourceHash": "283ff71bd8980b22a0ed43a331daacfb5c67ded162e070c08499626ca04f5846",
-    "english": "Yemeni government forces announce carrying out over 1,100 targeting operations and repelling Houthi attacks in Taiz\n\nYemeni government forces announced they carried out more than 1,100 targeting operations over the past hours, in addition to repelling attacks launched by the Houthi group on the eastern and western fronts in Taiz Governorate.",
-    "by": "n8n"
-  },
-  "2026-12-24-1oqhw07-keb2bp-431": {
-    "sourceHash": "aaffaaefde66ef074b38241e2293413779a7470497e356b62c51ef07fcf1e630",
-    "english": "An infant is martyred by meningitis in the Gaza Strip amid the collapse of the health system\n\nReports stated that an infant was martyred as a result of contracting meningitis in the Gaza Strip, amid the spread of the disease among children under the collapse of the health system and the severe shortage of medicines and medical supplies.",
-    "by": "n8n"
-  },
-  "w5522": {
-    "sourceHash": "f261f63b78f0d0b7d929f3cc51af24be5bd7ac597b3a66bc2c24faee5821f815",
-    "english": "The Shin Bet in Israel announces Iranian efforts to incite citizens and carry out acts of violence in protests\n\nThe Shin Bet spokesman said that Iran is working secretly to incite violence and deepen social polarization against the backdrop of protests in Israel, by publishing inflammatory content online and direct communication with citizens to push them to carry out acts of violence under the cover of a legitimate protest, according to the results of investigations and reports submitted by citizens to the security services.",
     "by": "n8n"
   }
 }
