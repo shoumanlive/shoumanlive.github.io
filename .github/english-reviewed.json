@@ -275,6 +275,26 @@
     "sourceHash": "f2b5209049013a94d56409cb9b932f014e7e94792b8fb212241929ed10a8d5cf",
     "english": "Breaking: Two people injured, one critically, in an Israeli military drone strike in western Gaza City.\n\nReports say the strike targeted a group of Palestinians in the city’s Beach Camp, injuring two people."
   },
+  "w5322": {
+    "sourceHash": "755c9171834774d33f6d73fe8e5a1520475f40ba0e5abf53815d44e2523d08fc",
+    "english": "Breaking: UN Secretary-General Antonio Guterres warns of the worsening humanitarian crisis in Sudan.\n\nGuterres stressed that the ongoing fighting and lethal drone attacks in Sudan are leading to a deterioration of economic conditions and deepening the humanitarian crisis in the country.",
+    "by": "n8n"
+  },
+  "w5318": {
+    "sourceHash": "9e240fcbd85559ec224366ee90a99a5b4538eac94c8c7fa1f49c831a4fd839e5",
+    "english": "Breaking: A child is martyred as an initial toll from an explosion in Ur neighborhood in the Kufa neighborhood area in Iraq.",
+    "by": "n8n"
+  },
+  "w5317": {
+    "sourceHash": "9999d4709b83721ac43f849de41370bbc60bfb84a3c7d64acf8582e76ddd203c",
+    "english": "Breaking: An explosion occurs on the Rusafa side of the Iraqi capital, Baghdad, near the Ur neighborhood area.\n\nInitial reports stated that the sound of an explosion was heard in the mentioned area, with no additional details regarding the nature of the incident or casualties so far.",
+    "by": "n8n"
+  },
+  "2026-12-24-1bki4cn-8x7blf-52": {
+    "sourceHash": "8148ca13e8e2d70366be7324ec595305cca022b284312fda40d8050d50fe55df",
+    "english": "Breaking: The Israeli army shells areas in southern Lebanon.",
+    "by": "n8n"
+  },
   "w5307": {
     "sourceHash": "7d835b5c2d2e2378ab77e1254e82f634f7aa46a334ecf6c61062201fdd7ccb07",
     "english": "Breaking: China accuses the United States of violating WTO rules and demands it fulfill its obligations\n\nThe Chinese Ministry of Commerce accused the United States of practicing the \"arbitrary\" imposition of customs tariffs, considering this to be an abuse by Washington of World Trade Organization rules. This accusation came hours after the United States announced an agreement with China to extend the trade truce between the two countries for six months.",
@@ -988,21 +1008,6 @@
   "w5061": {
     "sourceHash": "2d9840e3ae56668cfb27def056dba3eb5a353a54cda2e4e5630ecd950c526c10",
     "english": "Breaking: Gunfire heard in Jarf al‑Sakhr town in Babil province, Iraq",
-    "by": "n8n"
-  },
-  "2026-12-24-3on86s-1snxq4y-73": {
-    "sourceHash": "42c881978d6cba18aa0e4fcee98939236544d33c142802bae79495e0e42355c0",
-    "english": "Breaking: Intense night clashes erupt between government forces and Houthis north‑west of Taiz, Yemen",
-    "by": "n8n"
-  },
-  "w5057": {
-    "sourceHash": "9fe4f4f3f746c832e31e2ebb7b0325050224b34caa59ed7ec60c9649b560f991",
-    "english": "Two Palestinians martyred in Khan Younis as ceasefire violations continue",
-    "by": "n8n"
-  },
-  "2026-12-24-1yfq0em-mea5v8-239": {
-    "sourceHash": "62c764364d104d6ecb6a8375302fafbc0bd7e8f2063805c270f0f1b327669856",
-    "english": "Breaking: Israeli army carries out massive bomb blast east of Gaza City\n\nReports say two Palestinians were martyred and others injured after Israeli army shelling hit a house in Khan Younis camp in southern Gaza",
     "by": "n8n"
   }
 }
