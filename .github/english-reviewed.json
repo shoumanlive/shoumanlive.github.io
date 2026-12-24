@@ -275,6 +275,16 @@
     "sourceHash": "f2b5209049013a94d56409cb9b932f014e7e94792b8fb212241929ed10a8d5cf",
     "english": "Breaking: Two people injured, one critically, in an Israeli military drone strike in western Gaza City.\n\nReports say the strike targeted a group of Palestinians in the city’s Beach Camp, injuring two people."
   },
+  "2026-12-24-1chcvxa-197omwo-98": {
+    "sourceHash": "8fd20fb363164f7f4dcebdef67c0da414e97834e2eeb2edb0a601c1b43b0f413",
+    "english": "Breaking: Gaza health ministry warns sick children could die within hours at Al-Rantisi hospital\n\nThe warning came after the two main generators stopped working at the hospital located in the Gaza Strip.",
+    "by": "n8n"
+  },
+  "w5135": {
+    "sourceHash": "5d41b3f61560e244a5421739f931d35aeed86be69f361838fccaa6ce514d0065",
+    "english": "Breaking: US fuel prices hit record high since 2000 ahead of holiday season\n\nReuters reported that fuel prices in the US reached this record level ahead of the holiday season.",
+    "by": "n8n"
+  },
   "w5134": {
     "sourceHash": "a3d10c5aa90acb381025b767e52591e5390dfc82de6209e648ae46d1e71ed1c0",
     "english": "Turkish Minister of Transport and Infrastructure announces signing a memorandum of understanding with his Iraqi counterpart detailing the construction and funding of the Development Road project (post)",
@@ -978,41 +988,6 @@
   "w4914": {
     "sourceHash": "716da3d769efd119dd0a7e80b3bd317532e9798ec949b4db9c960e4656f0ef1f",
     "english": "Breaking: Billionaire close to Israel buys influential stake in owner of MS Now network\n\nBillionaire Len Blavatnik, known for his close ties to Israel and pro‑Israeli stance, acquired a stake that gives him roughly one‑third of the voting power in Versant, the owner of the liberal MS Now network, formerly known as MSNBC. Access Industries, owned by Blavatnik, said one of its subsidiaries reached an agreement to purchase the Class B shares previously held by Brian Roberts.",
-    "by": "n8n"
-  },
-  "w4909": {
-    "sourceHash": "3a1c6e557bd8ec72bf80c3687613014d4f2279572e734e7f8ed2ccff546ae1d2",
-    "english": "Breaking: Generators fail at Gaza’s Rantisi Hospital, worsening sick children’s plight\n\nA spokesperson for the Gaza Health Ministry said the main and backup generators at Rantisi Hospital have stopped working, forcing medical staff to disconnect heating devices from sick children amid cold weather.",
-    "by": "n8n"
-  },
-  "w4910": {
-    "sourceHash": "07b2443f5ed06d153190f2df05601e4b029592a73547da4581e2f020e2f94736",
-    "english": "Breaking: Widespread calls on social media to boycott Azrael commercial centers in Israel\n\nThe calls come amid a dispute between the centers’ management and Rafid company, after the firm refused to allow opposition leader Benjamin Netanyahu to deliver a speech from its headquarters balcony.",
-    "by": "n8n"
-  },
-  "2026-12-23-olyr1q-h5dcqo-49": {
-    "sourceHash": "4045f63ac8d63e5f695c4602495342c5558f0c07d27765a7720be32c426481d1",
-    "english": "Breaking: Drone attack in Yemen's Dhamar governorate",
-    "by": "n8n"
-  },
-  "2026-12-23-1iaz968-1w65g04-52": {
-    "sourceHash": "5d0303953848bc947df878eaad712248db719429ebfd5895bc145b2440fc3d68",
-    "english": "Breaking: Airstrike targets Yemen's capital Sana'a\n\nReports said an airstrike carried out by the Saudi-led coalition hit areas in the Yemeni capital Sana'a.",
-    "by": "n8n"
-  },
-  "w4903": {
-    "sourceHash": "af2e0f8ff27cd194ac2f1ec15d80606826a0d38e3f912e58012e3f6ba97f5503",
-    "english": "Breaking: Rabbi Ori Cohen arrested in Israel over incitement statements\n\nIsraeli police arrested Rabbi Ori Cohen from the city of Harish, after calls he made during a conversation demanding \"ignite the state\", noting the need for protests to intensify.",
-    "by": "n8n"
-  },
-  "2026-12-23-pxvwmx-s0uvql-55": {
-    "sourceHash": "6978f628f465057f3d915772135136e7a19d530be5f8f1a9c9aa69ad78a56708",
-    "english": "Breaking: Houthi group announces air strike on Al-Makha port in Yemen's Taiz governorate\n\nHouthi-affiliated media reported that a strike hit the port, while other sources said the group was conducting field movements in the city of Taiz.",
-    "by": "n8n"
-  },
-  "w4898": {
-    "sourceHash": "3dc78b4b717ba9e1a4a9a6955f7055c39670a2d2f56ef7d9bf653af88d385d73",
-    "english": "Breaking: Swarm of drones flies over Yemen's capital Sana'a",
     "by": "n8n"
   }
 }
