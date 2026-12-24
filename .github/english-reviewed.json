@@ -299,6 +299,26 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
+  "w5568": {
+    "sourceHash": "1db451661b89f78bc5115ab9b0995c7769b0c5f242eaaf106e8ae81f04c5603a",
+    "english": "Fire rises at a Saudi gas plant following an attack.\n\nReports indicated that flames broke out at Saudi Aramco's Shadqam gas plant in eastern Saudi Arabia, as a result of it being targeted by Yemeni forces.",
+    "by": "n8n"
+  },
+  "w5550": {
+    "sourceHash": "ac722946f1c08bec21f2e13d5d2e29936384123f9bfdbfca08c278c4665bd87f",
+    "english": "An anticipated meeting in Tel Aviv brings together the Israeli prime minister and the opposition leader.\n\nIsrael's broadcasting authority reported that the scheduled session between Israeli Prime Minister Gadi Eisenkot and opposition leader Benjamin Netanyahu comes following Eisenkot's meeting with US President Donald Trump.",
+    "by": "n8n"
+  },
+  "w5540": {
+    "sourceHash": "6fa9ee8ecd3c368719b131f1e2e6218426d0343bfaa1cafa07880cdb54abe063",
+    "english": "Israeli Prime Minister Gadi Eisenkot summons Benjamin Netanyahu for a security briefing",
+    "by": "n8n"
+  },
+  "w5539": {
+    "sourceHash": "70e0277070fe256a95c15b6abf07d17e38a4919e0a80cd863a6f037ba286b53a",
+    "english": "Espionage devices seized inside a hospital in Gaza City.\n\nA resistance security official reported the seizure of espionage devices inside a Gaza City hospital, noting that the Israeli army aimed through them to monitor the movement of citizens in preparation for targeting them. The official explained that the discovery of the devices came following a report from a citizen about a suspicious object inside the hospital, which the Israeli army had previously stormed, warning residents against tampering with suspicious objects due to the possibility that they contain explosive materials.",
+    "by": "n8n"
+  },
   "2026-12-24-9o7nnl-1japtat-244": {
     "sourceHash": "8e544e51a62a6010258d2f1ab31bcb9ea9dd158050192ab85de9a4fd49b3439f",
     "english": "Iran produces drones in massive quantities and reveals underground manufacturing facilities\n\nReports indicated that the Iranian capital, Tehran, has begun producing drones equipped with fiber-optic technology that have contributed to changing the course of military operations in Ukraine, within recently revealed underground facilities.",
@@ -394,19 +414,9 @@
     "english": "The Wall Street Journal reported that US President Donald Trump is studying options including the assassination of the Cuban president\n\nThe newspaper reported that these options under discussion also include targeting those around the Cuban president.",
     "by": "n8n"
   },
-  "2026-12-24-15p76h5-qmapjn-93": {
-    "sourceHash": "9627303ceed7f29ffa788165ad87b9b20a51e70813dd3bdfb4b635f1e5456df1",
-    "english": "An Israeli army airstrike targets Al-Mina Street west of Gaza City\n\nThe strike has wounded a number of Palestinians.",
-    "by": "n8n"
-  },
   "w5503": {
     "sourceHash": "a762c98e3dbdc898d581caa9ae0c73da6ef0504cabf6e6a868c8bb39b1adc356",
     "english": "Israeli government minister Meir Porush announces his refusal to participate in the current government\n\nMinister Meir Porush stressed that his vote against forming the government came in compliance with the directives of the Council of Torah Sages, emphasizing that any future steps he takes will be subject to the same reference. Porush explained that he is not seeking to hold any ministerial position, pointing out that his position is linked to the need to resolve the status of religious school students, and affirming that he is not seeking to establish personal relations with Israeli Prime Minister Gadi Eisenkot, opposition leader Benjamin Netanyahu, or Yair Lapid.",
-    "by": "n8n"
-  },
-  "2026-12-24-7vkvyt-14ttmqv-987": {
-    "sourceHash": "71cad9005947c51dc2b68a4b22b07eb99526c23bce3b915be413d81278897da2",
-    "english": "Syrian Ministry of Defense plans to increase financial allocations for families of martyrs and wounded soldiers\n\nThe Syrian Ministry of Defense announced on Thursday that it intends to \"increase the financial allocations for families of martyrs and wounded soldiers\" during the first quarter of 2027, as part of its plan for the next year, pointing out that it is working to complete the tabulation of beneficiary data and expand the scope of care.\n\nThe Director of General Administration at the ministry, Hussein al-Talib, said that work on preparing the plan to increase allocations began several months ago, explaining that the ministry oversees \"the care of more than 30,000 families of military martyrs who died during the years of the revolution.\"\n\nHe added that the ministry intends to \"soon launch an electronic application to complete the tabulation of the data of the families of martyrs and wounded\" whom it has been unable to reach, and to enable the registration of their data and complete the procedures for including them in care, including those who could not be reached after the dissolution of the military factions.\n\nRegarding the wounded, al-Talib explained that the Directorate of Wounded and Injured Affairs is following up on the conditions of wounded soldiers in various governorates, and providing them with medical and financial care in accordance with approved medical standards, stating that injuries are classified into 19 categories according to their type and degree.\n\nHe pointed out that the number of wounded soldiers covered by care and financial sponsorship has exceeded 13,200 wounded.",
     "by": "n8n"
   },
   "w5495": {
@@ -1017,16 +1027,6 @@
   "w5292": {
     "sourceHash": "b3bf6112397bd9d9fd7e807e43a3ad2349b0ed85feead88562b3016d8e625963",
     "english": "Sharp disagreements between Israeli police leadership and Internal Security Minister Yair Golan\n\nMaariv newspaper reported a confrontation at the top of the police hierarchy, where senior officials attacked Minister Yair Golan against the backdrop of his dismissal of the police spokesman during a live broadcast on Channel 12, describing this as \"settling scores\".",
-    "by": "n8n"
-  },
-  "w5294": {
-    "sourceHash": "118df9972b292cc691194a39d903eea2b3c765fb34708a74ec688b747a46a17b",
-    "english": "Palestinian youths wearing Santa Claus costumes perform parkour displays among the rubble of destroyed buildings in Gaza City\n\nThis comes in light of the ongoing war waged by Israel on the Gaza Strip, amid widespread destruction that has hit the infrastructure and homes.",
-    "by": "n8n"
-  },
-  "w5296": {
-    "sourceHash": "76bfbf619e8fe930f89e7c5a96ead776ae8f53ffea5e385d85b50a019ebc6e5a",
-    "english": "China's restrictions on the export of small jet engines hinder the Ukrainian war effort\n\nReports stated that Beijing's tightening of restrictions on the export of these engines last November led to supply difficulties for drone manufacturers in Ukraine, while Russia continues to obtain engines in large quantities. The reports indicated that limited domestic production capacity in Ukraine has further complicated efforts to counter Russian aircraft powered by jet engines.",
     "by": "n8n"
   }
 }
