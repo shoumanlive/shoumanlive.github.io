@@ -275,6 +275,46 @@
     "sourceHash": "f2b5209049013a94d56409cb9b932f014e7e94792b8fb212241929ed10a8d5cf",
     "english": "Breaking: Two people injured, one critically, in an Israeli military drone strike in western Gaza City.\n\nReports say the strike targeted a group of Palestinians in the city’s Beach Camp, injuring two people."
   },
+  "w5229": {
+    "sourceHash": "08796ade8aa25815a438d6875283f69cd299df92869e3f3d1d82dae94f1db8d7",
+    "english": "Breaking: US authorities close an investigation against a cafe that refused to host a pro-Israel US lawmaker\n\nAuthorities in the United States have closed an investigation opened against a cafe that refused to provide services to a US lawmaker due to his positions supporting Israel.",
+    "by": "n8n"
+  },
+  "w5225": {
+    "sourceHash": "ff95af8a432210c01903c3ad54ae75eae3d36421c0030995744d5cdf8c4c09d0",
+    "english": "Breaking: Lebanese Hezbollah announces the suspension of popular movements in Lebanon on Thursday and Friday\n\nThe party announced the suspension of all protest movements carried out by its supporters in Beirut and areas of eastern and southern Lebanon, on the occasion of Christmas, to be resumed after the end of the occasion. In a statement, the party called on the Lebanese authorities to review their calculations and decisions regarding referring the file of the Dahr al-Baidar explosives case to the Judicial Council.",
+    "by": "n8n"
+  },
+  "w5226": {
+    "sourceHash": "add901b5bbfbbcc07e9cf1261910d95031bbb5b7569e30427da6fe70735103f1",
+    "english": "Breaking: Christians in Bethlehem in the occupied West Bank fear for their future amid regional tensions\n\nReports indicated that pilgrim numbers in the city, which is considered the birthplace of Jesus Christ, remain scarce amid deteriorating security conditions in the Middle East, prompting many local Christians to consider leaving the city.",
+    "by": "n8n"
+  },
+  "w5227": {
+    "sourceHash": "3d27c0703aeb51359c305d5e0d30db6e95a9b76daf18eef877754d5fa29c00b0",
+    "english": "Breaking: A photojournalist was assaulted while documenting violations in the West Bank\n\nThe Washington Post reported that photojournalist Heidi Levine was assaulted while working to document the violence and land seizures carried out by Israeli settlers in the West Bank during 2026.",
+    "by": "n8n"
+  },
+  "w5219": {
+    "sourceHash": "d5a1e6fdc0489b2711dff53ef489ad37354ab7121d9b78d6ecab9a27faa4e253",
+    "english": "Breaking: The US Department of Treasury lifts foreign currency dealing restrictions on three Iraqi banks\n\nThe US Department of Treasury announced the lifting of restrictions on foreign currency dealings, excluding the dollar, for the Iraqi Investment Bank, the Mosul Bank, and the Arab Bank.",
+    "by": "n8n"
+  },
+  "w5220": {
+    "sourceHash": "0528e32151d373aaf99e83a0e654148d3ee5f1f7b55081c58caa5dee0e9d4998",
+    "english": "Breaking: The UAE condemned the attack targeting a natural gas tanker belonging to Qatar Gas Transport Company",
+    "by": "n8n"
+  },
+  "w5222": {
+    "sourceHash": "982f72f5260432910ad8202ad6f0ab5b9fe18bca8a8badfb5f7de48c5b017777",
+    "english": "Breaking: Argentine President Javier Milei accuses protesters from foreign countries of infiltrating protests in his country\n\nArgentine President Javier Milei affirmed that a number of demonstrations witnessed in the country were infiltrated by people who came from other countries, pointing in his statements to Venezuela, Cuba, Brazil, Chile, and Bolivia.",
+    "by": "n8n"
+  },
+  "w5223": {
+    "sourceHash": "1401a84204366f9ce0bcaa915eb8f2d6adf32b4def09b52fe8797cf0477a9a41",
+    "english": "Breaking: Argentine President Javier Milei describes former Argentine President Juan Peron as a fascist\n\nIn statements, Argentine President Javier Milei accused former President Juan Peron of adopting fascism and training his followers on it, claiming that he granted asylum to Nazis in Argentina.",
+    "by": "n8n"
+  },
   "2026-12-24-qmpa8p-unf93f-29": {
     "sourceHash": "2d9fddf20331904a5c4c0ecdfb374ad03f6cfbf7adb673c838d3f1f53347826a",
     "english": "Breaking: An explosion sound shakes Gaza City.",
@@ -953,36 +993,6 @@
   "2026-12-24-1ab8y78-am4568-171": {
     "sourceHash": "2440a1665193b8475be75d35f52a3b5bb7e7f96137b8f78af7b4852fbb82fe6a",
     "english": "Breaking: Israeli forces arrest six Palestinians during raid on Qabatiya, south of Jenin\n\nThe detainees are: Alaa Al-Thuma, Hamoudi Al-Umr Al-Kindi, Youssef Ziad Abu Oda, Husni Abdul Sattar Al-Sahu, Wajih Nazzal, and Muhammad Jamal Abu Halala.",
-    "by": "n8n"
-  },
-  "2026-12-24-1fxkcoh-eswiz3-522": {
-    "sourceHash": "d1c36f41164e4ae9ade89d6b1385430411838cb00140bdee02df0147b781afc2",
-    "english": "Breaking: Houthi military spokesperson says three attacks carried out against Saudi targets\n\nThe spokesperson said the operations hit Power Plant No. 10 in Riyadh, the distillation tower at the Yanbu refinery, and the Riyadh refinery, noting the attacks were in response to Saudi airstrikes in Yemen.",
-    "by": "n8n"
-  },
-  "2026-12-24-tk0d9j-5gb3et-279": {
-    "sourceHash": "ef05c5d26d9641edc70eb35fd3ec55efd3afd1119490bda51a52a4606b083a29",
-    "english": "Breaking: Maintenance worker Attia Abu Awad martyred by Israeli fire in Gaza City\n\nAbu Awad was killed while on his way to work at Al-Shifa Hospital in Gaza City.",
-    "by": "n8n"
-  },
-  "2026-12-23-19e06yf-hzpw91-133": {
-    "sourceHash": "79131b7e9d52ad02166ee62cc7a0972cf254c9a95d0be881e35fdbac6d8b3b2a",
-    "english": "Breaking: Russian strike on Kyiv kills five\n\nThe attack occurred hours before the holiday ceasefire came into effect.",
-    "by": "n8n"
-  },
-  "2026-12-23-lxbw0q-17np428-267": {
-    "sourceHash": "afb5552fbb352bd7a935328f56d79b505af97d123e6a87dac267c0506a71d01c",
-    "english": "Breaking: Israeli police arrest young man after he crashes into a tree following a traffic stop in Kafr Manda\n\nVideo footage shows Israeli police officers stopping a young man riding a motorcycle in the town of Kafr Manda, after which he collided with a tree and was subsequently arrested for reasons not yet disclosed.",
-    "by": "n8n"
-  },
-  "2026-12-24-wwfvbm-13wwwd8-665": {
-    "sourceHash": "83f5b8124ff8dfd7875ca5e61fa7e6c26ad2461f67180a77c83ad19e28b321fb",
-    "english": "Breaking: Iran threatens to respond to assassinations of chemical industry officials and Revolutionary Guard members\n\nDefense Ministry spokesperson Reza Talaei said Iran is determined to punish those involved in the killing of a chemical industry official west of Tehran, and the death of three Revolutionary Guard members in a US strike in southern Iraq. Meanwhile, Israeli Prime Minister Gadi Eisenkot warned Iran of a “high price” if it uses non‑conventional weapons, noting his agreement with US President Donald Trump to oppose the development of chemical weapons, while Trump said there is no “immediate plan” for military action.",
-    "by": "n8n"
-  },
-  "2026-12-24-1qj4cjd-1cpvdz1-46": {
-    "sourceHash": "7daca53337fcf1161481c1f829bcaae1a550c71f129525241ade3ac037e54bd4",
-    "english": "Breaking: Airstrike targets Qa‘ al‑Qaydi area in Sanhan district, Sana’a governorate, Yemen\n\nReports say the strike was carried out by the Saudi‑led coalition, with no further details on casualties.",
     "by": "n8n"
   }
 }
