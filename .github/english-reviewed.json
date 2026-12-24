@@ -275,6 +275,16 @@
     "sourceHash": "f2b5209049013a94d56409cb9b932f014e7e94792b8fb212241929ed10a8d5cf",
     "english": "Breaking: Two people injured, one critically, in an Israeli military drone strike in western Gaza City.\n\nReports say the strike targeted a group of Palestinians in the city’s Beach Camp, injuring two people."
   },
+  "w5030": {
+    "sourceHash": "37e9a1ae33a1f2aa4a8a06f94aa17aaef285a4e1e4d2f6a7464744fb6b857e7b",
+    "english": "Breaking: China hints at possible restriction of precious metal exports amid trade tensions with the United States\n\nThe move comes amid what was described as a fragile trade truce between Washington and Beijing.",
+    "by": "n8n"
+  },
+  "w5028": {
+    "sourceHash": "b981619bb02b4f973a93220b7672dbe1c62d25d8e4ebc7c3434cdad021af1da6",
+    "english": "Breaking: Wall Street Journal cites sources: Trump sought new options including military operations to bring political and economic change in Cuba",
+    "by": "n8n"
+  },
   "w5025": {
     "sourceHash": "cd6b408b53c98eacd69ebf137c82b3146b9e15181b8820e9a0cf452f21bdb063",
     "english": "Breaking: U.S. federal judge rejects lawsuit to block construction of Donald Trump presidential library in Miami\n\nA federal judge in Florida dismissed the suit that sought to stop a 47‑story skyscraper in downtown Miami, finding that the plaintiffs lack standing to challenge the project and that their arguments were based on speculation.",
@@ -1008,11 +1018,6 @@
   "x-2135791637536416100": {
     "sourceHash": "845a922ac5e08119f7a7635b6f4099cef133eb829851cbcb8cc27077bff7af47",
     "english": "Breaking: Palestinian woman Amaal al-Rifi released after 60 days in captivity\n\nAmaal al-Rifi, a Palestinian captive taken from the Rafah crossing while returning, suffers from advanced-stage cancer.\n\nShe was released a short time ago after more than 60 days of abduction, in exchange for headphones.",
-    "by": "n8n"
-  },
-  "2026-12-23-9yqu99-1mujotx-60": {
-    "sourceHash": "90a7ab7734c834e3637fd93710167fb318426f1463988d04369297947eb6bcde",
-    "english": "Breaking: Ship attacked in the Strait of Hormuz, smoke plumes rise\n\nCirculating footage shows a ship under attack in the Strait of Hormuz, with columns of smoke seen rising from its hull.",
     "by": "n8n"
   }
 }
