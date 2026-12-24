@@ -275,6 +275,11 @@
     "sourceHash": "f2b5209049013a94d56409cb9b932f014e7e94792b8fb212241929ed10a8d5cf",
     "english": "Breaking: Two people injured, one critically, in an Israeli military drone strike in western Gaza City.\n\nReports say the strike targeted a group of Palestinians in the city’s Beach Camp, injuring two people."
   },
+  "w5134": {
+    "sourceHash": "a3d10c5aa90acb381025b767e52591e5390dfc82de6209e648ae46d1e71ed1c0",
+    "english": "Turkish Minister of Transport and Infrastructure announces signing a memorandum of understanding with his Iraqi counterpart detailing the construction and funding of the Development Road project (post)",
+    "by": "n8n"
+  },
   "w5130": {
     "sourceHash": "2254616157c4c8b8f3ef51843c9acdc5bd089f0a3046e7b901bfc9bec23be47e",
     "english": "Breaking: Russian military escalation precedes holiday ceasefire in Ukraine\n\nRussian forces launched strikes in Ukraine that caused casualties and damage to infrastructure, while Kyiv continues to insist on a ceasefire until Jan. 8 and pushes for negotiations before it ends.",
@@ -1008,16 +1013,6 @@
   "w4898": {
     "sourceHash": "3dc78b4b717ba9e1a4a9a6955f7055c39670a2d2f56ef7d9bf653af88d385d73",
     "english": "Breaking: Swarm of drones flies over Yemen's capital Sana'a",
-    "by": "n8n"
-  },
-  "2026-12-23-1h5997h-1fwzanf-39": {
-    "sourceHash": "e2290a79e26d326470c7e4bebf1d122dd1bc1d47e2fd00a2ccc1a9592ce45df4",
-    "english": "Breaking: Renewed bombing of Al-Makha port in Yemen's Taiz governorate\n\nReports say Al-Makha port, located in western Yemen, was hit by new bombing.",
-    "by": "n8n"
-  },
-  "w4894": {
-    "sourceHash": "a0bc02b1168f16b22edbcc098c87f8ac445dd45f63b88baf103a4617f83a615a",
-    "english": "Breaking: Protesters gather in Berlin in solidarity with Gaza civilians\n\nOn Wednesday evening, demonstrators assembled on Karl Marx Street in the Neukölln district of Berlin, raising Palestinian flags and lighting candles in solidarity with civilians in the Gaza Strip.",
     "by": "n8n"
   }
 }
