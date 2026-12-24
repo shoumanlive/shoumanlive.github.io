@@ -275,6 +275,16 @@
     "sourceHash": "f2b5209049013a94d56409cb9b932f014e7e94792b8fb212241929ed10a8d5cf",
     "english": "Breaking: Two people injured, one critically, in an Israeli military drone strike in western Gaza City.\n\nReports say the strike targeted a group of Palestinians in the city’s Beach Camp, injuring two people."
   },
+  "2026-12-24-1ncnnxk-txznfy-88": {
+    "sourceHash": "9f584cae9e09e37b1bd561e3dded6dad6a515e70f526ef4ad48826ead9a9bbfe",
+    "english": "Breaking: Renewed artillery shelling targets the eastern areas of the Zeitoun and Tuffah neighborhoods in Gaza City",
+    "by": "n8n"
+  },
+  "2026-12-24-1nntzu-t2qg6m-79": {
+    "sourceHash": "06278b11aa7f78fe05a301aa2e66c985e01be2a64371b24d816ac2682ced4321",
+    "english": "Breaking: Six Palestinians were martyred and 18 others wounded in the Gaza Strip over the past 24 hours\n\nThe Gaza Ministry of Health announced the arrival of the martyrs and the wounded to the hospitals of the Strip as a result of the ongoing bombardment",
+    "by": "n8n"
+  },
   "w5255": {
     "sourceHash": "78b88b485c5b45286a32a6864f97cd38ea270664db724119588d43a1ffffd038",
     "english": "Breaking: Injuries reported in attack targeting two tankers off Oman's coast\n\nUnited Kingdom Maritime Trade Operations reported that a tanker was struck by an unidentified projectile while anchored 22 nautical miles north of Sohar in Oman, resulting in injuries among the ship's crew. The authority also stated that another tanker was struck by an unknown projectile while anchored off the Omani town of Shinas, confirming that its crew is safe and no personnel have been reported missing.",
@@ -958,61 +968,6 @@
   "w5018": {
     "sourceHash": "2b9ae45512f9fd0b9994dabca06655fe16eeae2daa1ffb6444126d77f7956c9a",
     "english": "Breaking: Morocco Telecom signs agreement to merge its unit in Benin to become the country's largest telecom operator\n\nThe Moroccan group is preparing to acquire a local company in Benin and merge it with its unit \"Moov Africa Benin\", to hold 61% of the new entity. The deal, which is still awaiting regulatory approvals, aims to expand the group's activities in fixed‑line services, fiber optics and mobile financial services.",
-    "by": "n8n"
-  },
-  "w5020": {
-    "sourceHash": "96a9d7981c67649e8fe9a42b1028f1ac99522609dc95b8fc279df641765cd611",
-    "english": "Breaking: Syrian Justice Ministry releases video of sentencing of former military police chief\n\nThe Syrian Justice Ministry on Wednesday posted a video documenting the moment the judicial sentence was pronounced against Major General Akram Saloum al‑Abdullah, who served as the commander of the military police during the tenure of former Syrian President Bashar al‑Assad.",
-    "by": "n8n"
-  },
-  "2026-12-24-jlbchg-111p0vw-124": {
-    "sourceHash": "538130011c8fc8092f42df4d3b0a4173750c78e6e6d196883bf9c8331fce6a15",
-    "english": "Breaking: Air traffic halted at Dammam International Airport in Saudi Arabia\n\nThe Yemeni armed forces announced that they targeted the airport, causing it to be taken out of service and all flights to be suspended.",
-    "by": "n8n"
-  },
-  "w5019": {
-    "sourceHash": "ae486639da84a0ca6fb78254dfaf6cab14c39677cb6c6196728edeff0927c0c9",
-    "english": "Breaking: Sharp clash between two senior officials at President Donald Trump's Mar-a-Lago resort\n\nThe confrontation erupted between two senior officials inside the president's resort in Florida, according to Politico, citing five informed sources.",
-    "by": "n8n"
-  },
-  "w5017": {
-    "sourceHash": "da98ffb9e18220520fbee8b10857282f6b3be04ae19f9f27ab6bbf8992f545a5",
-    "english": "Breaking: President Donald Trump signs agriculture law and adds anti‑fraud executive order\n\nPresident Donald Trump signed a new agriculture law and attached an executive order aimed at strengthening anti‑fraud measures in food‑voucher programs, while expressing his desire to negotiate with Democrats on related policies.",
-    "by": "n8n"
-  },
-  "2026-12-24-19r5a9d-1xr44q1-82": {
-    "sourceHash": "1a0fa31dfb99c769c5e9d4bcb0d3c5c4bc8ae5b0cb9e57bf0f4d8259159bcf08",
-    "english": "Breaking: Palestinian man and his wife martyred, children injured in Israeli strike on a home in Khan Younis camp\n\nMedical sources at Nasser Hospital reported that a Palestinian man and his wife were martyred and their children injured after a strike hit a house in the Khan Younis camp.",
-    "by": "n8n"
-  },
-  "w5012": {
-    "sourceHash": "5115e09d69f9daf9d650d09311f10c1a18b35f3c987578fbb44e713dd139cf55",
-    "english": "Breaking: Leaks circulate about US plan against Iran within 10 days, US Secretary of Defense responds\n\nAmerican commentator Tucker Carlson published what he described as leaks from a meeting between US Secretary of Defense Pete Hegseth and Israeli Prime Minister Gadi Eisenkot in Washington, concerning a plan to be implemented against Iran over the next ten days.",
-    "by": "n8n"
-  },
-  "w5014": {
-    "sourceHash": "49aa8d5d2a3ecc13fc206b3e02619b5984761840815563860b2fa1401271c677",
-    "english": "Breaking: Saudi-led coalition says it intercepted a missile launched by the Houthis",
-    "by": "n8n"
-  },
-  "2026-12-24-1d659va-1xohqog-204": {
-    "sourceHash": "e5507d834208d6b0462e82f869e962b1a873459fbb056e592775014df7eb97be",
-    "english": "Breaking: Iraq faces mounting pressure amid rising US‑Iran tensions\n\nThe Wall Street Journal reported that US pressure on Tehran, together with Iranian attacks on anchored ships, puts Iraqi leaders in a difficult position in their efforts to disarm armed factions inside the country.",
-    "by": "n8n"
-  },
-  "w5013": {
-    "sourceHash": "fb1bfe87c44093ae3f2ea0364d38d151bf459213139653909dad71de406be0f8",
-    "english": "Breaking: Thousands of students protest in Seoul against removal of Supreme Court chief\n\nProtest marches involving students from various universities took place in Seoul on Wednesday, expressing their opposition to the South Korean parliament's decision to remove Supreme Court chief \"Cho Hee‑de\". They called for preserving judicial independence and the separation of powers. The parliament had approved a motion to dismiss the chief on Dec. 10, a move that sparked widespread political and legal controversy in the country.",
-    "by": "n8n"
-  },
-  "w5010": {
-    "sourceHash": "58b2cd012217faf1644e770544d424c0f52d69179f3a98437aceffd5f40a76b1",
-    "english": "Breaking: Cuban deputy prime minister emerges as potential leader amid pressure from US President Donald Trump's administration\n\nThe New York Times reported that Cuban deputy prime minister Oscar Perez Oliva has begun playing a pivotal role in the country, amid efforts by US President Donald Trump's administration to pressure Cuba to change its leadership, with him being pushed as a possible candidate to assume power in the future.",
-    "by": "n8n"
-  },
-  "w5006": {
-    "sourceHash": "1b8f974e3c9f75b76e6275d9a4191a46e9c95ee101ac37c58e6b7592dc5d9371",
-    "english": "Breaking: US President Donald Trump says the Federal Reserve is the biggest economic problem for the United States\n\nPresident Donald Trump said on the platform \"Truth Social\" that the problem facing his country is not China but the Federal Reserve's monetary policies and its excessive raising of interest rates. Trump called for interest rates to be lowered to the lowest in the world, noting that this would enable the United States to reduce its debt and costs quickly.",
     "by": "n8n"
   }
 }
