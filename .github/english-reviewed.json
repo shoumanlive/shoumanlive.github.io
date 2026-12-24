@@ -275,6 +275,11 @@
     "sourceHash": "f2b5209049013a94d56409cb9b932f014e7e94792b8fb212241929ed10a8d5cf",
     "english": "Breaking: Two people injured, one critically, in an Israeli military drone strike in western Gaza City.\n\nReports say the strike targeted a group of Palestinians in the city’s Beach Camp, injuring two people."
   },
+  "2026-12-24-1vxn5o8-1ng83a8-66": {
+    "sourceHash": "990a94d7eee8c208f61e95369e204a7232ec73c998baa01a2b7415efc94a86ba",
+    "english": "Breaking: Settlers attack Palestinian homes and burn vehicle in southern Hebron, West Bank\n\nLocal sources said a group of settlers launched an attack targeting Palestinian homes in the area, resulting in a vehicle being set on fire and damage to residents' property.",
+    "by": "n8n"
+  },
   "w5124": {
     "sourceHash": "99e2afd864a7775007fa4b1451092512993ee625e7bf6805e6b4a59c53804ed9",
     "english": "Breaking: Afghan government says it targeted a Pakistani intelligence facility in north‑west Pakistan\n\nThe Afghan government announced it launched attacks that hit what it described as a Pakistani intelligence facility in the north‑west of the country, saying dozens were killed and injured, in response to attacks carried out by Pakistan yesterday, Wednesday, in eastern Afghanistan.",
@@ -993,31 +998,6 @@
   "w4896": {
     "sourceHash": "972b67386b73cc5a7e138df436c95dd464110ab4ea028b40387159e73d6cd263",
     "english": "Breaking: Clashes and exchange of fire erupt in Yemen's city of Taiz\n\nIntense clashes and shelling broke out between Yemeni government forces and Saudi‑led coalition loyalist troops at the air‑defence sites, the airport, the dam, and 30th Street in Taiz.",
-    "by": "n8n"
-  },
-  "2026-12-23-1ppjm7y-1k3shas-69": {
-    "sourceHash": "64b5dc0194cb839705a829a115cb98fb9e23ecd4d75ef616bc85a5c12a1144af",
-    "english": "Breaking: Fire breaks out on vessel near Khorfakkan port in the UAE\n\nThe ship caught fire after being targeted near the Khorfakkan anchorage in the United Arab Emirates.",
-    "by": "n8n"
-  },
-  "w4887": {
-    "sourceHash": "a7aa29595fd30986351222a0e86414ae1d0f9444f9371aea9896cd7cad90db3f",
-    "english": "Breaking: Trump administration extends trade truce with China until July 2027\n\nThe Washington Post reported that the U.S. administration has decided to extend the commercial truce with China until July 10, 2027, after it was set to expire in January.",
-    "by": "n8n"
-  },
-  "w4884": {
-    "sourceHash": "0dd1f5351275adfff243e473f7238c8c0a9289647dc1fe7299a1af003f9811f4",
-    "english": "Breaking: Two explosions heard northwest of Yemen's capital Sana'a\n\nGround‑to‑air missiles were fired in Sana'a in an attempt to intercept several suicide drones flying over the city.",
-    "by": "n8n"
-  },
-  "w4878": {
-    "sourceHash": "86fa4858d0420ac6e6a19051562cb5448756069dc2182a5fe79547af5d62f0a3",
-    "english": "Breaking: International Peace Council official announces deployment of international force in Gaza by next February\nSenior adviser to the council, Grunbaum, explained that the plan includes a concrete timetable for the diplomatic track, emphasizing the need to disarm Hamas.",
-    "by": "n8n"
-  },
-  "w4880": {
-    "sourceHash": "47abed1636ac6fbfd8c9ef09c2f1e47f38db1c007682efe0bc96f7056456740f",
-    "english": "Breaking: Israeli Defense Minister Avigdor Lieberman seeks to launch trial proceedings against opposition leader Benjamin Netanyahu\nThe move comes after Netanyahu issued an order to strike Iran one day before the new Israeli government was approved.",
     "by": "n8n"
   }
 }
