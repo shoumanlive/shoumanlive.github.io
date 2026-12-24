@@ -275,6 +275,36 @@
     "sourceHash": "f2b5209049013a94d56409cb9b932f014e7e94792b8fb212241929ed10a8d5cf",
     "english": "Breaking: Two people injured, one critically, in an Israeli military drone strike in western Gaza City.\n\nReports say the strike targeted a group of Palestinians in the city’s Beach Camp, injuring two people."
   },
+  "w5124": {
+    "sourceHash": "99e2afd864a7775007fa4b1451092512993ee625e7bf6805e6b4a59c53804ed9",
+    "english": "Breaking: Afghan government says it targeted a Pakistani intelligence facility in north‑west Pakistan\n\nThe Afghan government announced it launched attacks that hit what it described as a Pakistani intelligence facility in the north‑west of the country, saying dozens were killed and injured, in response to attacks carried out by Pakistan yesterday, Wednesday, in eastern Afghanistan.",
+    "by": "n8n"
+  },
+  "w5122": {
+    "sourceHash": "25dba08bb455eaf87c4310dd644cd4618f2a93c1ec152e53ea93df945b45a3df",
+    "english": "Copper rises on supply worries and extension of US‑China trade truce\n\nCopper prices rose on Thursday after Chile ordered the continued shutdown of one of its major copper mines until safety requirements are met.",
+    "by": "n8n"
+  },
+  "2026-12-24-1li5eb0-1san4p4-70": {
+    "sourceHash": "c4ce788c5c996af87cd51cc29a4317391eaa200aefb25f15b11d1ebd9c8861af",
+    "english": "Breaking: Israeli army says a Hamas naval unit company commander was martyred in Gaza",
+    "by": "n8n"
+  },
+  "2026-12-24-1ae79sq-9zezvc-67": {
+    "sourceHash": "4b8386aaf58c67caa5bedacd611bbb502d693808ce3d2ffe6503ab53df9e9aa0",
+    "english": "Breaking: One person martyred and four injured after an oil tanker was targeted off Oman's coast",
+    "by": "n8n"
+  },
+  "w5100": {
+    "sourceHash": "32aadd7789cd82a875f86534301d7797d7d1803b9aeda39e7eeca7d05a7d443a",
+    "english": "Breaking: Protesters gather in Berlin to demand freedom and justice for Palestinians\n\nDemonstrators assembled on Karl Marx Street in the German capital Berlin on December 23, 2026, carrying Palestinian flags and candles, to call for freedom, justice and dignity for the Palestinian people.",
+    "by": "n8n"
+  },
+  "w5105": {
+    "sourceHash": "2983259d9bfe8e8385b1fb305afd6eb6baf368767d54ddcf54a30240215d15dd",
+    "english": "Breaking: Israeli army plans to cut forces in Gaza and restructure operational command\n\nThe Hebrew broadcasting authority reported that the Israeli army will reduce its forces in the Gaza Strip, with Brigade 401 withdrawing in the first phase and Division 162, which was responsible for the north of the sector, departing, while Gaza Division (143) will assume command of operations across the entire sector, retaining four regular brigades under its control.",
+    "by": "n8n"
+  },
   "2026-12-24-7ama37-u41nbt-222": {
     "sourceHash": "ab1f67109a3ac069b0bd2b23a13f01df76643b4392ae3f38fc0255e23f39efe1",
     "english": "Breaking: Israeli forces demolish settlement outpost in West Bank and arrest two residents\n\nReports said Israeli forces carried out tonight the demolition of an illegal settlement outpost in Area B of the West Bank, evacuating two families who lived on the site and seizing their vehicles and equipment.",
@@ -988,11 +1018,6 @@
   "w4880": {
     "sourceHash": "47abed1636ac6fbfd8c9ef09c2f1e47f38db1c007682efe0bc96f7056456740f",
     "english": "Breaking: Israeli Defense Minister Avigdor Lieberman seeks to launch trial proceedings against opposition leader Benjamin Netanyahu\nThe move comes after Netanyahu issued an order to strike Iran one day before the new Israeli government was approved.",
-    "by": "n8n"
-  },
-  "w4872": {
-    "sourceHash": "a1b1fc69b290829756ebccb3cde9f89fc453cfe3a04337530f17028ed68dba24",
-    "english": "Breaking: US President Donald Trump says nearly 40% of US judges were appointed during his presidency\nPresident Donald Trump asserted that this figure is something no one can believe.",
     "by": "n8n"
   }
 }
