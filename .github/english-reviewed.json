@@ -275,6 +275,21 @@
     "sourceHash": "f2b5209049013a94d56409cb9b932f014e7e94792b8fb212241929ed10a8d5cf",
     "english": "Breaking: Two people injured, one critically, in an Israeli military drone strike in western Gaza City.\n\nReports say the strike targeted a group of Palestinians in the city’s Beach Camp, injuring two people."
   },
+  "w5083": {
+    "sourceHash": "c7d7541de75e9e645e00ed58e8b0ac15d35a71828b0b4a7bf3e5913f021e7611",
+    "english": "Breaking: US President Donald Trump and Chinese President Xi Jinping extend the commercial truce between their countries.\n\nThe extension comes as part of understandings that include exchange of rare earths for electronic chips.",
+    "by": "n8n"
+  },
+  "w5074": {
+    "sourceHash": "8e2695a678144d4f2a5ef967a44989702255c550c9b7f54952efe1080d7642d5",
+    "english": "Breaking: Data from an information system indicate fires have broken out at energy facilities in Saudi Arabia's Eastern Province.",
+    "by": "n8n"
+  },
+  "w5075": {
+    "sourceHash": "d627dcf91a62aeb8f9fde7125061f247e1b58301ee867c65fb18d6f5d213a9c9",
+    "english": "Breaking: Intensive helicopter flights reported around the Strait of Hormuz.",
+    "by": "n8n"
+  },
   "2026-12-24-1479l3u-1kgp9nk-107": {
     "sourceHash": "f44780257b19e05ceb9a0fc5a61a2ddaac18a4a1c813ac89c634e7b504ebe13a",
     "english": "Breaking: Iranian Revolutionary Guard says it shot down a US MQ‑9 drone south of Jask\n\nThe Iranian Revolutionary Guard announced the downing of the American drone in the south of Jask in Hormozgan province, describing the incident as another day of losses for the US army.",
@@ -323,11 +338,6 @@
   "w5061": {
     "sourceHash": "2d9840e3ae56668cfb27def056dba3eb5a353a54cda2e4e5630ecd950c526c10",
     "english": "Breaking: Gunfire heard in Jarf al‑Sakhr town in Babil province, Iraq",
-    "by": "n8n"
-  },
-  "2026-12-24-m436jg-2vf16g-122": {
-    "sourceHash": "d3f91973879628fb7c21fdc3bcb96ba38496fa9bf9b0ff05d0bf8b7474066e73",
-    "english": "Breaking: Emergency declared in Kansas and Missouri after cyber attacks on infrastructure\n\nReports say the cyber attacks hit critical infrastructure facilities in the two states, prompting authorities to enact emergency measures to address the fallout.",
     "by": "n8n"
   },
   "2026-12-24-3on86s-1snxq4y-73": {
@@ -993,21 +1003,6 @@
   "w4850": {
     "sourceHash": "948a9499b43ceebb66b8c47b30c940095607dba1c75a8142eb524625428b251a",
     "english": "Breaking: UN data show UAE provides over 500 times more aid to Palestinians than Algeria\nUrgent: United Nations records indicate the United Arab Emirates outpaces Algeria in assistance to Palestinians by more than 500 times.\nThe figures come amid accusations by Algerian President Abdelmadjid Tebboune that the UAE is “normalising”, according to documented UN aid records.",
-    "by": "n8n"
-  },
-  "w4848": {
-    "sourceHash": "1e7e5e718ce76fb7591871ad8009941821c6fc8ada714d71280aff7ead3c0bcb",
-    "english": "Breaking: 48‑hour Christmas ceasefire starts between Russia and Ukraine\nUrgent: The 48‑hour Christmas ceasefire between Russia and Ukraine has begun.\nThe ceasefire took effect Wednesday night, with Moscow and Kyiv pledging to halt fire, while Ukrainian President Volodymyr Zelensky said he is ready to extend it.",
-    "by": "n8n"
-  },
-  "w4843": {
-    "sourceHash": "fe98455aeb484fa41413581e6d8ed5d99ebab5074316027358a32823c51d11a1",
-    "english": "Breaking: NATO Military Committee chief says alliance's air defences are effective\nUrgent: NATO Military Committee Chairman Josep Kava Draghoni affirmed the effectiveness of the alliance's air‑defence systems.\nHe noted that there have been incidents that did not occur thanks to the efficiency of NATO's air‑defence systems, adding that the impact cannot be expressed in numbers.",
-    "by": "n8n"
-  },
-  "2026-12-23-bv8ew0-gtsyk-128": {
-    "sourceHash": "aca86c4e245310b6a5c7b8dc8324d2c0ef4bf4be2eee5ea4644d3ef90fc7db58",
-    "english": "Jordanian parliament passes social security amendments\nThe Jordanian House of Representatives approved amendments to social security… what are the key changes to retirement age and eligibility criteria?\nReport: Raad bin Tarif",
     "by": "n8n"
   }
 }
