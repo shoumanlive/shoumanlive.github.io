@@ -275,6 +275,16 @@
     "sourceHash": "f2b5209049013a94d56409cb9b932f014e7e94792b8fb212241929ed10a8d5cf",
     "english": "Breaking: Two people injured, one critically, in an Israeli military drone strike in western Gaza City.\n\nReports say the strike targeted a group of Palestinians in the city’s Beach Camp, injuring two people."
   },
+  "2026-12-23-1xtfqm8-1vv3muq-520": {
+    "sourceHash": "1fab2e021ede984312964d53975412a22d97afbfa869c0668f0d6a73eed5f976",
+    "english": "Breaking: Ukrainian President Volodymyr Zelensky announces success of first \"Grem-7\" missile strike against a Russian military target\n\nZelensky said the missile hit a base of a Russian UAV unit in the Kherson region of southern Ukraine. According to the manufacturer \"Firepoint\", the missile has a range of about 250 kilometres and is produced by the company that expanded into ballistic and cruise missile production after 2022.",
+    "by": "n8n"
+  },
+  "2026-12-23-1x4tyzg-e39g4w-116": {
+    "sourceHash": "b7b69efa672bd94981095eab6d094291a0483c6f6b0c80b40eff9a28212dc881",
+    "english": "Breaking: Israeli National Security Minister Itamar Ben-Gvir joins extremist right-wing rally in Jerusalem\n\nBen-Gvir said during the rally held on the \"Cordes\" Bridge that he protects the right of the protesters, warning that he will deal with anyone who tries to harm them.",
+    "by": "n8n"
+  },
   "2026-12-23-108wrq9-mmi5ll-97": {
     "sourceHash": "3e67435e94ff27fb35899aecb3acc11786c6a7bd14966ffa03c7192100801669",
     "english": "Breaking: Palestinian martyr and others injured after Israeli drone strike west of Khan Younis\n\nMedical sources said a Palestinian was martyred and others were injured when an Israeli army drone targeted a group of civilians west of the city of Khan Younis in southern Gaza.",
@@ -983,31 +993,6 @@
   "w4691": {
     "sourceHash": "ee69e9595dc95a6e6d393a247b491325fab9927e012c0961fe9fac5373bcaa9e",
     "english": "Breaking: Israeli Prime Minister Gadi Eisenkot to formulate a new national security strategy in the coming period",
-    "by": "n8n"
-  },
-  "2026-12-23-o9gop0-xld9ie-106": {
-    "sourceHash": "54046207a8cccce6fb2897cbad46ad91aedd4ede7b88ebee6ae2500edf0dff74",
-    "english": "Breaking: Martyred 26 soldiers from Yemen's government forces in Saudi-led coalition airstrike in Taiz\n\nReports said the Saudi-led coalition's air force mistakenly bombed government troops as they withdrew from positions in the Sabir area of Taiz, Yemen, resulting in the martyrdom of 26 of them.",
-    "by": "n8n"
-  },
-  "w4715": {
-    "sourceHash": "19920494111e2971a113884a62449154b7bdc53e29c11e91b0cc762115bf534e",
-    "english": "Breaking: Iraqi security media cell chief explains targeting methodology\n\nThe security media cell chief said the report to be submitted to Iraqi parliament member Mohammed al‑Zeidi will define the geography of targeting and whether it is internal or external.",
-    "by": "n8n"
-  },
-  "2026-12-23-5iqi2d-114vsp7-107": {
-    "sourceHash": "f8716f6c829b7139add133856bd77f6b036d3c921efd486b2481747cff4acf88",
-    "english": "Breaking: Josh Greenbaum, senior adviser to Al Jazeera's Peace Council says Hamas weapon will be removed; if not removed as planned, issue returns to Eisenkot",
-    "by": "n8n"
-  },
-  "2026-12-23-m2e8mz-jg6ddx-177": {
-    "sourceHash": "ebe9cba0515696c86b4440068ee756c88f1eda2425d1ef0b6862cee99c7adbb9",
-    "english": "Breaking: Israeli army artillery shells Palestinians in Jabalia camp in northern Gaza",
-    "by": "n8n"
-  },
-  "2026-12-23-ieumtb-1bew7yh-407": {
-    "sourceHash": "5b7aa7970eb2a553b91466cf4703a45cafaabc4750a54be85cc90ad4762d6747",
-    "english": "Breaking: SpaceX discovers unauthorized use of Starlink network in Ukraine\n\nThe company said it detected widespread unauthorized use of drones via its network, noting that a large part of the activity involved commercial stations rather than approved military equipment. It added that it has lifted restrictions over areas controlled by Ukraine, while keeping them in areas controlled by Russia to prevent drone use in offensive operations.",
     "by": "n8n"
   }
 }
