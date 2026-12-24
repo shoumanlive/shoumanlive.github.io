@@ -275,6 +275,31 @@
     "sourceHash": "f2b5209049013a94d56409cb9b932f014e7e94792b8fb212241929ed10a8d5cf",
     "english": "Breaking: Two people injured, one critically, in an Israeli military drone strike in western Gaza City.\n\nReports say the strike targeted a group of Palestinians in the city’s Beach Camp, injuring two people."
   },
+  "w4979": {
+    "sourceHash": "a219340da2f8ce406fbeb02945ea9bdcff84c7d54b456cee43210ca2fcccae82",
+    "english": "Breaking: US judge temporarily halts Trump administration plan to deport over 4,400 Somali refugees\n\nUnited States, Trump",
+    "by": "n8n"
+  },
+  "w4978": {
+    "sourceHash": "8f23ffa6266625e61b87026401fdf0d551dd0c8ade7c2b38cf47d073523de4e6",
+    "english": "Breaking: Drone strikes target Houthi sites and objectives in Dhamar",
+    "by": "n8n"
+  },
+  "w4977": {
+    "sourceHash": "fa0b29c6188fe065bdee25d6d4b0facb117141cee15eca92b5c46bce2ba91ef3",
+    "english": "Breaking: Air raids bomb Houthi sites in Al-Makha port",
+    "by": "n8n"
+  },
+  "x-2135865146010652853": {
+    "sourceHash": "18978ba30a2f2b161b886d1be311cc2fdb9f719c0ad8a04ce10007a5deecdcad",
+    "english": "Breaking: Tweet author makes account private after my comment, but I kept a copy\n\nHe says: \"But I am a Druze. We must bow our heads and feel ashamed because for years we have extended a helping hand to extremist Zionism that stripped us of our Arab identity in exchange for a promise of a higher status. We must also be ashamed of the racial discrimination we create in response to the stones that are thrown, and of the ignorance that makes us think that the stone‑thrower is concerned with fine details that go beyond the fact that we are not Jews.\"",
+    "by": "n8n"
+  },
+  "w4949": {
+    "sourceHash": "f30a671bd39e46389ac43f4497de3719bec342b918e8a74e01056260efc8cb89",
+    "english": "Breaking: Explosions heard in Bahrain's capital Manama\n\nPreliminary reports say explosions were heard in Manama, Bahrain, with no additional details on their nature or cause so far.",
+    "by": "n8n"
+  },
   "2026-12-24-cktm94-13qxs1m-161": {
     "sourceHash": "ecba5241996af1e944ebb78cf8d5db9d72e1bca60bc8a24b24b09fca658afb7c",
     "english": "Breaking: Israeli Prime Minister Gadi Eisenkot discusses Gaza files with US President Donald Trump in Washington\n\nEisenkot traveled to Washington for his first meeting with President Trump since taking office, a window to dismantle Hamas capabilities and consider an alternative military option, while the West Bank was absent from public statements after the meeting.",
@@ -993,11 +1018,6 @@
   "w4735": {
     "sourceHash": "cc5fbb0ef9f19cfaab33f15c1dafcdb94c8cf307a1cfda05a0db6f40f6419df9",
     "english": "Breaking: Iraqi National Security Media Cell chief says protecting the economy is a priority with no compromise",
-    "by": "n8n"
-  },
-  "2026-12-23-kq5vq2-i174a8-109": {
-    "sourceHash": "cc787fa63644faaa8c68690af67be87e12ec56746e484beed9906757b5925844",
-    "english": "Breaking: Two Palestinians martyred after Israeli army hits civilian car in al-Mawasi area of Khan Younis, southern Gaza Strip\n\nResidents tried to extinguish the fire that broke out in the targeted vehicle in the area that shelters displaced people.",
     "by": "n8n"
   }
 }
