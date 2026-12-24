@@ -275,6 +275,31 @@
     "sourceHash": "f2b5209049013a94d56409cb9b932f014e7e94792b8fb212241929ed10a8d5cf",
     "english": "Breaking: Two people injured, one critically, in an Israeli military drone strike in western Gaza City.\n\nReports say the strike targeted a group of Palestinians in the city’s Beach Camp, injuring two people."
   },
+  "w5064": {
+    "sourceHash": "c89482a44761c3c55c065ecb001080f0898b4e9842cb0646e0849c74f56af021",
+    "english": "Breaking: Holiday ceasefire goes into effect between Russia and Ukraine\n\nThe ceasefire took effect amid preparations in Kyiv to extend it beyond Jan. 8.",
+    "by": "n8n"
+  },
+  "w5062": {
+    "sourceHash": "7b4c06c6529c6c517d9e3335e4703706e4f0890ac9a7d79bec68380142d43cc2",
+    "english": "Breaking: Gunfire continues in the Al-Jarf area with cause unknown\n\nReports indicate that shooting persists in the area, with no additional information on the nature of the incident or the parties involved.",
+    "by": "n8n"
+  },
+  "w5061": {
+    "sourceHash": "2d9840e3ae56668cfb27def056dba3eb5a353a54cda2e4e5630ecd950c526c10",
+    "english": "Breaking: Gunfire heard in Jarf al‑Sakhr town in Babil province, Iraq",
+    "by": "n8n"
+  },
+  "2026-12-24-m436jg-2vf16g-122": {
+    "sourceHash": "d3f91973879628fb7c21fdc3bcb96ba38496fa9bf9b0ff05d0bf8b7474066e73",
+    "english": "Breaking: Emergency declared in Kansas and Missouri after cyber attacks on infrastructure\n\nReports say the cyber attacks hit critical infrastructure facilities in the two states, prompting authorities to enact emergency measures to address the fallout.",
+    "by": "n8n"
+  },
+  "2026-12-24-3on86s-1snxq4y-73": {
+    "sourceHash": "42c881978d6cba18aa0e4fcee98939236544d33c142802bae79495e0e42355c0",
+    "english": "Breaking: Intense night clashes erupt between government forces and Houthis north‑west of Taiz, Yemen",
+    "by": "n8n"
+  },
   "w5057": {
     "sourceHash": "9fe4f4f3f746c832e31e2ebb7b0325050224b34caa59ed7ec60c9649b560f991",
     "english": "Two Palestinians martyred in Khan Younis as ceasefire violations continue",
@@ -993,11 +1018,6 @@
   "w4811": {
     "sourceHash": "d6748e2225d8a95268d4f11498191650c2767f3f5cc02f521302d2a49c3d2d82",
     "english": "Breaking: Afghan defence ministry says its forces carried out airstrikes targeting Pakistani intelligence and armed groups in Khyber Pakhtunkhwa\nJust now | Afghan defence ministry: Our forces carried out airstrikes that targeted Pakistani intelligence and armed groups in the Khyber Pakhtunkhwa region of Pakistan\nAfghanistan Pakistan",
-    "by": "n8n"
-  },
-  "w4834": {
-    "sourceHash": "eeac8b5d85a69e751ad27e460a3c9934029e575d2225ab5997da3fbb35c5e7e9",
-    "english": "Breaking: Ship targeted off Iraq's coast\nFootage showed the ship's engine room being destroyed after it was hit today off Iraq's coast.",
     "by": "n8n"
   }
 }
