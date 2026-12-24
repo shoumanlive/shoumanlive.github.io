@@ -299,6 +299,36 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
+  "2026-12-24-nvqexi-x8bq62-58": {
+    "sourceHash": "d2db46a0c180c6c499c5a34617299b8a70249f3986799145262d45905b4460a1",
+    "english": "Columns of smoke rise from a ship in the Strait of Hormuz after it is targeted\n\nReports indicated that a ship described as violating regulations was targeted in the waters of the Strait of Hormuz, causing columns of smoke to rise from it.",
+    "by": "n8n"
+  },
+  "2026-12-24-1irfn1t-9ogdpd-92": {
+    "sourceHash": "99efce66efea9ecd85e9c004fce4e812ec49c822004090fad25827084db6234f",
+    "english": "A couple is martyred and their children are injured due to Israeli airstrikes targeting a house in the Khan Younis camp\n\nThe bombardment resulted in widespread destruction of the targeted house, while the injured were transferred to receive treatment.",
+    "by": "n8n"
+  },
+  "2026-12-24-b3tlif-1rbyb0t-106": {
+    "sourceHash": "b4cfbc5810a23951265c9c2b4a44acdc1a08bc3f720f79aec9075f731d5cdf02",
+    "english": "Funerals held for four Palestinian martyrs in the city of Khan Younis, southern Gaza Strip\n\nThe four Palestinians were martyred as a result of raids launched by the Israeli army on various areas in the city.",
+    "by": "n8n"
+  },
+  "2026-12-24-14k7wxp-qj9elb-171": {
+    "sourceHash": "bfd213df2332f683d4741b62cfd6f0f3f85d2c7b3a559579e164dcbadfc8bd44",
+    "english": "Israeli police prepare to confront anti-government protests at 51 locations on Thursday\n\nMost of these demonstrations are scheduled to begin at 7:30 PM in various parts of Israel.",
+    "by": "n8n"
+  },
+  "2026-12-24-m9ygq2-1bsonis-273": {
+    "sourceHash": "d3b377b760ddd0a737d3f4d22ba696b113bc9407742f7f7f6526370328a1d9bd",
+    "english": "Secretary of Iran's Supreme National Security Council:\n\nJust as the enemy's military conspiracy was severely defeated, the economic siege will also be neutralized and broken. Our enemies must know that any aggression or attack on Iranian national security and sovereignty will be met with an immediate and decisive response without geographical limits that will make the aggressor regret what they did.",
+    "by": "n8n"
+  },
+  "2026-12-24-198xgs7-18kadzv-399": {
+    "sourceHash": "38a680a549e26236c9e357deb1d7d6099dbf1e70321a364440f6e4e46438c394",
+    "english": "Three Palestinians are martyred and 11 others wounded in Israeli army raids on the Gaza Strip\n\nCitizen Wael Hamdan and his wife were martyred in a bombardment targeting a house on Al-Barababha Street in Khan Younis in the southern Strip, and citizen Hassan Khattab (52 years old) was martyred in an Israeli drone strike targeting the Al-Haker area south of Deir al-Balah in the central Strip. Six other Palestinians were wounded in an Israeli drone strike targeting a tent camp in the Al-Mawasi area of Khan Younis.",
+    "by": "n8n"
+  },
   "w5469": {
     "sourceHash": "19135229a3c1d4a3607beffd84005454fad6d91e7607dd179678c47c79b97d89",
     "english": "Several martyrs and wounded recovered following an explosion in Iraq\n\nFootage showed the recovery of a number of martyrs and injured people from the explosion site.",
@@ -992,26 +1022,6 @@
   "https://t.me/alibk3/43826": {
     "sourceHash": "1d72aca2ee22ddc5dc30618e3cde8b77ae385f68bf29e12348cc62686d3890ba",
     "english": "A vessel targeted off the coast of Oman\n\nInitial reports indicated that a vessel came under attack off the coast of Oman, where plumes of smoke were seen rising from it, with no further details available yet regarding the vessel's identity or the extent of the damage.",
-    "by": "n8n"
-  },
-  "w5237": {
-    "sourceHash": "3822e8ac8f597fde31d5b8683d7164dda9bf381e0bafe0d83df9101ab5e95601",
-    "english": "Satellite images show the destruction of a building housing electrical transformers at Saudi Arabia's Jizan power plant\n\nThe images showed the building was destroyed as a result of strikes carried out by the Houthi group in Yemen.",
-    "by": "n8n"
-  },
-  "w5230": {
-    "sourceHash": "7f1077543f5b3d15fbacd4ae43ddbdf0a0f8b87e4478c0a401b5398ec944165c",
-    "english": "Russia accuses Ukraine of violating the holiday truce through drone attacks and artillery shelling",
-    "by": "n8n"
-  },
-  "w5229": {
-    "sourceHash": "08796ade8aa25815a438d6875283f69cd299df92869e3f3d1d82dae94f1db8d7",
-    "english": "US authorities close an investigation against a cafe that refused to host a pro-Israel US lawmaker\n\nAuthorities in the United States have closed an investigation opened against a cafe that refused to provide services to a US lawmaker due to his positions supporting Israel.",
-    "by": "n8n"
-  },
-  "w5225": {
-    "sourceHash": "ff95af8a432210c01903c3ad54ae75eae3d36421c0030995744d5cdf8c4c09d0",
-    "english": "Lebanese Hezbollah announces the suspension of popular movements in Lebanon on Thursday and Friday\n\nThe party announced the suspension of all protest movements carried out by its supporters in Beirut and areas of eastern and southern Lebanon, on the occasion of Christmas, to be resumed after the end of the occasion. In a statement, the party called on the Lebanese authorities to review their calculations and decisions regarding referring the file of the Dahr al-Baidar explosives case to the Judicial Council.",
     "by": "n8n"
   }
 }
