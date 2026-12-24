@@ -37,3 +37,5 @@ for (const [label, html, script] of [
 assert.match(ar, /liveCard\(name, label, url\.href, data\.photo\)/);
 assert.match(en, /window\.open\(v\.url/);
 console.log('PASS: optional relay URL validation, bilingual integration and existing TikTok fallback');
+
+require("./test_player_teardown.cjs");

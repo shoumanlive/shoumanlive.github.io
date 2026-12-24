@@ -13,7 +13,6 @@ import functools
 import http.server
 import json
 import pathlib
-import shutil
 import signal
 import subprocess
 import threading
@@ -86,10 +85,12 @@ class SafeHlsHandler(http.server.SimpleHTTPRequestHandler):
 
 
 def cleanup(out: pathlib.Path) -> None:
-    for path in out.glob("segment_*.ts"):
-        path.unlink(missing_ok=True)
+    # Withdraw the manifest first so new clients cannot discover old segments.
     (out / "index.m3u8").unlink(missing_ok=True)
     (out / "index.m3u8.tmp").unlink(missing_ok=True)
+    for pattern in ("segment_*.ts", "segment_*.ts.tmp"):
+        for path in out.glob(pattern):
+            path.unlink(missing_ok=True)
 
 
 def launch(stream: str, out: pathlib.Path) -> subprocess.Popen:
@@ -131,14 +132,23 @@ def main() -> int:
     parser.add_argument("--output", type=pathlib.Path, required=True,
                         help="Dedicated writable NONPUBLIC directory for HLS")
     parser.add_argument("--port", type=int, default=8765, help="Loopback port, default 8765")
+    parser.add_argument("--cleanup-only", action="store_true",
+                        help="Remove stale HLS files without starting a relay or requiring ffmpeg")
     args = parser.parse_args()
+    out = args.output.resolve()
+    if args.cleanup_only:
+        if out.exists():
+            cleanup(out)
+        return 0
     if not 1024 <= args.port <= 65535:
         parser.error("Port must be 1024-65535")
-    require_tools()
-    out = args.output.resolve()
     out.mkdir(mode=0o700, parents=True, exist_ok=True)
     if not out.is_dir():
         raise SystemExit("Output must be a directory")
+    # Caddy may serve this directory directly. Clear previous output before
+    # checking dependencies, opening the local listener, or polling live status.
+    cleanup(out)
+    require_tools()
     handler = functools.partial(SafeHlsHandler, directory=str(out))
     server = http.server.ThreadingHTTPServer(("127.0.0.1", args.port), handler)
     server.daemon_threads = True

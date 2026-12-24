@@ -12,6 +12,7 @@ Group=shouman-relay
 WorkingDirectory=/opt/shoumanlive/relay
 Environment=PATH=/usr/local/bin:/usr/bin:/bin
 ExecStart=/usr/bin/python3 /opt/shoumanlive/relay/relay_manager.py --output /var/lib/shouman-relay/hls --port 8765
+ExecStopPost=/usr/bin/python3 /opt/shoumanlive/relay/relay_manager.py --output /var/lib/shouman-relay/hls --cleanup-only
 Restart=on-failure
 RestartSec=20
 UMask=0077

@@ -1,20 +1,20 @@
 # Oracle relay installation (requires authorized server shell)
 
-> **Status, 2026-12-24:** installed on jarvis-hq with `relay/install.sh` (undo: `install.sh rollback`).
+> **Prior operator-reported status, 2026-12-24:** the preceding relay version was installed on jarvis-hq. The current revision is not deployed.
 > Stream address: `https://n8n-150-136-33-164.sslip.io/shouman-live/index.m3u8` (404 when nobody is live).
 > The gateway serves the HLS folder read-only; the relay itself listens on loopback only.
 > The live-status answer adds `relay_hls_url` only when that playlist is present, fresh and has segments.
 > Verified: 60-second private capture of a real live, and a test clip through the public HTTPS address.
 > NOT verified yet: a real live playing on the website, and iPhone Safari. Keep the PR a draft until then.
 
-This is a **runbook**, not an executed installation. Existing Oracle instance, website and Jarvis must remain operational. Do not run production broadcasting until we have permission to rebroadcast and verified Oracle egress/bandwidth limits.
+This runbook includes the preceding operator-reported installation status. The hardened service installer in this revision has **not** been run on Oracle. Existing Oracle instance, website and Jarvis must remain operational. Do not run production broadcasting until we have permission to rebroadcast and verified Oracle egress/bandwidth limits.
 
 ## Requirements
 
 - Existing Oracle Linux/Ubuntu host with outbound TikTok access, Python 3.10+, ffmpeg, a current yt-dlp executable.
 - A dedicated, non-root service account (for example `shouman-relay`).
 - The contents of this repository available under `/opt/shoumanlive`, read-only to the service user.
-- A **dedicated** service-owned directory `/var/lib/shouman-relay/hls` with mode 0700; never use an n8n or Jarvis data directory.
+- A **dedicated** service-owned directory `/var/lib/shouman-relay/hls` with permissions appropriate for the dedicated service and the existing read-only Caddy mount; never use an n8n or Jarvis data directory. Prefer a volatile HLS directory for a fresh deployment so stale segments cannot survive a host power loss.
 - HTTPS reverse proxy/DNS for a controlled stream host such as `stream.shoumanlive.com`. Do not reconfigure the n8n proxy blindly or overwrite its routes.
 - Ensure any rights and TikTok platform requirements for restreaming are met.
 
@@ -31,9 +31,11 @@ If the probe works, a supervised service can run:
 ```bash
 python3 relay/relay_manager.py --output /var/lib/shouman-relay/hls --port 8765
 ```
-The manager follows the existing `site-live` signal every 30 seconds; only Mustafa's public TikTok LIVE link starts a relay. It stops when the stream ends, leaves Facebook alone, retries source failures, and serves **only on 127.0.0.1:8765**. Check `curl -I http://127.0.0.1:8765/index.m3u8` during a broadcast.
+The manager follows the existing `site-live` signal every 15 seconds; only Mustafa's public TikTok LIVE link starts a relay. It stops when the stream ends, leaves Facebook alone, retries source failures, and serves **only on 127.0.0.1:8765**. Check `curl -I http://127.0.0.1:8765/index.m3u8` during a broadcast.
 
-For a production service, adapt `relay/shouman-relay.service.example` to the real account and filesystem paths, then install it via systemd after private tests pass. Keep a rollback plan.
+For the existing jarvis-hq deployment, after private tests pass, an authorized operator may run `sudo bash relay/install.sh` from the repository. The script validates the existing Caddy configuration and running read-only HLS mount, checks n8n health before and after the upgrade, snapshots the old relay files/unit/state, and explicitly restarts the relay. It **never edits, recreates or restarts Caddy or Docker Compose**. A failed upgrade returns a nonzero exit even if rollback succeeded; it attempts to restore the old relay service. `sudo bash relay/install.sh rollback` restores only the preceding service snapshot, not old n8n configuration. A fresh host requires an operator to configure an additive /shouman-live/* route and read-only mount before running this installer. Review and validate those edits separately; do not replace the existing Caddyfile.
+
+For alternative private deployments, adapt `relay/shouman-relay.service.example` to the real account and filesystem paths. The manager removes stale HLS files before opening the listener; the unit also invokes cleanup when it stops or fails. A persistent directly mounted HLS directory can briefly expose old files following a hard host power loss before the service starts; use volatile storage or a freshness-gated reverse proxy for that deployment scenario.
 
 ## HTTPS gateway (separate vhost, never the existing Jarvis or n8n vhosts)
 
@@ -44,9 +46,7 @@ location /live/ {
     proxy_pass http://127.0.0.1:8765/;
     proxy_read_timeout 20s;
     proxy_buffering off;
-    add_header Cache-Control 'no-store' always;
-    add_header Access-Control-Allow-Origin 'https://shoumanlive.com' always;
-    add_header X-Content-Type-Options 'nosniff' always;
+    # The relay already sets Cache-Control, CORS and nosniff headers.
 }
 ```
 

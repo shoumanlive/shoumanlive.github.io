@@ -7,6 +7,7 @@
   const CDN = 'https://cdn.jsdelivr.net/npm/hls.js@1/dist/hls.min.js';
   let hls = null, scriptPromise = null, timer = null, generation = 0;
   let stage = null, glow = null, undo = null;
+  let activeVideo = null, activeResize = null;
   let again = null, watch = null, guard = null, audience = 0, chip = null;
   const FEW = 50; // A small number is never shown.
   const calm = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -206,7 +207,25 @@
     for (const id of [watch, guard]) if (id !== null) clearInterval(id);
     timer = again = watch = guard = null;
     chip = null;
+    if (activeResize) {
+      window.removeEventListener('resize', activeResize);
+      activeResize = null;
+    }
+    const oldVideo = activeVideo;
+    activeVideo = null;
+    // Stop both native HLS and hls.js playback before the caller removes
+    // the player from the DOM. Detachment alone does not stop native media.
+    if (oldVideo) {
+      oldVideo.autoplay = false;
+      oldVideo.muted = true;
+      oldVideo.pause();
+    }
     if (hls) { hls.destroy(); hls = null; }
+    if (oldVideo) {
+      oldVideo.removeAttribute('src');
+      if (oldVideo.srcObject) oldVideo.srcObject = null;
+      oldVideo.load();
+    }
     release();
   }
 
@@ -239,6 +258,7 @@
     clear();
     const own = generation;
     const video = document.createElement('video');
+    activeVideo = video;
     video.className = 'sl-relay-video';
     video.controls = false; // Live only: no timeline, so nothing to rewind or replay.
     video.disablePictureInPicture = true;
@@ -308,7 +328,10 @@
       if (target > video.currentTime + 6) video.currentTime = target;
     };
     video.addEventListener('pause', () => { if (own === generation) start.hidden = false; });
-    video.addEventListener('play', () => { start.hidden = true; toLive(); });
+    video.addEventListener('play', () => {
+      if (own !== generation) return;
+      start.hidden = true; toLive();
+    });
     const note = document.createElement('span');
     note.className = 'sl-relay-note';
     note.setAttribute('role', 'status');
@@ -331,6 +354,7 @@
       width = window.innerWidth;
       if (stage) fit(stage, video, false);
     };
+    activeResize = reflow;
     window.addEventListener('resize', reflow);
 
     let lastGood = 0, lastTime = -1, still = 0, attach = () => {};
@@ -359,10 +383,13 @@
       note.hidden = false;
       again = setTimeout(() => { again = null; if (own === generation) attach(); }, 4000);
     };
-    const tryPlay = () => video.play().catch(() => { if (own === generation && video.paused) start.hidden = false; });
+    const tryPlay = () => {
+      if (own !== generation || activeVideo !== video) return;
+      video.play().catch(() => { if (own === generation && video.paused) start.hidden = false; });
+    };
     video.addEventListener('error', hiccup);
     video.addEventListener('timeupdate', () => {
-      if (video.currentTime === lastTime) return;
+      if (own !== generation || video.currentTime === lastTime) return;
       lastTime = video.currentTime; lastGood = Date.now(); still = 0; note.hidden = true;
     });
     guard = setInterval(() => {
