@@ -7,7 +7,7 @@
   const CDN = 'https://cdn.jsdelivr.net/npm/hls.js@1/dist/hls.min.js';
   let hls = null, scriptPromise = null, timer = null, generation = 0;
   let stage = null, glow = null, undo = null;
-  let activeVideo = null, activeResize = null;
+  let activeVideo = null, activeResize = null, clearFloating = null;
   let again = null, watch = null, guard = null, audience = 0, chip = null;
   const FEW = 50; // A small number is never shown.
   const calm = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -211,11 +211,18 @@
       window.removeEventListener('resize', activeResize);
       activeResize = null;
     }
+    if (clearFloating) { clearFloating(); clearFloating = null; }
     const oldVideo = activeVideo;
     activeVideo = null;
     // Stop both native HLS and hls.js playback before the caller removes
     // the player from the DOM. Detachment alone does not stop native media.
     if (oldVideo) {
+      if (oldVideo.webkitPresentationMode === 'picture-in-picture') {
+        try { oldVideo.webkitSetPresentationMode('inline'); } catch { /* Already closing. */ }
+      }
+      if (document.pictureInPictureElement === oldVideo && document.exitPictureInPicture) {
+        document.exitPictureInPicture().catch(() => {});
+      }
       oldVideo.autoplay = false;
       oldVideo.muted = true;
       oldVideo.pause();
@@ -261,7 +268,8 @@
     activeVideo = video;
     video.className = 'sl-relay-video';
     video.controls = false; // Live only: no timeline, so nothing to rewind or replay.
-    video.disablePictureInPicture = true;
+    // Keep native Picture-in-Picture available where the browser supports it.
+    video.disablePictureInPicture = false;
     video.disableRemotePlayback = true;
     video.setAttribute('controlslist', 'nodownload noremoteplayback noplaybackrate');
     video.addEventListener('contextmenu', event => event.preventDefault());
@@ -290,7 +298,10 @@
       off: 'M4 9v6h4l5 4V5L8 9H4zm12 .5 5 5m0-5-5 5',
       on: 'M4 9v6h4l5 4V5L8 9H4zm12 0a4 4 0 0 1 0 6m2.5-8.5a8 8 0 0 1 0 11',
       full: 'M4 9V4h5m6 0h5v5m0 6v5h-5m-6 0H4v-5',
-      play: 'M8 5v14l11-7z'
+      play: 'M8 5v14l11-7z',
+      pip: 'M3 4h18v16H3z M12 11h7v7h-7z',
+      back: 'M4 11V4h7 M4 4l9 9m7 0v7h-7',
+      close: 'M6 6l12 12M18 6L6 18'
     };
     const control = (name, label, run) => {
       const el = document.createElement('button');
@@ -314,9 +325,33 @@
       else if (container.requestFullscreen) container.requestFullscreen().catch(() => {});
       else if (video.webkitEnterFullscreen) video.webkitEnterFullscreen();
     });
+    const pip = control('pip', arabic ? 'صورة داخل صورة' : 'Picture in picture', () => {
+      try {
+        if (document.pictureInPictureElement === video && document.exitPictureInPicture) {
+          document.exitPictureInPicture().catch(() => {});
+        } else if (document.pictureInPictureEnabled && video.requestPictureInPicture) {
+          video.requestPictureInPicture().catch(() => {});
+        } else if (video.webkitSupportsPresentationMode?.('picture-in-picture')) {
+          video.webkitSetPresentationMode(video.webkitPresentationMode === 'picture-in-picture' ? 'inline' : 'picture-in-picture');
+        }
+      } catch { /* Browser does not allow PiP for this stream. */ }
+    });
+    pip.hidden = true;
+    pip.className = full.className = 'sl-inline-only';
     const bar = document.createElement('span');
     bar.className = 'sl-relay-bar';
-    bar.append(mute, full);
+    const restore = control('back', arabic ? 'العودة لشاشة البث' : 'Return to live screen', () => {
+      dismissed = true;
+      updateFloating();
+      box?.scrollIntoView({ block: 'center', behavior: calm() ? 'instant' : 'smooth' });
+    });
+    const dismiss = control('close', arabic ? 'إغلاق النافذة العائمة' : 'Close floating player', () => {
+      dismissed = true;
+      updateFloating();
+      video.pause();
+    });
+    restore.className = dismiss.className = 'sl-float-only';
+    bar.append(mute, pip, full, restore, dismiss);
     // Only seen if the phone blocks autoplay or pauses the video itself.
     const start = control('play', arabic ? 'شاهد البث' : 'Watch live', () => { toLive(); tryPlay(); });
     start.className = 'sl-relay-start';
@@ -340,6 +375,30 @@
     chip = document.createElement('span');
     chip.className = 'sl-relay-viewers';
     const box = container.parentElement;
+    let watchable = false, dismissed = false;
+    // Float the existing player; never detach or create a second video.
+    // Keeping the media node in place preserves the connection and audio.
+    const updateFloating = () => {
+      if (own !== generation || !box || !watchable) return;
+      const rect = box.getBoundingClientRect();
+      if (rect.bottom > 0 && rect.top < window.innerHeight) dismissed = false;
+      const nativeMode = !!document.fullscreenElement || !!video.webkitDisplayingFullscreen ||
+        document.pictureInPictureElement === video || video.webkitPresentationMode === 'picture-in-picture';
+      const floating = rect.bottom <= 0 && !dismissed && !nativeMode;
+      if (floating) container.classList.add('sl-floating');
+      else container.classList.remove('sl-floating');
+    };
+    const presentationChanged = () => updateFloating();
+    window.addEventListener('scroll', updateFloating, { passive: true });
+    video.addEventListener('enterpictureinpicture', presentationChanged);
+    video.addEventListener('leavepictureinpicture', presentationChanged);
+    video.addEventListener('webkitpresentationmodechanged', presentationChanged);
+    document.addEventListener('fullscreenchange', presentationChanged);
+    clearFloating = () => {
+      window.removeEventListener('scroll', updateFloating);
+      document.removeEventListener('fullscreenchange', presentationChanged);
+      container.classList.remove('sl-floating');
+    };
     container.replaceChildren(light, video, sound, note, chip, bar, start);
     viewers(audience);
 
@@ -353,6 +412,7 @@
       if (window.innerWidth === width && matchMedia('(pointer: coarse)').matches) return;
       width = window.innerWidth;
       if (stage) fit(stage, video, false);
+      updateFloating();
     };
     activeResize = reflow;
     window.addEventListener('resize', reflow);
@@ -403,6 +463,11 @@
       }
       if (own !== generation) return;
       container.classList.add('sl-on');
+      watchable = true;
+      if (!lastGood) lastGood = Date.now();
+      pip.hidden = !(document.pictureInPictureEnabled && video.requestPictureInPicture) &&
+        !video.webkitSupportsPresentationMode?.('picture-in-picture');
+      updateFloating();
       sound.hidden = !video.muted;
       if (glow === null) {
         const pen = light.getContext('2d');
@@ -415,7 +480,12 @@
       }
     });
     timer = setTimeout(() => {
-      if (own === generation && video.readyState < 2) fail();
+      timer = null;
+      if (own !== generation) return;
+      // A decoded frame without playback is not an active live stream.
+      // Preserve the manual start button if browser autoplay was denied.
+      if (!lastGood && (video.readyState < 2 || !video.paused)) fail();
+      else if (!lastGood) start.hidden = false;
     }, 15000);
 
     // Safari plays it natively; elsewhere hls.js stays closer to live.

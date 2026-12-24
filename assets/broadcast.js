@@ -15,6 +15,7 @@
   };
   const links = [...live.querySelectorAll('a[data-platform]')].map(a => [a, a.href]);
   let latest, current = '', lastOK = 0, pending = false;
+  let lastRelay = null, relaySource = '', relaySeen = 0;
 
   function node(tag, cls, text) {
     const el = document.createElement(tag);
@@ -102,6 +103,7 @@
   };
 
   function offline() {
+    lastRelay = null; relaySource = ''; relaySeen = 0;
     if (!current) return;
     current = '';
     window.ShoumanLiveRelay?.clear();
@@ -117,7 +119,12 @@
     if (!url || !Object.hasOwn(platforms, name)) return offline();
     const [label, ...hosts] = platforms[name];
     if (!hosts.some(host => url.hostname === host || url.hostname.endsWith('.' + host))) return offline();
-    const relay = name === 'tiktok' ? window.ShoumanLiveRelay?.normalize(data.relay_hls_url) : null;
+    let relay = name === 'tiktok' ? window.ShoumanLiveRelay?.normalize(data.relay_hls_url) : null;
+    // During a short interruption the status endpoint may omit the relay URL.
+    // Leave the existing player connected long enough for its retry logic.
+    if (relay) { lastRelay = relay; relaySource = url.href; relaySeen = Date.now(); }
+    else if (name === 'tiktok' && relaySource === url.href && Date.now() - relaySeen < 60000) relay = lastRelay;
+    else { lastRelay = null; relaySource = ''; relaySeen = 0; }
     const key = name + '|' + url.href + '|' + (relay || '');
     const title = headline(data.title) || 'شومان لايف مباشر على ' + label;
     caption.replaceChildren(link(url.href, title));
