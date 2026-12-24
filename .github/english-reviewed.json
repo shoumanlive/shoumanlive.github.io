@@ -275,6 +275,46 @@
     "sourceHash": "f2b5209049013a94d56409cb9b932f014e7e94792b8fb212241929ed10a8d5cf",
     "english": "Breaking: Two people injured, one critically, in an Israeli military drone strike in western Gaza City.\n\nReports say the strike targeted a group of Palestinians in the city’s Beach Camp, injuring two people."
   },
+  "w5307": {
+    "sourceHash": "7d835b5c2d2e2378ab77e1254e82f634f7aa46a334ecf6c61062201fdd7ccb07",
+    "english": "Breaking: China accuses the United States of violating WTO rules and demands it fulfill its obligations\n\nThe Chinese Ministry of Commerce accused the United States of practicing the \"arbitrary\" imposition of customs tariffs, considering this to be an abuse by Washington of World Trade Organization rules. This accusation came hours after the United States announced an agreement with China to extend the trade truce between the two countries for six months.",
+    "by": "n8n"
+  },
+  "w5306": {
+    "sourceHash": "b44202649cc971a1d94255cc638b9f4f95788733c181b7fc53ffa4e76bb9fc8c",
+    "english": "Breaking: European stocks rise to a 5-week high amid limited trading\n\nThis rise was supported by the extension of the trade truce between the United States and China, in addition to the decline in oil prices.",
+    "by": "n8n"
+  },
+  "2026-12-24-ryzxja-14ek08y-76": {
+    "sourceHash": "64529b46e9d3d220b84842540825e223eddd7f3df0bf9a15dba245c51a126705",
+    "english": "Breaking: Explosions target oil tankers near the Strait of Hormuz\n\nThe Iranian Revolutionary Guard announced that four oil tankers were subjected to explosions in separate areas east and west of the Strait of Hormuz, without revealing details regarding the scale of the damage.",
+    "by": "n8n"
+  },
+  "2026-12-24-q4zuvf-1tym55p-34": {
+    "sourceHash": "55ab2265fa17bbe935f80fa3d160fd74e9fd203d2434434bbb21129a9963c822",
+    "english": "Breaking: Airstrikes by the Saudi-led coalition target Yemen's Taiz Governorate",
+    "by": "n8n"
+  },
+  "2026-12-24-1cbr0ub-unpnff-28": {
+    "sourceHash": "b6ed0723fc85ad6875ddab7442f9c3e4acfbf17745e6d10fd6399e6b888a65fc",
+    "english": "Breaking: An attack targets the Jizan region in the Kingdom of Saudi Arabia",
+    "by": "n8n"
+  },
+  "w5292": {
+    "sourceHash": "b3bf6112397bd9d9fd7e807e43a3ad2349b0ed85feead88562b3016d8e625963",
+    "english": "Breaking: Sharp disagreements between Israeli police leadership and Internal Security Minister Yair Golan\n\nMaariv newspaper reported a confrontation at the top of the police hierarchy, where senior officials attacked Minister Yair Golan against the backdrop of his dismissal of the police spokesman during a live broadcast on Channel 12, describing this as \"settling scores\".",
+    "by": "n8n"
+  },
+  "w5294": {
+    "sourceHash": "118df9972b292cc691194a39d903eea2b3c765fb34708a74ec688b747a46a17b",
+    "english": "Breaking: Palestinian youths wearing Santa Claus costumes perform parkour displays among the rubble of destroyed buildings in Gaza City\n\nThis comes in light of the ongoing war waged by Israel on the Gaza Strip, amid widespread destruction that has hit the infrastructure and homes.",
+    "by": "n8n"
+  },
+  "w5296": {
+    "sourceHash": "76bfbf619e8fe930f89e7c5a96ead776ae8f53ffea5e385d85b50a019ebc6e5a",
+    "english": "Breaking: China's restrictions on the export of small jet engines hinder the Ukrainian war effort\n\nReports stated that Beijing's tightening of restrictions on the export of these engines last November led to supply difficulties for drone manufacturers in Ukraine, while Russia continues to obtain engines in large quantities. The reports indicated that limited domestic production capacity in Ukraine has further complicated efforts to counter Russian aircraft powered by jet engines.",
+    "by": "n8n"
+  },
   "2026-12-24-14nl8v7-139hfph-281": {
     "sourceHash": "ef7c779602fae95224c496c35bdf963a79d6f0e68bb76d9a1a5614d58ccb17ad",
     "english": "Breaking: Warning of a disaster threatening 30 children in incubators at Al-Rantisi Hospital in the Gaza Strip due to oxygen outage\n\nDirector General of the Palestinian Ministry of Health in the Gaza Strip Dr. Munir Al-Bursh reported a danger threatening the lives of about 30 children in the incubators of Al-Rantisi Hospital as a result of the halt in oxygen supplies.",
@@ -963,26 +1003,6 @@
   "2026-12-24-1yfq0em-mea5v8-239": {
     "sourceHash": "62c764364d104d6ecb6a8375302fafbc0bd7e8f2063805c270f0f1b327669856",
     "english": "Breaking: Israeli army carries out massive bomb blast east of Gaza City\n\nReports say two Palestinians were martyred and others injured after Israeli army shelling hit a house in Khan Younis camp in southern Gaza",
-    "by": "n8n"
-  },
-  "2026-12-24-myul5x-f7ds93-54": {
-    "sourceHash": "c08f459eadaf79bd6223cbb42c676cbda758cddb2b43fea3ef386d7aade8581a",
-    "english": "Breaking: Artillery shelling and gunfire target eastern Gaza City",
-    "by": "n8n"
-  },
-  "w5054": {
-    "sourceHash": "4c19aff677722b7ad57da4da7b374cc26a849889b830fd8f6463e3e5c8239f32",
-    "english": "Egyptian Civil Aviation Authority announces passenger service fees at Cairo Airport rise to $30",
-    "by": "n8n"
-  },
-  "w5053": {
-    "sourceHash": "262de4e9f9ef5d4703a44a2c9607310f1f5dce34dc6669c31e57758ce20b27e5",
-    "english": "U.S. President Donald Trump signs $1.4 trillion agriculture law that updates farm‑support programs\n\nThe law raises loan limits for farmers and is expected to provide certainty for farmers and food programs through 2031\n\nIt allows year‑round sale of gasoline blended with 15% ethanol and postpones a requirement that states bear a share of the cost of the food‑voucher program",
-    "by": "n8n"
-  },
-  "x-2135905695988162618": {
-    "sourceHash": "6a6e7028710f9b9161a2ed85822158f7b89851d6f1a42f6484bfbb57a24dacbb",
-    "english": "Breaking: Intense air raids target Houthi sites and gatherings in Taiz\n\nIntense air raids target Houthi sites and gatherings in Taiz",
     "by": "n8n"
   }
 }
