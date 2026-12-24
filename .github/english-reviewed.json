@@ -275,6 +275,26 @@
     "sourceHash": "f2b5209049013a94d56409cb9b932f014e7e94792b8fb212241929ed10a8d5cf",
     "english": "Breaking: Two people injured, one critically, in an Israeli military drone strike in western Gaza City.\n\nReports say the strike targeted a group of Palestinians in the city’s Beach Camp, injuring two people."
   },
+  "2026-12-24-e0doxs-g5e9lm-150": {
+    "sourceHash": "18b7a19d05d53d27b8274db3bf531e7b1b826cad7c7201142ce3ed4b89ef6a5d",
+    "english": "Breaking: Houthi armed forces say they targeted a gas plant in Saudi Arabia's Eastern Province\n\nThe armed forces of the Houthi group announced that they carried out an operation targeting the Shadqam gas plant in the Eastern Province of Saudi Arabia, claiming the strike was precise and direct and caused large fires at the plant.",
+    "by": "n8n"
+  },
+  "2026-12-24-1k5q61j-rtodyh-1623": {
+    "sourceHash": "36a748c32b4964e334cb456bd5e6e6f8c15f077229c8e9b30da9a3fb7c7fae0c",
+    "english": "Breaking: 10 Palestinians martyred in Gaza amid ongoing bombing and demolition\n\nReports say that bombing and demolition operations carried out by the Israeli army hit several areas in the Gaza Strip until the early hours, resulting in the martyrdom of 10 Palestinians, including a man and his wife.\n\nIn a related development, UNICEF warned that seven children have recently died in the Strip due to cold and living conditions, while the World Food Programme noted that the purchasing power of 72% of Palestinian families in Gaza has collapsed, warning of malnutrition.\n\nReports also said Israeli Security Minister Yaïr Gallant conducted a security tour around the Al-Aqsa Mosque and entered the Tenkazi school, while Israeli authorities issued notices to halt work at more than 30 facilities in the town of Al-Za'im and notices to demolish three houses in Kafr Aqab in Jerusalem.\n\nRegarding arrests, the Israeli army carried out raids in Nablus, Bir Zayt and Jericho, with the number of Palestinians detained exceeding 900 during the current month of December.\n\nSeparately, U.S. President Donald Trump said he has no immediate intention to attack Iran.",
+    "by": "n8n"
+  },
+  "2026-12-24-sser4t-npdwgj-486": {
+    "sourceHash": "f3d8640f20f2e7a90d259308577d6795bf49802c51559723185eeba37620757f",
+    "english": "Breaking: Al-Aqsa Martyrs Hospital spokesperson demands fuel and medical supplies be allowed in\n\nSpokesperson Khalil al-Daqran said the Strip is in urgent need of fuel to run generators and essential medical supplies, noting that the Israeli army continues to block the entry of these vital materials to hospitals, and stressed the need to protect medical staff and to bring field hospitals into the Gaza Strip.",
+    "by": "n8n"
+  },
+  "w5084": {
+    "sourceHash": "0eb66d899fddbbb07f73e3532487eda451c0f6764fd70cc918c6c7e180c3adc4",
+    "english": "Breaking: Military conscription dispute threatens Israeli coalition before budget approval\n\nThe Financial Times reported that exemptions granted to students at ultra‑religious schools from military service are creating divisions within the government coalition led by Israeli Prime Minister Gadi Eisenkot, threatening the government's stability ahead of discussions on the general budget.",
+    "by": "n8n"
+  },
   "w5083": {
     "sourceHash": "c7d7541de75e9e645e00ed58e8b0ac15d35a71828b0b4a7bf3e5913f021e7611",
     "english": "Breaking: US President Donald Trump and Chinese President Xi Jinping extend the commercial truce between their countries.\n\nThe extension comes as part of understandings that include exchange of rare earths for electronic chips.",
@@ -998,11 +1018,6 @@
   "w4849": {
     "sourceHash": "be128492b9598e207b437d26202ba7df1dc4f1d3bd99ee55fee66bd64b50feb1",
     "english": "Breaking: Horrific murder shocks Zarqa, Jordan\nUrgent | Security forces found the charred body of citizen Ahmed Al‑Qaddah inside his vehicle, with preliminary investigations showing he suffered more than 30 stab wounds and amputated fingers before his body was set on fire.",
-    "by": "n8n"
-  },
-  "w4850": {
-    "sourceHash": "948a9499b43ceebb66b8c47b30c940095607dba1c75a8142eb524625428b251a",
-    "english": "Breaking: UN data show UAE provides over 500 times more aid to Palestinians than Algeria\nUrgent: United Nations records indicate the United Arab Emirates outpaces Algeria in assistance to Palestinians by more than 500 times.\nThe figures come amid accusations by Algerian President Abdelmadjid Tebboune that the UAE is “normalising”, according to documented UN aid records.",
     "by": "n8n"
   }
 }
