@@ -299,6 +299,41 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
+  "2026-12-24-7dvqm-60gkmi-39": {
+    "sourceHash": "cb8df893d9381f4f2e7874d0c9632660f6f5d3c7de12a6c40d596245ba4f23c6",
+    "english": "Israeli army airstrike targets industrial facility in Al-Zeitoun district southeast Gaza City",
+    "by": "n8n"
+  },
+  "2026-12-24-qudyf1-6asnqp-70": {
+    "sourceHash": "63bc62ddb5d3470831f0b5c42a7f5e93b334e5def6cb6017959b24120340203c",
+    "english": "Airstrike hits residential building in Al-Fawakhir area of Gaza City.\n\nIsraeli aircraft targeted a residential building in Al-Fawakhir, Gaza City, destroying it.",
+    "by": "n8n"
+  },
+  "2026-12-24-19i590w-18pvifa-74": {
+    "sourceHash": "d39e195ba96c1f18b42226849c951a7c7bc2596b825ae07b8cd5765608d5a59b",
+    "english": "Fires continue to burn in a house that was hit in the Old Town of the Gaza Strip",
+    "by": "n8n"
+  },
+  "2026-12-24-i64mrj-2n0v7p-163": {
+    "sourceHash": "7980d069e09455ce7a590afafb9d68216adf67db61b295722fb2caf7bf9fcd9d",
+    "english": "A fire broke out in a residential building on Al-Wahda Street in central Gaza City after an Israeli strike",
+    "by": "n8n"
+  },
+  "2026-12-24-hd10z1-hknm43-90": {
+    "sourceHash": "c8b67ccd42e86fd700f1bcfbf9f92e554a4ed019d47ed58ee498683b3a0e9214",
+    "english": "Two cars targeted in Jurf al-Nasr area of Babil province, Iraq.\n\nReports say two cars were hit in Jurf al-Nasr amid reports of US forces carrying out assassinations in Iraq.",
+    "by": "n8n"
+  },
+  "w5735": {
+    "sourceHash": "fa256796ebc288339ecff4b00972a64df589221813c4074e36d281264a4a63d9",
+    "english": "Preliminary reports say Iran activated air defenses.\n\nReports indicate air defenses were activated on Qeshm Island in southern Iran amid early reports of the development.",
+    "by": "n8n"
+  },
+  "w5732": {
+    "sourceHash": "028c6b23315e6f2b22255ea303eed08de0a24a39592cb7ac577507cecd211f76",
+    "english": "Opposition leader in Israel Benjamin Netanyahu says he would have taken action alone against Iran",
+    "by": "n8n"
+  },
   "2026-12-24-wmdu5f-1ta4cqn-83": {
     "sourceHash": "562cbe34ae4f944348ea11b4cb5e17afaafc5ecdd1a06acf100230d7b72b7076",
     "english": "Airstrike hits Hezbollah vehicle in Jurf al-Nasr, Babil\n\nReports said the strike occurred near a fuel station in the district and hit a vehicle belonging to the Popular Mobilization Forces.",
@@ -327,11 +362,6 @@
   "2026-12-24-5ync46-tdd7jc-77": {
     "sourceHash": "04e36cd648c8de9f4ec912517092b34697d0d305a25df59198f4a2be5d83a16c",
     "english": "Two injured in landmine explosion in Dehloran, Iran\n\nPreliminary reports said a landmine detonated in Dehloran, Ilam province, near the Iraqi border, wounding two people who were taken for treatment.",
-    "by": "n8n"
-  },
-  "2026-12-24-r5a04s-j8pfmo-64": {
-    "sourceHash": "6ed421fb2734d0a18dcd4fb7b6bc0735e606012131a545ca27bdd76560a99a36",
-    "english": "Oil tanker targeted off Oman's coast\n\nThe British navy said an oil tanker was targeted off the Omani coast, without providing further details on the nature of the attack or any resulting damage.",
     "by": "n8n"
   },
   "w5733": {
@@ -987,31 +1017,6 @@
   "w5466": {
     "sourceHash": "0fe018415f22535a336743df90da1abb89b1b96c628a93b618c003a6a8952acf",
     "english": "Global stocks rise and the dollar holds firm amid a weak annual performance for bonds\n\nSigns of an extension of the trade truce between the United States and China helped support global stocks as the holiday period approaches.",
-    "by": "n8n"
-  },
-  "2026-12-24-1tjrzca-d75g06-1398": {
-    "sourceHash": "bf37955087b105aeeaa2489b1e399314f736c550de040c934e9f3a235c780d34",
-    "english": "Reports indicate potential US-Israeli coordination for military action against Iran\n\nYedioth Ahronoth newspaper reported unusual military and security activity, pointing to a potential agreement between US President Donald Trump and Israeli Prime Minister Gadi Eisenkot on setting red lines for Iran and threatening military action if it advances toward acquiring nuclear or chemical weapons. The newspaper noted the influx of large quantities of ammunition and the reactivation of a military factory in the Negev, coinciding with Eisenkot's call for an emergency cabinet meeting and statements by Israeli army chief of staff Eyal Zamir and air force commander Tomer Bar about preparedness for decisive missions.",
-    "by": "n8n"
-  },
-  "2026-12-24-nvqexi-x8bq62-58": {
-    "sourceHash": "d2db46a0c180c6c499c5a34617299b8a70249f3986799145262d45905b4460a1",
-    "english": "Columns of smoke rise from a ship in the Strait of Hormuz after it is targeted\n\nReports indicated that a ship described as violating regulations was targeted in the waters of the Strait of Hormuz, causing columns of smoke to rise from it.",
-    "by": "n8n"
-  },
-  "2026-12-24-1irfn1t-9ogdpd-92": {
-    "sourceHash": "99efce66efea9ecd85e9c004fce4e812ec49c822004090fad25827084db6234f",
-    "english": "A couple is martyred and their children are injured due to Israeli airstrikes targeting a house in the Khan Younis camp\n\nThe bombardment resulted in widespread destruction of the targeted house, while the injured were transferred to receive treatment.",
-    "by": "n8n"
-  },
-  "2026-12-24-b3tlif-1rbyb0t-106": {
-    "sourceHash": "b4cfbc5810a23951265c9c2b4a44acdc1a08bc3f720f79aec9075f731d5cdf02",
-    "english": "Funerals held for four Palestinian martyrs in the city of Khan Younis, southern Gaza Strip\n\nThe four Palestinians were martyred as a result of raids launched by the Israeli army on various areas in the city.",
-    "by": "n8n"
-  },
-  "2026-12-24-14k7wxp-qj9elb-171": {
-    "sourceHash": "bfd213df2332f683d4741b62cfd6f0f3f85d2c7b3a559579e164dcbadfc8bd44",
-    "english": "Israeli police prepare to confront anti-government protests at 51 locations on Thursday\n\nMost of these demonstrations are scheduled to begin at 7:30 PM in various parts of Israel.",
     "by": "n8n"
   }
 }
