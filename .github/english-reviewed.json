@@ -299,6 +299,11 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
+  "2026-12-24-tnmew9-jnpmo1-45": {
+    "sourceHash": "6451a891ac5cc301b232698a901d58c63734982a391746b5e3c5d002c5164bf3",
+    "english": "Artillery shelling by Israel's army hits the town of Al-Mansouri in southern Lebanon",
+    "by": "n8n"
+  },
   "w5807": {
     "sourceHash": "7241b3d07cb4e11749beeeed100a404b0d4008f44bea359a5ba171669a8ac9de",
     "english": "| Yemeni government forces: warplanes target Houthi militia on Al‑Khamsin Street northwest of Taiz",
@@ -1012,36 +1017,6 @@
   "2026-12-24-mfd5xf-ax3pc5-175": {
     "sourceHash": "086a7012c55cbb079ca0ef7e59aefdb825b16d4c531252a3423a8e20fb93bdac",
     "english": "Two Palestinians are martyred in shelling targeting the Palestinian city of Gaza\n\nReports indicated that shelling by the Israeli army targeted Palestinians in the vicinity of Haidar roundabout, west of Gaza City.",
-    "by": "n8n"
-  },
-  "w5535": {
-    "sourceHash": "d5d29fac0ff95205745a831fcd2eef6325b0553fb22037d7ac405553797523a6",
-    "english": "Likud party in Israel demands Israeli Prime Minister Gadi Eisenkot reveal agreements with the United Arab List and the Democratic Front for Peace and Equality within 48 hours\n\nAnd the Likud party stated that the agreements include chairing three parliamentary committees, transferring about 400 million shekels to Bedouin authorities in the Negev, and returning about half a billion shekels for the \"Taqadum\" plan, threatening to resort to the Supreme Court in the event of non-compliance.",
-    "by": "n8n"
-  },
-  "w5536": {
-    "sourceHash": "89eb459ed429b8cbdbcabfea63604d9ded7e64f4522dfee6c6d803a5b0fa0c31",
-    "english": "Fatah Central Committee Secretary-General Jibril Rajoub says Israeli policies towards Palestinians have not seen fundamental change despite the different rhetoric of the new government\n\nHe added in a press interview that settlement expansion, incursions, arrests, the blockade, and restrictions are ongoing, considering that the Israeli government headed by Gadi Eisenkot faces a real test to change the approach of Benjamin Netanyahu's government or face the same fate, and pointing out that real change begins by holding accountable those he described as Jewish terrorists, stopping settlement expansion, the Judaization of East Jerusalem, and ending operations in the Gaza Strip.",
-    "by": "n8n"
-  },
-  "w5523": {
-    "sourceHash": "697145971f2430f002f64fa8744f02a326784a09fd107913887d2d9143f03b29",
-    "english": "Lebanese Prime Minister Nawaf Salam criticizes Hezbollah protesters for burning trees\n\nLebanese Prime Minister Nawaf Salam, addressing Hezbollah protesters, said that burning Christmas trees, olive trees, and palm trees does not liberate an inch of land or rebuild a school or a house.",
-    "by": "n8n"
-  },
-  "w5525": {
-    "sourceHash": "ed251053dbf09ccc126d80a113a54f9aba79811da46b5313b6e748a0c7fad2eb",
-    "english": "Hamas condemns statements by the President of Argentina regarding the Gaza Strip, considering them a dangerous bias\n\n Hamas leader Hazem Qassem stated that the statements of Argentine President Javier Milei, in which he considered the military operations carried out by Israeli forces in the Gaza Strip to be a legitimate self-defense, represent a complete bias towards the occupation and an attempt to justify the crimes committed against Palestinian civilians. The movement added that these positions constitute a political cover for ongoing human rights violations in the Strip.",
-    "by": "n8n"
-  },
-  "w5527": {
-    "sourceHash": "e0425b5e9afd4f039ce9de9713c2623b08fafb6faf49093a61cac13b37879d97",
-    "english": "Palestinian President Mahmoud Abbas discusses with his French counterpart Emmanuel Macron the reforms implemented by the Palestinian Authority\n\nThe two sides discussed during a phone call plans to implement reforms in Palestinian institutions, in addition to preparations to hold general elections during 2027.",
-    "by": "n8n"
-  },
-  "w5514": {
-    "sourceHash": "3a1b47fd519e94a0b990cc92595ca25af078f5f9b03edb7578e2d0a8a72ded34",
-    "english": "Argentine President Javier Milei demands Britain return the Falkland Islands (Malvinas) to Argentina\n\nArgentine President Javier Milei stated that his country seeks to find a solution to recover the Malvinas Islands from Britain similar to the way China regained its sovereignty over Hong Kong.",
     "by": "n8n"
   }
 }
