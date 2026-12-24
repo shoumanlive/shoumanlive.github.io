@@ -275,6 +275,36 @@
     "sourceHash": "f2b5209049013a94d56409cb9b932f014e7e94792b8fb212241929ed10a8d5cf",
     "english": "Breaking: Two people injured, one critically, in an Israeli military drone strike in western Gaza City.\n\nReports say the strike targeted a group of Palestinians in the city’s Beach Camp, injuring two people."
   },
+  "2026-12-24-qmpa8p-unf93f-29": {
+    "sourceHash": "2d9fddf20331904a5c4c0ecdfb374ad03f6cfbf7adb673c838d3f1f53347826a",
+    "english": "Breaking: An explosion sound shakes Gaza City.",
+    "by": "n8n"
+  },
+  "2026-12-24-184qopy-jt552c-68": {
+    "sourceHash": "f6286efb8ede00e4b711c22572b7eae1d6adb0bd2546287953ae3b88589dbf5d",
+    "english": "Breaking: An Israeli army airstrike targets the Abu al-Kas area in the Rimal neighborhood west of Gaza City.\n\nMedical reports stated that a Palestinian was seriously wounded as a result of the airstrike targeting the neighborhood.",
+    "by": "n8n"
+  },
+  "2026-12-24-eqr6bb-1w9cxvp-251": {
+    "sourceHash": "05466d036ce96334ff605310d7cd3dafb62894011f435b704d410c8cdb254931",
+    "english": "Breaking: A number of Palestinian citizens wounded as a result of Israeli army shelling west of Gaza City.\n\nReports stated that a number of citizens were wounded, including a critical injury, following shelling that targeted a group of citizens in the Rimal neighborhood west of Gaza City.",
+    "by": "n8n"
+  },
+  "w5210": {
+    "sourceHash": "f7ff147278ab53712bda77817907bc57564989204fb71c8b8800f361eb2fa630",
+    "english": "Breaking: The Central Bank raises the limit for citizens' electronic payment card transactions to 10,000 dollars monthly.\n\nThe Central Bank decided to raise the limit for financial transactions via electronic payment cards, whether debit or credit cards, to reach 10,000 US dollars monthly for citizens.",
+    "by": "n8n"
+  },
+  "w5211": {
+    "sourceHash": "0196d70902fe94528068d63f2ca78443cb84f219c853506ca3568bf3f16a75e0",
+    "english": "Breaking: An Il-76 military transport plane returns to Jerusalem.",
+    "by": "n8n"
+  },
+  "w5213": {
+    "sourceHash": "b9d8ccfff7da391e709bda6f5ee16ba409e5ad9c59913284528dd736865ec8ac",
+    "english": "Breaking: Argentine President Javier Milei announces his full support for Israeli operations in Gaza.\n\nArgentine President Javier Milei considered in statements that everything Israel is doing in the Gaza Strip falls within \"legitimate self-defense,\" claiming that Palestinians \"do not play fairly\" and that they are \"accomplices in crimes\" related to planting explosive devices in Argentina.",
+    "by": "n8n"
+  },
   "2026-12-24-1mwvk01-k02d9j-232": {
     "sourceHash": "9573b88ecd28cb4c0ba0a68bb73df12423f1c729f77a3f6cbf35c58eb7b0bd4d",
     "english": "Breaking: Hamas commander martyred in an Israeli airstrike in Gaza City\n\nThe Israeli army announced the martyrdom of Moamen Abdel Fattah Abdel Allah Abu Mahdi, whom it described as a Hamas company commander, in an airstrike targeting the Gaza City area, claiming his participation in the capture of three soldiers during the October 7, 2023 attacks.",
@@ -953,46 +983,6 @@
   "2026-12-24-1qj4cjd-1cpvdz1-46": {
     "sourceHash": "7daca53337fcf1161481c1f829bcaae1a550c71f129525241ade3ac037e54bd4",
     "english": "Breaking: Airstrike targets Qa‘ al‑Qaydi area in Sanhan district, Sana’a governorate, Yemen\n\nReports say the strike was carried out by the Saudi‑led coalition, with no further details on casualties.",
-    "by": "n8n"
-  },
-  "2026-12-23-1erv49g-163m9zi-118": {
-    "sourceHash": "7b9740255791e3e113d107d268047dcdbab72b2dc0917aabc293e721eec8ff0e",
-    "english": "Breaking: Solidarity rally in Birmingham denounces Israel's crimes in Gaza\n\nA rally was held on Christmas Eve in Birmingham, United Kingdom, to express solidarity with the Palestinians and condemn Israel's military operations in Gaza.",
-    "by": "n8n"
-  },
-  "w4981": {
-    "sourceHash": "f734b96f2d5c70ee07309bb59e5d177ec211297447a46322010704b98002e693",
-    "english": "Breaking: Italy says it is ready to join an international force in southern Lebanon\n\nItaly has indicated its willingness to take part in an international force operating in southern Lebanon.",
-    "by": "n8n"
-  },
-  "w4973": {
-    "sourceHash": "70891e3dc228678d09650ac737eda971ac70835bda948b8b4a9f16fbc78ad499",
-    "english": "Breaking: Fire breaks out at Aramco's Shadqam gas plant in Baqiyah, Saudi Arabia\n\nPreliminary reports indicate the fire started at one of the company's largest fields in the Eastern Province.",
-    "by": "n8n"
-  },
-  "w4979": {
-    "sourceHash": "a219340da2f8ce406fbeb02945ea9bdcff84c7d54b456cee43210ca2fcccae82",
-    "english": "Breaking: US judge temporarily halts Trump administration plan to deport over 4,400 Somali refugees\n\nUnited States, Trump",
-    "by": "n8n"
-  },
-  "w4978": {
-    "sourceHash": "8f23ffa6266625e61b87026401fdf0d551dd0c8ade7c2b38cf47d073523de4e6",
-    "english": "Breaking: Drone strikes target Houthi sites and objectives in Dhamar",
-    "by": "n8n"
-  },
-  "w4977": {
-    "sourceHash": "fa0b29c6188fe065bdee25d6d4b0facb117141cee15eca92b5c46bce2ba91ef3",
-    "english": "Breaking: Air raids bomb Houthi sites in Al-Makha port",
-    "by": "n8n"
-  },
-  "w4949": {
-    "sourceHash": "f30a671bd39e46389ac43f4497de3719bec342b918e8a74e01056260efc8cb89",
-    "english": "Breaking: Explosions heard in Bahrain's capital Manama\n\nPreliminary reports say explosions were heard in Manama, Bahrain, with no additional details on their nature or cause so far.",
-    "by": "n8n"
-  },
-  "2026-12-24-cktm94-13qxs1m-161": {
-    "sourceHash": "ecba5241996af1e944ebb78cf8d5db9d72e1bca60bc8a24b24b09fca658afb7c",
-    "english": "Breaking: Israeli Prime Minister Gadi Eisenkot discusses Gaza files with US President Donald Trump in Washington\n\nEisenkot traveled to Washington for his first meeting with President Trump since taking office, a window to dismantle Hamas capabilities and consider an alternative military option, while the West Bank was absent from public statements after the meeting.",
     "by": "n8n"
   }
 }
