@@ -275,6 +275,16 @@
     "sourceHash": "f2b5209049013a94d56409cb9b932f014e7e94792b8fb212241929ed10a8d5cf",
     "english": "Breaking: Two people injured, one critically, in an Israeli military drone strike in western Gaza City.\n\nReports say the strike targeted a group of Palestinians in the city’s Beach Camp, injuring two people."
   },
+  "2026-12-24-6mtjzc-1etnar4-126": {
+    "sourceHash": "a820ddd6527c774085dca906309d2ac1f1a09169ca894868c4026cd120eb200f",
+    "english": "Breaking: US and Turkey demand Israel withdraw from Syrian territory\n\nIsrael's Walla website reported that this demand came one day after a meeting between Israeli Prime Minister Gadi Eisenkot and US President Donald Trump.",
+    "by": "n8n"
+  },
+  "w5131": {
+    "sourceHash": "42dcabaa465e464dbc97c67601e8726e11011778f70703088a92c0a2da7cedc6",
+    "english": "Breaking: World Central Kitchen founder José Andrés stresses the difficulty of relief operations in the Gaza Strip\n\nAndrés explained in statements to The Guardian that obstacles to operating in the Strip pose significant challenges, noting that the cost of repairing a damaged kitchen there exceeds the cost of establishing a new one.",
+    "by": "n8n"
+  },
   "w5151": {
     "sourceHash": "dcc345b8613d4eaaf96575efb4273705db754b11b51d503e41a74d2f76243b1f",
     "english": "Breaking: At least 12 people are killed in a blast in Pakistan's Waziristan region\n\nThe explosion took place in the Pakistani region of Waziristan, resulting in the deaths of at least 12 people, according to initial reports.",
@@ -1008,11 +1018,6 @@
   "w4923": {
     "sourceHash": "9a38516a77d00293ab67444203dc14bc7a74173d1559c860e0018a72d521b23c",
     "english": "Breaking: Ukrainian President Zelensky says Ukraine hit by intensive Russian missile and drone strike\n\nUkrainian President Volodymyr Zelensky told a press interview that he warned U.S. President Donald Trump about Russia planning a large‑scale attack before the scheduled Christmas ceasefire, urging him to intervene. Zelensky said that hours after the call Russia launched an attack he described as among the fiercest since the war began, using at least 36 ballistic missiles, 40 cruise missiles and 240 drones, most of them targeting the capital Kyiv. The attack killed at least 19 people, including five martyrs in a ballistic missile strike on a vital bridge in central Kyiv, hours before the U.S.-backed ceasefire began.",
-    "by": "n8n"
-  },
-  "w4921": {
-    "sourceHash": "0dc8764dd22c56075d234a02a4c1297835ffa5b7535a023810cd10f073786f73",
-    "english": "Breaking: U.S. and China agree to extend trade truce by six months\n\nThe administration of U.S. President Donald Trump announced an agreement to extend the \"Busan\" trade accord until July 10, 2027, to keep tariff rates low and ease export restrictions. Treasury Secretary Scott Pace said the extension aims to avoid unnecessary economic disruption as tensions rise between Washington and Beijing over advanced technology exports, with the Trump administration considering legislation to block China’s access to sensitive U.S. artificial‑intelligence technology. China’s foreign ministry warned it would take firm measures to protect its sovereignty and the interests of its companies if the law is enacted.",
     "by": "n8n"
   }
 }
