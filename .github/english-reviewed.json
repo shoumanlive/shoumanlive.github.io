@@ -275,6 +275,51 @@
     "sourceHash": "f2b5209049013a94d56409cb9b932f014e7e94792b8fb212241929ed10a8d5cf",
     "english": "Breaking: Two people injured, one critically, in an Israeli military drone strike in western Gaza City.\n\nReports say the strike targeted a group of Palestinians in the city’s Beach Camp, injuring two people."
   },
+  "w5151": {
+    "sourceHash": "dcc345b8613d4eaaf96575efb4273705db754b11b51d503e41a74d2f76243b1f",
+    "english": "Breaking: At least 12 people are killed in a blast in Pakistan's Waziristan region\n\nThe explosion took place in the Pakistani region of Waziristan, resulting in the deaths of at least 12 people, according to initial reports.",
+    "by": "n8n"
+  },
+  "https://t.me/naya_foriraq/99403": {
+    "sourceHash": "bda90aa2ef29f96cac04cc15dd9b7ccf37f57307392b766826cc14139c9374c6",
+    "english": "Breaking: A vessel is targeted in the Strait of Hormuz near Oman\n\nA British maritime agency reported that a vessel was subjected to a targeting operation in the Strait of Hormuz near the coast of Oman.",
+    "by": "n8n"
+  },
+  "https://t.me/skypress24/22362": {
+    "sourceHash": "3d5bd27562e5671d4131f6075e1e1302c230d04580b4adf19d725924532d7802",
+    "english": "Breaking: Yemen's Ansar Allah movement announces targeting a gas plant in Shadqam, a power plant in Riyadh, and two refineries in Yanbu and Riyadh, confirming damage to the gas plant in the city of Shadqam in Saudi Arabia",
+    "by": "n8n"
+  },
+  "https://t.me/naya_foriraq/99404": {
+    "sourceHash": "796ff4ef281eb23b3c431cda43f241f7a174d0ced53cb6fa64a865479c94eb4c",
+    "english": "Breaking: The Iranian Islamic Revolutionary Guard Corps announces the explosion of three oil tankers in the Strait of Hormuz\n\nThe Iranian Islamic Revolutionary Guard Corps announced the occurrence of an explosion in three oil tankers in the east and west of the Strait of Hormuz, noting that the tankers were involved in violations, and also stated that an attempt to cross them covertly under the protection of US fighter jets had failed.",
+    "by": "n8n"
+  },
+  "2026-12-24-1q3jsy1-1rjjk9t-231": {
+    "sourceHash": "ec309b6480e05dc84c0d797d5fdefbc83c518c12f4d64745f482e20863231238",
+    "english": "Breaking: Israeli forces detain a member of the municipal council in the West Bank city of Tulkarm\n\nIsraeli forces detained former prisoner Suheil Salim Salman Odeh (64 years old), a member of the Tulkarm Municipal Council, a member of the Central Committee of the People's Party, and the coordinator of the popular committees in the campaign to resist the wall and colonization, following a raid on his house in the southern neighborhood of the city of Tulkarm in the West Bank.",
+    "by": "n8n"
+  },
+  "2026-12-24-amz922-litycq-284": {
+    "sourceHash": "4da58dc06f83240060b1862b982ccd21c39d0016eb8537f0b7c166a9335a1c48",
+    "english": "Breaking: More than 20 Democratic US senators demand the Israeli head of government lift the ban on medical evacuation for Gaza patients\n\nThe members sent a letter to Israeli head of government Gadi Eisenkot, demanding him to allow Palestinian patients from the Gaza Strip to access hospitals in East Jerusalem and the West Bank to receive treatment.",
+    "by": "n8n"
+  },
+  "2026-12-24-1rz0wrs-1mk6qr6-89": {
+    "sourceHash": "be691e99c6da8928c35b815735ad75e00ec2de54e9c422d3b968011c063dbb1c",
+    "english": "General Authority of Civil Affairs: 19 settler attacks in the West Bank during the past 24 hours",
+    "by": "n8n"
+  },
+  "2026-12-24-s3fke8-hf598k-370": {
+    "sourceHash": "b2c3bf3eea98f3c44b98c8a2957812fa82aa65b6b412bc01baa6bb44ccf88ded",
+    "english": "Breaking: The European Union agrees with the Israeli government on a roadmap to revitalize bilateral relations\n\nThe European Union announced on Wednesday reaching an agreement with the new government in Israel to reactivate relations, following years of tension linked to the war in Gaza and the escalation of settler attacks in the West Bank.",
+    "by": "n8n"
+  },
+  "2026-12-24-m436jg-2vf16g-122": {
+    "sourceHash": "d3f91973879628fb7c21fdc3bcb96ba38496fa9bf9b0ff05d0bf8b7474066e73",
+    "english": "Breaking: A state of emergency is declared in the US states of Kansas and Missouri following cyberattacks targeting infrastructure\n\nReports indicated that the cyberattacks hit critical infrastructure facilities in the mentioned states, prompting authorities to take emergency measures to deal with the repercussions.",
+    "by": "n8n"
+  },
   "w5142": {
     "sourceHash": "3f94668c45ffd3076394a602387105c41baa31a564764110650facff0a5ea8d4",
     "english": "Breaking: US Representative Al Green intends to introduce a resolution to recognize the state of Palestine.\n\nDemocratic US Congressman Al Green announced his intention to submit a draft resolution to officially recognize the state of Palestine, noting that he will hold a press conference in Congress for this purpose. Green added in a statement that he will send a message to US President Donald Trump calling on him, the United States, and the United Nations to recognize the right of the Palestinian people.",
@@ -968,11 +1013,6 @@
   "w4921": {
     "sourceHash": "0dc8764dd22c56075d234a02a4c1297835ffa5b7535a023810cd10f073786f73",
     "english": "Breaking: U.S. and China agree to extend trade truce by six months\n\nThe administration of U.S. President Donald Trump announced an agreement to extend the \"Busan\" trade accord until July 10, 2027, to keep tariff rates low and ease export restrictions. Treasury Secretary Scott Pace said the extension aims to avoid unnecessary economic disruption as tensions rise between Washington and Beijing over advanced technology exports, with the Trump administration considering legislation to block China’s access to sensitive U.S. artificial‑intelligence technology. China’s foreign ministry warned it would take firm measures to protect its sovereignty and the interests of its companies if the law is enacted.",
-    "by": "n8n"
-  },
-  "w4920": {
-    "sourceHash": "647be93c49065c3a17c1633ea1be43e5e6256ed8d1063cecc59638f3ded0d6c2",
-    "english": "Breaking: Russian defence ministry says strikes deep inside Ukraine suspended for two days\n\nThe ministry said orders call for a 48‑hour pause in these operations, with strikes to resume after the Christmas period ends.",
     "by": "n8n"
   }
 }
