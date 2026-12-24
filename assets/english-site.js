@@ -198,7 +198,17 @@ function setupBroadcast(){
 }
 setupBroadcast();
 
-function render(){if(!edition)return;showLineup();$("status").hidden=true;$("status").textContent="";
+// Top bar: same rule as the Arabic page. "Breaking" only with real breaking stories, otherwise the latest.
+let flash=null;
+function headlineBar(){
+ if(!$("flashbar")||!window.shoumanFlash)return;
+ const hot=edition.posts.filter(urgent).slice(0,12),next=hot.length>1?hot:edition.posts.slice(0,12);
+ if(!next.length)return;
+ $("flashbar").hidden=false;$("flashbar").querySelector("strong").textContent=hot.length>1?"Breaking":"Latest";
+ flash||=window.shoumanFlash($("headlines"),p=>{const a=make("a",plain(p));a.href=original(p);a.onclick=e=>{if(e.ctrlKey||e.metaKey||e.shiftKey||e.altKey)return;e.preventDefault();open(p)};return a});
+ flash(next,p=>id(p)+"|"+plain(p));
+}
+function render(){if(!edition)return;headlineBar();showLineup();$("status").hidden=true;$("status").textContent="";
 $("lead").replaceChildren();if(edition.posts[0])$("lead").append(card(edition.posts[0]));renderNews();$("news-videos").replaceChildren(...edition.posts.filter(x=>x.video).slice(0,12).map(x=>card(x,true)));$("interviews").replaceChildren(...recordings().map(x=>card(x,true)))}
 async function get(path,cache="no-store"){const r=await fetch(path,{cache});if(!r.ok)throw Error("Unable to load "+path);return r.json()}
 async function refresh(){try{const data=await get("/assets/english-edition.json");if(data.language!=="en"||!Array.isArray(data.posts)||!Array.isArray(data.interviews))throw Error("Invalid edition");edition=data;const mediaReady=get("/assets/english-media.json","no-cache").then(x=>x.entries||{}).catch(()=>englishMedia);try{const e=await get("/assets/source-media-index.json");media=e.entries||{}}catch{}try{const t=await get("/assets/english-transcripts.json","no-cache");transcripts=t.entries||{}}catch{}ownPhotos();englishMedia=await Promise.race([mediaReady,new Promise(resolve=>setTimeout(()=>resolve(englishMedia),4000))]);mediaReady.then(entries=>{if(edition===data)englishMedia=entries});if(!$("reader").open)render(); }catch{$("status").hidden=false;$("status").textContent=edition?"English edition refresh unavailable; showing last loaded news.":"English translation data is temporarily unavailable. Arabic edition remains available."}}

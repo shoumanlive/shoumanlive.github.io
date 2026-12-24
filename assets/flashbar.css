@@ -1,0 +1,22 @@
+/* Top breaking bar: one whole headline at a time (flashbar.js). Fixed height, so the page never jumps. */
+html:root .flashbar{display:flex;align-items:stretch;justify-content:flex-start;height:64px;min-height:0;overflow:hidden;border-radius:13px;background:#202630;color:#fff;border:1px solid #3b424d;box-shadow:0 8px 22px #0003}
+html:root .flashbar strong{flex:none;display:flex;align-items:center;gap:.25em;height:auto;margin:0;padding:0 16px;clip-path:none;border-radius:0;background:#c8102e;color:#fff;font-size:21px;font-weight:800;line-height:1}
+html:root .flashbar strong svg{width:.85em;height:.85em}
+html:root .flashbar .flash-text{flex:1;min-width:0;height:100%;display:flex;align-items:center;overflow:hidden;direction:inherit;mask-image:none}
+html:root .flashbar .flash-text>a{flex:1;min-width:0;display:block;white-space:normal;overflow:visible;overflow-wrap:break-word;text-wrap:balance;padding:0 16px;color:#fff;font-size:20px;font-weight:700;line-height:1.38;text-align:start;text-decoration:none;cursor:pointer;animation:flash-in .16s ease-out}
+html:root .flashbar .flash-text>a:hover{text-decoration:underline;text-underline-offset:3px}
+html:root .flashbar a:focus-visible{outline:2px solid #fff;outline-offset:-4px}
+@keyframes flash-in{from{opacity:0}}
+html[lang=en]:root .flashbar{margin:16px 0}
+html[lang=en]:root .flashbar strong{font-size:17px}
+html[lang=en]:root .flashbar .flash-text>a{font-size:18px}
+@media(max-width:760px){
+ html:root .flashbar{height:66px;margin:10px 0}
+ html:root .flashbar strong{padding:0 11px;font-size:17px}
+ html:root .flashbar .flash-text>a{padding:0 11px;font-size:16px}
+ html[lang=en]:root .flashbar strong{padding:0 9px;font-size:14px}
+ html[lang=en]:root .flashbar .flash-text>a{font-size:15.5px}
+}
+html.x-big:root .flashbar .flash-text>a{font-size:23px}
+@media(max-width:760px){html.x-big:root .flashbar .flash-text>a{font-size:19px}}
+@media(prefers-reduced-motion:reduce){html:root .flashbar .flash-text>a{animation:none}}

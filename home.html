@@ -26,7 +26,7 @@ permalink: /index.html
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preconnect" href="https://n8n-150-136-33-164.sslip.io">
 <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@500;700;800;900&amp;display=swap" rel="stylesheet">
-<link rel="stylesheet" href="./assets/site.css?v=sl07">
+<link rel="stylesheet" href="./assets/site.css?v=sl08">
 <link rel="stylesheet" href="./assets/extras.css?v=x8">
 <link rel="stylesheet" href="./assets/editorial.css?v=ed7">
 <link rel="stylesheet" href="./assets/live-relay-player.css?v=7">
@@ -35,7 +35,8 @@ permalink: /index.html
 <script defer src="./assets/source-media.js?v=1"></script>
 <script defer src="./assets/story-tools.js?v=4"></script>
 <script defer src="./assets/news-quality.js?v=2"></script>
-<script defer src="./assets/news.js?v=cards-20261224"></script>
+<script defer src="./assets/flashbar.js?v=1"></script>
+<script defer src="./assets/news.js?v=flash-20261224"></script>
 <script defer src="./assets/onair.js?v=2"></script>
 <script defer src="./assets/news-desk.js?v=5"></script>
 <script defer src="./assets/extras.js?v=mobile-polish-20261223"></script>
@@ -55,6 +56,7 @@ permalink: /index.html
 <link rel="stylesheet" href="/assets/app-parity-2.css?v=20261223-1">
 <link rel="stylesheet" href="/assets/cinematic-studio.css?v=desktop-20261224-1">
 <link rel="stylesheet" href="/assets/headline-card.css?v=1">
+<link rel="stylesheet" href="/assets/flashbar.css?v=1">
 </head>
 <body id="top">
 <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
@@ -101,16 +103,9 @@ permalink: /index.html
 </header>
 <main class="wrap">
  <p id="edition-status" role="status" hidden></p>
- <div class="ticker" role="region" aria-label="أخبار عاجلة">
+ <div class="ticker flashbar" role="region" aria-label="أخبار عاجلة">
   <strong><svg viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M10 1h11l-8 9h7L4 24l5-11H3z"/></svg>عاجل</strong>
-  <div id="headlines"></div>
-  <div class="arrows">
-   <button id="older" aria-label="الخبر التالي" aria-controls="headlines">‹</button>
-   <button id="ticker-toggle" aria-label="إيقاف شريط الأخبار مؤقتًا" aria-controls="headlines" hidden>
-    <svg viewBox="0 0 24 24" aria-hidden="true"><path class="pause-bars" d="M4 4h5v16H4zM15 4h5v16h-5z"/><path class="resume" d="M6 3v18l15-9z"/></svg>
-   </button>
-   <button id="newer" aria-label="الخبر السابق" aria-controls="headlines">›</button>
-  </div>
+  <div id="headlines" class="flash-text"></div>
  </div>
  <section class="studio-opening" aria-labelledby="studio-heading">
   <div class="studio-copy">
@@ -219,7 +214,7 @@ permalink: /index.html
 <template id="seed">{{ site.data.posts | jsonify | escape }}</template>
 <script defer src="./assets/drawer.js?v=social-icons-20261222"></script>
 <script defer src="./assets/footer.js?v=2"></script>
-<script defer src="./assets/breakbar.js?v=2"></script>
+<script defer src="./assets/breakbar.js?v=3"></script>
 <script defer src="./assets/appbanner.js?v=1"></script>
 <script defer src="./assets/screen-iv.js?v=2"></script>
 </body></html>

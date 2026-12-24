@@ -74,8 +74,8 @@
     }
   });
 
-  // Show only once the top breaking strip (Arabic) or the top of the page (English) is out of view.
-  var top = en ? document.querySelector('#watch') : document.querySelector('.ticker');
+  // Show only once the top breaking bar is out of view (both languages).
+  var top = document.querySelector('.ticker') || document.querySelector('#watch');
   if (top && 'IntersectionObserver' in window) {
     new IntersectionObserver(function (es) { topVisible = es[0].isIntersecting; render(); }).observe(top);
   } else {
