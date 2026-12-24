@@ -275,6 +275,16 @@
     "sourceHash": "f2b5209049013a94d56409cb9b932f014e7e94792b8fb212241929ed10a8d5cf",
     "english": "Breaking: Two people injured, one critically, in an Israeli military drone strike in western Gaza City.\n\nReports say the strike targeted a group of Palestinians in the city’s Beach Camp, injuring two people."
   },
+  "w5255": {
+    "sourceHash": "78b88b485c5b45286a32a6864f97cd38ea270664db724119588d43a1ffffd038",
+    "english": "Breaking: Injuries reported in attack targeting two tankers off Oman's coast\n\nUnited Kingdom Maritime Trade Operations reported that a tanker was struck by an unidentified projectile while anchored 22 nautical miles north of Sohar in Oman, resulting in injuries among the ship's crew. The authority also stated that another tanker was struck by an unknown projectile while anchored off the Omani town of Shinas, confirming that its crew is safe and no personnel have been reported missing.",
+    "by": "n8n"
+  },
+  "w5253": {
+    "sourceHash": "5b40148cea8fedcee8400a46f9a27a82b8e2ab8515513f104f3bd136f3fb4299",
+    "english": "Breaking: Oil tanker targeted in drone attack near Iraq's Basra province",
+    "by": "n8n"
+  },
   "2026-12-24-bmjiyn-ej0vb9-119": {
     "sourceHash": "d17f7a7ba986abea0187d0e4760e42f6f2f3e6ef7ea550b49753dadd7ef5d5d7",
     "english": "Breaking: Two Palestinians martyred in an airstrike launched by the Israeli army on the Gaza Strip",
@@ -1003,16 +1013,6 @@
   "w5006": {
     "sourceHash": "1b8f974e3c9f75b76e6275d9a4191a46e9c95ee101ac37c58e6b7592dc5d9371",
     "english": "Breaking: US President Donald Trump says the Federal Reserve is the biggest economic problem for the United States\n\nPresident Donald Trump said on the platform \"Truth Social\" that the problem facing his country is not China but the Federal Reserve's monetary policies and its excessive raising of interest rates. Trump called for interest rates to be lowered to the lowest in the world, noting that this would enable the United States to reduce its debt and costs quickly.",
-    "by": "n8n"
-  },
-  "w5001": {
-    "sourceHash": "dbc91366fe7a01f47a65f1f43079abe8c6338f4897a172f51022e5e37e41af3b",
-    "english": "Breaking: Saudi Arabia provides new financial support to Yemen's budget worth $60 million\n\nSaudi Arabia delivered a new tranche of budget support to Yemen of more than 224 million Saudi riyals, equivalent to about $59.7 million, to cover salaries.",
-    "by": "n8n"
-  },
-  "w5004": {
-    "sourceHash": "9e14e6ad980c6fd6237b87ef0cf1123da6ddcbf1bb771ca44bb446dd46b60bf3",
-    "english": "Breaking: Saudi defense minister arrives in Beijing on official visit\n\nPrince Khalid bin Salman, Saudi defense minister, and his accompanying delegation arrived today in Beijing on an official visit.",
     "by": "n8n"
   }
 }
