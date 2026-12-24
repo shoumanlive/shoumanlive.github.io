@@ -127,8 +127,7 @@
     if(p.video)box.classList.add('video-thumb');
     box.dataset.hideBroken='1';
     const fallback = el('div', '', 'news-media-fallback');
-    fallback.append(el('strong', p.video ? 'شاهد الفيديو' : 'صورة الخبر غير متاحة'));
-    if(!p.video)fallback.append(el('small','شومان لايف'));
+    fallback.append(el('strong', p.video ? 'شاهد الفيديو' : 'شومان لايف'));
     box.append(fallback);
     const media = window.shoumanStoryTools?.matchMedia(p,posts);
     if(media){image({photo:media.url,msg:media.related?'':p.msg},box);if(media.related)box.append(el('span','صورة من تغطية الخبر ذاته','news-media-credit'));}
@@ -159,6 +158,17 @@
     a.append(info);
     return a;
   }
+  function headlineTone(p) {
+    if (window.shoumanQuality?.breaking?.(p)) return ['breaking','عاجل'];
+    const head = title(p);
+    for (const text of [head, p.text]) {
+      if (topics[1][2].test(text)) return ['ps','فلسطين'];
+      if (topics[2][2].test(text)) return ['jo','الأردن'];
+      if (topics[3][2].test(text)) return ['region','الشرق الأوسط'];
+      if (topics[4][2].test(text) || topics[5][2].test(text)) return ['world','العالم'];
+    }
+    return ['world','أخبار'];
+  }
   function cards(s, entries, append=false) {
     const fragment = document.createDocumentFragment();
     for (const p of entries) {
@@ -166,7 +176,10 @@
       const a = anchor(p, false);
       const t = thumb(p, card);
       if (t) a.append(t); else card.classList.add('np');
-      a.append(el('h3', title(p)), timestamp(p));
+      const [tone,label] = headlineTone(p);
+      card.dataset.tone = tone; // Colours used only while the card has no picture.
+      const tag = el('span', label, 'hc-tag');
+      a.append(tag, el('h3', title(p)), timestamp(p));
       card.append(a);
       // Dec 21, 2026: one-tap WhatsApp share on every story card.
       const link = /^\d+$/.test(p.msg || '') ? 'https://shoumanlive.com/news/' + p.msg : (/^w\d+$/.test(String(p.id || '')) ? 'https://shoumanlive.com/news/' + p.id : '');
@@ -466,7 +479,11 @@
       renderTicker();
     });
     return () => {
-      const next = posts.slice(0,12);
+      // The red «عاجل» label is only for stories that really are breaking; otherwise this is the latest-news strip.
+      const hot = posts.filter(p => window.shoumanQuality?.breaking?.(p)).slice(0,12);
+      const urgent = hot.length > 1, next = urgent ? hot : posts.slice(0,12);
+      const label = document.querySelector('.ticker strong')?.lastChild;
+      if (label && label.nodeType === 3) label.data = urgent ? 'عاجل' : 'الآن';
       if (entries.length === next.length && next.every((p,i) =>
         p.id === entries[i].id && p.text === entries[i].text && p.photo === entries[i].photo)) return;
       // Keep the current headline in place when newer posts arrive.

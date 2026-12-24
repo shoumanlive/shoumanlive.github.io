@@ -32,6 +32,20 @@ GLOSSARY = [  # Dec 21, 2026 (owner): names and places must come out right every
     (r"\bthe media(?:man)? (Osama|Mohamed|Muhammad|Mohammed)\b", r"presenter \1"),
     (r"\bgovernment fence\b", "Grand Serail"), (r"\bIsrael Air\b", "Israeli warplanes"),
 ]
+# Same rule as assets/news-quality.js and the site mirror ("Breaking tag only when real"). Change all three together.
+URGENT=re.compile(r"صافرات|صفارات|صاروخ|صواريخ|غار[ةه]|غارات|قصف|انفجار|اغتيال|استشهاد|شهيد|شهداء|هجوم|هجمات|بمسير|اعتراض|اطلاق نار|اشتباك|زلزال|تحطم|اسقاط (?:طائر|مسير|مقاتل)|استهداف|تستهدف|يستهدف|مقتل|قتلي|طعن|دهس|انهيار|وقف اطلاق النار|اعلان الحرب|اغلاق المجال الجوي|استقال")
+CALM=re.compile(r"يندد|تندد|يستنكر|تستنكر|يدين|تدين|تحذير|تحذر|يحذر|احتمال|ذكري|تشييع|تقرير:|يبحث|تبحث|قبل لقاء|ينفي|تنفي|مناورات|محاكم|محكم[ةه]|تحقيق|دعوات|يدعو|تدعو|يطالب|تطالب|مطالب|يهاجم|انتقاد|معاناه|معاناة|(?:^|\s)بيان|اتفاقي[ةه]|مشروع|لمنع|خشي[ةه]|تظهر|يظهر|بسبب تصريحات|عام علي|منذ تولي|استقطاب|بقايا|تعثر|القرار|القضا|يؤكد|تؤكد|عقب|تسوي|بسبب البرد|حصيل[ةه]|عبر موقع|الريال|الاقتصاد|القدر[ةه] الشرائي|انتهاكات روسي|منظوم|سيبراني|تفاصيل جديد|ادان|اساء|يمثل|البرد|مهاجم[ةه]|ترحب|اتهم|تتهم")
+def urgent(source):
+    text=re.sub(r"[\u064b-\u065f\u0670\u200e\u200f\u061c\u0640]","",source).strip()
+    marked=bool(re.search(r"عاجل|🚨",text.split("\n")[0]))
+    text=re.sub(r"[أإآ]","ا",text).replace("ى","ي")
+    lines=[x.strip() for x in re.sub(r"^[^\w]*(?:عاجل)?[^\w]*","",text).split("\n") if x.strip()]
+    if len(lines)>1 and lines[0].endswith(":"): lines[0]+=" "+lines[1]
+    head=re.split(r"[.!؟]\s",lines[0])[0] if lines else ""
+    return marked and bool(URGENT.search(head)) and not CALM.search(head)
+def label_breaking(source, english):
+    plain=re.sub(r"^\s*(?:breaking|urgent)\s*:\s*","",english,flags=re.I)
+    return "Breaking: "+plain if urgent(source) else plain
 def glossary(english):
     for a, b in GLOSSARY: english = re.sub(a, b, english, flags=re.I if a[0] != "^" else 0)
     return english
@@ -195,7 +209,7 @@ def build(feed, interviews, previous, translator_factory, limit=MAX_NEW, reviewe
             # Preserve original identifiers, images, links and times. Never rewrite the Arabic feed.
             item=dict(row)
             if foreign and status=="machine":item["translationEngine"]="m2m100"
-            item[text_field]=translated
+            item[text_field]=label_breaking(original,translated) if kind=="news" else translated
             item["sourceHash"]=h
             item["translationStatus"]=status
             output[out_field].append(item)
@@ -233,6 +247,9 @@ def self_test():
         except ValueError: pass
     manual=build(source,interviews,{},fake_factory,0,reviewed={"v1":{"sourceHash":digest("مقابلة"),"english":"Interview"}})
     assert manual["interviews"][0]["translationStatus"]=="edited"
+    assert label_breaking("🚨 عاجل | غارة جوية تستهدف غزة","A strike hits Gaza")=="Breaking: A strike hits Gaza"
+    assert label_breaking("🚨 عاجل: تراجع أسعار النفط","Breaking: Oil prices fall")=="Oil prices fall"
+    assert label_breaking("🚨 عاجل | تحذير من هجوم","Breaking: Warning of an attack")=="Warning of an attack"
     print("English feed caching, input isolation, updates and incomplete-translation checks passed.")
 
 def main():

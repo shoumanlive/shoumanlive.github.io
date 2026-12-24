@@ -47,7 +47,7 @@
       if (!p || !p.msg || !p.text) return;
       var at = Date.parse(p.at); if (!(now - at < HOUR) || now - at < -300000) return;
       var h = headline(p.text);
-      if (!h || !big.test(h)) return;
+      if (!h || !(en ? /^\s*Breaking:/i.test(p.text) : window.shoumanQuality && window.shoumanQuality.breaking ? window.shoumanQuality.breaking(p, 1) : big.test(h))) return;
       if (!best || at > best.at) best = { at: at, text: h, msg: String(p.msg), post: p, key: String(p.msg) };
     });
     return best;

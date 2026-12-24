@@ -1,0 +1,16 @@
+/* A story with no picture shows as a colour headline card, like the channel's cards: topic colour, one stripe, dot at the start. */
+.hc-tag{display:none}
+html:root .cards article.np[data-tone],html:root :is(#news,#news-videos,#lead) .card[data-tone]:not(:has(img)){--c1:#26304a;--c2:#121829;--line:#8fa3d8;position:relative;overflow:hidden;background:linear-gradient(150deg,var(--c1),var(--c2) 85%)!important;border:1px solid color-mix(in srgb,var(--line) 32%,transparent)!important;box-shadow:inset 0 4px 0 var(--line),0 8px 20px #0004!important}
+html:root [data-tone=ps]{--c1:#12473a!important;--c2:#0a231d!important;--line:#4fc497!important}
+html:root [data-tone=jo]{--c1:#5e1a2a!important;--c2:#2a0c14!important;--line:#e0a04f!important}
+html:root [data-tone=region]{--c1:#17405a!important;--c2:#0b2030!important;--line:#5fb4e0!important}
+html:root [data-tone=breaking]{--c1:#1a1a1c!important;--c2:#08080a!important;--line:#e11d2e!important}
+html:root .cards article.np[data-tone]>a:first-child::before{display:none!important;content:none!important}
+html:root .cards article.np[data-tone] .hc-tag,html:root :is(#news,#news-videos,#lead) .card[data-tone]:not(:has(img)) .desk{display:flex!important;width:max-content;max-width:100%;align-items:center;gap:7px;color:#fff!important;font-size:12.5px;font-weight:800;line-height:1.5}
+html:root .cards article.np[data-tone] .hc-tag{margin:14px 14px 0}
+html:root .hc-tag::before,html:root .card[data-tone] .desk::before{content:"";flex:none;width:9px;height:9px;border-radius:50%;background:#f2c94c}
+html:root .cards article.np[data-tone=breaking] .hc-tag,html:root :is(#news,#news-videos,#lead) .card[data-tone=breaking]:not(:has(img)) .desk{background:#d3122a;border-radius:5px;padding:1px 11px}
+html:root [data-tone=breaking] .hc-tag::before,html:root [data-tone=breaking] .desk::before{display:none!important}
+@media(min-width:1001px){html:root main.wrap .cards article.np[data-tone]>a:first-child{grid-template-areas:"tag" "title" "meta";grid-template-rows:auto auto auto}html:root .cards article.np[data-tone] .hc-tag{grid-area:tag;margin:0}}
+html:root .cards article.np[data-tone] h3,html:root :is(#news,#news-videos,#lead) .card[data-tone]:not(:has(img)) h3 button{color:#fff!important;text-shadow:none}
+html:root .cards article.np[data-tone] time,html:root :is(#news,#news-videos,#lead) .card[data-tone]:not(:has(img)) :is(time,p){color:#dbe2ea!important}

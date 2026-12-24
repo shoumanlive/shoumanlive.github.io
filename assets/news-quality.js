@@ -53,5 +53,15 @@ function group(rows){
  }
  return out;
 }
-window.shoumanQuality={fold,contextual,mentions,duplicate,group};
+// Nearly every channel post says «عاجل». The site shows it only for things happening now. Same rule as the site
+// mirror ("Breaking tag only when real") and .github/rebuild_english.py. Change all three together.
+const hit=/صافرات|صفارات|صاروخ|صواريخ|غار[ةه]|غارات|قصف|انفجار|اغتيال|استشهاد|شهيد|شهداء|هجوم|هجمات|بمسير|اعتراض|اطلاق نار|اشتباك|زلزال|تحطم|اسقاط (?:طائر|مسير|مقاتل)|استهداف|تستهدف|يستهدف|مقتل|قتلي|طعن|دهس|انهيار|وقف اطلاق النار|اعلان الحرب|اغلاق المجال الجوي|استقال/u;
+const calm=/يندد|تندد|يستنكر|تستنكر|يدين|تدين|تحذير|تحذر|يحذر|احتمال|ذكري|تشييع|تقرير:|يبحث|تبحث|قبل لقاء|ينفي|تنفي|مناورات|محاكم|محكم[ةه]|تحقيق|دعوات|يدعو|تدعو|يطالب|تطالب|مطالب|يهاجم|انتقاد|معاناه|معاناة|(?:^|\s)بيان|اتفاقي[ةه]|مشروع|لمنع|خشي[ةه]|تظهر|يظهر|بسبب تصريحات|عام علي|منذ تولي|استقطاب|بقايا|تعثر|القرار|القضا|يؤكد|تؤكد|عقب|تسوي|بسبب البرد|حصيل[ةه]|عبر موقع|الريال|الاقتصاد|القدر[ةه] الشرائي|انتهاكات روسي|منظوم|سيبراني|تفاصيل جديد|ادان|اساء|يمثل|البرد|مهاجم[ةه]|ترحب|اتهم|تتهم/u;
+function breaking(p,hours=6){
+ const at=Date.parse(p?.at),age=Date.now()-at;
+ if(Number.isFinite(at)&&(age>hours*3600000||age<-600000))return false;
+ const head=parts(p).head.split(/[.!؟]\s/u)[0];
+ return hit.test(head)&&!calm.test(head);
+}
+window.shoumanQuality={breaking,fold,contextual,mentions,duplicate,group};
 })();
