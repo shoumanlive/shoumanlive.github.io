@@ -305,11 +305,6 @@
     "english": "Breaking: Air raids bomb Houthi sites in Al-Makha port",
     "by": "n8n"
   },
-  "x-2135865146010652853": {
-    "sourceHash": "18978ba30a2f2b161b886d1be311cc2fdb9f719c0ad8a04ce10007a5deecdcad",
-    "english": "Breaking: Tweet author makes account private after my comment, but I kept a copy\n\nHe says: \"But I am a Druze. We must bow our heads and feel ashamed because for years we have extended a helping hand to extremist Zionism that stripped us of our Arab identity in exchange for a promise of a higher status. We must also be ashamed of the racial discrimination we create in response to the stones that are thrown, and of the ignorance that makes us think that the stone‑thrower is concerned with fine details that go beyond the fact that we are not Jews.\"",
-    "by": "n8n"
-  },
   "w4949": {
     "sourceHash": "f30a671bd39e46389ac43f4497de3719bec342b918e8a74e01056260efc8cb89",
     "english": "Breaking: Explosions heard in Bahrain's capital Manama\n\nPreliminary reports say explosions were heard in Manama, Bahrain, with no additional details on their nature or cause so far.",
@@ -1018,11 +1013,6 @@
   "w4736": {
     "sourceHash": "79c1c6a797f099e92f55eaaeb6346d4eb712dfbd52d0ba9c425817b8604b775c",
     "english": "Breaking: Israeli forces seize a Palestinian bulldozer in the town of Beit Fajar south of Bethlehem\n\nIsrael's army seized a Palestinian bulldozer while it was operating in Beit Fajar, Bethlehem Governorate, in the West Bank.",
-    "by": "n8n"
-  },
-  "w4740": {
-    "sourceHash": "27bebbd2cf9de132fdc23d1912096645aeaa4a0380ba8436c31ebf8874b53371",
-    "english": "Breaking: Children in Gaza suffer due to harsh living conditions and lack of basic necessities\n\nChildren in the Gaza Strip face a severe humanitarian situation in an environment that lacks even the most basic childhood needs.",
     "by": "n8n"
   }
 }
