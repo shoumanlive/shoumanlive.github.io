@@ -275,6 +275,26 @@
     "sourceHash": "f2b5209049013a94d56409cb9b932f014e7e94792b8fb212241929ed10a8d5cf",
     "english": "Breaking: Two people injured, one critically, in an Israeli military drone strike in western Gaza City.\n\nReports say the strike targeted a group of Palestinians in the city’s Beach Camp, injuring two people."
   },
+  "w4970": {
+    "sourceHash": "f45d209514611256d4849d9d4883fb34051961bed62186daa551ca95aedc5cab",
+    "english": "Trump says he expects Ukraine and Russia to fully respect the ceasefire",
+    "by": "n8n"
+  },
+  "2026-12-24-619iwu-wu88q-112": {
+    "sourceHash": "dc853e7dd61f4ece1afbdb4d293a288c7f93d904ef6d7c06ea86ac3f21ec5831",
+    "english": "Breaking: US activity detected for five aircraft refueling over the Gulf region.\n\nThe activity comes as reports of Iranian attacks on Bahrain and Yemeni attacks on Saudi Arabia.",
+    "by": "n8n"
+  },
+  "2026-12-24-wsezh3-gglt35-129": {
+    "sourceHash": "a704c2174ac63c6861123c590083d970cd80c598cc91a0d7633ce3efbc8821a2",
+    "english": "Breaking: Egypt continues to receive Palestinian patients and wounded from Gaza for treatment in Egyptian hospitals.",
+    "by": "n8n"
+  },
+  "2026-12-23-1c9oaah-bgmfbn-354": {
+    "sourceHash": "30f682067cbf772aea62bfc992216e32b183fce85388dac6621f4312aa11c462",
+    "english": "Breaking: Office of the British Prime Minister: Bernham emphasized in a call with Eisenkot the need for swift action to address the humanitarian situation in Gaza – Bernham told Eisenkot the necessity of confronting settler violence in the West Bank\n\nUrgent | Office of the British Prime Minister: Bernham emphasized in a call with Eisenkot the need for swift action to address the humanitarian situation in Gaza – Bernham told Eisenkot the necessity of confronting settler violence in the West Bank",
+    "by": "n8n"
+  },
   "2026-12-24-1sdijru-q2p3eu-137": {
     "sourceHash": "e267bbee3e3ce6ababd3eaf173155a24d50d79a3daad71586d7414b94f451891",
     "english": "Breaking: US President Donald Trump announces ceasefire between Russia and Ukraine until Dec 26\n\nThe US president said he expects both sides to adhere to the ceasefire during this period.",
@@ -388,11 +408,6 @@
   "w4926": {
     "sourceHash": "87da2e3245c5eec9074a7caec26bd90e013a3674fecf3910eb8887270ed21285",
     "english": "Breaking: UK prime minister and Israeli counterpart pledge joint action against Iranian threats\n\nA spokesperson for the UK prime minister said British Prime Minister Andy Bournemouth agreed with Israeli Prime Minister Gadi Eisenkot, in their first phone call, to strengthen bilateral relations and cooperate in confronting what they described as the Iranian threat. The pledge comes amid strained ties in recent years over the Gaza war and rising settler violence in the West Bank.",
-    "by": "n8n"
-  },
-  "w4824": {
-    "sourceHash": "bfe3036f58a54bedfb366b546b927c76e74347a2169fbbc10333ca7a61621b08",
-    "english": "Breaking: Israeli Prime Minister Gadi Eisenkot meets US President Donald Trump in Florida\n\nEisenkot met President Donald Trump at the Mar-a-Lago resort in Florida, his first foreign trip since taking office 12 days earlier. Media reports said the two discussed the Iranian dossier amid rumors of understandings on red lines concerning Iranian activities, and Eisenkot also phoned British Prime Minister Andy Bearnam to brief him on his talks with the US president.",
     "by": "n8n"
   },
   "w4818": {
@@ -973,36 +988,6 @@
   "w4719": {
     "sourceHash": "2455b4b98a8c918f801ac283d80a1264a9dc7827678113382fdeb03a45af13ed",
     "english": "Breaking: Afghan Defense Ministry announces airstrikes inside Pakistani territory\n\nThe Afghan Defense Ministry said its forces carried out airstrikes targeting Pakistani intelligence sites and armed groups in Pakistan's Khyber Pakhtunkhwa province.",
-    "by": "n8n"
-  },
-  "w4649": {
-    "sourceHash": "af3fc90370c3e43febb23b9167fbfbd28f6484d546592c3f0674b80ac477f079",
-    "english": "Breaking: Former Israeli Defense Minister Israel Katz warns against withdrawal from Mount Hermon and Syria\n\nFormer Israeli Defense Minister Israel Katz warned Prime Minister Gadi Eisenkot against any attempt to withdraw from Mount Hermon and the security zone in Syria, saying the areas protect the Golan and Galilee settlements. Katz, quoted by Ma'arif newspaper, said that U.S. President Donald Trump spoke about Israel's withdrawal from Syria, claiming Eisenkot had agreed to return to negotiations with Damascus, which demands a pull‑out to the 1974 borders.",
-    "by": "n8n"
-  },
-  "w4623": {
-    "sourceHash": "6c2fdd73d91e44fa803bd23b2d1534011f2796c148654783a7dd42bfc8a7323f",
-    "english": "Breaking: 18 Palestinian prisoners released from Israeli prisons arrive at Nasser Medical Complex in Gaza\n\nThe released prisoners arrived this evening at the Nasser Medical Complex in the Gaza Strip after being freed from Israeli prisons.",
-    "by": "n8n"
-  },
-  "2026-12-23-1fdohct-1yl10gj-220": {
-    "sourceHash": "61e6a7721043ceceb903a5ff829df5dcdd9ae176715a5d30bc004d4319853dd5",
-    "english": "Breaking: Coalition says it intercepted and destroyed four drones launched by the Houthis toward Riyadh",
-    "by": "n8n"
-  },
-  "2026-12-23-1et4t8x-18qv1ep-617": {
-    "sourceHash": "57ecf3ecdd38dd57466bcb6748f7314a1b01379bb1c8b75f94716919f0d797b4",
-    "english": "Breaking: Palestinian medical staff martyred in Gaza in Israeli army attacks\nThe Palestinian Ministry of Health in Gaza reported the martyrdom of engineer Attia Salem Abu Awad while traveling to work at the Al‑Shifa Medical Complex, and nurse Hayam Zumat in a separate attack that also injured four medical staff returning from work. The ministry warned that targeting medical crews worsens the collapse of the health system, while United Nations data indicate that more than 1,700 medical personnel have been martyred in the territory since October 2023.",
-    "by": "n8n"
-  },
-  "w4726": {
-    "sourceHash": "743f5cd2e0de44cc1374c0b8e9b955ad784e8fb59776d61ec4f924b161711ad0",
-    "english": "Breaking: Explosions heard in Saudi capital Riyadh\nReports say explosions occurred in Riyadh as a result of drone attacks.",
-    "by": "n8n"
-  },
-  "2026-12-23-1frq7ps-1xu5kvk-172": {
-    "sourceHash": "3e646db4ad7cb70153538b02602e5b60f9e35d763fa054ce03fa5114507af2f9",
-    "english": "Breaking: Israeli Prime Minister Gadi Eisenkot insists on \"security zone\" in Syria and rules out meeting Erdogan\nEisenkot said he would respond to US President Donald Trump's request to hold talks with Damascus, while Trump said Israel will eventually withdraw.",
     "by": "n8n"
   }
 }
