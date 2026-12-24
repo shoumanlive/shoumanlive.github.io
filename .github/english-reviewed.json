@@ -275,6 +275,31 @@
     "sourceHash": "f2b5209049013a94d56409cb9b932f014e7e94792b8fb212241929ed10a8d5cf",
     "english": "Breaking: Two people injured, one critically, in an Israeli military drone strike in western Gaza City.\n\nReports say the strike targeted a group of Palestinians in the city’s Beach Camp, injuring two people."
   },
+  "w5142": {
+    "sourceHash": "3f94668c45ffd3076394a602387105c41baa31a564764110650facff0a5ea8d4",
+    "english": "Breaking: US Representative Al Green intends to introduce a resolution to recognize the state of Palestine.\n\nDemocratic US Congressman Al Green announced his intention to submit a draft resolution to officially recognize the state of Palestine, noting that he will hold a press conference in Congress for this purpose. Green added in a statement that he will send a message to US President Donald Trump calling on him, the United States, and the United Nations to recognize the right of the Palestinian people.",
+    "by": "n8n"
+  },
+  "w5143": {
+    "sourceHash": "1daaa2ee6fe83be2a65d051778595866c21a025538861950d80dc391ab7d7de3",
+    "english": "Breaking: Israeli army arrests 14 Palestinians during raids in the West Bank.\n\nThe Israeli army arrested 14 Palestinians, including former prisoners, activists, and a teenager, at dawn on Thursday in a wave of raids that included the governorates of Jenin, Tulkarm, Ramallah, Jericho, and Jerusalem.",
+    "by": "n8n"
+  },
+  "w5144": {
+    "sourceHash": "4e9acf4ac4cad683a338578c9dfdcc198a080c19742fa84e2439f2fc448086e3",
+    "english": "Breaking: Sharp confrontation and mutual threats between the CIA director and Pulte at the Mar-a-Lago resort.\n\nUS President Donald Trump's private Mar-a-Lago resort witnessed a noisy confrontation on Tuesday evening between CIA Director John Ratcliffe and Federal Housing Finance Agency Director Bill Pulte, according to press reports citing sources familiar with the incident. The reports stated that Ratcliffe confronted Pulte in front of attendees in the hall, accusing him of lying about the revocation of his security clearance, before directing a direct threat to him by saying \"I will destroy you\" twice, while the parties involved declined to comment on the incident.",
+    "by": "n8n"
+  },
+  "w5145": {
+    "sourceHash": "d9138d77743b0ddfb6eadb1dc7695ffa4e3b81b59875a3f31855522ad0cffdbe",
+    "english": "Breaking: Egyptian Public Prosecution appeals against a ruling sentencing a young man to two years in prison for killing his sister.\n\nThe Egyptian Public Prosecution decided to appeal the ruling sentencing the defendant to two years in prison, demanding a harsher penalty in the case, whose main charge carries the death penalty.",
+    "by": "n8n"
+  },
+  "w5141": {
+    "sourceHash": "d71e4add83bd3c6538db8d8926279ece6e69cabaf54670880570fa2734c00733",
+    "english": "Breaking: Rantisi Children's Hospital in Gaza faces the risk of ceasing operations within 24 hours.\n\nThe director of Rantisi Children's Hospital in the Gaza Strip reported that the facility will be forced to close within 24 hours unless fuel and oils necessary for its operation are allowed to enter, noting that the Israeli army continues to prevent vital supplies from entering the hospital.",
+    "by": "n8n"
+  },
   "2026-12-24-1chcvxa-197omwo-98": {
     "sourceHash": "8fd20fb363164f7f4dcebdef67c0da414e97834e2eeb2edb0a601c1b43b0f413",
     "english": "Breaking: Gaza health ministry warns sick children could die within hours at Al-Rantisi hospital\n\nThe warning came after the two main generators stopped working at the hospital located in the Gaza Strip.",
@@ -308,11 +333,6 @@
   "2026-12-24-1u5df81-1wqinol-169": {
     "sourceHash": "91a6562c58121322c45c8ff8e031a7633f7db91b2a7d75600c168acd83dabb89",
     "english": "Breaking: Israeli army plans imminent changes to troop deployment in Gaza\n\nThe Israeli broadcasting authority reported that the army will soon adjust the positioning of its forces inside the Gaza Strip.",
-    "by": "n8n"
-  },
-  "w5123": {
-    "sourceHash": "b2c3bf3eea98f3c44b98c8a2957812fa82aa65b6b412bc01baa6bb44ccf88ded",
-    "english": "Breaking: EU reaches roadmap with Israeli government to revive bilateral ties\n\nThe European Union announced on Wednesday that it had reached an agreement with the new Israeli government to reactivate relations, after years of tension linked to the Gaza war and rising settler attacks in the West Bank.",
     "by": "n8n"
   },
   "2026-12-24-1vxn5o8-1ng83a8-66": {
@@ -953,41 +973,6 @@
   "w4920": {
     "sourceHash": "647be93c49065c3a17c1633ea1be43e5e6256ed8d1063cecc59638f3ded0d6c2",
     "english": "Breaking: Russian defence ministry says strikes deep inside Ukraine suspended for two days\n\nThe ministry said orders call for a 48‑hour pause in these operations, with strikes to resume after the Christmas period ends.",
-    "by": "n8n"
-  },
-  "w4919": {
-    "sourceHash": "dad2d966ae71311b7c234d12ff8258cb3a39b30b18eef76b7abde80e788906ec",
-    "english": "Breaking: U.S. and China agree to extend trade truce until July 10, 2027\n\nWashington and Beijing agreed to keep reciprocal tariffs at their current levels for an additional six months, a step that follows a meeting between U.S. President Donald Trump and Chinese President Xi Jinping on the sidelines of the G20 summit in Miami.",
-    "by": "n8n"
-  },
-  "w4917": {
-    "sourceHash": "76881151a6b1be06cfc3ab7436fceb0442224505a11c0dcdfad11d55ef6bb008",
-    "english": "Breaking: Houthis deny Yemeni government forces made gains on Jabal al‑Arus in Taiz\n\nSources linked to the Houthi movement said Jabal al‑Arus remains under their control, rejecting reports that Yemeni government forces had advanced in the area.",
-    "by": "n8n"
-  },
-  "w4918": {
-    "sourceHash": "66b5fa16944cf8825c903f9f12295f05cc1ce88dc30af4a6d52971719e5f9857",
-    "english": "Breaking: Brazilian police launch large security operation against network planning violent attacks in Brasília\n\nThe operation spanned eight states and 14 cities, targeting 15 suspects believed to be planning attacks on government buildings and critical infrastructure, including the Congress, the presidential palace and airports, coinciding with the inauguration of President Luiz Inácio Lula da Silva. Police said investigations uncovered activities related to recruiting participants, raising funds and providing logistical support, amid security concerns over a repeat of the January 2023 assaults on government institutions.",
-    "by": "n8n"
-  },
-  "w4915": {
-    "sourceHash": "1c732b3cfe8e38514ed6016df2c44a890c74cf9c4a4e23367b3c87a55b13809e",
-    "english": "Breaking: Person killed in stabbing in Zarqa, Jordan, authorities launch investigation\n\nSecurity reports said a killing occurred in Zarqa governorate, with the victim stabbed and his fingers cut off, and the assailants set his vehicle on fire. Security agencies continue investigations to determine the circumstances of the incident.",
-    "by": "n8n"
-  },
-  "w4912": {
-    "sourceHash": "2f0a92145a036fb1d7b3edeccc20e9d44af11108c518050f2c09d2b18df4a795",
-    "english": "Breaking: Jordanian field hospital in Gaza performs 16 specialized surgeries\n\nThe Jordanian field hospital in the Gaza Strip announced it has carried out 16 specialized surgical procedures for injured and ill patients in the territory, as part of its medical services aimed at easing the suffering of Palestinians under current conditions.",
-    "by": "n8n"
-  },
-  "w4913": {
-    "sourceHash": "023c82b8b601d742ae16379a888d245b0ab2f926e3c4b1e47316d1b0c1e59879",
-    "english": "Breaking: U.S. Justice Department closes probe into New York café chain that barred entry to pro‑Israel aide\n\nThe U.S. Justice Department closed the investigation it opened in June into civil‑rights issues concerning a small café chain in New York City after it barred a U.S. aide who supports Israel. The department said the case was closed without providing further details, and the Arab American Anti‑Discrimination Committee welcomed the action.",
-    "by": "n8n"
-  },
-  "w4914": {
-    "sourceHash": "716da3d769efd119dd0a7e80b3bd317532e9798ec949b4db9c960e4656f0ef1f",
-    "english": "Breaking: Billionaire close to Israel buys influential stake in owner of MS Now network\n\nBillionaire Len Blavatnik, known for his close ties to Israel and pro‑Israeli stance, acquired a stake that gives him roughly one‑third of the voting power in Versant, the owner of the liberal MS Now network, formerly known as MSNBC. Access Industries, owned by Blavatnik, said one of its subsidiaries reached an agreement to purchase the Class B shares previously held by Brian Roberts.",
     "by": "n8n"
   }
 }
