@@ -275,6 +275,16 @@
     "sourceHash": "f2b5209049013a94d56409cb9b932f014e7e94792b8fb212241929ed10a8d5cf",
     "english": "Breaking: Two people injured, one critically, in an Israeli military drone strike in western Gaza City.\n\nReports say the strike targeted a group of Palestinians in the city’s Beach Camp, injuring two people."
   },
+  "2026-12-24-atgv3u-1stawtg-246": {
+    "sourceHash": "cdb300481d2ce94e2e11a5f7d35aeed11f7b076ecd953126e11bc94761cad80f",
+    "english": "Breaking: US President Donald Trump considers resuming large‑scale military operations against Iran\n\nPresident Donald Trump said he is still weighing the option of resuming large‑scale military operations against Iran, noting that he is not in a hurry to make a decision on the matter.\nIsraeli Prime Minister Gadi Eisenkot said he had reached an agreement with Trump on what he described as \"red lines\" regarding Tehran.",
+    "by": "n8n"
+  },
+  "2026-12-24-12vtdgo-1oec2vc-117": {
+    "sourceHash": "d7d885b1c94c799b9b4e47f03e3b1a1f4fbd4a2b880c5c781fc6f9ded5a05753",
+    "english": "Breaking: Two spouses killed and their children injured in Israeli army strike on a house in Khan Younis camp\n\nThe couple were killed when Israeli airstrikes hit the Hamdan family home on Al‑Barabkha Street in the Khan Younis camp in southern Gaza, also wounding their children.",
+    "by": "n8n"
+  },
   "w5064": {
     "sourceHash": "c89482a44761c3c55c065ecb001080f0898b4e9842cb0646e0849c74f56af021",
     "english": "Breaking: Holiday ceasefire goes into effect between Russia and Ukraine\n\nThe ceasefire took effect amid preparations in Kyiv to extend it beyond Jan. 8.",
@@ -988,31 +998,6 @@
   "w4831": {
     "sourceHash": "0645e489a3ca485ec211cb17421202ee8af2e45c0b6bd6e8f18c4c20503802f1",
     "english": "Breaking: Knesset member Ofer Kassif calls for trial of Israeli army leaders in The Hague\n\nMember Ofer Kassif said he hopes Israeli army leaders will appear before the International Criminal Court in The Hague on war‑crimes charges.",
-    "by": "n8n"
-  },
-  "w4828": {
-    "sourceHash": "b4631f14b36492af9d659ed25b3a6701c62234ad9c42c4ed72a74d1c34e3e270",
-    "english": "Breaking: 48‑hour ceasefire in Ukraine takes effect by Russian president's order\n\nThe ceasefire in the special military operation zone came into force at 00:01 Moscow time on Thursday, according to a decree issued by President Vladimir Putin.",
-    "by": "n8n"
-  },
-  "2026-12-23-1femeee-pp7mj8-606": {
-    "sourceHash": "23301abdcfe475731cc7f967ab099b7f7d95deba39a2e203be727e1efd33ff7d",
-    "english": "Breaking: Evacuation of 43 Palestinians from Gaza to France and discussion of developments between Macron and Abbas\n\nFrench foreign minister Jean-Noël Barrot announced the evacuation of 43 Palestinians from Gaza to France during a visit to the Karem Abu Salem crossing. Meanwhile, Palestinian President Mahmoud Abbas discussed the latest regional developments in a phone call with French President Emmanuel Macron, saying he hoped the formation of a new government in Israel would speed up the implementation of UN Security Council Resolution 2803 on a ceasefire in Gaza.",
-    "by": "n8n"
-  },
-  "w4822": {
-    "sourceHash": "7280f7a06062ce3f1b1aa9624f3c6dee721453d99d0b677cb14325a31c8b1c3d",
-    "english": "Breaking: Aramco Saudi Arabia works on repairing a distillation unit at Ras Tanura refinery\n\nRepair work at the Ras Tanura refinery is expected to continue until mid‑January 2027, amid reports that attacks on Saudi energy infrastructure have increased uncertainty over fuel oil supplies.",
-    "by": "n8n"
-  },
-  "w4771": {
-    "sourceHash": "27b640bf83dae65f9a527de6a6bb7bad7b0cfbf1da554ff325ceb6ae7ea5aaa1",
-    "english": "Breaking: Foreign oil tanker targeted near Basra port in Iraq\n\nFootage showed a foreign oil tanker being targeted in the vicinity of Basra port in southern Iraq.",
-    "by": "n8n"
-  },
-  "w4811": {
-    "sourceHash": "d6748e2225d8a95268d4f11498191650c2767f3f5cc02f521302d2a49c3d2d82",
-    "english": "Breaking: Afghan defence ministry says its forces carried out airstrikes targeting Pakistani intelligence and armed groups in Khyber Pakhtunkhwa\nJust now | Afghan defence ministry: Our forces carried out airstrikes that targeted Pakistani intelligence and armed groups in the Khyber Pakhtunkhwa region of Pakistan\nAfghanistan Pakistan",
     "by": "n8n"
   }
 }
