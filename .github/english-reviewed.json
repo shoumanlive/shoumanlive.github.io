@@ -275,6 +275,16 @@
     "sourceHash": "f2b5209049013a94d56409cb9b932f014e7e94792b8fb212241929ed10a8d5cf",
     "english": "Breaking: Two people injured, one critically, in an Israeli military drone strike in western Gaza City.\n\nReports say the strike targeted a group of Palestinians in the city’s Beach Camp, injuring two people."
   },
+  "w5018": {
+    "sourceHash": "2b9ae45512f9fd0b9994dabca06655fe16eeae2daa1ffb6444126d77f7956c9a",
+    "english": "Breaking: Morocco Telecom signs agreement to merge its unit in Benin to become the country's largest telecom operator\n\nThe Moroccan group is preparing to acquire a local company in Benin and merge it with its unit \"Moov Africa Benin\", to hold 61% of the new entity. The deal, which is still awaiting regulatory approvals, aims to expand the group's activities in fixed‑line services, fiber optics and mobile financial services.",
+    "by": "n8n"
+  },
+  "w5020": {
+    "sourceHash": "96a9d7981c67649e8fe9a42b1028f1ac99522609dc95b8fc279df641765cd611",
+    "english": "Breaking: Syrian Justice Ministry releases video of sentencing of former military police chief\n\nThe Syrian Justice Ministry on Wednesday posted a video documenting the moment the judicial sentence was pronounced against Major General Akram Saloum al‑Abdullah, who served as the commander of the military police during the tenure of former Syrian President Bashar al‑Assad.",
+    "by": "n8n"
+  },
   "2026-12-24-jlbchg-111p0vw-124": {
     "sourceHash": "538130011c8fc8092f42df4d3b0a4173750c78e6e6d196883bf9c8331fce6a15",
     "english": "Breaking: Air traffic halted at Dammam International Airport in Saudi Arabia\n\nThe Yemeni armed forces announced that they targeted the airport, causing it to be taken out of service and all flights to be suspended.",
@@ -1008,11 +1018,6 @@
   "2026-12-23-iwwa3-1ydvq75-118": {
     "sourceHash": "a3e0513aa34c7c2137e467a63f5e142ccad4b7ca9b08dd271cdf60965161acc2",
     "english": "Breaking: Ukrainian President Volodymyr Zelensky says he warned US President Donald Trump hours before a large Russian attack",
-    "by": "n8n"
-  },
-  "w4779": {
-    "sourceHash": "5305acbbf01d9550aac5e66bed6632a2f1d297b0055b41caf2d393dbbd6556a2",
-    "english": "Breaking: Clashes resume between Hezbollah supporters and security forces around the government palace in Beirut",
     "by": "n8n"
   }
 }
