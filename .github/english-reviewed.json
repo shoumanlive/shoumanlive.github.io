@@ -275,6 +275,41 @@
     "sourceHash": "f2b5209049013a94d56409cb9b932f014e7e94792b8fb212241929ed10a8d5cf",
     "english": "Breaking: Two people injured, one critically, in an Israeli military drone strike in western Gaza City.\n\nReports say the strike targeted a group of Palestinians in the city’s Beach Camp, injuring two people."
   },
+  "2026-12-24-cktm94-13qxs1m-161": {
+    "sourceHash": "ecba5241996af1e944ebb78cf8d5db9d72e1bca60bc8a24b24b09fca658afb7c",
+    "english": "Breaking: Israeli Prime Minister Gadi Eisenkot discusses Gaza files with US President Donald Trump in Washington\n\nEisenkot traveled to Washington for his first meeting with President Trump since taking office, a window to dismantle Hamas capabilities and consider an alternative military option, while the West Bank was absent from public statements after the meeting.",
+    "by": "n8n"
+  },
+  "w4972": {
+    "sourceHash": "9af416c23923ad51ce07f448031a60e9db4ce5860ea7ed06ff2567a45525235a",
+    "english": "Breaking: Ukrainian President Volodymyr Zelensky tells Washington his country is ready to extend the holiday ceasefire after Jan. 8",
+    "by": "n8n"
+  },
+  "2026-12-24-8efdtm-fs7vc0-99": {
+    "sourceHash": "4e574a40be87aa33e66f94e6a15b430b03305a3ed129c207288a648bf618465a",
+    "english": "Breaking: Large fire breaks out at Saudi eastern Shadqam gas plant amid Yemeni attack\n\nReports said a fire erupted at the Shadqam gas plant in Saudi Arabia's Eastern Province, coinciding with an attack that targeted the same area.",
+    "by": "n8n"
+  },
+  "w4962": {
+    "sourceHash": "2f3bcfee1bb4c1a06179183e17d2f8beaebb626a60ae4a65f4a4579c52443621",
+    "english": "Breaking: Bahrain's interior ministry issues alert, urges public to stay calm and seek nearest safe place\n\nThe ministry said in a statement that citizens and residents should follow official channels for updates to ensure public safety.",
+    "by": "n8n"
+  },
+  "w4955": {
+    "sourceHash": "9e0558d0187305ec71f8b1b1634d3f7ccd892a934d726b5e67c8d14fbbbd3d14",
+    "english": "Breaking: Egyptian interior ministry denies woman's claims of detention and entry ban\n\nThe ministry said in a statement that an investigation proved the video the woman posted was false, confirming she had previously been expelled from Egypt to her country of origin after it was found she entered using a forged passport and visa.",
+    "by": "n8n"
+  },
+  "w4957": {
+    "sourceHash": "a917c1fcc27ffae7fe91ed40715bbd37daf31a12f63d6ab4fd92bad1d5e38c61",
+    "english": "Breaking: Saudi civil defense launches early warning system for emergencies in the Eastern Province",
+    "by": "n8n"
+  },
+  "w4879": {
+    "sourceHash": "d75b5278ccf2b46baaf98469c044f0c5660f8b57c487074ae6320b598ec0d66e",
+    "english": "Breaking: British broadcaster turns to UN after Iranian threats label it a \"military target\"\n\nThe broadcaster appealed to the international organization after an Iranian military official designated it as an \"adversarial media network\" and a \"legitimate military target,\" amid escalating threats and harassment aimed at its Persian-language journalists and their families, including death threats the broadcaster described as unprecedented.",
+    "by": "n8n"
+  },
   "w4970": {
     "sourceHash": "f45d209514611256d4849d9d4883fb34051961bed62186daa551ca95aedc5cab",
     "english": "Trump says he expects Ukraine and Russia to fully respect the ceasefire",
@@ -963,31 +998,6 @@
   "2026-12-23-kq5vq2-i174a8-109": {
     "sourceHash": "cc787fa63644faaa8c68690af67be87e12ec56746e484beed9906757b5925844",
     "english": "Breaking: Two Palestinians martyred after Israeli army hits civilian car in al-Mawasi area of Khan Younis, southern Gaza Strip\n\nResidents tried to extinguish the fire that broke out in the targeted vehicle in the area that shelters displaced people.",
-    "by": "n8n"
-  },
-  "w4733": {
-    "sourceHash": "fdd12c33b9f11705818bea4db71e90b2fec112e7c0e68f419019c2862f799cb2",
-    "english": "Breaking: Significant damage observed at Saudi port of Jeddah after Yemeni armed forces strike\n\nThe Al-Ufqaar satellite platform reported severe damage to the main operational area and the central north quay at Jeddah port in Saudi Arabia after it was targeted by the Yemeni armed forces.",
-    "by": "n8n"
-  },
-  "w4723": {
-    "sourceHash": "a95a4e4f47414ccfe19fdf5d2fa25140202eed968c74cb8afc1c16f94e1608a5",
-    "english": "Breaking: Senior peace council adviser Josh Greenbaum says Israeli Prime Minister Gadi Eisenkot committed to peace plan\n\nGreenbaum said Eisenkot is committed to the peace plan and to allowing the National Committee to enter the Gaza Strip.",
-    "by": "n8n"
-  },
-  "2026-12-23-1rgxijj-pfmfc1-555": {
-    "sourceHash": "5aa4c2dcf820db2150d4d1860099953e92a91c85cf4ed3418847fbbffd77534d",
-    "english": "Breaking: Prime Minister of Israel Gadi Eisenkot discusses regional issues with British Prime Minister\n\nIsrael's Prime Minister Gadi Eisenkot held a telephone conversation with the British Prime Minister, saying he intends to deepen strategic relations between the two sides. The two discussed regional issues including the Iranian threat, the situation in the Gaza Strip and the West Bank, and the northern front, with Eisenkot stressing that the security of Israel's citizens requires dismantling Hamas's authoritarian and military capabilities and preventing Iran from acquiring non‑conventional capabilities.",
-    "by": "n8n"
-  },
-  "w4720": {
-    "sourceHash": "31eb0f2423195486315f01cd86dbf780a31227b9c350648a6e3b33d00413ce40",
-    "english": "Breaking: SpaceX agrees to limit Starlink speeds in Ukraine in two phases this autumn\n\nThe move was reported by the Wall Street Journal.",
-    "by": "n8n"
-  },
-  "w4719": {
-    "sourceHash": "2455b4b98a8c918f801ac283d80a1264a9dc7827678113382fdeb03a45af13ed",
-    "english": "Breaking: Afghan Defense Ministry announces airstrikes inside Pakistani territory\n\nThe Afghan Defense Ministry said its forces carried out airstrikes targeting Pakistani intelligence sites and armed groups in Pakistan's Khyber Pakhtunkhwa province.",
     "by": "n8n"
   }
 }
