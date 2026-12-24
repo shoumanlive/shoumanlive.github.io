@@ -275,6 +275,26 @@
     "sourceHash": "f2b5209049013a94d56409cb9b932f014e7e94792b8fb212241929ed10a8d5cf",
     "english": "Breaking: Two people injured, one critically, in an Israeli military drone strike in western Gaza City.\n\nReports say the strike targeted a group of Palestinians in the city’s Beach Camp, injuring two people."
   },
+  "2026-12-24-2u77sa-n74vwu-75": {
+    "sourceHash": "0470227a4c0b83510aeb63011bda329ced0f59148361920c1ec087f56034af86",
+    "english": "Breaking: Palestinian martyr and injured in an Israeli drone strike that targeted the al-Mawasi area of Khan Younis in southern Gaza Strip\n\nMedical reports from Nasser Medical Complex said injuries resulted from the strike that hit the \"Good Land\" camp in the al-Mawasi area.",
+    "by": "n8n"
+  },
+  "2026-12-24-1cdl270-1kmeoi-198": {
+    "sourceHash": "e36c278191037c9f4022d5b4f918d3c73b0fd2247739d4a6d91b8c7f9aba1c25",
+    "english": "Breaking: US envoy Jared Kushner announces start of ceasefire between Russia and Ukraine\n\nJared Kushner said he hopes both sides will adhere to the agreed ceasefire, noting that US President Donald Trump is working to end the war to save lives and reunite families.",
+    "by": "n8n"
+  },
+  "2026-12-24-3028kr-1unblhh-263": {
+    "sourceHash": "9004fe9592600ff973f92ef66b4b21f04d772eb30a5e77f85736518bbd2bfdba",
+    "english": "Breaking: UN rapporteur says humanitarian situation in Gaza continues to deteriorate\n\nUN special rapporteur on the right to food, Sofia Monsalve Suárez, said the humanitarian situation in the Gaza Strip is worsening.",
+    "by": "n8n"
+  },
+  "w5037": {
+    "sourceHash": "0393c994c558bf6d30164982ba1f241cff7633e53e89f5ed0576368724b4bb04",
+    "english": "Breaking: Academics warn of signs of imminent US intervention in Cuba\n\nAcademics Thomas Bosado and Jan Baptiste Thomas wrote in an opinion piece in the French newspaper Le Monde that increasing indicators point to a possible move by US President Donald Trump to intervene in Cuba, seeking a success that eluded all his predecessors.",
+    "by": "n8n"
+  },
   "w5034": {
     "sourceHash": "41230fa962db4052e2145cf6a7f7debcdd2646e43432a515fdc74d6bc3599860",
     "english": "Breaking: Former Israeli security minister threatens escalation if forces withdraw from Mount Sheikh in Syria\n\nFormer Israeli security minister Israel Katz warned of escalation should the government of Israeli Prime Minister Gadi Eisenkot pull troops out of the Mount Sheikh area inside Syrian territory.",
@@ -993,16 +1013,6 @@
   "w4800": {
     "sourceHash": "a9d4709ba7cbf664726e672c1032b748703a56e6819bcf0c76684b6e11e421b8",
     "english": "Breaking: UN General Assembly appoints Catherine Pollard as acting Secretary‑General\n\nThe UN General Assembly has appointed Catherine Pollard as acting Secretary‑General for two months, starting 1 January 2027, making her the first woman to head the organization in its history.",
-    "by": "n8n"
-  },
-  "w4801": {
-    "sourceHash": "69d348651750e08766aae066490bd63eb33677c64cf99cd65d4002a39cd6d660",
-    "english": "Breaking: US President Donald Trump signs comprehensive agriculture law delaying food‑aid cuts\n\nThe New York Times reported that President Donald Trump intends to sign a massive spending bill after lawmakers agreed to postpone the cuts to food‑stamp programs (SNAP) that Republicans had led. He is also expected to sign an executive order aimed at combating fraud in those programs.",
-    "by": "n8n"
-  },
-  "w4802": {
-    "sourceHash": "629064b0ff716f59d837f5c3d620685769f98152afaf8019555560b358cfcae9",
-    "english": "Breaking: Russian President Vladimir Putin expects Russian economy to remain stable through 2027\n\nPutin said that despite current challenges, the trajectory of the Russian economy gives reasons to be confident of its continued stability through 2027 and beyond.",
     "by": "n8n"
   }
 }
