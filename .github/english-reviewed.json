@@ -275,6 +275,11 @@
     "sourceHash": "f2b5209049013a94d56409cb9b932f014e7e94792b8fb212241929ed10a8d5cf",
     "english": "Breaking: Two people injured, one critically, in an Israeli military drone strike in western Gaza City.\n\nReports say the strike targeted a group of Palestinians in the city’s Beach Camp, injuring two people."
   },
+  "2026-12-24-1kxkrg9-p3cyb3-126": {
+    "sourceHash": "dab5ad0a22eafc7df2614618c65d14a3d6951b0ff2747a43bb0497e59eb17540",
+    "english": "Breaking: Palestinian husband and wife killed, children injured in house bombing in Khan Younis camp\n\nWael Youssef Muhammad Hamdan and his wife Rida Mahmoud Hamdan were killed, and their children were injured after a bombing struck their home on Al‑Barabkha Street in Khan Younis camp.",
+    "by": "n8n"
+  },
   "w5018": {
     "sourceHash": "2b9ae45512f9fd0b9994dabca06655fe16eeae2daa1ffb6444126d77f7956c9a",
     "english": "Breaking: Morocco Telecom signs agreement to merge its unit in Benin to become the country's largest telecom operator\n\nThe Moroccan group is preparing to acquire a local company in Benin and merge it with its unit \"Moov Africa Benin\", to hold 61% of the new entity. The deal, which is still awaiting regulatory approvals, aims to expand the group's activities in fixed‑line services, fiber optics and mobile financial services.",
@@ -1008,16 +1013,6 @@
   "2026-12-23-192bc5z-1nypfd1-729": {
     "sourceHash": "fd96fd0e3a2435ee8580da8830ff8cee43061de27adc4e5731b192b7e2ac0d51",
     "english": "Breaking: Syrian presidential adviser praises US President Donald Trump's remarks on Israeli withdrawal from Syrian territory\n\nThe Syrian presidential adviser said there is an opportunity to reach understandings with the government of Israeli Prime Minister Gadi Eisenkot, noting that instability in southern Syria serves no one.\n\nHe described Sheikh Hakim al-Hijri's statements on independence as \"illusions\", adding that the Sheikh has not responded to the state's demands.",
-    "by": "n8n"
-  },
-  "w4806": {
-    "sourceHash": "04d4637e6d3fa1cc07e0ca54b58fd5c1e71721e9ae43313d0b477e9461632440",
-    "english": "Breaking: Saudi-led coalition says it intercepted and destroyed four drones launched by the Houthis toward Riyadh\n\nSaudi Arabia",
-    "by": "n8n"
-  },
-  "2026-12-23-iwwa3-1ydvq75-118": {
-    "sourceHash": "a3e0513aa34c7c2137e467a63f5e142ccad4b7ca9b08dd271cdf60965161acc2",
-    "english": "Breaking: Ukrainian President Volodymyr Zelensky says he warned US President Donald Trump hours before a large Russian attack",
     "by": "n8n"
   }
 }
