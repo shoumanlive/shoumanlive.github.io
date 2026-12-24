@@ -275,6 +275,16 @@
     "sourceHash": "f2b5209049013a94d56409cb9b932f014e7e94792b8fb212241929ed10a8d5cf",
     "english": "Breaking: Two people injured, one critically, in an Israeli military drone strike in western Gaza City.\n\nReports say the strike targeted a group of Palestinians in the city’s Beach Camp, injuring two people."
   },
+  "w5038": {
+    "sourceHash": "93803324709c304e2e42f7f3e8d2d350ebc33e383ae62fa63b2d60493935d41f",
+    "english": "Local authorities in Mexico say a passenger bus crash in a valley in the state of Chiapas killed at least 11 people on Wednesday and left 9 others critically injured.",
+    "by": "n8n"
+  },
+  "2026-12-24-qzy7q4-slvqjk-87": {
+    "sourceHash": "629ed09f2e7f507a2006a8f7858927064b17a95cb4475ca21a9743e51e55c774",
+    "english": "Breaking: Six Palestinians injured in an Israeli army drone strike on Al‑Ard Al‑Tayyiba camp in the Al‑Mawasi area of Khan Younis in southern Gaza.\n\nMedical reports from Nasser Medical Complex said a number of the injured arrived after the bombing that targeted the area.",
+    "by": "n8n"
+  },
   "2026-12-24-2u77sa-n74vwu-75": {
     "sourceHash": "0470227a4c0b83510aeb63011bda329ced0f59148361920c1ec087f56034af86",
     "english": "Breaking: Palestinian martyr and injured in an Israeli drone strike that targeted the al-Mawasi area of Khan Younis in southern Gaza Strip\n\nMedical reports from Nasser Medical Complex said injuries resulted from the strike that hit the \"Good Land\" camp in the al-Mawasi area.",
@@ -1003,16 +1013,6 @@
   "w4797": {
     "sourceHash": "cc7e20f5d9e8e33e75814d182efbd30407d4a8d7b97a49c935ebbdc002569208",
     "english": "Breaking: US court blocks Trump administration plan to deport thousands of Somali refugees\nA federal judge issued an order halting the implementation of the Trump administration's plan to remove thousands of Somali refugees from the United States.",
-    "by": "n8n"
-  },
-  "w4798": {
-    "sourceHash": "bb5344ee14a62086df1bc0088412e6ac4286c3426824af157a2f62d99a2140df",
-    "english": "Breaking: UN prepares to approve appointment of Catherine Pollard as interim Secretary‑General\n\nThe United Nations is set to give its final approval today, Wednesday, for UN official Catherine Pollard to lead the organization as interim Secretary‑General.",
-    "by": "n8n"
-  },
-  "w4800": {
-    "sourceHash": "a9d4709ba7cbf664726e672c1032b748703a56e6819bcf0c76684b6e11e421b8",
-    "english": "Breaking: UN General Assembly appoints Catherine Pollard as acting Secretary‑General\n\nThe UN General Assembly has appointed Catherine Pollard as acting Secretary‑General for two months, starting 1 January 2027, making her the first woman to head the organization in its history.",
     "by": "n8n"
   }
 }
