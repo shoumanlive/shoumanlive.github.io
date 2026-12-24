@@ -299,6 +299,31 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
+  "w5509": {
+    "sourceHash": "2e63581523bcb3119d199e065bb032529c5ea7d3fc48c39107aaf72e42a134ac",
+    "english": "Two people are killed in an initial toll from an explosion in the Syrian capital, Damascus.",
+    "by": "n8n"
+  },
+  "w5508": {
+    "sourceHash": "2fd32e5e743f737d08bcb371a6fc98a5551db6f28fb707f6b3f8ebe80fd12943",
+    "english": "Six Palestinians wounded in an Israeli army drone strike in Gaza City\n\nReports said the strike targeted a group of citizens west of the Haidar roundabout in Gaza City, injuring six people, one of them critically.",
+    "by": "n8n"
+  },
+  "2026-12-24-n7okfk-16bhu4-86": {
+    "sourceHash": "da5941add77a3cf1d39979ac7ec07b45eca4830a887b42158cc8f1221ac564f5",
+    "english": "Two people killed and seven others injured in an explosive device blast in Damascus\nReports said an explosion caused by an explosive device planted inside a car targeted a taxi in Al-Huda Square in the Mazzeh area of the Syrian capital, Damascus, resulting in the deaths of two people and the injury of seven others as an initial toll.",
+    "by": "n8n"
+  },
+  "w5466": {
+    "sourceHash": "0fe018415f22535a336743df90da1abb89b1b96c628a93b618c003a6a8952acf",
+    "english": "Global stocks rise and the dollar holds firm amid a weak annual performance for bonds\n\nSigns of an extension of the trade truce between the United States and China helped support global stocks as the holiday period approaches.",
+    "by": "n8n"
+  },
+  "2026-12-24-1tjrzca-d75g06-1398": {
+    "sourceHash": "bf37955087b105aeeaa2489b1e399314f736c550de040c934e9f3a235c780d34",
+    "english": "Reports indicate potential US-Israeli coordination for military action against Iran\n\nYedioth Ahronoth newspaper reported unusual military and security activity, pointing to a potential agreement between US President Donald Trump and Israeli Prime Minister Gadi Eisenkot on setting red lines for Iran and threatening military action if it advances toward acquiring nuclear or chemical weapons. The newspaper noted the influx of large quantities of ammunition and the reactivation of a military factory in the Negev, coinciding with Eisenkot's call for an emergency cabinet meeting and statements by Israeli army chief of staff Eyal Zamir and air force commander Tomer Bar about preparedness for decisive missions.",
+    "by": "n8n"
+  },
   "2026-12-24-nvqexi-x8bq62-58": {
     "sourceHash": "d2db46a0c180c6c499c5a34617299b8a70249f3986799145262d45905b4460a1",
     "english": "Columns of smoke rise from a ship in the Strait of Hormuz after it is targeted\n\nReports indicated that a ship described as violating regulations was targeted in the waters of the Strait of Hormuz, causing columns of smoke to rise from it.",
@@ -972,56 +997,6 @@
   "2026-12-24-1nntzu-t2qg6m-79": {
     "sourceHash": "06278b11aa7f78fe05a301aa2e66c985e01be2a64371b24d816ac2682ced4321",
     "english": "Six Palestinians were martyred and 18 others wounded in the Gaza Strip over the past 24 hours\n\nThe Gaza Ministry of Health announced the arrival of the martyrs and the wounded to the hospitals of the Strip as a result of the ongoing bombardment",
-    "by": "n8n"
-  },
-  "w5255": {
-    "sourceHash": "78b88b485c5b45286a32a6864f97cd38ea270664db724119588d43a1ffffd038",
-    "english": "Injuries reported in attack targeting two tankers off Oman's coast\n\nUnited Kingdom Maritime Trade Operations reported that a tanker was struck by an unidentified projectile while anchored 22 nautical miles north of Sohar in Oman, resulting in injuries among the ship's crew. The authority also stated that another tanker was struck by an unknown projectile while anchored off the Omani town of Shinas, confirming that its crew is safe and no personnel have been reported missing.",
-    "by": "n8n"
-  },
-  "w5253": {
-    "sourceHash": "5b40148cea8fedcee8400a46f9a27a82b8e2ab8515513f104f3bd136f3fb4299",
-    "english": "Oil tanker targeted in drone attack near Iraq's Basra province",
-    "by": "n8n"
-  },
-  "2026-12-24-bmjiyn-ej0vb9-119": {
-    "sourceHash": "d17f7a7ba986abea0187d0e4760e42f6f2f3e6ef7ea550b49753dadd7ef5d5d7",
-    "english": "Two Palestinians martyred in an airstrike launched by the Israeli army on the Gaza Strip",
-    "by": "n8n"
-  },
-  "2026-12-24-1luqg8p-liec5-226": {
-    "sourceHash": "81790709feb1b8314bca0c3b58e89b727d9ba97ac205ad53eb484ad64173b20a",
-    "english": "Oil prices drop for the second consecutive day amid US reassurances regarding the Strait of Hormuz\n\nOil prices fell on Thursday after the United States refrained from launching new attacks on Iran and confirmed the continued flow of crude shipments through the Strait of Hormuz despite increasing attacks on ships.",
-    "by": "n8n"
-  },
-  "2026-12-24-1nvylfg-6o9vxi-498": {
-    "sourceHash": "1c0afe0364b4d357bcfd11f08952b6faeb253f99e24030ee3d5cfbc0ce65da9c",
-    "english": "The Israeli army's chief of staff hints at the possibility of resuming military operations against Iran\n\nIsraeli army Chief of Staff Eyal Zamir said during a pilot graduation ceremony that Israel's enemies must realize the army is ready to thwart threats, pointing to the possibility of facing decisive missions in the near future. These statements came following US President Donald Trump's announcement, after his meeting with Israeli Prime Minister Gadi Eisenkot, that there is no immediate plan to attack Iran.",
-    "by": "n8n"
-  },
-  "2026-12-24-10fveww-w3dm4s-83": {
-    "sourceHash": "4741c0fb295d78bde734cae2a215644b3e79e5833a1c8fa2b9e678949351a856",
-    "english": "A Palestinian wounded by Israeli forces' gunfire east of Deir al-Balah in the Gaza Strip\n\nAl-Aqsa Martyrs Hospital reported that a Palestinian was wounded by Israeli forces' gunfire outside areas under their control east of the city of Deir al-Balah in the southern Gaza Strip.",
-    "by": "n8n"
-  },
-  "2026-12-24-4eb642-14wfw0m-100": {
-    "sourceHash": "b87b49b9c319da2c4718a85794b6a04637d677738ce761df47c4a905c48451ed",
-    "english": "Reports indicate a decline in the West Bank's priority on Washington's agenda and plans to undermine the Palestinian state\n\nReports indicated that the meeting between US President Donald Trump and Israeli Prime Minister Gadi Eisenkot showed a US tendency to drop the West Bank from the US administration's calculations, coinciding with plans by the Israeli government aimed at undermining prospects for establishing a Palestinian state.",
-    "by": "n8n"
-  },
-  "2026-12-24-1mmk9n6-j6sf4g-95": {
-    "sourceHash": "82566891023a2cbe972400e0de4bf49dde06fe7e352b4cee118af75addefeb9b",
-    "english": "Foreign Minister and Prince Faisal bin Farhan discuss regional developments and affirm support for de-escalation efforts",
-    "by": "n8n"
-  },
-  "2026-12-24-11k798j-8r5z5x-315": {
-    "sourceHash": "7841cf5e5d5e8b8ee5f0644de9958366f75b87c511602b6f0ce6d1770a94d83d",
-    "english": "Civilians killed in an airstrike in Afghanistan, deadly attacks in Ukraine, and escalating settler violence in the West Bank\n\nReports indicated that civilians were killed in an airstrike in Afghanistan and deadly attacks occurred in Ukraine, in addition to record numbers of settler attacks being recorded in the West Bank, amid international appeals regarding the humanitarian situation in Haiti.",
-    "by": "n8n"
-  },
-  "https://t.me/alibk3/43826": {
-    "sourceHash": "1d72aca2ee22ddc5dc30618e3cde8b77ae385f68bf29e12348cc62686d3890ba",
-    "english": "A vessel targeted off the coast of Oman\n\nInitial reports indicated that a vessel came under attack off the coast of Oman, where plumes of smoke were seen rising from it, with no further details available yet regarding the vessel's identity or the extent of the damage.",
     "by": "n8n"
   }
 }
