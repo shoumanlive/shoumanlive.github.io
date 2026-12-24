@@ -275,6 +275,16 @@
     "sourceHash": "f2b5209049013a94d56409cb9b932f014e7e94792b8fb212241929ed10a8d5cf",
     "english": "Breaking: Two people injured, one critically, in an Israeli military drone strike in western Gaza City.\n\nReports say the strike targeted a group of Palestinians in the city’s Beach Camp, injuring two people."
   },
+  "w5025": {
+    "sourceHash": "cd6b408b53c98eacd69ebf137c82b3146b9e15181b8820e9a0cf452f21bdb063",
+    "english": "Breaking: U.S. federal judge rejects lawsuit to block construction of Donald Trump presidential library in Miami\n\nA federal judge in Florida dismissed the suit that sought to stop a 47‑story skyscraper in downtown Miami, finding that the plaintiffs lack standing to challenge the project and that their arguments were based on speculation.",
+    "by": "n8n"
+  },
+  "2026-12-24-1rtjki8-18uoc0e-132": {
+    "sourceHash": "af2c905cd6652e2ee21b17a073a3b3be64a22d3c0ad4f2d416dee4a757ccf8e0",
+    "english": "Breaking: Russia launches attack on Ukraine's Zaporozhya city ahead of Christmas ceasefire",
+    "by": "n8n"
+  },
   "2026-12-24-1kxkrg9-p3cyb3-126": {
     "sourceHash": "dab5ad0a22eafc7df2614618c65d14a3d6951b0ff2747a43bb0497e59eb17540",
     "english": "Breaking: Palestinian husband and wife killed, children injured in house bombing in Khan Younis camp\n\nWael Youssef Muhammad Hamdan and his wife Rida Mahmoud Hamdan were killed, and their children were injured after a bombing struck their home on Al‑Barabkha Street in Khan Younis camp.",
@@ -1003,16 +1013,6 @@
   "2026-12-23-9yqu99-1mujotx-60": {
     "sourceHash": "90a7ab7734c834e3637fd93710167fb318426f1463988d04369297947eb6bcde",
     "english": "Breaking: Ship attacked in the Strait of Hormuz, smoke plumes rise\n\nCirculating footage shows a ship under attack in the Strait of Hormuz, with columns of smoke seen rising from its hull.",
-    "by": "n8n"
-  },
-  "w4814": {
-    "sourceHash": "4048f6468fd0621bfe620526fd550345989c780cceeddb2e7b15dbf974beba56",
-    "english": "Breaking: Jordanian law finalizes social security amendments after four days",
-    "by": "n8n"
-  },
-  "2026-12-23-192bc5z-1nypfd1-729": {
-    "sourceHash": "fd96fd0e3a2435ee8580da8830ff8cee43061de27adc4e5731b192b7e2ac0d51",
-    "english": "Breaking: Syrian presidential adviser praises US President Donald Trump's remarks on Israeli withdrawal from Syrian territory\n\nThe Syrian presidential adviser said there is an opportunity to reach understandings with the government of Israeli Prime Minister Gadi Eisenkot, noting that instability in southern Syria serves no one.\n\nHe described Sheikh Hakim al-Hijri's statements on independence as \"illusions\", adding that the Sheikh has not responded to the state's demands.",
     "by": "n8n"
   }
 }
