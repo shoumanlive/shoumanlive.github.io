@@ -227,13 +227,16 @@
 /* Keep the same live connection while viewers scroll through news. */
 .sl-relay-bar button[hidden], .sl-relay-bar .sl-float-only { display: none !important; }
 .sl-relay-stage.sl-floating {
+  --w: clamp(132px, calc((100vh - var(--sl-floor, 0px)) * .3), min(230px, 42vw));
   position: fixed;
-  inset: auto max(12px, env(safe-area-inset-right)) max(16px, env(safe-area-inset-bottom)) auto;
-  width: min(260px, 42vw);
-  height: min(390px, 58vh);
+  inset: auto max(12px, env(safe-area-inset-right)) calc(var(--sl-floor, 0px) + 12px + env(safe-area-inset-bottom)) auto;
+  width: var(--w) !important;
+  height: auto !important;
+  min-height: 0 !important;
+  aspect-ratio: var(--sl-ratio, 9 / 16);
   border: 1px solid #ffffff3d;
   border-radius: 14px;
-  z-index: 11001;
+  z-index: 9995; /* Above the page and its bars, below the menu drawer (10000). */
   box-shadow: 0 8px 32px #0009;
 }
 #live:has(.sl-floating), #screen:has(.sl-floating), #stage:has(.sl-floating) {
@@ -259,10 +262,9 @@
 .sl-relay-stage.sl-floating .sl-relay-viewers { top: 8px; right: 8px; font-size: 10px; }
 .sl-relay-stage.sl-floating .sl-relay-note { max-width: 90%; font-size: 11px; text-align: center; }
 @media (max-width: 600px) {
-  .sl-relay-stage.sl-floating {
-    width: min(220px, 48vw); height: min(320px, 44vh);
-    bottom: calc(68px + env(safe-area-inset-bottom));
-  }
   .sl-relay-stage.sl-floating .sl-relay-bar button { width: 40px !important; height: 40px !important; }
   .sl-relay-stage.sl-floating .sl-relay-bar button svg { width: 16px; height: 16px; }
 }
+.sl-relay-stage .sl-relay-bar { background: none !important; padding: 0 !important; }
+/* The page badge says "watch now"; it is not needed while the live is already playing here. */
+body:has(.sl-relay-stage.sl-on) #sl-onair { display: none !important; }

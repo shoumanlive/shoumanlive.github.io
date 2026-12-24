@@ -385,8 +385,17 @@
       const nativeMode = !!document.fullscreenElement || !!video.webkitDisplayingFullscreen ||
         document.pictureInPictureElement === video || video.webkitPresentationMode === 'picture-in-picture';
       const floating = rect.bottom <= 0 && !dismissed && !nativeMode;
-      if (floating) container.classList.add('sl-floating');
-      else container.classList.remove('sl-floating');
+      if (floating) {
+        // Sit above the phone menu and the breaking-news bar, never on top of them.
+        let floor = window.innerHeight;
+        for (const el of document.querySelectorAll('.sl-bb.on, .app-dock')) {
+          const edge = el.getBoundingClientRect();
+          if (edge.height && edge.bottom >= floor - 160 && edge.top > window.innerHeight / 2) floor = Math.min(floor, edge.top);
+        }
+        container.style.setProperty('--sl-floor', Math.max(0, Math.round(window.innerHeight - floor)) + 'px');
+        if (video.videoWidth) container.style.setProperty('--sl-ratio', video.videoWidth + ' / ' + video.videoHeight);
+        container.classList.add('sl-floating');
+      } else container.classList.remove('sl-floating');
     };
     const presentationChanged = () => updateFloating();
     window.addEventListener('scroll', updateFloating, { passive: true });
@@ -453,6 +462,7 @@
       lastTime = video.currentTime; lastGood = Date.now(); still = 0; note.hidden = true;
     });
     guard = setInterval(() => {
+      updateFloating();
       if (document.hidden || video.paused || !lastGood) { still = 0; return; }
       still += 1;
       if (still >= 5) { still = 0; hiccup(); }

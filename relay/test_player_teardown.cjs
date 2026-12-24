@@ -6,7 +6,7 @@ const vm = require('node:vm');
 class Element {
   constructor(tag) {
     this.tag = tag; this.children = []; this.attrs = {}; this.events = {};
-    this.paused = true; this.seekable = { length: 0 };
+    this.style = { setProperty() {} }; this.paused = true; this.seekable = { length: 0 };
     const classes = new Set();
     this.classList = { add(...names) { names.forEach(x => classes.add(x)); },
       remove(...names) { names.forEach(x => classes.delete(x)); }, contains(name) { return classes.has(name); } };
@@ -38,7 +38,7 @@ const window = {
 };
 const document = {
   documentElement: { lang: 'en' }, hidden: false,
-  addEventListener() {}, removeEventListener() {},
+  addEventListener() {}, removeEventListener() {}, querySelectorAll() { return []; },
   createElement(tag) { const node = new Element(tag); created.push(node); return node; },
   createElementNS(_ns, tag) { return this.createElement(tag); }
 };
