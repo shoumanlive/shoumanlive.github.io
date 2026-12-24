@@ -275,6 +275,16 @@
     "sourceHash": "f2b5209049013a94d56409cb9b932f014e7e94792b8fb212241929ed10a8d5cf",
     "english": "Breaking: Two people injured, one critically, in an Israeli military drone strike in western Gaza City.\n\nReports say the strike targeted a group of Palestinians in the city’s Beach Camp, injuring two people."
   },
+  "w5343": {
+    "sourceHash": "a13eeade55bd04d37b468a1059053c28531499efed3dbe03b28f1ee985e52b75",
+    "english": "Breaking: Sudan announces military and civilian sites targeted by drone attacks coming from Ethiopia\n\nThe Sudanese army announced on Thursday that two drones coming from Ethiopia fired seven missiles at military and civilian sites in eastern Sudan over the course of two days, while the Sudanese government condemned what it described as repeated violations of Sudan's national sovereignty.",
+    "by": "n8n"
+  },
+  "w5279": {
+    "sourceHash": "f16f53370c66967a973369233f0868906e919dcee1cb49189723075b6a38705b",
+    "english": "Breaking: US President Donald Trump is considering military options in Cuba amid warnings of risks\n\nThe Wall Street Journal reported that US President Donald Trump is considering the possibility of using military force in Cuba, at a time when his top advisers have warned of the potential risks resulting from this approach. The report did not indicate that a final decision has been made in this regard, noting only that the option is still under discussion and evaluation by the US administration.",
+    "by": "n8n"
+  },
   "w5330": {
     "sourceHash": "45ae7ad78d141c74886b253ca74f8deff3b352575fbb7c841af3f91d8c17b9fe",
     "english": "Breaking: Israeli forces detain an elderly Palestinian woman and a girl in the northern Jordan Valley area in the West Bank",
@@ -305,11 +315,6 @@
     "english": "Breaking: Former Israeli foreign minister Gideon Sa'ar criticizes Netanyahu's silence toward Trump's demands to withdraw from Syria\n\nFormer Israeli foreign minister Gideon Sa'ar reported that US President Donald Trump demanded Israel withdraw from Syria, pointing out that Israeli opposition leader Benjamin Netanyahu had previously rejected this demand. Sa'ar added that Trump repeated his request publicly without meeting an announced response from Netanyahu, describing this as surprising.",
     "by": "n8n"
   },
-  "w5315": {
-    "sourceHash": "4175f8ff1453ed7b461e807ee3a8945ed005002413d2ab429a4fa5df55d2e57b",
-    "english": "Breaking: Israeli army launches a wide military campaign in Balata camp in the city of Nablus in the West Bank\n\nThis military operation came 11 days after Israeli Prime Minister Gadi Eisenkot assumed office.",
-    "by": "n8n"
-  },
   "w5312": {
     "sourceHash": "3261eab471e8531ed24d9e7aea6c9a2458c4baeb7f540e5c12611f006d89b336",
     "english": "Breaking: Basra Security Committee: Tankers in Iraqi waters were targeted by drones\n\nThe security committee in Iraq's Basra Governorate announced that investigations are underway into the incident of targeting tankers in Iraqi waters, noting that the results will be announced today. The committee explained that the party responsible for launching the drones has not yet been identified.\n\nOn the other hand, UN Secretary-General Antonio Guterres stated that drone attacks in Sudan are further exacerbating humanitarian suffering.",
@@ -318,11 +323,6 @@
   "2026-12-24-jdfxy7-612nwl-183": {
     "sourceHash": "54487dc70d37bc6a69d2b7d263811737411452ba0239182fe76e43b1fec89874",
     "english": "Breaking: Funerals held for a couple martyred in an Israeli army airstrike targeting their home in Khan Younis, southern Gaza Strip",
-    "by": "n8n"
-  },
-  "w5305": {
-    "sourceHash": "e88957985093a07e7e7323edf12e889ce7431949fa5b69c72952d76b8a3db9dc",
-    "english": "Breaking: UN reports confirm the Houthis are blocking humanitarian aid from entering Yemen's Taiz city\n\nAsharq Al-Awsat newspaper reported that the Houthi group is imposing a siege on Yemen's Taiz city that deprives civilians of food, medicine, and fuel, in contradiction to their declared rhetoric regarding supporting Gaza. UN Resident Coordinator in Yemen Samer Abdel Jaber confirmed the suspension of nutrition services in 194 health facilities, while other hospitals and health centers face the risk of closure, with food and medicine supplies dropping by 90 percent according to UN data.",
     "by": "n8n"
   },
   "2026-12-24-gurpyi-m2i7s-54": {
@@ -398,11 +398,6 @@
   "2026-12-24-1dhnfn9-emjhvn-146": {
     "sourceHash": "bfe3b36e267526bbf1b4d1ba04c301f029717a6b1f9760ec0f60a6570fa2dbbe",
     "english": "American website Semafor: Officials in President Donald Trump's administration are pushing to resume military operations against Iran before Democrats take control of Congress.",
-    "by": "n8n"
-  },
-  "w5286": {
-    "sourceHash": "6a2df3a01e353a7456e29fdaf52d6030b96090b0e1c8ab7fb5698197c4dcb938",
-    "english": "Breaking: The Christmas truce between Russia and Ukraine begins amid calls to extend it for two weeks\n\nThe Christmas truce announced by US President Donald Trump has entered into force, lasting from December 24 to 26, from December 31 to January 2, and from January 6 to 8. Ukrainian President Volodymyr Zelenskyy called for extending the truce for two weeks, expressing hope that the parties would not return to war, a demand supported by the leaders of Britain, France, Germany, Italy, and Poland and European Union officials in a joint letter, demanding a permanent ceasefire.",
     "by": "n8n"
   },
   "2026-12-24-9ewuel-i72w09-83": {
@@ -1003,16 +998,6 @@
   "w5084": {
     "sourceHash": "0eb66d899fddbbb07f73e3532487eda451c0f6764fd70cc918c6c7e180c3adc4",
     "english": "Breaking: Military conscription dispute threatens Israeli coalition before budget approval\n\nThe Financial Times reported that exemptions granted to students at ultra‑religious schools from military service are creating divisions within the government coalition led by Israeli Prime Minister Gadi Eisenkot, threatening the government's stability ahead of discussions on the general budget.",
-    "by": "n8n"
-  },
-  "w5083": {
-    "sourceHash": "c7d7541de75e9e645e00ed58e8b0ac15d35a71828b0b4a7bf3e5913f021e7611",
-    "english": "Breaking: US President Donald Trump and Chinese President Xi Jinping extend the commercial truce between their countries.\n\nThe extension comes as part of understandings that include exchange of rare earths for electronic chips.",
-    "by": "n8n"
-  },
-  "w5074": {
-    "sourceHash": "8e2695a678144d4f2a5ef967a44989702255c550c9b7f54952efe1080d7642d5",
-    "english": "Breaking: Data from an information system indicate fires have broken out at energy facilities in Saudi Arabia's Eastern Province.",
     "by": "n8n"
   }
 }
