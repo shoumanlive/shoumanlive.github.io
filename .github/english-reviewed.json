@@ -299,9 +299,9 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
-  "2026-12-24-5ync46-tdd7jc-77": {
-    "sourceHash": "04e36cd648c8de9f4ec912517092b34697d0d305a25df59198f4a2be5d83a16c",
-    "english": "Two people are injured in a landmine explosion in the Iranian border city of Dehloran\n\nReports in an initial toll indicated that a landmine explosion in the city of Dehloran, located in Ilam province in western Iran near the Iraqi border, resulted in two people being injured and subsequently transferred to receive treatment.",
+  "2026-12-24-18a9bqj-xhzkv5-248": {
+    "sourceHash": "633c9aa6fc674da9393ef06a5711c5ab3ebd6b5dee387e87e727476645d54565",
+    "english": "Fire set near the home of the Al-Tubasi family in the West Bank village of Jaloud\nReports stated that the setting of the fire came hours after an Israeli army division commander informed the High Court that he felt ashamed of the army's failure to return the family to its home.",
     "by": "n8n"
   },
   "w5600": {
@@ -322,6 +322,11 @@
   "w5595": {
     "sourceHash": "6a79a5da4837cdb6da6e9df611878f37811fb29d91a0afd1ceaeeeca6f95bcc2",
     "english": "The banking relations crisis between Israel and the Palestinian Authority is postponed for another three months\n\nReports indicated that the banking relations crisis is heading toward a new three-month postponement, following the intervention of Israeli government Finance Minister Liran Abshahar Ben-Horein and Bank of Israel Governor Amir Yaron to demand that Bank Hapoalim and Discount Bank continue providing banking services that allow about 90% of Palestinian trade to continue, with the two banks expected to approve the extension.",
+    "by": "n8n"
+  },
+  "w5588": {
+    "sourceHash": "8a9cc47bc7598cbc3924eb5f0c4e5eca66da995d2153bcbe8f5044fb2119a129",
+    "english": "Posters of Qasem Soleimani and Abu Mahdi al-Muhandis removed in Iraq\nIraqi security forces removed posters of commanders Qasem Soleimani and Abu Mahdi al-Muhandis from the streets of the capital, Baghdad.",
     "by": "n8n"
   },
   "w5591": {
@@ -1027,11 +1032,6 @@
   "2026-12-24-15f8cwo-1fql9h8-518": {
     "sourceHash": "ef69ada64c412570b114c9e535dd812640a053bb92f1eba825c6296039223b2a",
     "english": "Former Israeli foreign minister Gideon Sa'ar expresses concern over Trump's demand to withdraw from the buffer zone\n\nSa'ar confirmed that US President Donald Trump expressed his desire during a meeting with the Israeli prime minister for forces to withdraw from the buffer zone, noting that raising this demand publicly before the world carries significant implications. Sa'ar added that he did not hear any response or opposing position from the Israeli prime minister or his accompanying delegation during the meeting, which raised his concern regarding this file.",
-    "by": "n8n"
-  },
-  "2026-12-24-1y0h8g8-qeknvi-82": {
-    "sourceHash": "a1137e2343546869f667b7aced67ae4c3995b64381f99e284e3e2c7a14633392",
-    "english": "Sirens activated in the Jazan region of Saudi Arabia",
     "by": "n8n"
   }
 }
