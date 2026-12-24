@@ -299,6 +299,26 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
+  "w5716": {
+    "sourceHash": "352f91e95070c57346e78d18d30b84bd93c1611a240ffaef191b1ab4931fbaf1",
+    "english": "Settlers attack Palestinian and try to run him over in Abu Ghosh, occupied Jerusalem\n\nReports said settlers attacked a Palestinian citizen and tried to run him over in the Abu Ghosh area of occupied Jerusalem.",
+    "by": "n8n"
+  },
+  "w5711": {
+    "sourceHash": "c6a3657713c2a78914f2ed0a6f0e004e101a619b32396c81a04035a4070c363a",
+    "english": "Ship involved in maritime security incident northeast of Khasab, Oman\n\nThe British Marine Trade Authority reported that the captain notified of a targeting incident involving a vessel 19 nautical miles northeast of Khasab, Oman, while it was crossing the Strait of Hormuz.",
+    "by": "n8n"
+  },
+  "w5712": {
+    "sourceHash": "d5f050e41f4b0dc2a2e33f885f3d35a6628f879e2c1de3206512fe680c4f0f8d",
+    "english": "Intense gunfire from Israeli army vehicles at displaced persons' tents in Khan Younis\n\nReports said Israeli army vehicles opened heavy fire on displaced persons' tents in the central and western areas of the Palestinian city of Khan Younis.",
+    "by": "n8n"
+  },
+  "w5710": {
+    "sourceHash": "6b54053ca2e58ca9662d70b2233a4a53a053f961dd9409dd21dedcfbc076f3c8",
+    "english": "Six Salvadoran soldiers killed in Haiti as military operation stalls\n\nReports said the Salvadoran army suffered casualties and failed to free four kidnapped technicians in Haiti two months after sending 2,500 troops, while 297 soldiers requested to return to their country.",
+    "by": "n8n"
+  },
   "w5709": {
     "sourceHash": "ed1d0766942cc446632fa5c79cb8ed7f23764e4dfa88b53fdacf5d9beb83b130",
     "english": "Arab and Gulf states see Israeli Prime Minister Gadi Eisenkot as an opportunity to advance the path toward a Palestinian state\n\nJournalist Mohammad Majadla stated that these countries view Eisenkot as new leadership capable of advancing shared interests in the Middle East on files that Israeli opposition leader Benjamin Netanyahu refrained from addressing.",
@@ -1012,21 +1032,6 @@
   "2026-12-24-zqqzqy-1bkk1r6-65": {
     "sourceHash": "303fdbaef0b038ee7216e0aac5d84717e0d9cee9f133c0426debd338b1eb0541",
     "english": "An explosive device detonates inside a car in the Mezzeh area of the Syrian capital Damascus.\n\nThe explosion took place near a security checkpoint at Al-Huda Square in the Mezzeh area.",
-    "by": "n8n"
-  },
-  "w5441": {
-    "sourceHash": "6acd833299620e692b3896d8a8fbabd79c070a062b1760ebc6ec059541a81e60",
-    "english": "US President Donald Trump signs a new farm bill and issues an executive order on food assistance.\n\nUS President Donald Trump has signed a five-year farm bill aimed at expanding the use of corn-derived ethanol in fuel and postponing changes to food assistance payments to support farmers and low-income families. Trump also issued an executive order requiring states to audit up to 10% of beneficiary eligibility for the Supplemental Nutrition Assistance Program (SNAP) and obligating government employees to undergo anti-fraud training for the program.",
-    "by": "n8n"
-  },
-  "2026-12-24-vhh5eo-gigl9c-516": {
-    "sourceHash": "21b716983c8e30f80c850b20443bbb61320896cffb9b39cd7614b1f3d2d68164",
-    "english": "The Israeli Supreme Court holds a closed session regarding the continued detention of the director of Kamal Adwan Hospital.\n\nThe Israeli Supreme Court held a closed session to review the continued detention of Dr. Hossam Abu Safia, director of Kamal Adwan Hospital in the Gaza Strip, who has been held for two years without charges or trial. Defense lawyer Nasser Odeh stated that the Israeli army is seeking to extend his detention for an additional six months, claiming the existence of secret evidence that has not been disclosed to Abu Safia or his defense team, after the Central Court approved the extension, prompting the defense to appeal to the Supreme Court and demand his immediate release.",
-    "by": "n8n"
-  },
-  "w5422": {
-    "sourceHash": "ada92f7f2794dcdfba864ef3846c4fa33faf6806f1e68ad2e89d54a9b9b5c22c",
-    "english": "A Moroccan Air Force transport plane lands in Israel.\n\nFlight tracking data reported the landing of a Royal Moroccan Air Force transport plane (RMAF303) in Israel.",
     "by": "n8n"
   }
 }
