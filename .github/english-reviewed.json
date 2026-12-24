@@ -299,6 +299,26 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
+  "2026-12-24-1ub2up9-g8rit-58": {
+    "sourceHash": "a761911f05294526545fa04aca50fcc7e5f2c433e67562ad0b5fa0e9fa792eaa",
+    "english": "Casualties reported in an airstrike in the Gaza Strip\n\nReports indicated casualties resulting from an Israeli army airstrike north of the Nuseirat camp in the central Gaza Strip.",
+    "by": "n8n"
+  },
+  "2026-12-24-cce2c-1yrnoym-66": {
+    "sourceHash": "0c781bba80cbd9a276652f8774092a65173f66061005ccc6b66e92fe4cfdbddf",
+    "english": "An Israeli army airstrike targets the Ard al-Mufti area north of the Nuseirat camp in the central Gaza Strip",
+    "by": "n8n"
+  },
+  "w5559": {
+    "sourceHash": "42c39124c749f3abda03a9112cbe87a5d8bc84fa9df2217e34a0dcbe6d279daf",
+    "english": "Israeli bodies report settler attacks in the West Bank have reached a 20-year high\n\nThe official Palestinian Wall and Settlement Resistance Commission and the United Nations Office for the Coordination of Humanitarian Affairs (OCHA) reported that Israeli settlers have returned to the majority of settlement outposts evacuated by Israeli forces in the West Bank during the current year, with attacks against Palestinians recording 2,650 assaults that led to the displacement of about 3,000 people, coinciding with the army carrying out 19 eviction operations since Gadi Eisenkot assumed the premiership.",
+    "by": "n8n"
+  },
+  "w5557": {
+    "sourceHash": "8955ef15210aef6da1aa106706f2a8d5b1883d40594221e904ffd6982383cfea",
+    "english": "Eisenkot invites Netanyahu to attend a security briefing meeting in Israel\n\nIsraeli Prime Minister Gadi Eisenkot invited Israeli opposition leader Benjamin Netanyahu to attend a security briefing meeting tomorrow.",
+    "by": "n8n"
+  },
   "w5568": {
     "sourceHash": "1db451661b89f78bc5115ab9b0995c7769b0c5f242eaaf106e8ae81f04c5603a",
     "english": "Fire rises at a Saudi gas plant following an attack.\n\nReports indicated that flames broke out at Saudi Aramco's Shadqam gas plant in eastern Saudi Arabia, as a result of it being targeted by Yemeni forces.",
@@ -997,36 +1017,6 @@
   "2026-12-24-1bki4cn-8x7blf-52": {
     "sourceHash": "8148ca13e8e2d70366be7324ec595305cca022b284312fda40d8050d50fe55df",
     "english": "The Israeli army shells areas in southern Lebanon.",
-    "by": "n8n"
-  },
-  "w5307": {
-    "sourceHash": "7d835b5c2d2e2378ab77e1254e82f634f7aa46a334ecf6c61062201fdd7ccb07",
-    "english": "China accuses the United States of violating WTO rules and demands it fulfill its obligations\n\nThe Chinese Ministry of Commerce accused the United States of practicing the \"arbitrary\" imposition of customs tariffs, considering this to be an abuse by Washington of World Trade Organization rules. This accusation came hours after the United States announced an agreement with China to extend the trade truce between the two countries for six months.",
-    "by": "n8n"
-  },
-  "w5306": {
-    "sourceHash": "b44202649cc971a1d94255cc638b9f4f95788733c181b7fc53ffa4e76bb9fc8c",
-    "english": "European stocks rise to a 5-week high amid limited trading\n\nThis rise was supported by the extension of the trade truce between the United States and China, in addition to the decline in oil prices.",
-    "by": "n8n"
-  },
-  "2026-12-24-ryzxja-14ek08y-76": {
-    "sourceHash": "64529b46e9d3d220b84842540825e223eddd7f3df0bf9a15dba245c51a126705",
-    "english": "Explosions target oil tankers near the Strait of Hormuz\n\nThe Iranian Revolutionary Guard announced that four oil tankers were subjected to explosions in separate areas east and west of the Strait of Hormuz, without revealing details regarding the scale of the damage.",
-    "by": "n8n"
-  },
-  "2026-12-24-q4zuvf-1tym55p-34": {
-    "sourceHash": "55ab2265fa17bbe935f80fa3d160fd74e9fd203d2434434bbb21129a9963c822",
-    "english": "Airstrikes by the Saudi-led coalition target Yemen's Taiz Governorate",
-    "by": "n8n"
-  },
-  "2026-12-24-1cbr0ub-unpnff-28": {
-    "sourceHash": "b6ed0723fc85ad6875ddab7442f9c3e4acfbf17745e6d10fd6399e6b888a65fc",
-    "english": "An attack targets the Jizan region in the Kingdom of Saudi Arabia",
-    "by": "n8n"
-  },
-  "w5292": {
-    "sourceHash": "b3bf6112397bd9d9fd7e807e43a3ad2349b0ed85feead88562b3016d8e625963",
-    "english": "Sharp disagreements between Israeli police leadership and Internal Security Minister Yair Golan\n\nMaariv newspaper reported a confrontation at the top of the police hierarchy, where senior officials attacked Minister Yair Golan against the backdrop of his dismissal of the police spokesman during a live broadcast on Channel 12, describing this as \"settling scores\".",
     "by": "n8n"
   }
 }
