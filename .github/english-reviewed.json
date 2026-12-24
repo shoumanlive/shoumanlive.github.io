@@ -275,6 +275,16 @@
     "sourceHash": "f2b5209049013a94d56409cb9b932f014e7e94792b8fb212241929ed10a8d5cf",
     "english": "Breaking: Two people injured, one critically, in an Israeli military drone strike in western Gaza City.\n\nReports say the strike targeted a group of Palestinians in the city’s Beach Camp, injuring two people."
   },
+  "w5014": {
+    "sourceHash": "49aa8d5d2a3ecc13fc206b3e02619b5984761840815563860b2fa1401271c677",
+    "english": "Breaking: Saudi-led coalition says it intercepted a missile launched by the Houthis",
+    "by": "n8n"
+  },
+  "2026-12-24-1d659va-1xohqog-204": {
+    "sourceHash": "e5507d834208d6b0462e82f869e962b1a873459fbb056e592775014df7eb97be",
+    "english": "Breaking: Iraq faces mounting pressure amid rising US‑Iran tensions\n\nThe Wall Street Journal reported that US pressure on Tehran, together with Iranian attacks on anchored ships, puts Iraqi leaders in a difficult position in their efforts to disarm armed factions inside the country.",
+    "by": "n8n"
+  },
   "w5013": {
     "sourceHash": "fb1bfe87c44093ae3f2ea0364d38d151bf459213139653909dad71de406be0f8",
     "english": "Breaking: Thousands of students protest in Seoul against removal of Supreme Court chief\n\nProtest marches involving students from various universities took place in Seoul on Wednesday, expressing their opposition to the South Korean parliament's decision to remove Supreme Court chief \"Cho Hee‑de\". They called for preserving judicial independence and the separation of powers. The parliament had approved a motion to dismiss the chief on Dec. 10, a move that sparked widespread political and legal controversy in the country.",
@@ -993,26 +1003,6 @@
   "2026-12-23-180345e-cexq9m-524": {
     "sourceHash": "06b86e21d7f9ea5f4df3b2bd1a575d3df3f03c854034e152e4ca80fd21db318e",
     "english": "Breaking: Media office director for Iraq's al-Fatah coalition denies contact with Iranian officials over oil tanker targeting\n\nThe office said in a statement that reports of Iranian conditions in this matter are false, noting that Al‑Amri has not received an official mandate from the Iraqi National Security Council to form a committee to examine the file.",
-    "by": "n8n"
-  },
-  "w4776": {
-    "sourceHash": "ba0b040059528297e436d5a9aef64919f7519eb265be6b67c26e458a3f8862d4",
-    "english": "Breaking: Right‑wing protests erupt in Israel over formation of Eisenkot government\n\nAreas in Israel saw protest demonstrations last night that included violence and road closures, expressing demonstrators' rejection of the government headed by Gadi Eisenkot.",
-    "by": "n8n"
-  },
-  "w4772": {
-    "sourceHash": "bfc1ad43c13743e97bb2b4bea21a07803a8c687f0224f7adb62c77f022ff4ad3",
-    "english": "Breaking: Commander of Iran's \"Ring of the Prophets\" base says US sanctions will continue\n\nBrigadier General Ali Reza Ilahami said Iran's air defence forces are carrying out their missions at full capacity to protect the country's skies and air borders.",
-    "by": "n8n"
-  },
-  "w4773": {
-    "sourceHash": "4164f926b64bcb2e6b855b4f97cac2018faadedcdd3dddedc608606dd0871bd9",
-    "english": "Breaking: Yemeni air defences claim shoot‑down of hostile aircraft over Sanaa\n\nA spokesperson for the Houthi‑aligned armed forces said the aircraft was downed while flying over Yemen's capital, Sanaa.",
-    "by": "n8n"
-  },
-  "w4770": {
-    "sourceHash": "fe840f21aceeb7da40671912f763699aaffb1104f8c276f44589d2e6137b9318",
-    "english": "Breaking: Israeli Prime Minister Gadi Eisenkot rules out adding the Unified List to the cabinet for now\n\nEisenkot told closed‑door talks that he has no intention of incorporating the Unified List led by Mansour Abbas into the government in the near future.",
     "by": "n8n"
   }
 }
