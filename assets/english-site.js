@@ -130,12 +130,18 @@ function setupBroadcast(){
  const stage=$("stage");if(!stage)return;
  const api="https://n8n-150-136-33-164.sslip.io/webhook/site-";
  const hosts={facebook:["facebook.com","fb.watch"],youtube:["youtube.com","youtu.be"],telegram:["t.me","telegram.me"],tiktok:["tiktok.com"],x:["x.com","twitter.com"]};
- let replay={url:$("fb-source").href,platform:"facebook",title:"Social Security"},live=null,current="",playing=false,stamp=0;
+ let replay={url:$("fb-source").href,platform:"facebook",title:"Social Security"},live=null,current="",playing=false,stamp=0,pendingLive=false,lastRelay=null,relaySource="",relaySeen=0;
  function valid(v){try{const u=new URL(safePhoto(v.url));return hosts[v.platform]?.some(h=>u.hostname===h||u.hostname.endsWith("."+h))}catch{return false}}
  function draw(){
-  const v=live||replay,key=String(!!live)+v.url+"|"+(v.photo?1:0);
+  const v=live||replay;
+  let relay=live&&live.platform==="tiktok"?window.ShoumanLiveRelay?.normalize(live.relay_hls_url):null;
+  if(relay){lastRelay=relay;relaySource=v.url;relaySeen=stamp}
+  else if(live&&live.platform==="tiktok"&&relaySource===v.url&&Date.now()-relaySeen<60000)relay=lastRelay;
+  else{lastRelay=null;relaySource="";relaySeen=0}
+  const key=String(!!live)+v.url+"|"+(!live&&v.photo?1:0)+"|"+(relay||"");
   if(key===current||playing&&!live&&current.startsWith("false"))return;
   current=key;playing=false;
+  window.ShoumanLiveRelay?.clear();
   const label=live?"Live now":"Latest video",headline=live?"Mustafa Shouman live":"Mustafa Shouman";
   const name=v.url.includes("/4566931676888116/")?"Social Security":/^[\x20-\x7e]{2,95}$/.test(v.title||"")?v.title:"";
   $("feature-title").textContent=headline+(name?" · "+name:"");
@@ -145,6 +151,13 @@ function setupBroadcast(){
   if(src){img.alt="";img.referrerPolicy="no-referrer";img.onerror=()=>img.remove();img.src=src;b.append(img)}
   b.append(make("b","▶"),make("span",live?"Watch live":"Watch video"));
   stage.replaceChildren(b,make("em",label));
+  if(relay){
+   const holder=make("div");holder.className="sl-relay-stage";
+   stage.replaceChildren(holder,make("em","Live now"));
+   window.ShoumanLiveRelay.mount(holder,relay,()=>{
+    if(current===key)stage.replaceChildren(b,make("em",label));
+   });
+  }
   b.onclick=()=>{
    const u=new URL(v.url),yt=u.searchParams.get("v")||u.pathname.split("/").filter(Boolean).pop();
    const tall=img.naturalWidth?img.naturalHeight>img.naturalWidth:u.pathname.includes("/reel/");
@@ -153,19 +166,31 @@ function setupBroadcast(){
    if(v.platform==="facebook")f.src="https://www.facebook.com/plugins/video.php?href="+encodeURIComponent(v.url)+"&show_text=false&autoplay=true&width="+w+"&height="+h;
    else if(v.platform==="youtube"&&/^[\w-]{11}$/.test(yt))f.src="https://www.youtube-nocookie.com/embed/"+yt+"?autoplay=1&playsinline=1&cc_load_policy=1&cc_lang_pref=en";
    else {window.open(v.url,"_blank","noopener,noreferrer");return}
-   playing=true;stage.replaceChildren(f);
+   playing=true;stage.replaceChildren(f,...(live?[make("em","Live now")]:[]));
   };
  }
  async function update(recorded){
-  if(document.hidden)return;
+  if(document.hidden||(!recorded&&pendingLive))return;
+  let timeout=null;
   try{
-   const d=await get(api+(recorded?"videos":"live"));
+   let d;
+   if(recorded)d=await get(api+"videos");
+   else{
+    pendingLive=true;
+    const controller=new AbortController();
+    timeout=setTimeout(()=>controller.abort(),10000);
+    const response=await fetch(api+"live",{cache:"no-store",signal:controller.signal});
+    if(!response.ok)throw Error("Live status unavailable");
+    const data=await response.json();
+    d=Array.isArray(data)?data[0]:data;
+   }
    if(recorded){const v=d.facebook?.find(x=>valid({...x,platform:"facebook"}));if(v)replay={...v,platform:"facebook"}}
-   else{stamp=Date.now();live=d.live===true&&valid(d)?d:null}
+   else{stamp=Date.now();window.ShoumanLiveRelay?.viewers(d?.viewers);live=d?.live===true&&valid(d)?d:null}
   }catch{if(!recorded&&Date.now()-stamp>120000)live=null}
+  finally{if(!recorded){clearTimeout(timeout);pendingLive=false}}
   draw();
  }
- draw();update(true);update(false);setInterval(()=>update(true),600000);setInterval(()=>update(false),30000);
+ draw();update(true);update(false);setInterval(()=>update(true),600000);setInterval(()=>update(false),30000);document.addEventListener('visibilitychange',()=>update(false));window.addEventListener('sl-relay-back',()=>{current='';update(false)});
 }
 setupBroadcast();
 

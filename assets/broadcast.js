@@ -15,6 +15,7 @@
   };
   const links = [...live.querySelectorAll('a[data-platform]')].map(a => [a, a.href]);
   let latest, current = '', lastOK = 0, pending = false;
+  let lastRelay = null, relaySource = '', relaySeen = 0;
 
   function node(tag, cls, text) {
     const el = document.createElement(tag);
@@ -102,12 +103,15 @@
   };
 
   function offline() {
+    lastRelay = null; relaySource = ''; relaySeen = 0;
     if (!current) return;
     current = '';
+    window.ShoumanLiveRelay?.clear();
     selectPlatform();
     window.updateReplay(latest);
   }
   function show(data) {
+    window.ShoumanLiveRelay?.viewers(data?.viewers);
     if (data?.live !== true) return offline();
     let name = String(data.platform || '').trim().toLowerCase();
     if (name === 'twitter') name = 'x';
@@ -115,11 +119,18 @@
     if (!url || !Object.hasOwn(platforms, name)) return offline();
     const [label, ...hosts] = platforms[name];
     if (!hosts.some(host => url.hostname === host || url.hostname.endsWith('.' + host))) return offline();
-    const key = name + '|' + url.href;
+    let relay = name === 'tiktok' ? window.ShoumanLiveRelay?.normalize(data.relay_hls_url) : null;
+    // During a short interruption the status endpoint may omit the relay URL.
+    // Leave the existing player connected long enough for its retry logic.
+    if (relay) { lastRelay = relay; relaySource = url.href; relaySeen = Date.now(); }
+    else if (name === 'tiktok' && relaySource === url.href && Date.now() - relaySeen < 60000) relay = lastRelay;
+    else { lastRelay = null; relaySource = ''; relaySeen = 0; }
+    const key = name + '|' + url.href + '|' + (relay || '');
     const title = headline(data.title) || 'شومان لايف مباشر على ' + label;
     caption.replaceChildren(link(url.href, title));
     if (current === key) return; // Keep an active player running across polls.
     current = key;
+    window.ShoumanLiveRelay?.clear();
     selectPlatform(name, url.href);
     let embed;
     if (name === 'facebook') {
@@ -127,6 +138,15 @@
     } else if (name === 'youtube') {
       const id = url.searchParams.get('v') || url.pathname.split('/').filter(Boolean).pop();
       if (/^[\w-]{11}$/.test(id)) embed = 'https://www.youtube.com/embed/' + id + '?autoplay=1&mute=1';
+    }
+    if (relay) {
+      const holder = node('div', 'sl-relay-stage');
+      const badge = node('span', 'tag on', 'مباشر الآن');
+      screen.replaceChildren(holder, badge);
+      window.ShoumanLiveRelay.mount(holder, relay, () => {
+        if (current === key) screen.replaceChildren(liveCard(name, label, url.href, data.photo), badge);
+      });
+      return;
     }
     const player = embed ? frame(embed, title) : liveCard(name, label, url.href, data.photo);
     screen.replaceChildren(player, node('span', 'tag on', 'مباشر الآن'));
@@ -214,4 +234,5 @@
   poll();
   setInterval(poll, 30000);
   document.addEventListener('visibilitychange', poll);
+  window.addEventListener('sl-relay-back', () => { current = ''; poll(); });
 })();

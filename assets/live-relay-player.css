@@ -1,0 +1,270 @@
+/* Live takeover is opt-in: activated only when site-live returns a relay URL. */
+.sl-relay-stage {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  background: #07080c;
+  border-radius: inherit;
+}
+/* Soft light taken from the video itself, so the sides never look empty. */
+.sl-relay-glow {
+  position: absolute;
+  inset: -12%;
+  width: 124%;
+  height: 124%;
+  filter: blur(46px) saturate(1.35) brightness(.5);
+  opacity: 0;
+  transition: opacity 1.2s ease;
+}
+.sl-relay-video {
+  position: relative;
+  display: block;
+  box-sizing: border-box;
+  width: auto;
+  height: 100%;
+  max-width: 100%;
+  max-height: 100%;
+  min-height: 0;
+  aspect-ratio: var(--sl-ratio, 9 / 16);
+  object-fit: contain;
+  background: #000;
+  opacity: 0;
+  transition: opacity .45s ease;
+}
+.sl-on .sl-relay-video, .sl-on .sl-relay-glow { opacity: 1; }
+.sl-relay-sound {
+  position: absolute !important;
+  z-index: 3;
+  left: 50% !important;
+  bottom: 74px;
+  transform: translateX(-50%);
+  width: auto !important;
+  height: auto !important;
+  min-height: 44px;
+  display: inline-flex !important;
+  align-items: center;
+  gap: 9px;
+  padding: 0 20px !important;
+  border: 1px solid #ffffff40 !important;
+  border-radius: 999px !important;
+  background: #0b0c11d9 !important;
+  color: #fff;
+  font: inherit;
+  font-size: 15px;
+  font-weight: 700;
+  white-space: nowrap;
+  cursor: pointer;
+  box-shadow: 0 8px 26px #0008;
+}
+.sl-relay-sound::before {
+  content: "";
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: #e5172f;
+}
+.sl-relay-sound[hidden] { display: none !important; }
+.sl-relay-sound:focus-visible { outline: 3px solid #fff; outline-offset: 3px; }
+.sl-relay-note, .sl-relay-viewers {
+  position: absolute;
+  z-index: 3;
+  padding: 7px 13px !important;
+  border: 1px solid #ffffff30;
+  border-radius: 999px !important;
+  background: #0b0c11d9 !important;
+  color: #fff;
+  font-size: 13px;
+  font-weight: 700;
+  line-height: 1.4;
+  pointer-events: none;
+}
+.sl-relay-viewers { top: 14px; right: 14px; }
+.sl-open .sl-relay-viewers { top: 26px; right: 28px; }
+.sl-open .sl-relay-bar { right: 28px; bottom: 28px; }
+.sl-open .sl-fit > .tag.on, .sl-open #stage.sl-fit > em { top: 26px; left: 28px; }
+.sl-relay-note { top: 50%; left: 50%; transform: translate(-50%, -50%); font-size: 15px; padding: 11px 20px !important; }
+.sl-relay-note[hidden], .sl-relay-viewers[hidden] { display: none; }
+.sl-relay-bar { position: absolute; z-index: 3; right: 14px; bottom: 14px; display: flex; gap: 8px; }
+.sl-relay-bar button, .sl-relay-start {
+  display: grid !important;
+  place-items: center !important;
+  width: 44px !important;
+  height: 44px !important;
+  padding: 0 !important;
+  border: 1px solid #ffffff38 !important;
+  border-radius: 50% !important;
+  background: #0b0c11c7 !important;
+  color: #fff;
+  cursor: pointer;
+}
+.sl-relay-bar svg, .sl-relay-start svg {
+  width: 22px; height: 22px; fill: none; stroke: currentColor;
+  stroke-width: 2; stroke-linecap: round; stroke-linejoin: round;
+}
+.sl-relay-start {
+  position: absolute; z-index: 4; inset: 0; margin: auto;
+  width: 76px !important; height: 76px !important; background: #c41c35e6 !important;
+}
+.sl-relay-start svg { width: 34px; height: 34px; fill: currentColor; }
+.sl-relay-start[hidden] { display: none !important; }
+.sl-relay-bar button:focus-visible, .sl-relay-start:focus-visible { outline: 3px solid #fff; outline-offset: 2px; }
+.sl-relay-stage:fullscreen { border-radius: 0; }
+.sl-relay-stage:fullscreen .sl-relay-video { height: 100%; border-radius: 0; box-shadow: none; }
+/* While live only: the box takes the shape of his video. */
+.sl-fit {
+  flex: none !important;
+  aspect-ratio: auto !important;
+  min-height: 0 !important;
+  max-height: none !important;
+}
+.sl-fit-move { transition: height .6s cubic-bezier(.22, .8, .24, 1) !important; overflow: hidden; }
+@media (min-width: 801px) {
+  .sl-fit .sl-relay-video {
+    height: calc(100% - 28px);
+    border-radius: 16px;
+    box-shadow: 0 0 0 1px #ffffff24, 0 20px 60px #000b;
+  }
+}
+/* ---- News cards gathered around the live. Present only while he is on air. ---- */
+.sl-around { display: none; }
+.hero.sl-open { align-items: stretch; }
+.hero.sl-open > :not(:has(.sl-fit)):not(.sl-around) { display: none !important; }
+.hero.sl-open > :has(.sl-fit) { grid-area: live !important; height: auto !important; min-width: 0; }
+.hero.sl-open-2 { grid-template-areas: "a live b" !important; }
+.hero.sl-open-1 { grid-template-areas: "live a" !important; }
+.hero.sl-open-move { transition: grid-template-columns .6s cubic-bezier(.22, .8, .24, 1); }
+.hero.sl-open > .sl-around {
+  display: grid;
+  height: 0;
+  min-height: 100%;
+  min-width: 0;
+  margin: 0;
+  padding: 0 !important;
+  border: 0 !important;
+  background: none !important;
+  box-shadow: none !important;
+  overflow: visible;
+  grid-template-columns: minmax(0, 1fr);
+  grid-auto-rows: minmax(0, 1fr);
+  gap: 12px;
+}
+.sl-around-a { grid-area: a !important; }
+.sl-around-b { grid-area: b !important; }
+.hero.sl-open > .sl-around.is-wide { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.is-wide .sl-tile:nth-child(3n+1) { grid-column: 1 / -1; }
+.sl-around-b.is-wide .sl-tile:nth-child(1) { grid-column: auto; }
+.sl-around-b.is-wide .sl-tile:nth-child(3) { grid-column: 1 / -1; }
+.sl-around-b.is-wide .sl-tile:nth-child(4) { grid-column: auto; }
+.sl-around-b.is-wide .sl-tile:nth-child(6) { grid-column: 1 / -1; }
+.sl-tile {
+  position: relative;
+  display: flex !important;
+  flex-direction: column;
+  justify-content: flex-end;
+  gap: 8px;
+  min-width: 0;
+  min-height: 0;
+  margin: 0;
+  padding: 16px !important;
+  overflow: hidden;
+  isolation: isolate;
+  text-align: start !important;
+  text-decoration: none;
+  color: #f7f7f9 !important;
+  font: inherit;
+  cursor: pointer;
+  border: 1px solid #ffffff1f !important;
+  border-radius: 22px !important;
+  background: linear-gradient(155deg, #263041, #141b27) !important;
+  box-shadow: 0 10px 28px #0005;
+  transition: transform .25s ease, border-color .25s ease;
+  animation: sl-tile-in .7s cubic-bezier(.2, 1.1, .3, 1) both;
+  animation-delay: calc(80ms + var(--i) * 55ms);
+}
+.sl-tile img {
+  position: absolute;
+  inset: 0;
+  z-index: -2;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.sl-tile.has-photo::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: linear-gradient(#0a0e1626 10%, #0a0e16b8 55%, #0a0e16f2);
+}
+.sl-tile b {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 4;
+  overflow: hidden;
+  font-size: 15px;
+  font-weight: 750;
+  line-height: 1.5;
+}
+.is-wide .sl-tile:not(:nth-child(3n+1)) b { font-size: 14px; }
+.sl-tile time { font-size: 12px; opacity: .75; font-variant-numeric: tabular-nums; }
+.sl-tile:hover { transform: translateY(-3px); border-color: #ed527c !important; }
+.sl-tile:focus-visible { outline: 3px solid #ed527c; outline-offset: 2px; }
+.sl-closing .sl-tile { animation: sl-tile-out .32s ease both; animation-delay: calc(var(--i) * 18ms); }
+@keyframes sl-tile-in {
+  from { opacity: 0; transform: translate(calc(var(--from) * 46px), 22px) scale(.86); }
+}
+@keyframes sl-tile-out {
+  to { opacity: 0; transform: translate(calc(var(--from) * 30px), 10px) scale(.92); }
+}
+.x-light .sl-tile:not(.has-photo) { background: linear-gradient(155deg, #fff, #eef0f4) !important; color: #161b25 !important; border-color: #0000001f !important; box-shadow: 0 8px 22px #0000001a; }
+@media (prefers-reduced-motion: reduce) {
+  .sl-relay-glow, .sl-relay-video, .sl-tile { transition: none; }
+  .sl-tile { animation: none; }
+}
+
+/* Keep the same live connection while viewers scroll through news. */
+.sl-relay-bar button[hidden], .sl-relay-bar .sl-float-only { display: none !important; }
+.sl-relay-stage.sl-floating {
+  --w: clamp(132px, calc((100vh - var(--sl-floor, 0px)) * .3), min(230px, 42vw));
+  position: fixed;
+  inset: auto max(12px, env(safe-area-inset-right)) calc(var(--sl-floor, 0px) + 12px + env(safe-area-inset-bottom)) auto;
+  width: var(--w) !important;
+  height: auto !important;
+  min-height: 0 !important;
+  aspect-ratio: var(--sl-ratio, 9 / 16);
+  border: 1px solid #ffffff3d;
+  border-radius: 14px;
+  z-index: 9995; /* Above the page and its bars, below the menu drawer (10000). */
+  box-shadow: 0 8px 32px #0009;
+}
+#live:has(.sl-floating), #screen:has(.sl-floating), #stage:has(.sl-floating) {
+  isolation: auto !important;
+  overflow: visible !important;
+}
+.sl-relay-stage.sl-floating .sl-relay-video {
+  width: 100%; height: 100%; max-width: 100%; max-height: 100%;
+  border-radius: 0; box-shadow: none;
+}
+.sl-relay-stage.sl-floating .sl-relay-bar {
+  left: 6px; right: 6px; bottom: 6px; justify-content: center; gap: 4px;
+}
+.sl-relay-stage.sl-floating .sl-relay-bar .sl-float-only {
+  display: grid !important;
+}
+.sl-relay-stage.sl-floating .sl-relay-bar .sl-inline-only { display: none !important; }
+.sl-relay-stage.sl-floating .sl-relay-bar button {
+  width: 40px !important; height: 40px !important;
+}
+.sl-relay-stage.sl-floating .sl-relay-bar button svg { width: 17px; height: 17px; }
+.sl-relay-stage.sl-floating .sl-relay-sound { display: none !important; }
+.sl-relay-stage.sl-floating .sl-relay-viewers { top: 8px; right: 8px; font-size: 10px; }
+.sl-relay-stage.sl-floating .sl-relay-note { max-width: 90%; font-size: 11px; text-align: center; }
+@media (max-width: 600px) {
+  .sl-relay-stage.sl-floating .sl-relay-bar button { width: 40px !important; height: 40px !important; }
+  .sl-relay-stage.sl-floating .sl-relay-bar button svg { width: 16px; height: 16px; }
+}
+.sl-relay-stage .sl-relay-bar { background: none !important; padding: 0 !important; }
+/* The page badge says "watch now"; it is not needed while the live is already playing here. */
+body:has(.sl-relay-stage.sl-on) #sl-onair { display: none !important; }

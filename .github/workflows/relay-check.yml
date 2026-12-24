@@ -1,0 +1,34 @@
+name: TikTok relay prototype checks
+on:
+  pull_request:
+    paths:
+      - 'assets/live-relay-player.*'
+      - 'assets/broadcast.js'
+      - 'assets/english-site.js'
+      - 'home.html'
+      - 'en/index.html'
+      - 'relay/**'
+      - '.github/workflows/relay-check.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  syntax-and-fallback:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Check JavaScript syntax
+        run: |
+          node --check assets/live-relay-player.js
+          node --check assets/broadcast.js
+          node --check assets/english-site.js
+      - name: Validate relay CLI syntax
+        run: python3 -m py_compile relay/tiktok_live_relay.py relay/relay_manager.py
+      - name: Run private relay supervisor unit tests
+        run: python3 -m unittest discover -s relay -p 'test_*.py' -v
+      - name: Verify URL restrictions and fallback wiring
+        run: node relay/smoke-check.cjs
