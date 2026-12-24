@@ -299,6 +299,11 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
+  "w5578": {
+    "sourceHash": "a80d2b456eea0f8bdd2016eecc577871160a8a9b79abdf6cc69a821443653885",
+    "english": "More than 120 Palestinians arrested in the West Bank\nThe Israeli army and the Shin Bet announced the arrest of more than 120 wanted Palestinians during the execution of more than a thousand operations across the West Bank over the past week.",
+    "by": "n8n"
+  },
   "2026-12-24-18eqaf3-3rqlt9-56": {
     "sourceHash": "d58adb6da0741c3b26b6f206c463e89c709f17a886b4ac5297207c98e41287c6",
     "english": "Several Palestinians were martyred in an Israeli bombing targeting a group of citizens inside the Egyptian camp north of Nuseirat camp in the central Gaza Strip",
@@ -1022,26 +1027,6 @@
   "2026-12-24-jdfxy7-612nwl-183": {
     "sourceHash": "54487dc70d37bc6a69d2b7d263811737411452ba0239182fe76e43b1fec89874",
     "english": "Funerals held for a couple martyred in an Israeli army airstrike targeting their home in Khan Younis, southern Gaza Strip",
-    "by": "n8n"
-  },
-  "2026-12-24-gurpyi-m2i7s-54": {
-    "sourceHash": "0196d70902fe94528068d63f2ca78443cb84f219c853506ca3568bf3f16a75e0",
-    "english": "An Il-76 military transport plane returns to Jerusalem",
-    "by": "n8n"
-  },
-  "w5322": {
-    "sourceHash": "755c9171834774d33f6d73fe8e5a1520475f40ba0e5abf53815d44e2523d08fc",
-    "english": "UN Secretary-General Antonio Guterres warns of the worsening humanitarian crisis in Sudan.\n\nGuterres stressed that the ongoing fighting and lethal drone attacks in Sudan are leading to a deterioration of economic conditions and deepening the humanitarian crisis in the country.",
-    "by": "n8n"
-  },
-  "w5318": {
-    "sourceHash": "9e240fcbd85559ec224366ee90a99a5b4538eac94c8c7fa1f49c831a4fd839e5",
-    "english": "A child is martyred as an initial toll from an explosion in Ur neighborhood in the Kufa neighborhood area in Iraq.",
-    "by": "n8n"
-  },
-  "w5317": {
-    "sourceHash": "9999d4709b83721ac43f849de41370bbc60bfb84a3c7d64acf8582e76ddd203c",
-    "english": "An explosion occurs on the Rusafa side of the Iraqi capital, Baghdad, near the Ur neighborhood area.\n\nInitial reports stated that the sound of an explosion was heard in the mentioned area, with no additional details regarding the nature of the incident or casualties so far.",
     "by": "n8n"
   }
 }
