@@ -275,6 +275,11 @@
     "sourceHash": "f2b5209049013a94d56409cb9b932f014e7e94792b8fb212241929ed10a8d5cf",
     "english": "Breaking: Two people injured, one critically, in an Israeli military drone strike in western Gaza City.\n\nReports say the strike targeted a group of Palestinians in the city’s Beach Camp, injuring two people."
   },
+  "w5034": {
+    "sourceHash": "41230fa962db4052e2145cf6a7f7debcdd2646e43432a515fdc74d6bc3599860",
+    "english": "Breaking: Former Israeli security minister threatens escalation if forces withdraw from Mount Sheikh in Syria\n\nFormer Israeli security minister Israel Katz warned of escalation should the government of Israeli Prime Minister Gadi Eisenkot pull troops out of the Mount Sheikh area inside Syrian territory.",
+    "by": "n8n"
+  },
   "2026-12-24-t70b8k-ht2hhi-309": {
     "sourceHash": "33c5047e2b0678cf3fa2a63893402bbd603682dd84a1721bd3d3b3a60a4ed81b",
     "english": "Breaking: US President Donald Trump threatens Iran with new military action\n\nPresident Donald Trump said during an event at the Mar-a-Lago resort in Florida that his country hopes Iran will improve its behavior, threatening military action if it does not comply, and saying it has reached the \"end of the road\". The remarks came a day after his meeting with Israeli Prime Minister Gadi Eisenkot in the same state.",
@@ -998,21 +1003,6 @@
   "w4802": {
     "sourceHash": "629064b0ff716f59d837f5c3d620685769f98152afaf8019555560b358cfcae9",
     "english": "Breaking: Russian President Vladimir Putin expects Russian economy to remain stable through 2027\n\nPutin said that despite current challenges, the trajectory of the Russian economy gives reasons to be confident of its continued stability through 2027 and beyond.",
-    "by": "n8n"
-  },
-  "w4793": {
-    "sourceHash": "52992cf8c9b678e715824fb09621860e6f2e656d02e912e91251ad7687d88ba9",
-    "english": "Breaking: Reserve soldiers in the Israeli army rebuke Knesset member during field meeting\n\nReserve soldiers from the Golani Brigade sharply criticized Knesset member Sharon Shiri of the governing coalition, expressing their refusal to have him among them and demanding his departure, amid rising political tension inside Israel.",
-    "by": "n8n"
-  },
-  "w4794": {
-    "sourceHash": "202ccb84803fc75727435ccde022e09bd66fd7aa712a8964e38097088e83470c",
-    "english": "Breaking: Gaza Health Ministry director accuses Israel of genocide in the Strip\n\nThe official said what is happening at Al‑Rantisi Hospital constitutes a humanitarian disaster amid a lack of medical alternatives, warning that the shutdown of the central oxygen plant threatens the lives of newborns in intensive‑care units. He accused Israeli authorities of deliberately blocking fuel and essential supplies, calling on international organisations and the Peace Council to pressure for aid entry.",
-    "by": "n8n"
-  },
-  "w4796": {
-    "sourceHash": "ab7e2760fa5c51b822a24e0cbe3f6317ffb16cfa6150d1f2c52d59e9a6dd0b8b",
-    "english": "Breaking: UN Secretary‑General Antonio Guterres: about 1.4 million people in Gaza face cold and rain in tents, infant deaths from hypothermia\n\nUN Secretary‑General Antonio Guterres said roughly 1.4 million people in Gaza are confronting cold and rain inside tents, and newborn infants are dying from hypothermia.",
     "by": "n8n"
   }
 }
