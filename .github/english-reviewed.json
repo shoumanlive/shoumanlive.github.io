@@ -275,6 +275,16 @@
     "sourceHash": "f2b5209049013a94d56409cb9b932f014e7e94792b8fb212241929ed10a8d5cf",
     "english": "Breaking: Two people injured, one critically, in an Israeli military drone strike in western Gaza City.\n\nReports say the strike targeted a group of Palestinians in the city’s Beach Camp, injuring two people."
   },
+  "2026-12-24-t70b8k-ht2hhi-309": {
+    "sourceHash": "33c5047e2b0678cf3fa2a63893402bbd603682dd84a1721bd3d3b3a60a4ed81b",
+    "english": "Breaking: US President Donald Trump threatens Iran with new military action\n\nPresident Donald Trump said during an event at the Mar-a-Lago resort in Florida that his country hopes Iran will improve its behavior, threatening military action if it does not comply, and saying it has reached the \"end of the road\". The remarks came a day after his meeting with Israeli Prime Minister Gadi Eisenkot in the same state.",
+    "by": "n8n"
+  },
+  "2026-12-24-1f4ydnd-1ib573h-61": {
+    "sourceHash": "3859074d47b51a28a589b189d6d4a07d0c25cf4482e51eb878b994a506325aea",
+    "english": "Breaking: Israeli forces storm the town of Kafr Aqab north of occupied Jerusalem",
+    "by": "n8n"
+  },
   "w5026": {
     "sourceHash": "17b0f2dac7ffb0c8d3f29814845f35bb09e46e150120728ef55a2493fce138b7",
     "english": "Breaking: American military drills off Cuba raise concerns among island residents\n\nThe drills carried out on Wednesday sparked anticipation and challenge among residents, and coincided with UN warnings about the risk of escalating military rhetoric in the region.",
@@ -1003,16 +1013,6 @@
   "w4796": {
     "sourceHash": "ab7e2760fa5c51b822a24e0cbe3f6317ffb16cfa6150d1f2c52d59e9a6dd0b8b",
     "english": "Breaking: UN Secretary‑General Antonio Guterres: about 1.4 million people in Gaza face cold and rain in tents, infant deaths from hypothermia\n\nUN Secretary‑General Antonio Guterres said roughly 1.4 million people in Gaza are confronting cold and rain inside tents, and newborn infants are dying from hypothermia.",
-    "by": "n8n"
-  },
-  "w4790": {
-    "sourceHash": "b2ad2eb7df67b49ba9b4ff8318fe3f9c537a6b2ddcc3581e4ac4fdf92b394814",
-    "english": "Breaking: Clashes resume between security forces and Hezbollah supporters near the government palace in Beirut\n\nLebanese media reports say Hezbollah supporters set off firecrackers around the government palace in Beirut as clashes with security forces flared again.",
-    "by": "n8n"
-  },
-  "x-2135791637536416100": {
-    "sourceHash": "845a922ac5e08119f7a7635b6f4099cef133eb829851cbcb8cc27077bff7af47",
-    "english": "Breaking: Palestinian woman Amaal al-Rifi released after 60 days in captivity\n\nAmaal al-Rifi, a Palestinian captive taken from the Rafah crossing while returning, suffers from advanced-stage cancer.\n\nShe was released a short time ago after more than 60 days of abduction, in exchange for headphones.",
     "by": "n8n"
   }
 }
