@@ -299,6 +299,31 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
+  "w6019": {
+    "sourceHash": "8716bf22fce6bd4c080d6cd0f20206d2bbe0e7d1fc89180c0a892e92f93bd0a5",
+    "english": "Donetsk authorities say they detected two Ukrainian attacks during Christmas ceasefire\n\nThe authorities of the Donetsk People's Republic announced that they recorded two attacks by Ukrainian forces on the republic's territory during the Christmas ceasefire that came into effect on Thursday.",
+    "by": "n8n"
+  },
+  "w6009": {
+    "sourceHash": "f6d6f51bcbe59b86e9e3e179cdf1fec13b7e08d9d8b8d29f72bf912393304034",
+    "english": "Trump says Iranian chips are inefficient\n\nU.S. President Donald Trump said that if Iran is using these chips, they do not work efficiently.",
+    "by": "n8n"
+  },
+  "w6011": {
+    "sourceHash": "25624b01fb1e6dad43576f5d37b1f74d61a406d8d9517686fb930426edb1aa5c",
+    "english": "Trump urges Iranians to improve behavior or they will not last long\n\nU.S. President Donald Trump called on Iranians to improve their conduct, warning that they will not remain for long otherwise.",
+    "by": "n8n"
+  },
+  "w6006": {
+    "sourceHash": "ed33ecdc0cb43d73303bc448d37a54ec8603d75da2ed813a58030b0ce7c8c3a0",
+    "english": "Holiday ceasefire takes effect in Lebanon as Hezbollah pauses field operations\n\nThe ceasefire began as Christmas arrived, and the Lebanese capital Beirut experienced a calm on the streets following the announcement.",
+    "by": "n8n"
+  },
+  "w5874": {
+    "sourceHash": "af9f55161519db2584930a469c0c41db8200378dfecdddf23af1b3a0c60dfba3",
+    "english": "Explosion hits two trucks in Jurf al-Sakhra, Babil province\n\nThe Iraqi armed forces reported an explosion involving two Toyota Hilux trucks in an area under the responsibility of the 72nd Brigade of the Border Guard in Jurf al-Sakhra, noting that the cause of the blast remains unknown.",
+    "by": "n8n"
+  },
   "2026-12-24-1fpjthc-1sk3m8y-99": {
     "sourceHash": "b4fd30fa2095319f5a7cff30caf212b92fae906b5a357bd3edee56d46718693d",
     "english": "Two drones target Houthi sites in Taba al‑Salal east of Taiz, Yemen\n\nReports said heavy shelling hit the area, followed by secondary explosions believed to be from a weapons depot, and fires remain burning at the site.",
@@ -982,11 +1007,6 @@
   "w5803": {
     "sourceHash": "d9555a1fdb3b64b90813e82dc909409fbcb05ee7f65bc5ead1d130dff34da343",
     "english": "Continuous US aircraft flights over the Jurf al‑Nasr area of Iraq",
-    "by": "n8n"
-  },
-  "w5798": {
-    "sourceHash": "e83dd5d3d545f657709784b6c550cbcb1f0a3e1e0591c774239eb654a7a22bab",
-    "english": "Airstrikes hit the Al-Jarf area\n\nAircraft belonging to Israel and the United States carried out airstrikes on the Al-Jarf area.",
     "by": "n8n"
   },
   "w5797": {
