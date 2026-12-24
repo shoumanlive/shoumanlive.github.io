@@ -280,11 +280,6 @@
     "english": "Two Palestinians martyred in Khan Younis as ceasefire violations continue",
     "by": "n8n"
   },
-  "w5045": {
-    "sourceHash": "42c881978d6cba18aa0e4fcee98939236544d33c142802bae79495e0e42355c0",
-    "english": "Breaking: Violent night clashes erupt between government forces and Houthis in northwest Taiz, Yemen",
-    "by": "n8n"
-  },
   "2026-12-24-1yfq0em-mea5v8-239": {
     "sourceHash": "62c764364d104d6ecb6a8375302fafbc0bd7e8f2063805c270f0f1b327669856",
     "english": "Breaking: Israeli army carries out massive bomb blast east of Gaza City\n\nReports say two Palestinians were martyred and others injured after Israeli army shelling hit a house in Khan Younis camp in southern Gaza",
@@ -1003,26 +998,6 @@
   "w4834": {
     "sourceHash": "eeac8b5d85a69e751ad27e460a3c9934029e575d2225ab5997da3fbb35c5e7e9",
     "english": "Breaking: Ship targeted off Iraq's coast\nFootage showed the ship's engine room being destroyed after it was hit today off Iraq's coast.",
-    "by": "n8n"
-  },
-  "2026-12-23-1vrjutx-3frkk3-74": {
-    "sourceHash": "e8822d395612bf2671439184748608ee0949bf5dc7b81f7ae402ad546aa19066",
-    "english": "Breaking: Ukraine shells Russian city of Rostov",
-    "by": "n8n"
-  },
-  "2026-12-23-rtcbqy-1jaq4y6-579": {
-    "sourceHash": "b991a00582c5de118a5acdcfece45a2adf05fa5a2ebeb722ee6ad6be26426809",
-    "english": "Breaking: Family of Gaza hospital director Kamel Adwan demands his immediate release\nThe family of Palestinian pediatrician Dr. Hossam Abu Safiya, director of Kamel Adwan Hospital in northern Gaza Strip, renewed its demand for his release after a closed session held by the Supreme Court of Israel on 23 December to consider extending his detention by six more months. His lawyer Nasser Awda said Israeli authorities continue to rely on secret evidence, depriving him of necessary medical care, family visits and contact with the International Committee of the Red Cross, noting his health is deteriorating and he is being mistreated by prison guards.",
-    "by": "n8n"
-  },
-  "w4823": {
-    "sourceHash": "c8e993c660dd341da47deac3324b8f0c83a802ce73c151f6c911c07ba0e1306a",
-    "english": "Breaking: Iraqi government faces mounting security and sovereignty challenges\nThe Iraqi government is confronting escalating challenges amid attacks on oil tankers, closure of border crossings, and efforts to place all weapons under state control, putting national sovereignty to a new test.",
-    "by": "n8n"
-  },
-  "2026-12-23-1lvwdr-146lw6t-49": {
-    "sourceHash": "16c6843ac6a8e54f2d0ac4d89db8126a7f66e5708ae78c0e1355d077a6c6e521",
-    "english": "Breaking: Trump rules out near‑term military attack on Iran\nThe comment was reported by media outlets quoting U.S. President Donald Trump.",
     "by": "n8n"
   }
 }
