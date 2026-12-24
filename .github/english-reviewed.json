@@ -275,6 +275,11 @@
     "sourceHash": "f2b5209049013a94d56409cb9b932f014e7e94792b8fb212241929ed10a8d5cf",
     "english": "Breaking: Two people injured, one critically, in an Israeli military drone strike in western Gaza City.\n\nReports say the strike targeted a group of Palestinians in the city’s Beach Camp, injuring two people."
   },
+  "w5160": {
+    "sourceHash": "88d944b7bc2d79d5537e79fb034ba464157eb9f3367b92c62815ecb3536dd9f3",
+    "english": "Breaking: Israeli Prime Minister Gadi Eisenkot rules out the United Arab List joining the government in the near future",
+    "by": "n8n"
+  },
   "2026-12-24-6mtjzc-1etnar4-126": {
     "sourceHash": "a820ddd6527c774085dca906309d2ac1f1a09169ca894868c4026cd120eb200f",
     "english": "Breaking: US and Turkey demand Israel withdraw from Syrian territory\n\nIsrael's Walla website reported that this demand came one day after a meeting between Israeli Prime Minister Gadi Eisenkot and US President Donald Trump.",
@@ -968,56 +973,6 @@
   "w4929": {
     "sourceHash": "fb899b132f987e56e3b39fe69e8e017b528c04c35eadbe6ff72c7f3c78b5ee06",
     "english": "Breaking: 🚨 Urgent: The main and backup generators go out of service at the Rantisi Children’s Hospital in Gaza.\n\nThe shutdown of generators at the only specialized children's hospital in the enclave is warned to cause an imminent humanitarian and health disaster.",
-    "by": "n8n"
-  },
-  "w4930": {
-    "sourceHash": "fc4c827ed29749da0ee0d3487eac8b620c3634c48ee526936a62dbb7948be1aa",
-    "english": "Breaking: 🚨 Urgent: Israeli authorities plan to expand the Shira settlement west of the city of Salfit in the West Bank.\n\nIsrael intends to enlarge the settlement’s footprint to an area of up to 7,830 dunams, a move that would strengthen control over Palestinian lands in the area.",
-    "by": "n8n"
-  },
-  "w4931": {
-    "sourceHash": "c372af9d7aa28b8dff27928e5925f3e4953f6b8f5a6220dfc7f2f2f6fcbb4d39",
-    "english": "Breaking: 🚨 Urgent: Israeli authorities acknowledge a scabies outbreak in their prisons that hold Palestinian detainees.\n\nThe Israeli Prison Service confirmed cases of scabies among the Palestinian prisoners it detains, amid repeated human‑rights reports warning of deteriorating health conditions and living standards inside the detention centers.",
-    "by": "n8n"
-  },
-  "2026-12-23-1xtfqm8-1vv3muq-520": {
-    "sourceHash": "1fab2e021ede984312964d53975412a22d97afbfa869c0668f0d6a73eed5f976",
-    "english": "Breaking: Ukrainian President Volodymyr Zelensky announces success of first \"Grem-7\" missile strike against a Russian military target\n\nZelensky said the missile hit a base of a Russian UAV unit in the Kherson region of southern Ukraine. According to the manufacturer \"Firepoint\", the missile has a range of about 250 kilometres and is produced by the company that expanded into ballistic and cruise missile production after 2022.",
-    "by": "n8n"
-  },
-  "2026-12-23-1x4tyzg-e39g4w-116": {
-    "sourceHash": "b7b69efa672bd94981095eab6d094291a0483c6f6b0c80b40eff9a28212dc881",
-    "english": "Breaking: Israeli National Security Minister Itamar Ben-Gvir joins extremist right-wing rally in Jerusalem\n\nBen-Gvir said during the rally held on the \"Cordes\" Bridge that he protects the right of the protesters, warning that he will deal with anyone who tries to harm them.",
-    "by": "n8n"
-  },
-  "2026-12-23-108wrq9-mmi5ll-97": {
-    "sourceHash": "3e67435e94ff27fb35899aecb3acc11786c6a7bd14966ffa03c7192100801669",
-    "english": "Breaking: Palestinian martyr and others injured after Israeli drone strike west of Khan Younis\n\nMedical sources said a Palestinian was martyred and others were injured when an Israeli army drone targeted a group of civilians west of the city of Khan Younis in southern Gaza.",
-    "by": "n8n"
-  },
-  "2026-12-23-f3wlcz-t2whdf-259": {
-    "sourceHash": "a652fdeee9cb486a48dbd3c0b681db52e60affe751f33e51b63b04d58904a3e5",
-    "english": "Breaking: Protesters gather in Brussels to demand end to Israel's war on Gaza\n\nDemonstrators assembled on Wednesday evening in the square opposite the Brussels Stock Exchange in Belgium, alongside the annual Christmas market, calling for Palestinian freedom and an end to what they described as the genocide being committed by Israel in the Gaza Strip.",
-    "by": "n8n"
-  },
-  "w4926": {
-    "sourceHash": "87da2e3245c5eec9074a7caec26bd90e013a3674fecf3910eb8887270ed21285",
-    "english": "Breaking: UK prime minister and Israeli counterpart pledge joint action against Iranian threats\n\nA spokesperson for the UK prime minister said British Prime Minister Andy Bournemouth agreed with Israeli Prime Minister Gadi Eisenkot, in their first phone call, to strengthen bilateral relations and cooperate in confronting what they described as the Iranian threat. The pledge comes amid strained ties in recent years over the Gaza war and rising settler violence in the West Bank.",
-    "by": "n8n"
-  },
-  "w4818": {
-    "sourceHash": "9df9b1dc9ddb547549808cafc1c461844607f4ee44f0ed6e6803e1d3d3322fe6",
-    "english": "Breaking: Houthi forces seize several villages on Jabal Sabir in Yemen's Taiz governorate\n\nField sources said Houthi forces took control of the villages of Al-Daim, Dhi Mahna, Dhi Marin, Al-Marfad, Al-Mazhid, Al-Ribat, Al-Abra, and Al-Khudarab on the slopes of Jabal Sabir in Taiz.",
-    "by": "n8n"
-  },
-  "2026-12-23-1dfmupu-pqghzc-220": {
-    "sourceHash": "cf4eeae9edf4ee8096db5876912741be1274f15f1c4ad6f34fa2edef21da55fd",
-    "english": "Breaking: 14 demonstrators arrested and 7 fined in protests inside Israel\n\nReports said 14 people were arrested in the city of Ofakim and 7 others were fined in Jerusalem during protests, a police officer was lightly injured, and the city saw a temporary daytime closure of an intersection before it was reopened to traffic.",
-    "by": "n8n"
-  },
-  "w4923": {
-    "sourceHash": "9a38516a77d00293ab67444203dc14bc7a74173d1559c860e0018a72d521b23c",
-    "english": "Breaking: Ukrainian President Zelensky says Ukraine hit by intensive Russian missile and drone strike\n\nUkrainian President Volodymyr Zelensky told a press interview that he warned U.S. President Donald Trump about Russia planning a large‑scale attack before the scheduled Christmas ceasefire, urging him to intervene. Zelensky said that hours after the call Russia launched an attack he described as among the fiercest since the war began, using at least 36 ballistic missiles, 40 cruise missiles and 240 drones, most of them targeting the capital Kyiv. The attack killed at least 19 people, including five martyrs in a ballistic missile strike on a vital bridge in central Kyiv, hours before the U.S.-backed ceasefire began.",
     "by": "n8n"
   }
 }
