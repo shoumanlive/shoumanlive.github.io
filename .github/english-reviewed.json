@@ -275,6 +275,11 @@
     "sourceHash": "f2b5209049013a94d56409cb9b932f014e7e94792b8fb212241929ed10a8d5cf",
     "english": "Breaking: Two people injured, one critically, in an Israeli military drone strike in western Gaza City.\n\nReports say the strike targeted a group of Palestinians in the city’s Beach Camp, injuring two people."
   },
+  "2026-12-24-1tlu9rd-628gxz-287": {
+    "sourceHash": "5db1fa444ea16d29437da031734ec724350998ab8c725141ac92c16c2e51a1c3",
+    "english": "Hezbollah suspends its protests for two days coinciding with Christmas and renews attack on Lebanese government\n\nLebanon's Iran-backed Hezbollah announced the suspension of its supporters' protests on Thursday and Friday, coinciding with Christian celebrations of Christmas, while renewing its attack on the Lebanese government, calling on it to \"reconsider its calculations and bets\".",
+    "by": "n8n"
+  },
   "2026-12-24-fbzg6l-1sxwjjt-62": {
     "sourceHash": "c0e39ec2855682e7f59a9646cce7f99e18d801f566bcd125d436da9cadb4ca0c",
     "english": "Russian Defense Ministry: 346 violations of the holiday truce recorded by Ukraine",
@@ -983,41 +988,6 @@
   "2026-12-24-1he8vhb-1ayx3if-44": {
     "sourceHash": "b5e1951aba3b51f833f26d890a768262d4f2825bb07cb47bd62970de0e79af14",
     "english": "Breaking: Attack targets Saudi Arabia's Eastern Province\n\nReports say a Yemeni attack hit the Eastern Province of the Kingdom of Saudi Arabia.",
-    "by": "n8n"
-  },
-  "w4940": {
-    "sourceHash": "f9e8c2cbdff7cc21aba031516de2f33d6fb1860c9ba87be5d7abc25070065e9d",
-    "english": "Breaking: Protesters rally in London against genocide and Israel\n\nA number of people, together with the Islamic Jewish Anti-Zionist Network, took part in a protest in the British city of London to show solidarity with Palestine.",
-    "by": "n8n"
-  },
-  "w4941": {
-    "sourceHash": "3899040f2d1a5093103c652ce2972cba28fa02ead8ad346c989f4a7900784f54",
-    "english": "Breaking: Lebanese MP from Hezbollah denies burning Christmas tree protesters in Beirut",
-    "by": "n8n"
-  },
-  "2026-12-23-smbw2j-15fhjd1-167": {
-    "sourceHash": "8a4edee684ad5e07a8ad2b34607ca6880d70493ecfa6c89d94ebf358689c5bc6",
-    "english": "Breaking: UN documents record rise in settler attacks in West Bank in 2026\n\nUN reports say the pace of attacks carried out by settlers in the occupied West Bank has reached unprecedented record levels this year.",
-    "by": "n8n"
-  },
-  "2026-12-24-1uvmjzi-1x33fik-331": {
-    "sourceHash": "e2304f353b6084cac51330172d779b658ce93868426cbbe196e0d19c6f44fb00",
-    "english": "Breaking: Netanyahu accuses Gadi Eisenkot of scrapping military preparations for Iran attack\n\nNetanyahu said he had previously urged an attack on Iran and pressed Eisenkot to carry it out, accusing him and Itamar Ben-Gvir of cancelling those preparations as soon as they assumed power, and stressing that the subcommittee on foreign affairs and security must be briefed on the consequences of the decision.",
-    "by": "n8n"
-  },
-  "w4936": {
-    "sourceHash": "02ebda822807013cbab44404426c279b5c7ce72b77cbd1a7c6e98a3484884237",
-    "english": "Breaking: US State Department announces death of American held by Taliban\n\nThe US State Department said Mahmoud Habibi, who had been held by the Taliban for more than four years, has died, confirming it is working to retrieve his remains. Spokesperson Tomi Beigot said Washington confirmed his death earlier this week.",
-    "by": "n8n"
-  },
-  "w4902": {
-    "sourceHash": "f34527d5a84ce9d36c543caa62c610d2c041773fcdf5bb9c687be5ddf56f2a41",
-    "english": "| US President announces Washington and Beijing agreement to extend the trade truce under the Bosan agreement by six months",
-    "by": "n8n"
-  },
-  "w4937": {
-    "sourceHash": "1bdb71db4d8a878c34e936fde3b9a7cea73ce1dcfdac1843abeed93ab8f634cc",
-    "english": "Breaking: 🚨 Urgent | US President Donald Trump says the United States will no longer accept being a \"sleeper\".\n\nPresident Donald Trump affirmed in his remarks that his country had been that way for many years.",
     "by": "n8n"
   }
 }
