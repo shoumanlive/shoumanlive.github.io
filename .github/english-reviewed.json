@@ -299,6 +299,46 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
+  "w6299": {
+    "sourceHash": "400a0a8a1f05fcd08ee5568e1be3a6f89e106512dc36f4026edf6291612c0e3f",
+    "english": "Israeli forces storm the West Bank village of Deir Ibzi and block the road against protesters opposing the establishment of a settlement outpost",
+    "by": "n8n"
+  },
+  "w6296": {
+    "sourceHash": "d9bbe39d7a0d7a590ce59ccb90279919bec954926f33706caf385dadcc3a643c",
+    "english": "Three Palestinians martyred in new ceasefire violations in Gaza",
+    "by": "n8n"
+  },
+  "w6271": {
+    "sourceHash": "f1a42dcdd82a2c4cd36f371d34e537e78a8e613617cf2cde6044bf1c4c8f56b9",
+    "english": "Trump to reluctantly sign bill restricting AI chips\n\nUS President Donald Trump announced on Thursday evening his intention to sign a sweeping bill that would impose further restrictions on China's access to advanced computing chips, while also using the presidential discretionary powers provided by the bill to determine which chips will be sold.",
+    "by": "n8n"
+  },
+  "2026-12-25-7dkv1v-qn7fkl-166": {
+    "sourceHash": "90264521fefd2dc5c5e2768cc604bacaafddea89feefcad9f30eeaa5697ba494",
+    "english": "US President Donald Trump affirms that he sees no basis for saying Russia is involved in the explosions that occurred at a defense facility in Serbia.",
+    "by": "n8n"
+  },
+  "2026-12-25-141jte5-1z0sylh-313": {
+    "sourceHash": "c0b85d168ce0d41f481058046e5bc3093725a6a62cf3666b97a062fd0533ef61",
+    "english": "Activists hold a solidarity vigil with Gaza in the city of Aberystwyth, Wales\n\nActivists gathered for a candlelight vigil on the occasion of Christmas, in solidarity with the Gaza Strip and in commemoration of the martyrs who ascended during the ongoing war waged by the Israeli army.",
+    "by": "n8n"
+  },
+  "2026-12-25-12uk68b-1ufu0yr-138": {
+    "sourceHash": "aaa3dd402885d9bef22abe4852adf622057735477e76dd47bbc3bd9900c03106",
+    "english": "US media indicate the possibility of the United States launching an attack on Cuba\n\nUS media reported that the potential attack may come against the backdrop of Cuba possessing reserves of nickel and cobalt, which are essential materials for artificial intelligence infrastructure.",
+    "by": "n8n"
+  },
+  "w6293": {
+    "sourceHash": "2f5b540a6d68663ce415d58356d2b2cbef85ec9a7ba7498cb2d2787873f38044",
+    "english": "Israeli army investigation suggests a captive soldier was killed in Gaza in an airstrike\n\nAn investigation conducted by the Israeli army on Friday indicated the likely death of First Sergeant Tamir Nimrodi during his captivity in the Gaza Strip, as a result of an airstrike launched by the army on the Strip two days after his capture on October 7, 2023. The army stated in a statement that it briefed the soldier's family on the results of the investigation into the circumstances of his death.",
+    "by": "n8n"
+  },
+  "w6283": {
+    "sourceHash": "46e7e021b88fba6bb8208ecdb05ab27271594d5947b35794a6ccc159b6a95258",
+    "english": "Israeli policeman runs over a protester in the city of Jerusalem",
+    "by": "n8n"
+  },
   "w6287": {
     "sourceHash": "7f74704a2d6608dcd9c13142128490a91b27884694024f8a10cdc63ad5501c8f",
     "english": "Iran's Islamic Revolutionary Guard Corps announces two oil tankers suffered explosions and fires after colliding with sea mines",
@@ -982,31 +1022,6 @@
   "w6081": {
     "sourceHash": "074853d35b8a2433bfec68ded7dbb11f400c9c3a90d4502ce2415000bae50757",
     "english": "Anti‑government protests in Israel spread to homes of coalition MPs\n\nProtests were organized at various locations across Israel, including gatherings of demonstrators in front of the homes of several parliamentarians belonging to the governing coalition.",
-    "by": "n8n"
-  },
-  "w6075": {
-    "sourceHash": "5ef7ca954720abb503a4bc1f878072997ecfe6d0213c3cd168ac68dd6bd1164d",
-    "english": "Trump says Secretary of State Marco Rubio is holding talks with Cuba\n\nPresident Donald Trump told reporters in Palm Beach, Florida, that Secretary of State Marco Rubio is conducting talks with Cuba, in response to a question about whether regime change in Cuba is a goal of the US administration. Trump added that Cuba cannot possess anything that could pose a threat, even hypothetically, and said we will see what happens with Cuba.",
-    "by": "n8n"
-  },
-  "w6076": {
-    "sourceHash": "66a4e11c961fbbc6970565edfcc5b8199bf8b2896e6e8a4b618af4d57b0f8299",
-    "english": "Trump declines to comment on plans for regime change in Cuba\n\nPresident Donald Trump on Thursday refused to give a clear answer on whether he intends to take steps aimed at changing the regime in Cuba.",
-    "by": "n8n"
-  },
-  "w6073": {
-    "sourceHash": "9ba9530059fe5f8195936edc6ea21b0df3a3ce455552e882e4eeab467ac4c785",
-    "english": "British MP Adnan Hussein calls Gaza situation a deliberately caused humanitarian disaster\n\nThe British MP said the tragedies in Gaza were not inevitable and could have been prevented, noting that Israel continues to impose these conditions on the population. Hussein also criticised the British government’s warm reception of Israel’s new leadership while the disaster persists, asking what concrete steps the current government has taken since Labour came to power.",
-    "by": "n8n"
-  },
-  "w6074": {
-    "sourceHash": "338a714118098286cf2ff32cc22286897381f9d077327543560c25987ba2cc5a",
-    "english": "Bethlehem prepares for holiday season amid fallout from Israel’s war on Palestinians\n\nThe city is welcoming the holiday season this year in an atmosphere of mourning and grief due to the ongoing war’s impact on Gaza and the West Bank.",
-    "by": "n8n"
-  },
-  "w6071": {
-    "sourceHash": "89e880d0434419b5230db44766b847e0bff7e5956766623feefd37e311a7f411",
-    "english": "Trump claims US airstrikes have completely eliminated Iran’s nuclear capabilities",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
