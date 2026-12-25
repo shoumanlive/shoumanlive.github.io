@@ -45,3 +45,6 @@
 })();
 
 ;(function(){try{if(document.getElementById('sl-onair-js'))return;var s=document.createElement('script');s.id='sl-onair-js';s.defer=true;s.src='/assets/onair.js?v=2';document.head.appendChild(s)}catch(e){}})();
+
+// Dec 25, 2026: older story pages link the old Facebook page in the footer; send those to the current one.
+document.querySelectorAll('a[href*="facebook.com/678153468725816"]').forEach(a => { a.href = 'https://www.facebook.com/profile.php?id=61576618283696'; });

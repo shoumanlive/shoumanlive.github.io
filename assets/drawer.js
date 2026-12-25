@@ -29,7 +29,7 @@
   var follow = [
     ['Telegram', 'https://t.me/shoumanm'],
     ['X', 'https://x.com/ShoumanLive'],
-    ['Facebook', 'https://www.facebook.com/678153468725816'],
+    ['Facebook', 'https://www.facebook.com/profile.php?id=61576618283696'],
     ['TikTok', 'https://www.tiktok.com/@mustafa.shouman8']
   ];
   // Reuse the site's existing vector social marks (no external icon requests).

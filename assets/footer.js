@@ -12,7 +12,7 @@
     ['Telegram', 'https://t.me/shoumanm', 'M9.8 15.6 9.6 19c.4 0 .6-.2.8-.4l2-1.9 4.1 3c.8.4 1.3.2 1.5-.7l2.7-12.7c.3-1.1-.4-1.6-1.2-1.3L3.7 11.1c-1.1.4-1.1 1-.2 1.3l4.1 1.3 9.6-6c.5-.3.9-.1.5.2z'],
     ['TikTok', 'https://www.tiktok.com/@mustafa.shouman8', 'M16.6 2h-3.4v13.4a2.9 2.9 0 1 1-2.1-2.8V9.1a6.3 6.3 0 1 0 5.5 6.3V8.6a8 8 0 0 0 4.6 1.5V6.7a4.6 4.6 0 0 1-4.6-4.7z'],
     ['X', 'https://x.com/ShoumanLive', 'M17.8 3h3.1l-6.8 7.7L22 21h-6.2l-4.9-6.4L5.3 21H2.2l7.2-8.3L1.8 3h6.4l4.4 5.8zM16.7 19.2h1.7L7.3 4.7H5.5z'],
-    ['Facebook', 'https://www.facebook.com/678153468725816', 'M14 8.5V6.6c0-.9.6-1.1 1-1.1h2.5V2H14c-3.6 0-4.4 2.7-4.4 4.4v2.1H7.5V12h2.1v10H14V12h3l.4-3.5z']
+    ['Facebook', 'https://www.facebook.com/profile.php?id=61576618283696', 'M14 8.5V6.6c0-.9.6-1.1 1-1.1h2.5V2H14c-3.6 0-4.4 2.7-4.4 4.4v2.1H7.5V12h2.1v10H14V12h3l.4-3.5z']
   ];
 
   var L = en ? {
@@ -21,7 +21,7 @@
     groups: [
       ['About us', [['Latest news', '#latest'], ['News videos', '#videos'], ['Interviews', '#mustafa'], ['Library', '#library'], ['العربية', '/']]],
       ['Contact us', [['Message us on Telegram', 'https://t.me/shoumanm'], ['Message us on X', 'https://x.com/ShoumanLive']]],
-      ['Our platforms', [['Telegram channel', 'https://t.me/shoumanm'], ['TikTok', 'https://www.tiktok.com/@mustafa.shouman8'], ['Facebook', 'https://www.facebook.com/678153468725816'], ['X', 'https://x.com/ShoumanLive']]]
+      ['Our platforms', [['Telegram channel', 'https://t.me/shoumanm'], ['TikTok', 'https://www.tiktok.com/@mustafa.shouman8'], ['Facebook', 'https://www.facebook.com/profile.php?id=61576618283696'], ['X', 'https://x.com/ShoumanLive']]]
     ],
     top: 'Back to top ↑'
   } : {
@@ -30,7 +30,7 @@
     groups: [
       ['من نحن', [['آخر الأخبار', '#latest'], ['فلسطين', '#palestine'], ['الأردن', '#jordan'], ['اللقاءات', '#interviews'], ['المكتبة', '#books'], ['الأرشيف والخريطة', '#news-desk'], ['English', '/en/']]],
       ['تواصل معنا', [['راسلنا على تلغرام', 'https://t.me/shoumanm'], ['راسلنا على X', 'https://x.com/ShoumanLive']]],
-      ['منصاتنا', [['قناة تلغرام', 'https://t.me/shoumanm'], ['تيك توك', 'https://www.tiktok.com/@mustafa.shouman8'], ['فيسبوك', 'https://www.facebook.com/678153468725816'], ['X', 'https://x.com/ShoumanLive']]]
+      ['منصاتنا', [['قناة تلغرام', 'https://t.me/shoumanm'], ['تيك توك', 'https://www.tiktok.com/@mustafa.shouman8'], ['فيسبوك', 'https://www.facebook.com/profile.php?id=61576618283696'], ['X', 'https://x.com/ShoumanLive']]]
     ],
     top: 'العودة إلى الأعلى ↑'
   };
