@@ -299,6 +299,11 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
+  "w6121": {
+    "sourceHash": "dd1b126c723706712b9da20fab6891d4214eec09bb0e37eb2dc9a2b992c3285f",
+    "english": "Israel keeps aid shipment volumes far below levels agreed in US President Donald Trump's plan\n\nThe Guardian reported, citing Israeli military data, that the volume of shipments being delivered remains below the agreed levels.",
+    "by": "n8n"
+  },
   "2026-12-25-fb9j9j-66p211-153": {
     "sourceHash": "06e2d324d552e09c5367825f303d00d5130f46ef6ea2b0b3e9181a158d441665",
     "english": "France accuses Iran of cyber attacks and calls for resumption of nuclear talks\n\nFrench authorities have accused Iran of being responsible for cyber attacks, while calling for the need to resume negotiations on the Iranian nuclear file.",
@@ -1017,31 +1022,6 @@
   "w5891": {
     "sourceHash": "dc8ed1cea0c479837f7cef2d6edc92854b0d5a4fbc36f93e89aa0b02b331b968",
     "english": "🚨 Urgent | Jordan's Ministry of Foreign Affairs condemns the bombing that targeted the Mazzeh area in the Syrian capital Damascus.\n\nThe ministry's statement affirmed Jordan's solidarity with the government and people of Syria, its rejection of all forms of violence and terrorism, and renewed its support for Syria's security, stability, sovereignty and the safety of its citizens.",
-    "by": "n8n"
-  },
-  "w5888": {
-    "sourceHash": "02be1ecf485bd4c77a96417ef96c5bd20f3e1ea1e05fdbfcc2d1b3fb78bf2490",
-    "english": "🚨 Urgent: US President Donald Trump announces his intention to sign legislation to regulate exports of electronic chips.\n\nPresident Trump said he will sign the bipartisan bill, despite warning that the move could trigger a trade war and cause \"many problems\".",
-    "by": "n8n"
-  },
-  "w5879": {
-    "sourceHash": "33a051394dca997ddeac3e79579d2f5bbd5e99d862f37107b86441f6ecd69c57",
-    "english": "🚨 Urgent: One member of the delegation accompanying the Qatari minister of state fell down the aircraft stairs at Erbil Airport in Iraq.",
-    "by": "n8n"
-  },
-  "w5881": {
-    "sourceHash": "eb229a5ad2303ec5c3582989699da4fa0cdf7f9f81ce1fbcf4a6c1b83578dc4a",
-    "english": "🚨 Urgent: Turkey prepares to transport Russian S‑400 systems to Indonesia.\n\nPreparations are under way to pack parts of the defence systems ahead of the transfer, according to Reuters citing two informed sources, one of them an American official. The move could pave the way for Ankara to purchase US F‑35 fighter jets.",
-    "by": "n8n"
-  },
-  "w5882": {
-    "sourceHash": "0171371638b6a0b890d2f496f491cf2c4b0d8156c31d7b8e76001eb27148f05b",
-    "english": "🚨 Urgent: Israeli MP Maha Karkabi Sabah describes the war in Gaza as a \"war of extermination\".\n\nThe MP warned the National Democratic Assembly party and the chair of the parliamentary committee for advancing women's status that the government is crossing what she called \"red lines\", without specifying the nature of those lines or her stance on the continuation of military operations.",
-    "by": "n8n"
-  },
-  "w5883": {
-    "sourceHash": "43fc6e8a696e0d3976124aea120fb9aad5e155b1ed10c35dda9c2b164b4f090c",
-    "english": "🚨 Urgent | Opposition leader in Israel Benjamin Netanyahu says Turkey has turned against them and sees them as an enemy.\n\nNetanyahu stated that Israel does not view Turkey as an enemy, noting that the Turkish stance is what has changed towards them.",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
