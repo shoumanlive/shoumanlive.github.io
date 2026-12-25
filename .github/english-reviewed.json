@@ -299,6 +299,61 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
+  "w6467": {
+    "sourceHash": "9ace0eb06e033aae88abbfeb3e4270e96364a562f8112686df51c40359f34f74",
+    "english": "Iraqi Prime Minister Ali al-Zaidi reveals receiving assassination threats\n\nAl-Zaidi stressed that the threats he received will not deter him from proceeding with the implementation of his government program, amid tensions witnessed in the Jorf al-Sakhar area.",
+    "by": "n8n"
+  },
+  "w6464": {
+    "sourceHash": "c09cc61eeb0f7f14d07fa3623bcc2f333642490fc8cbc2302bb970bb91931f1a",
+    "english": "Adviser to the Iranian Supreme Leader affirms his country's readiness to confront any US and Israeli military moves\n\nAli Akbar Velayati, adviser to the Iranian Supreme Leader, said that Tehran and its allied factions are monitoring what he described as \"hidden coordination\" between US President Donald Trump and Israeli Prime Minister Gadi Eisenkot, stressing that Iran will not be deceived by announced statements. Velayati added that there is full security and military readiness to confront any military adventure, emphasizing that political and economic pressures will not affect Iran's will.\nThis comes at a time when US President Donald Trump stated that he is considering attacking Iran, pointing to his agreement with Eisenkot to prevent Tehran from developing unconventional weapons, while Secretary of Iran's Supreme National Security Council Mohsen Rezaei vowed a decisive and immediate response to any aggression.",
+    "by": "n8n"
+  },
+  "w6465": {
+    "sourceHash": "5dc3ad236f14c708514e8461ddf6648c294296fb8cca84d648fb7756432af534",
+    "english": "Pope Leo IV calls in his Christmas message to awaken the world's conscience regarding the suffering of children in Ukraine, Gaza and Sudan\n\nThe Pope expressed regret in his traditional message for what children in conflict zones suffer from darkness and cold, calling for an end to what he described as the \"darkness of humanity\" that fuels conflicts in those areas.",
+    "by": "n8n"
+  },
+  "w6458": {
+    "sourceHash": "622483746369bd8af4dd50f2f8ddaa3977f567169dc614918b2e278f8335b68a",
+    "english": "An airstrike targeted a violating vessel that was trying to offload a fuel shipment for the Houthis at Ras Issa port in Hodeidah today.",
+    "by": "n8n"
+  },
+  "w6459": {
+    "sourceHash": "bf26279a69ce336eb3c7817763b7387b8ef9f49e0019f32a89a1fc82d99cc04d",
+    "english": "Putin signs decree to call up 286,000 people for military service in 2027",
+    "by": "n8n"
+  },
+  "w6462": {
+    "sourceHash": "3024904a87ee1684e8177b18dbf4481b6dd678ea0203e7f773a5820e7f2d2160",
+    "english": "Cuba triggers air raid sirens and conducts school evacuation drills in anticipation of a potential US military invasion.",
+    "by": "n8n"
+  },
+  "w6444": {
+    "sourceHash": "51758449c851c460248473c27bcc38cee09b46b0698a73152fe95e529d723312",
+    "english": "German government announces full solidarity with Finland following the downing of an unidentified flying object.",
+    "by": "n8n"
+  },
+  "w6446": {
+    "sourceHash": "0efaa7bad0c35ea50226e49eafc4962c6daa0261b6b9217621c32bb01984b0fc",
+    "english": "Finland summons Russian ambassador over airspace violation\n\nThe Finnish Foreign Minister described the incident as a serious and exceptional violation of his country's airspace.",
+    "by": "n8n"
+  },
+  "w6448": {
+    "sourceHash": "983e34d3da2df985ead5b4e9c0c03acbe32b878d673d17599d9f7ab9eb9f66c5",
+    "english": "Israeli forces fire gas canisters toward Palestinian worshippers in the village of Al-Mughayyir in the West Bank\n\nIsraeli forces fired tear gas canisters toward Palestinian worshippers as they left Friday prayers in the village of Al-Mughayyir, northeast of Ramallah in the occupied West Bank.",
+    "by": "n8n"
+  },
+  "w6449": {
+    "sourceHash": "d402ff10dd15b3bdfb7b8b0db32eae3ebf33ae75b77c9d88c32ca63f2baf6d1d",
+    "english": "Israeli army forces storm Hawash Street in the city of Nablus in the West Bank.",
+    "by": "n8n"
+  },
+  "w6452": {
+    "sourceHash": "53f50a32ccb3f38d84b174214b8dd08613cfaa6a66d4882f0781619c937beb73",
+    "english": "Clashes break out between 1948 Palestinians and supporters of Israeli opposition leader Benjamin Netanyahu near the home of MP Ahmad Tibi\n\nThe area surrounding the home of Knesset member Ahmad Tibi witnessed a gathering of Netanyahu's supporters, where 1948 Palestinians confronted them, and one of the participants raised the Palestinian flag during the clashes.",
+    "by": "n8n"
+  },
   "2026-12-25-o5ee55-nvfwg5-206": {
     "sourceHash": "25cc86f1d3cc64f17870684accf70f1aa3fc2c18d097d3f36395ef3a8c89eb5d",
     "english": "US President Donald Trump denies Russia is responsible for the attack in Serbia\n\nUS President Donald Trump affirmed that he does not know who is behind the attack targeting Serbia, denying intelligence reports that had indicated Russian involvement in the incident.",
@@ -334,11 +389,6 @@
     "english": "Israeli army announces destruction of five Hezbollah tunnels in Wadi Zibqeen in southern Lebanon\n\nThe Israeli army stated that the destruction of the tunnels came following a two-week military operation in the area.",
     "by": "n8n"
   },
-  "x-2136445504821281073": {
-    "sourceHash": "1046282b321602bc3178d3665837eadefae0fb6294044a6625765adc98c5f23d",
-    "english": "Merry Christmas to everyone.",
-    "by": "n8n"
-  },
   "2026-12-25-1aqjq1e-vrfdxy-96": {
     "sourceHash": "e30b039a96d56f6f4a5d40e9e5820a8088ca1ac3d34378ffe3888a2ff8e71e39",
     "english": "A ship is targeted in Gulf waters after attempting to cross illegally\n\nRecorded footage shows a ship suffering damage from the inside after being targeted in Gulf waters, following its attempt to cross illegally.",
@@ -347,11 +397,6 @@
   "2026-12-25-gxb446-10661xe-86": {
     "sourceHash": "0c6b04b9e22404279ef2bdee5748ddca745fa3c3727bfe6095fda87bc9c612e0",
     "english": "The Israeli General Security Service, Shin Bet, announces the arrest of a settler in the West Bank who planned to assassinate a high-ranking political figure.",
-    "by": "n8n"
-  },
-  "2026-12-25-1yduk7t-c0uk7n-208": {
-    "sourceHash": "c956f9866894d6af4175c418c24e323cc41fea40fd622e61d4b2136c40223e40",
-    "english": "An airstrike targets a fuel ship in the port of Ras Isa in Yemen's Hodeidah governorate\n\nReports indicated that an airstrike targeted a ship attempting to unload a fuel shipment for the Houthis today in the port of Ras Isa, in the Salif district of Hodeidah governorate.",
     "by": "n8n"
   },
   "w6432": {
@@ -387,11 +432,6 @@
   "w6318": {
     "sourceHash": "e1131b1a257291f1a4a4f71367e94bcfa79bf5dcdbd2622551a63cd427fcb7c5",
     "english": "Russian Federal Security Service thwarts an assassination attempt against a high-ranking military official in Moscow\n\nThe agency announced the thwarting of a Ukrainian intelligence plot targeting the military official via a car bomb parked near his home, where an explosive device disguised as a portable charger was found. The agency confirmed the arrest of two Russians on charges of planning the operation, and three others for providing their personal data to activate SIM cards to be used in the plot, while Russian authorities opened a criminal case on charges of preparing for a terrorist act and illegal trafficking in explosives.",
-    "by": "n8n"
-  },
-  "2026-12-25-v8fj77-xga819-238": {
-    "sourceHash": "ebfb4714c8301695540f977c0416028300a4cf6e2d0ea564725ba9551eb2f17f",
-    "english": "Iran's Islamic Revolutionary Guard Corps conducts military drills using attack drones\n\nIranian authorities published footage of drills conducted by the Revolutionary Guard using FPV-type drones, a day after unveiling production lines for this type of drone, which is similar in design to those used by the Lebanese Hezbollah group.",
     "by": "n8n"
   },
   "2026-12-25-1tsd5ee-1xfnov6-150": {
