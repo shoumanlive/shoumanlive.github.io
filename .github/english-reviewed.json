@@ -299,6 +299,41 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
+  "w6334": {
+    "sourceHash": "67d726a86d73c01708d7fe2c4587d8b628e50cc2b0b80a0e1f5b24e8b396964c",
+    "english": "Iraq incurs 700 million dollars in losses due to oil tanker targeting\n\nIraqi authorities in the capital Baghdad announced that drone attacks targeted 13 Iraqi oil tankers in territorial waters over the past few days, resulting in material losses amounting to 700 million dollars.",
+    "by": "n8n"
+  },
+  "2026-12-25-13h3whg-1i10rak-50": {
+    "sourceHash": "deee076b2c8afd01566ed7a5ef7d8bc9e2ac78f4157c537a32431775bb8d3c36",
+    "english": "An explosion occurs at an energy facility in the US state of New York",
+    "by": "n8n"
+  },
+  "w6326": {
+    "sourceHash": "48f9f894286b8963cf93a7fd4d1dfe568e645b8b5e2e3c60a4fc4f8469507dc0",
+    "english": "Settlers burn 5 cars and write hostile slogans in a village south of Nablus in the West Bank\n\nIsraeli settlers set fire to vehicles and scrawled slogans on the walls of buildings in the Palestinian village during the night hours.",
+    "by": "n8n"
+  },
+  "w6327": {
+    "sourceHash": "ec09ce7bfef1b121ad5913dc68c67403518a114c179c7ba1b8d3ee5ca0b378d2",
+    "english": "Russia's permanent representative to international organizations in Austria Mikhail Ulyanov reveals a diplomatic confrontation in Vienna\n\nRussia's permanent representative to international organizations in Austria, Mikhail Ulyanov, reported that Moscow faced opposition from 15 Western representatives against the appointment of a Russian expert as deputy director of the International Atomic Energy Agency during a closed session.",
+    "by": "n8n"
+  },
+  "w6321": {
+    "sourceHash": "ea606ef29d58fda19fe9765cdce42755547e004f971e52321e366223d237259c",
+    "english": "The rituals of the fourth Christmas in Gaza City in the Gaza Strip are limited to prayers without festive atmospheres\n\nReports stated that the celebration of Christmas at the Holy Family Church in Gaza City was limited to holding prayers for peace and justice, amid wishes that this would be the last Christmas under the weight of war.",
+    "by": "n8n"
+  },
+  "w6322": {
+    "sourceHash": "f12b2f3b3f498a60873040c4ef9b7ff1a8c5af540fb14edbfbbfe9cb208de7c0",
+    "english": "Libyan National Army commander Khalifa Haftar relinquishes the general command in favor of his son Saddam Haftar\n\nLibyan National Army commander Field Marshal Khalifa Haftar announced the hand-over of the banner of the general command of the armed forces to Lieutenant General Saddam Khalifa Al-Qasim Haftar, based on his assignment by the House of Representatives, noting that this step came after decades of struggle for Libya and the dignity of its people.",
+    "by": "n8n"
+  },
+  "2026-12-25-1mq7ynv-4yloev-507": {
+    "sourceHash": "4f3fff3cb2cb6194349cb57f98f81220763cea51dc7b11b0fcc23a5c86e5a6e9",
+    "english": "The Israeli army announces the killing of a captive soldier in Gaza by friendly fire in 2023\n\nAn Israeli army spokesperson reported that the results of the investigation into the circumstances of the death of Master Sergeant Tamir Nimrodi, who was abducted on October 7, 2023 from the Erez site, indicate with high probability that he was killed as a result of an airstrike launched by the Israeli army on October 9, 2023. The army explained that the estimates are based on the analysis of strike performance and intelligence data, noting that it did not have information about the presence of detainees in the targeted building at the time of the attack.",
+    "by": "n8n"
+  },
   "w6313": {
     "sourceHash": "bf0973564c6508f0a33a39d3bbf41d28c1fddcf1e8ce6fd4defbb2263ee3c4da",
     "english": "Najran and Jizan airports have remained suspended from receiving flights for more than 1,919 hours, and Sharurah airport for more than 1,454 hours.",
@@ -307,11 +342,6 @@
   "w6325": {
     "sourceHash": "519d0767a3cf75e53726701df27bc8b08882f37710caff20c482325da9c680a8",
     "english": "Israeli army acknowledges captive soldier killed in Gaza by air strike in October 2023\n\nThe Israeli army announced the results of an investigation revealing that the captive soldier Tamir Nimrodi, who was abducted on October 7, 2023, from the Gaza Division headquarters site, was killed as a result of an air strike carried out by the Israeli army on the 9th of the same month.",
-    "by": "n8n"
-  },
-  "w6314": {
-    "sourceHash": "c9b1b89cb8c8413aac792112dd380c7b7b7a286b235cf2427461f3df2ef7ec1c",
-    "english": "Ukrainian General Staff accuses Russia of violating Christmas truce in Ukraine\n\nThe Ukrainian General Staff announced that Russian forces committed more than 100 violations of the announced Christmas truce, resulting in martyrs and injuries, while the Ukrainian Emergency Service reported that a Russian drone strike targeted a residential building in the city of Kherson overnight.",
     "by": "n8n"
   },
   "w6308": {
@@ -357,11 +387,6 @@
   "w6304": {
     "sourceHash": "b07614154b69732b1c6f5350c3f39102fd004fceca04822b0ea3fe66c9403064",
     "english": "Christmas Eve hymns held for the first time in the government palace in Baghdad\n\nIraqi MP Muntadhar al-Zaidi revealed that he was subjected to assassination attempts, in the context of reports addressing developments in the political and security scene in Iraq.",
-    "by": "n8n"
-  },
-  "w6305": {
-    "sourceHash": "d52f216f0835b0e9d04a40828a7f1782011c1c19993c7b7232e168606af7e1e9",
-    "english": "Civilians martyred in a Russian strike targeting a residential building in the Ukrainian city of Kherson\n\nThe Ukrainian Emergency Service reported that the strike was carried out by a drone during the night, despite the enforcement of the announced Christmas truce.",
     "by": "n8n"
   },
   "w6292": {
@@ -1007,11 +1032,6 @@
   "w6109": {
     "sourceHash": "ab32184048f9c9d5670eb6fa4faa353fabd77dd3313429903011138d622fd484",
     "english": "Barack says Washington supports Iraq's sovereignty and warns against attempts to destabilize it",
-    "by": "n8n"
-  },
-  "w6104": {
-    "sourceHash": "027ee163cae71bf04f73eb4c9c36eeba6032981a7d2c4af635a8295337407301",
-    "english": "Cuba says it is ready to confront any possible US military operation on its territory\n\nUS President Donald Trump announced that Secretary of State Marco Rubio is holding talks with Cuba, noting that he will make a decision in the coming weeks on the possibility of a military intervention against Israel, amid rising tensions with Havana.",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
