@@ -299,6 +299,36 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
+  "w6689": {
+    "sourceHash": "3c71199c3e96008c8b3e260e8ba24c3e5c6a42a4554fdc59d36fba4c23a82a0f",
+    "english": "Governor of Sudan's Blue Nile region says Rapid Support Forces targeted Peace camp with a drone\n\nThe governor of the Blue Nile region in Sudan reported that the Rapid Support Forces targeted the Peace camp for displaced persons with a drone coming from the Ethiopian border, resulting in civilian deaths and injuries to 50 others.",
+    "by": "n8n"
+  },
+  "w6655": {
+    "sourceHash": "8ab1e92b47a26cd0466e997eb83ae4b09f7f17db46ba5dad2951f1cda5e44e67",
+    "english": "Stellantis to halt its factory in the French city of Rennes throughout February due to declining sales\n\nThe factory produces Peugeot and Citroen cars, with the possibility of extending the shutdown period.",
+    "by": "n8n"
+  },
+  "w6696": {
+    "sourceHash": "41756c5327b2a0c4bdd58654c9c59b317aff2ee9a367dd8bb43c7a02fa42fa9a",
+    "english": "Egypt aims to quintuple the mining sector's contribution to its economy\n\nEgypt aims to transform the mining sector into one of the drivers of economic growth through legislative and procedural reforms that attract investments and accelerate exploration and prospecting work.",
+    "by": "n8n"
+  },
+  "2026-12-25-1kpjni3-5huu11-651": {
+    "sourceHash": "d6de8cb4121cfec27922020a1702744380e810be872080d237d83c92901139bc",
+    "english": "Fierce battles break out in Yemen's Taiz following Houthi attempts to storm the city's neighborhoods\n\nYemen's city of Taiz is witnessing fierce clashes below Saber mountain, following the Houthi group's control over the Saber Al-Mawadim area. Government forces are confronting the group's attempts to storm the city's neighborhoods from the direction of Saber mountain, amid artillery shelling launched by the Houthis on residential neighborhoods.",
+    "by": "n8n"
+  },
+  "w6680": {
+    "sourceHash": "32e7b02c468f660db82e4846bf22499a5efefc177dfc0bdbf38ebcc65bfed779",
+    "english": "Yemeni Foreign Minister Afrah Al-Zuba calls on the international community to pressure the Houthis to lift the siege of Taiz\n\nIn a post on the \"X\" platform, Al-Zuba accused the Iran-backed Houthi group of continuing to shell residential neighborhoods in Yemen's city of Taiz, sniping civilians, and using starvation as a weapon against them. She considered these practices to be war crimes that do not statute-bar, noting that she discussed with a number of foreign ministers of sisterly and friendly countries the humanitarian situation, ways to protect civilians, and breaking the siege that has lasted for more than 11 years.",
+    "by": "n8n"
+  },
+  "w6672": {
+    "sourceHash": "572072ef5a3f8e4485eb71530348e1caeccb02be65f62abedec626232f93dd7a",
+    "english": "Israeli Prime Minister Gadi Eisenkot announces the study of all upcoming fronts and the return to unachieved goals",
+    "by": "n8n"
+  },
   "w6670": {
     "sourceHash": "687141db888b0e0f069e66153e3aa7d032d602dce0662963f01763b1643d22c4",
     "english": "Adviser to the Sudanese Transitional Sovereignty Council: The attack coincided with a ground assault launched by the Janjaweed militia on the east",
@@ -327,6 +357,11 @@
   "w6666": {
     "sourceHash": "5b4791b4e6c493d3087cb7e7f2c642487c64ceee01acee11ec7fbdab395cddbb",
     "english": "Palestinian Foreign Ministry rejects remarks by Argentina's president and considers alignment with Israel complicity in genocide\n\nRamallah in the West Bank: The Palestinian Foreign Ministry expressed its rejection of the accusations made by Argentine President Javier Milei against the Palestinian people of terrorism and linking them to the 1990s bombings in Argentina. The Ministry considered in a statement that alignment with Israel represents complicity in the crime of genocide against Palestinians, in response to an interview broadcast by Milei through a digital platform in which he claimed that Palestinians do not play fair and are complicit with the perpetrators.",
+    "by": "n8n"
+  },
+  "w6659": {
+    "sourceHash": "645bb1caee52cf0c4b9e6db1135c1bcb667eecba91f605bef201832f8e7d84a1",
+    "english": "Syria: Arrest of the criminal \"Talal Mustafa Tlass\", Deputy Defense Minister in the Assad regime, and his son Mustafa Tlass",
     "by": "n8n"
   },
   "w6660": {
@@ -364,14 +399,14 @@
     "english": "US Central Command chief holds security talks with Israeli officials\n\nUS Central Command chief General Brad Cooper met with Israeli Prime Minister Gadi Eisenkot, Israeli army Chief of Staff Eyal Zamir, and US Ambassador Mike Huckabee. Cooper also held a meeting with Israeli Defense Minister Avigdor Lieberman, during which the two sides discussed the continuation of joint operations with a focus on the threats posed by Iran.",
     "by": "n8n"
   },
-  "2026-12-25-126k61p-ti2x8h-192": {
-    "sourceHash": "c0b5cf5b66bdc79f3ae231a6bbe917f2e51de2028d3fe1efe65b889bb7e76613",
-    "english": "Renewed clashes in Sudan and Yemen, Iranian statements on oil, and difficult humanitarian conditions in Gaza\n\nThe Al-Qadarif region is witnessing escalating tensions between Sudan and Ethiopia, while clashes continue on the Taiz fronts in Yemen alongside airstrikes recorded in Al-Hudaydah Governorate. For its part, the Iranian authorities affirmed that the siege imposed on them does not hinder their oil export operations, while the Gaza Strip suffers from harsh humanitarian conditions.",
+  "w6644": {
+    "sourceHash": "4b60d9af59292574cfc7746a5e62602d8e42c4fcf6bf0c4f1d8154586815ea50",
+    "english": "Kuwait condemns attacks by armed factions from Iraqi territory using drones\n\nKuwait expressed its condemnation of attacks carried out by armed factions from Iraqi territory using drones, calling on the Iraqi government to take the necessary measures to stop these attacks.",
     "by": "n8n"
   },
-  "x-2136499875118477688": {
-    "sourceHash": "d1ad9a11ad4ccae6b68b753ea33f8045e1758fe601db3532cb28413bee9fe340",
-    "english": "Kuwait urges Iraq to halt attacks by armed groups and prevent the use of its territory as a launchpad for hostile acts against it",
+  "2026-12-25-d9k65j-1cq9qbp-135": {
+    "sourceHash": "3687e0d2d4921d12414ad777f0563dc0515ebd269cab0f0a7ce753a83852fabb",
+    "english": "Calls in the Turkish city of Istanbul to participate in a march supporting the Gaza Strip in early 2027",
     "by": "n8n"
   },
   "2026-12-25-15izgpg-dnjbym-122": {
@@ -992,11 +1027,6 @@
   "w6461": {
     "sourceHash": "ddfe7df691eb542e8d9940bfa983947ef84f55e6602d51ff3774d6cbdaa95fa9",
     "english": "Sudanese army says Rapid Support Forces carry out an attack on our positions in Gadarif state from inside Ethiopian territory",
-    "by": "n8n"
-  },
-  "2026-12-25-806dw0-l43izw-444": {
-    "sourceHash": "12daf18833c8a5a9e7e63611a52a4b50069aadb1e90ea120a035bcd3b3ae593b",
-    "english": "Islamic Ummah Party in Jordan demands addressing flaws in the Social Security Law\n\nThe Islamic Ummah Party, Jordan's largest opposition party, has demanded addressing what it described as legal flaws accompanying the controversial Social Security Law before the completion of its constitutional stages. In a political statement, the party pointed to the existence of constitutional options for remedy, expressing its objection to the voting mechanism that took place in parliament.",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
