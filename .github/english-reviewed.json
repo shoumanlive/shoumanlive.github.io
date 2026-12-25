@@ -299,6 +299,31 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
+  "2026-12-25-1lglugx-x1dzgv-80": {
+    "sourceHash": "3702111c903623ccb110b50872f9a22fc0d51be5abc21f7e2332e067f17e8b1e",
+    "english": "An explosion is heard in the Mazzeh area of the Syrian capital, Damascus.\n\nReports indicated that an explosion was heard in the Mazzeh area of Damascus for the second consecutive day.",
+    "by": "n8n"
+  },
+  "w6390": {
+    "sourceHash": "6f07991a83090cecaef848042ba903f5b0c50f840190ac62ff4f8b1cc1eccd8c",
+    "english": "Iran seeks to expand cooperation with China in the energy sector.\n\nIranian media reported that Iranian authorities are seeking to enhance cooperation with China in the energy field to include areas beyond crude oil sales.",
+    "by": "n8n"
+  },
+  "w6391": {
+    "sourceHash": "205156a023261513460ade3b721bdd91dfffc196b597415369eb14915d3e7c96",
+    "english": "The spokesperson for the Iranian Revolutionary Guard confirms that the US war on Iran has reached a deadlock.\n\nThe spokesperson for the Iranian Revolutionary Guard announced that the continuation of the war faces serious obstacles, warning that any ground military move will be met with resistance from Iranian forces. He pointed out that Iran possesses geographical and human capabilities to confront trade restrictions, affirming that US investments in artificial intelligence centers in the region will be at risk in the event of any aggression.",
+    "by": "n8n"
+  },
+  "w6394": {
+    "sourceHash": "132eb0df20663e95f269e9a74c90d5212a4b60b0c3a7e5df2c3dd7d85f040437",
+    "english": "Reports indicate Israel's failure to abide by the ceasefire agreement regarding the entry of aid into Gaza.\n\nReports indicated that Israel has not fulfilled its commitments regarding allowing humanitarian aid and commercial goods to enter the Gaza Strip under the US-backed ceasefire agreement, as Israeli military data showed that shipments remained well below the agreed-upon minimum.",
+    "by": "n8n"
+  },
+  "w6395": {
+    "sourceHash": "af4a7edb6797dcf30c6e2c09a373a66675ae35bc9c50d0faf24619e220b3edc3",
+    "english": "The Ukrainian General Staff monitors more than 100 truce violations and attacks on several cities.\n\nThe Ukrainian General Staff announced that it has monitored more than 100 violations of the truce agreement, pointing out that several Ukrainian cities have been subjected to field attacks.",
+    "by": "n8n"
+  },
   "2026-12-25-o71yqw-dld26g-109": {
     "sourceHash": "3ca07290e63b4be6d2e3ddcad0abbe7dcf9323231aa9adc1b526353f30f8f543",
     "english": "Elements from the Iranian Revolutionary Guard are training to use booby-trapped drones in Mazandaran province",
@@ -987,41 +1012,6 @@
   "2026-12-25-fwh6ls-1tes7s4-146": {
     "sourceHash": "a31b79072c0ead175cd9b21f2fdc3c610c18bdd3549cce30d81861cececaad26",
     "english": "Turkey begins moving Russian S‑400 air‑defence systems to Indonesia\n\nReports said Turkey will start transporting the systems within hours, a step described as decisive toward purchasing US F‑35 fighter jets.",
-    "by": "n8n"
-  },
-  "2026-12-25-1q60xf-ji1ngv-311": {
-    "sourceHash": "3b87984fb264559a7369a0dd1c45b47e250c44abc610b90263a4677b2933cfa7",
-    "english": "US President Donald Trump rejects report on Nvidia chips in Iranian drones\n\nTrump dismissed a New York Times report that Iranian‑made unmanned aircraft use Nvidia‑produced chips, ignoring concerns about the technology reaching Iran.",
-    "by": "n8n"
-  },
-  "w6168": {
-    "sourceHash": "abb1140dbf60ff80c820b3bc71ae3b54991cb0fba3b5e9710984fe72cadf2fde",
-    "english": "UN expects over 60 million people will need aid in East and Southern Africa by 2027\n\nA UN report said the humanitarian situation in East and Southern Africa is deteriorating, with the number of people needing assistance expected to rise to 60.7 million in 2027, up from 56 million in 2026.",
-    "by": "n8n"
-  },
-  "w6165": {
-    "sourceHash": "ca9ff092c8b0f43d2e8fba59775294d616d403b7ede5156cffca82ecd81ea1e3",
-    "english": "Criticism inside Israel over former military prosecutor’s continued service despite criminal investigations\n\nReports said the former military prosecutor in the Israeli army is still facing criminal investigations 422 days after the case was opened, amid criticism of Israeli Chief of Staff Herzi Halevi’s decision to end her service without filing charges or stripping her rank, while a portion of her pension continues to be paid.",
-    "by": "n8n"
-  },
-  "w6166": {
-    "sourceHash": "c47b96f5208ce3b0c35d341d1030bfb33b0f5a6943490af8c9a54f8644f7a91e",
-    "english": "Gaza crossing activity on Friday 25 December 2026\n\nReports said the Kerem Abu Salem crossing is partially open, while the Rafah land crossing and the Zikim and Kisufim crossings remain closed.",
-    "by": "n8n"
-  },
-  "w6167": {
-    "sourceHash": "c970a6070fccb795a69d83afc919b4e74b10d38d824e2a411350438ffeceab4e",
-    "english": "Qatar Stock Exchange announces listing of National Bank bonds for trading on 25 January\n\nThe bonds are valued at 500 million Qatari riyals for a three‑year term, with a fixed annual yield of 6%.",
-    "by": "n8n"
-  },
-  "2026-12-25-9i1207-j3fy2t-231": {
-    "sourceHash": "290a209e9b1af62c473a6ef9d5d4cfef8bb9c39a06072f037680d881e044c5ae",
-    "english": "Argentina’s President Javier Milei defends Israel’s military operations in Gaza\n\nPresident Javier Milei said in statements that what the Israeli army is doing in Gaza falls within the framework of self‑defence.",
-    "by": "n8n"
-  },
-  "w6159": {
-    "sourceHash": "ae859265e1c8184adc3445a05d543be0454d3fff32df6780bdf16ae2a1a5861f",
-    "english": "US Secretary of War appoints director of religious affairs office\n\nUS Secretary of War Ryan Heggs was appointed director of the Office of Religious Affairs and senior adviser, a move reports say reflects an escalating \"cultural war\" within the US military establishment.",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
