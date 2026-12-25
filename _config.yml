@@ -9,3 +9,5 @@ exclude:
   - README.md
   - CNAME
 data_dir: "."
+include:
+  - .well-known
