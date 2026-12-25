@@ -299,6 +299,26 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
+  "2026-12-25-1wgs56r-jlrwol-127": {
+    "sourceHash": "06b8ffa939b0d4c6f807417bdc5a9f66b6a2f952dab13cdeb63dd983f1460139",
+    "english": "Israeli airstrike targets Asqoula area in al-Zeitoun district south of Gaza City\n\nThe strike caused an explosion sound and rising smoke columns in the area after evacuation warnings were issued.",
+    "by": "n8n"
+  },
+  "w6126": {
+    "sourceHash": "0ff93fb31b7af14998036e9216559c3eade668bed7ca22703d70d9f526b9817a",
+    "english": "Iran escalates crackdown on internal opposition amid regional conflicts\n\nThe Wall Street Journal reported that Iranian authorities are intensifying repressive measures against dissenting voices at home, employing public executions, threats and forced confessions in an effort to prevent any new uprising.",
+    "by": "n8n"
+  },
+  "w6124": {
+    "sourceHash": "6d9f27888194519a0806d5884d3f725e88054525ca64227d182f2bf33aba6ed8",
+    "english": "Glasgow activists hold protest in solidarity with Palestinians\n\nThe activists used expressive models and Christmas‑themed messages to draw a comparison between the historic journey to Bethlehem and the tight movement restrictions and checkpoints imposed on Palestinians under Israeli occupation.",
+    "by": "n8n"
+  },
+  "w6122": {
+    "sourceHash": "1f3df43aa4e3ded31c0d3ab0564a6f2bb1c83e4c4bb2e1179ab2ec028e39eae9",
+    "english": "Israeli military data shows aid shipments to Gaza fell short of Trump plan target",
+    "by": "n8n"
+  },
   "w6121": {
     "sourceHash": "dd1b126c723706712b9da20fab6891d4214eec09bb0e37eb2dc9a2b992c3285f",
     "english": "Israel keeps aid shipment volumes far below levels agreed in US President Donald Trump's plan\n\nThe Guardian reported, citing Israeli military data, that the volume of shipments being delivered remains below the agreed levels.",
@@ -362,11 +382,6 @@
   "w6100": {
     "sourceHash": "a9360b02c196a0cd46aaad1068369e39c06b6cdd2aa4afd0cd6dfac1b40c0786",
     "english": "Severe living conditions confront displaced people in Gaza amid war fallout and economic crisis\n\nA Palestinian man is seen pulling a cart to sell clothing in Gaza, while his young child sleeps beneath it amid the harsh humanitarian situation.",
-    "by": "n8n"
-  },
-  "x-2136213848856334350": {
-    "sourceHash": "4e3b8f618aa74e06caf6176d490b3df884ad3aad54916d62e5b03560f5e9673a",
-    "english": "This flag upset the majority in Israel today\n\nOne flag shook Netanyahu's Israel and its supporters.",
     "by": "n8n"
   },
   "2026-12-25-n2xns9-15qzxn7-465": {
@@ -1012,16 +1027,6 @@
   "w5894": {
     "sourceHash": "b8b331e6f61a60955c979bbbbb3bf2ad3abbf740a346ab254d73ec15c512a1c2",
     "english": "🚨 Urgent | Iraq's Ministry of Interior announces seizure of weapons and ammunition in the Maysan opposition area.\n\nThe ministry reported seizing 10 Kalashnikov rifles, a sniper rifle and 3 pistols, in addition to 25 Kalashnikov magazines and 9 pistol magazines, 1,100 Kalashnikov rounds and 3 weapon belts (PKC).",
-    "by": "n8n"
-  },
-  "w5892": {
-    "sourceHash": "129284d5355697595ee968330c437113b37b4257001cac0c6671f52c04f9cd8d",
-    "english": "🚨 Urgent | US official denies any link between American forces and the explosion in the Al‑Jurf area north of Babylon in Iraq.\n\nThe Iraqi News Agency reported, citing a source, that there is no truth to any airstrike in that area.",
-    "by": "n8n"
-  },
-  "w5891": {
-    "sourceHash": "dc8ed1cea0c479837f7cef2d6edc92854b0d5a4fbc36f93e89aa0b02b331b968",
-    "english": "🚨 Urgent | Jordan's Ministry of Foreign Affairs condemns the bombing that targeted the Mazzeh area in the Syrian capital Damascus.\n\nThe ministry's statement affirmed Jordan's solidarity with the government and people of Syria, its rejection of all forms of violence and terrorism, and renewed its support for Syria's security, stability, sovereignty and the safety of its citizens.",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
