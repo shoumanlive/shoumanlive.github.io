@@ -299,6 +299,11 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
+  "w6800": {
+    "sourceHash": "7beb80bfa9c6a588d59de1260fb6b92a60d960447aa4037bd95adbacdfda84b2",
+    "english": "Saudi-led coalition launches airstrikes on Yemeni capital Sanaa",
+    "by": "n8n"
+  },
   "2026-12-25-1lm8c3b-1dz6xeh-43": {
     "sourceHash": "9aba0ef2ab4d944c9ec403eb8d2d1d3f08b016680448cc233b31f64aa830804d",
     "english": "Iranian army announces targeting of two ships in the Strait of Hormuz\n\nThe Iranian army reported targeting two ships in the Strait of Hormuz, without providing further details on the nature of the attack or the targeted party.",
@@ -312,11 +317,6 @@
   "w6783": {
     "sourceHash": "a3880b6a69ae75fe284ea4471f71463e11204b81491432b426e8653e28a94366",
     "english": "Sudan's Information Minister urges Ethiopia to halt any support or facilities for the Rapid Support Forces\n\nSudan's Information Minister Khalid Al-Aysir urged Ethiopia to prove its stance regarding the Rapid Support Forces through practical actions rather than statements, emphasizing that Sudan's stability is a fundamental pillar for the security of the Horn of Africa and the Red Sea. In a related context, Amjad Farid, advisor to the head of the Sudanese Transitional Sovereignty Council, reported the recent opening of new camps for the Rapid Support Forces inside Ethiopian territory.",
-    "by": "n8n"
-  },
-  "w6785": {
-    "sourceHash": "44b7e4b03f0a8935928631047fd24fe9b1568ad4cec73d421a27873f3a089d9c",
-    "english": "Houthi group takes control of the strategic Mount Sabr overlooking the Yemeni city of Taiz\n\nField reports indicated that the Houthi group has taken control of Mount Sabr, which overlooks the Yemeni city of Taiz, home to about 1.5 million people, resulting in the city—which is under the control of the Saudi-backed Yemeni government forces—being besieged from all directions. Taiz, Yemen's third-largest city and one of its most prominent economic centers, is under a tight blockade that is likely to lead to its imminent fall to the group, in a development that comes following their control of the Bab el-Mandeb strait.",
     "by": "n8n"
   },
   "w6781": {
@@ -532,11 +532,6 @@
   "w6712": {
     "sourceHash": "e53bb092d18a94f3b0da4d59d571cf104a40632fdc7705b055e8b5576fd4164a",
     "english": "Palestinians in Gaza Strip pray in tents and dream of rebuilding their mosques\n\nAs Ramadan approaches, Palestinians in the Gaza Strip look forward to the reconstruction of their mosques destroyed by the Israeli army, which totaled 1,076 completely destroyed and 166 partially destroyed during the war.",
-    "by": "n8n"
-  },
-  "w6713": {
-    "sourceHash": "821794f47cd2292beba78004ed4406e182b0830e44b762edffd1495599e71931",
-    "english": "Meeting in Istanbul between Hamas political bureau chief Khalil al-Hayya and Jared Kushner\n\nThe meeting discussed the implementation of US President Donald Trump's plan regarding the Gaza Strip, with both sides discussing a timetable and mechanisms for Hamas to hand over its arms, alongside demands for the movement to transform into a political party and participate in upcoming elections.",
     "by": "n8n"
   },
   "2026-12-25-vmcxy9-1ngq779-77": {
@@ -1027,21 +1022,6 @@
   "w6537": {
     "sourceHash": "54e8ab0eef857326ecdac8aa1f36691295ff07f725a0fdbb951db1d58b15ee7d",
     "english": "Israeli Prime Minister Gadi Eisenkot holds a special session to discuss the phenomena of violence and incitement in Israel.",
-    "by": "n8n"
-  },
-  "w6539": {
-    "sourceHash": "01b18e42250c7f88914e3cefc7603df499dfc81ea12e06c9fe3404f8d34f025f",
-    "english": "Clashes break out between Palestinians and Israeli army forces in the village of Madama, south of Nablus in the West Bank.\n\nIsraeli army forces fired tear gas canisters at Palestinians during the clashes that erupted in the village.",
-    "by": "n8n"
-  },
-  "2026-12-25-v8fj77-xga819-238": {
-    "sourceHash": "ebfb4714c8301695540f977c0416028300a4cf6e2d0ea564725ba9551eb2f17f",
-    "english": "The Iranian Revolutionary Guard conducts military exercises using attack drones.\n\nIranian authorities published footage of exercises conducted by the Revolutionary Guard using FPV drones, the day after the unveiling of production lines for this type of drone, which resembles in design those used by the Lebanese Hezbollah group.",
-    "by": "n8n"
-  },
-  "2026-12-25-2dl07g-dpvp2u-34": {
-    "sourceHash": "825a9084c0137dbcd3b4add7d4d2374e97cc099d4ca3a1c3d63f21c760143f51",
-    "english": "Ship targeted off the coast of Dubai in the UAE",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
