@@ -299,6 +299,21 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
+  "w6475": {
+    "sourceHash": "453162f8fe4c7a9e755dc5e84960524900cb300a6ef4d6feb6c8702ce3099718",
+    "english": "Sudanese army announces it repelled Rapid Support Forces attack in eastern region and Gallabat border crossing\n\nThe Sudanese army stated that it destroyed the forces that attacked its positions at dawn today in the eastern region and the Gallabat border crossing, noting that the attackers were forced to flee toward Ethiopian territory.",
+    "by": "n8n"
+  },
+  "w6470": {
+    "sourceHash": "71eaf7c3bd33ffdb868290d1384bb26b8b36c2b0b715be634e8c624804e9dd40",
+    "english": "Calls to bring down the Israeli government amid continuing anti-government protests\n\nReports indicated that demonstrators in Israel called for the government to be brought down, pointing to the scale of the heavy damage inflicted on the country over the past two weeks, and stressing the need to work on repairing it.",
+    "by": "n8n"
+  },
+  "w6469": {
+    "sourceHash": "14955807a0a87a1a89718b79a47299b2014447e433729e3b638e677ad210ac70",
+    "english": "Demonstrators in Israel call for bringing down the government amid current situation\n\nCirculated posts reported that protesters in Israel are demanding the government's downfall, pointing to the scale of the heavy damage they have sustained over the past two weeks, and affirming their determination to work to fix the situation.",
+    "by": "n8n"
+  },
   "w6467": {
     "sourceHash": "9ace0eb06e033aae88abbfeb3e4270e96364a562f8112686df51c40359f34f74",
     "english": "Iraqi Prime Minister Ali al-Zaidi reveals receiving assassination threats\n\nAl-Zaidi stressed that the threats he received will not deter him from proceeding with the implementation of his government program, amid tensions witnessed in the Jorf al-Sakhar area.",
@@ -479,11 +494,6 @@
     "english": "Iranian Foreign Ministry designates the Australian navy as a terrorist organization\n\nThis decision came in response to Australia's designation of the Iranian Revolutionary Guard Corps navy as a terrorist organization.",
     "by": "n8n"
   },
-  "w6403": {
-    "sourceHash": "1c221330eacafdbcdde8345ffb6524de25a29c2a6600325347dc812e5cfeba50",
-    "english": "Iran's Islamic Revolutionary Guard Corps confirms that less than 10% of Iran's economy relies on crude oil exports\n\nThe Revolutionary Guard affirmed in a statement that trade restrictions imposed on the country will not succeed in subjugating it.",
-    "by": "n8n"
-  },
   "w6404": {
     "sourceHash": "8ba224698ff6a9b0cd6f4c4e728b329781a622dde72b950376c40cfea91189cb",
     "english": "Finnish President announces that an object shot down by the Finnish air force is likely a Russian cruise missile",
@@ -512,11 +522,6 @@
   "w6390": {
     "sourceHash": "6f07991a83090cecaef848042ba903f5b0c50f840190ac62ff4f8b1cc1eccd8c",
     "english": "Iran seeks to expand cooperation with China in the energy sector.\n\nIranian media reported that Iranian authorities are seeking to enhance cooperation with China in the energy field to include areas beyond crude oil sales.",
-    "by": "n8n"
-  },
-  "w6391": {
-    "sourceHash": "205156a023261513460ade3b721bdd91dfffc196b597415369eb14915d3e7c96",
-    "english": "The spokesperson for the Iranian Revolutionary Guard confirms that the US war on Iran has reached a deadlock.\n\nThe spokesperson for the Iranian Revolutionary Guard announced that the continuation of the war faces serious obstacles, warning that any ground military move will be met with resistance from Iranian forces. He pointed out that Iran possesses geographical and human capabilities to confront trade restrictions, affirming that US investments in artificial intelligence centers in the region will be at risk in the event of any aggression.",
     "by": "n8n"
   },
   "w6394": {
