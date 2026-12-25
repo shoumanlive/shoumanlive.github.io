@@ -299,6 +299,21 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
+  "w6829": {
+    "sourceHash": "6a5459abbfb7a9d50a970d6915c14ebc4452948e2bad4a8ff4a8933022af60d1",
+    "english": "53 military aircraft observed in the region in the past 24 hours\n\nThe air activity included three transport aircraft that arrived from outside the region, one of them American and two unidentified, as well as two regional military transport aircraft, 22 refueling aircraft, eight reconnaissance aircraft, one fighter, 16 military transport aircraft that operated within the region, and one military helicopter.",
+    "by": "n8n"
+  },
+  "w6821": {
+    "sourceHash": "660d7f9a71ca970fe8a322c8b084a270935fea931633adacf78233553ea6354f",
+    "english": "Jordan condemns targeting of Kuwait by drones launched from Iraqi territory\n\nJordan Kuwait",
+    "by": "n8n"
+  },
+  "w6827": {
+    "sourceHash": "357da1dab93f1669329d0c7aca6cff5937a6d84150cc3958f93038f791a6deac",
+    "english": "Israel's Channel 13: Gadi Eisenkot and Liberman set April 15 as final date to dismantle Hamas",
+    "by": "n8n"
+  },
   "2026-12-25-vel3ol-1mqvk3b-66": {
     "sourceHash": "307b4fbb3f15c196b2a0463ac69f1751bf3384ca3cfb4904c5ef028c39417b5d",
     "english": "Rafik Hariri International Airport website goes offline after cyber attack\n\nReports say the airport’s website stopped working after being hit by a cyber attack.",
@@ -1007,26 +1022,6 @@
   "w6587": {
     "sourceHash": "e81d7087e25c7eddb281a3518bc73965b8791b54d4587966f35a6cf0abdb5f4c",
     "english": "The Iranian ambassador in Baghdad considers US strikes in Dhi Qar Governorate a violation of Iraq's sovereignty\n\nThe Iranian ambassador in Baghdad affirmed that the strikes carried out by the United States in Dhi Qar Governorate are a flagrant violation of the sovereignty of the Iraqi state.",
-    "by": "n8n"
-  },
-  "w6541": {
-    "sourceHash": "f93ffcff28d0c756c73ede30ff85ac44c59102bf75e1d676e8e0d6de7bc127bc",
-    "english": "Lebanese President Joseph Aoun affirms that the Taif Agreement is a red line and there is no stepping back from government decisions\n\nLebanese President Joseph Aoun stressed adherence to the Taif Agreement as a red line, affirming that there is no stepping back from the decisions taken by the government.",
-    "by": "n8n"
-  },
-  "w6513": {
-    "sourceHash": "16997981702e8e260822647063057bc546a32539ca8dadc5d5e69f5db8afeb32",
-    "english": "Settlers burn 5 Palestinian vehicles in the village of Majdal Bani Fadil south of Nablus in the West Bank\n\nSettlers burned the vehicles and sprayed racist slogans on the walls of houses in the village after storming it.",
-    "by": "n8n"
-  },
-  "2026-12-25-t8n66u-pnbvq0-186": {
-    "sourceHash": "98e5e455248471913e51a9e6e8aa5c6af423065aebb9564285eb81248a68bb90",
-    "english": "Israeli government continues field control policy and attacks on Lebanon, and Eisenkot proposes conditional withdrawals\n\nIsraeli Prime Minister Gadi Eisenkot put forward a proposal involving withdrawal from certain security zones in exchange for security agreements that guarantee Israel freedom of military action, as the government continues its approach of field control and ongoing attacks on Lebanon.",
-    "by": "n8n"
-  },
-  "2026-12-25-1lnla31-1bv49g5-113": {
-    "sourceHash": "caf9effc3904e038b820716157cd25a95e3c5ed067f3459597087769396d653b",
-    "english": "Fire breaks out on a ship in the Strait of Hormuz after being targeted by Iranian navy missiles\n\nReports indicated that fire broke out and plumes of smoke rose from a ship in the Strait of Hormuz after it was targeted by missiles belonging to the Iranian navy on the pretext of violating traffic laws.",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
