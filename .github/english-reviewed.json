@@ -299,6 +299,41 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
+  "2026-12-25-o71yqw-dld26g-109": {
+    "sourceHash": "3ca07290e63b4be6d2e3ddcad0abbe7dcf9323231aa9adc1b526353f30f8f543",
+    "english": "Elements from the Iranian Revolutionary Guard are training to use booby-trapped drones in Mazandaran province",
+    "by": "n8n"
+  },
+  "2026-12-25-xow79-jet9cz-57": {
+    "sourceHash": "24b794e9e212673d9a9d403ad80f38f9b725cf631d78552c53d36a596fcdb35b",
+    "english": "Missiles fired from southern Iran toward ships in the Strait of Hormuz\n\nReports indicated that missiles were launched from areas in southern Iran targeting ships in the Strait of Hormuz.",
+    "by": "n8n"
+  },
+  "2026-12-25-pmeo1w-14dm7m2-109": {
+    "sourceHash": "6e3e9050ecd16998c0b2e0e0532d9b4308e036502b73935a8ace67e1fc323f12",
+    "english": "Spokesman for the Iranian Revolutionary Guard threatens to destroy US artificial intelligence infrastructure if Iran is subjected to an airstrike",
+    "by": "n8n"
+  },
+  "2026-12-25-131ueiz-1gjmjd1-271": {
+    "sourceHash": "37e87c60084513c5a8d922663d53d3ceab2ceb9e1f30dc70185a22370583c077",
+    "english": "Widespread destruction in the Al-Nazla Sports Club building and its surroundings in Jabalia al-Balad following an Israeli army raid\n\nThe raid targeted the club building, homes, properties, and agricultural lands surrounding it in Jabalia al-Balad, north of the Gaza Strip, leaving widespread destruction in the area.",
+    "by": "n8n"
+  },
+  "w6387": {
+    "sourceHash": "8688e0cfcc860498c6c143178b9de9aeba7dc2f36427161d01216c12964a1b95",
+    "english": "The Sudanese government accuses Ethiopia of militarily supporting the Rapid Support Forces and hints at the right to self-defense\n\nThe Sudanese government accused Ethiopia of providing military and logistical support to the Rapid Support Forces and facilitating attacks across Sudan's eastern borders, demanding urgent Arab and African action. In the same context, Amjad Farid, adviser to the head of the Sudanese Transitional Sovereignty Council, stated that the country is subjected to escalating attacks launched by the Rapid Support Forces from inside Ethiopian territory.",
+    "by": "n8n"
+  },
+  "w6384": {
+    "sourceHash": "f1c9847ab0056678a5fc642a103dbfb1e960f0003679d8d4f6a1a78f472dde95",
+    "english": "The governor of Kherson region announces the martyrdom of a Ukrainian truck driver as a result of Ukrainian forces targeting two vehicles in Kakhovka\n\nKherson region governor Vladimir Saldo reported that Ukrainian forces violated the truce on December 24, as they targeted two farm vehicles at the entrance to the city of Kakhovka, resulting in the martyrdom of a 48-year-old truck driver and the wounding of another driver who survived the attack.",
+    "by": "n8n"
+  },
+  "w6385": {
+    "sourceHash": "6fc2b020356b1f1a98c68e1350ca60cdb684bd301b0c5274b9793a58eace3e63",
+    "english": "The Israeli police commissioner faces legal difficulties in issuing orders against masked demonstrators\n\nReports indicated that internal discussions within the Israeli police revealed legal obstacles to implementing the commissioner's directives to confront anyone wearing a mask in protests, prompting authorities to rely on general security warnings from the Shin Bet regarding the possibility of attacks during protests as a pretext to detain and delay masked individuals.",
+    "by": "n8n"
+  },
   "2026-12-25-1m1xbwj-1lcyxtt-113": {
     "sourceHash": "11f109bc7a8a651d31573fbbbfc264d67f75612270c2e2a2a6c67d4262e17c15",
     "english": "The Houthis claim to have targeted a solar power plant in Yemen's Hodeidah governorate\n\nMedia outlets affiliated with the Houthi group reported that airstrikes targeted a solar power plant in Hodeidah governorate, causing it to go out of service.",
@@ -502,11 +537,6 @@
   "2026-12-25-171eybb-j000af-139": {
     "sourceHash": "62b99e36cd76f248f295fc743defc600fb53f756832392edae72cd1baf23ee05",
     "english": "Settlers set fire to a vehicle during their attack on the town of Majdal Bani Fadil, southeast of Nablus\n\nSurveillance cameras documented the moment a group of settlers set fire to a Palestinian vehicle during their attack on the town located in the northern West Bank during the past night hours.",
-    "by": "n8n"
-  },
-  "w6309": {
-    "sourceHash": "5685daa436b7b7cd77b9a7c68b187f8add274f32d3a2fb4490ba8048be953539",
-    "english": "3 people martyred and 7 others injured in a car explosion in the Mazzeh neighborhood of the Syrian capital, Damascus\n\nThe Syrian Ministry of Health announced the death toll following the explosion that occurred in the area, without providing additional details about the nature of the incident or the targeted party.",
     "by": "n8n"
   },
   "2026-12-25-1w5r0mz-ucuz5x-335": {
@@ -992,26 +1022,6 @@
   "w6159": {
     "sourceHash": "ae859265e1c8184adc3445a05d543be0454d3fff32df6780bdf16ae2a1a5861f",
     "english": "US Secretary of War appoints director of religious affairs office\n\nUS Secretary of War Ryan Heggs was appointed director of the Office of Religious Affairs and senior adviser, a move reports say reflects an escalating \"cultural war\" within the US military establishment.",
-    "by": "n8n"
-  },
-  "w6157": {
-    "sourceHash": "47b2da57781e5da054f115526bb6f7a93063f2efcd7658a953239c5c119176fe",
-    "english": "US poll shows empathy for Palestinians overtakes support for Israel for first time since 2009\n\nA poll conducted by The Economist magazine in partnership with the Yugov foundation found that the share of Americans who sympathise with Palestinians has risen above those who sympathise with Israel, and 57% of respondents said the war on Iran was a wrong decision.",
-    "by": "n8n"
-  },
-  "w6158": {
-    "sourceHash": "15595bffffefbcfd7a24bd51500ecaf1da3b046c490022318d9f7fd808a5d739",
-    "english": "Yemen foreign minister calls for international action to stop arms flow to Houthis\n\nThe Yemeni foreign minister urged urgent international measures to curb the smuggling and flow of weapons to the Houthi group.",
-    "by": "n8n"
-  },
-  "w6152": {
-    "sourceHash": "00b0413bf32bd7d1ef3ffc48c6f4487869540c7e5c93fc3c24375ddb543d4c1d",
-    "english": "US president’s son‑in‑law reconsiders security arrangements for Ukraine and Europe\n\nThe newspaper Nizafisimaya Gazeta reported that Donald Trump’s team is working to change its negotiating tactics regarding security arrangements in Ukraine and Europe.",
-    "by": "n8n"
-  },
-  "2026-12-25-h93989-1cvh4ph-165": {
-    "sourceHash": "2533fad8f42c7e758eb5c568dc4418a8da733a4087bfea44900289da2e14e65e",
-    "english": "WFP representative warns of imminent humanitarian disaster in Gaza\n\nThe World Food Programme representative said a disaster is unfolding in Gaza concerning shelter, water, sanitation and health, and warned of looming food‑security catastrophe in the enclave.",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
