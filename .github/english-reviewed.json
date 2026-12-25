@@ -299,6 +299,36 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
+  "w6811": {
+    "sourceHash": "4800ce44cd90297f5a0c8641cca33669b4201ed65f7a295e3c816c9c31276864",
+    "english": "Iranian Revolutionary Guard broadcasts footage of a ship catching fire in the Strait of Hormuz\n\nThe Iranian Revolutionary Guard said it detected a violating ship in the Strait of Hormuz and broadcast footage showing the vessel on fire, without providing further details about the ship's identity or the cause of the incident.",
+    "by": "n8n"
+  },
+  "w6813": {
+    "sourceHash": "3a7d4e8e76b6d554a8a8a06c400679ec27916c8adf64ed2cc92a9a0177c7db4e",
+    "english": "Disagreements in Israel over the Syrian arena between Lieberman and Eisenkot\n\nReports say Israeli Prime Minister Gadi Eisenkot sees the possibility of reaching an agreement that would stall the Syrian front, while Avigdor Lieberman believes the leadership in Syria is preparing an army to fight Israel in the future.",
+    "by": "n8n"
+  },
+  "w6815": {
+    "sourceHash": "8386c2e15f4c70db014e0659e23e6a1c5c6a95e32698251c1134e951cd032709",
+    "english": "Former Mossad chief Barnea reveals secret trips to Iran and Arab states\n\nBarnea said all his former colleagues in the agency’s leadership entered Iran covertly one or more times as part of intelligence missions, adding that they also entered Arab countries described as hostile to Israel.",
+    "by": "n8n"
+  },
+  "w6807": {
+    "sourceHash": "4df9db0e8e0a3371c4c44cf6961cb4be81dc60b00d06927c9b7d6cc0ad7f46eb",
+    "english": "Russian deputy foreign minister blames NATO\n\nRussian Deputy Foreign Minister Sergei Ryabkov placed full collective responsibility on NATO for any hostile action taken by one of its member states.",
+    "by": "n8n"
+  },
+  "w6809": {
+    "sourceHash": "6d8860fa5bc3e9ee9a69e1ccce29e5886a89e88ecd9923a2b3ce02041028fc79",
+    "english": "Founding Sudan Alliance claims control of Al‑Qalabat area and three other sites in Gedaref\n\nThe Founding Sudan Alliance, led by the Rapid Support Forces, announced it had taken control of the strategic Al‑Qalabat area and three additional locations bordering the Gedaref state capital in Sudan.",
+    "by": "n8n"
+  },
+  "w6804": {
+    "sourceHash": "816b112ef14f47363fb62b20da0c5dd7724cfbf586b07b3c965068e69cc62b18",
+    "english": "Islamic Jihad denies claims about its Gaza military wing\n\nIslamic Jihad spokesperson Mohamed Al‑Haj Musa categorically denied a website’s report on the movement’s military wing in Gaza, calling the publication pure fabrication. He said the spread of these falsehoods is part of a smear campaign aimed at confusing the Palestinian arena, and reiterated that the movement’s positions and statements are issued solely through its official channels.",
+    "by": "n8n"
+  },
   "2026-12-25-1jd5uwv-1jhv539-299": {
     "sourceHash": "9aea847ae155866bd76af69ed15ff86f7baca3c50d7c7fe9ef4dc628e3fa82c2",
     "english": "Mother and grandmother of toddler Miral al-Babli martyred and lose leg in Israeli army bombing of Gaza\n\nReports said toddler Miral al-Babli lost her leg and her mother and grandmother were martyred as a result of an Israeli army bombing that hit their home in Gaza, while occupation authorities continued to block the entry of prosthetic limbs into the Strip.",
@@ -967,46 +997,6 @@
   "w6572": {
     "sourceHash": "5efe8d6baa818f30727daf5e8e45c7e85f2c2011804a950224980d99fb76d2e3",
     "english": "Burkina Faso President warns of Africa turning into a no-go zone for foreign interests\n\nCaptain Ibrahim Traore warned that the African continent could turn into a restricted zone where resources cannot be extracted, noting that continued pressure on the Alliance of Sahel States (AES) could directly affect the interests of external powers on the continent.",
-    "by": "n8n"
-  },
-  "w6573": {
-    "sourceHash": "336ea6899b4417ce088e387302b74c5567cea7242c191388c5523ddacf07af72",
-    "english": "Burkina Faso President warns European countries of the consequences of following French policy\n\nCommander Ibrahim Traore warned European countries against continuing to follow what he described as France's disastrous project, pointing out that France is in decline and does not want to fall alone, and calling on those countries to be cautious.",
-    "by": "n8n"
-  },
-  "w6564": {
-    "sourceHash": "df51f6e38b56d7bd6c86606daa7101a346ed081ece1707d5df79fd58bdb9ce04",
-    "english": "Iranian Deputy Foreign Minister Mohammad Reza Bahrami holds undeclared talks in Pakistan\n\nReports stated that Iranian official Mohammad Reza Bahrami met with Pakistani government and security officials during his visit.",
-    "by": "n8n"
-  },
-  "w6565": {
-    "sourceHash": "c8b13095c7125695866895cbb3c22a7543a771091e1fcf209e74bf6282570922",
-    "english": "Iranian official discusses border challenges in Pakistan amid economic isolation policy\n\nThe Iranian official discussed with the Pakistani side the security and border challenges between the two countries, amid the continuation of the economic isolation policy imposed on Iran.",
-    "by": "n8n"
-  },
-  "w6566": {
-    "sourceHash": "76ee2a339daa3aaff56aa668cfdf46a204d47c6d3bb15faf76e447481e40b2f3",
-    "english": "Syrian security announces arrest of former Deputy Defense Minister Talal Tlass and his son Brigadier General Mustafa",
-    "by": "n8n"
-  },
-  "x-2136445504821281073": {
-    "sourceHash": "1046282b321602bc3178d3665837eadefae0fb6294044a6625765adc98c5f23d",
-    "english": "Merry Christmas to everyone.",
-    "by": "n8n"
-  },
-  "2026-12-25-1yduk7t-c0uk7n-208": {
-    "sourceHash": "c956f9866894d6af4175c418c24e323cc41fea40fd622e61d4b2136c40223e40",
-    "english": "An airstrike targets a fuel ship in the port of Ras Issa in Yemen's Hodeidah Governorate\n\nReports indicated that an airstrike targeted a ship attempting to unload a fuel shipment for the Houthis in the port of Ras Issa in Al-Salif District in Hodeidah Governorate today.",
-    "by": "n8n"
-  },
-  "2026-12-25-14v4lym-1sp7zx0-500": {
-    "sourceHash": "b3ef84c3e792d0df41d30db286a49e4d80a38265299639491075b9a49a159710",
-    "english": "US Secretary of State Marco Rubio expresses reservations over any military intervention in Cuba\n\nThe Wall Street Journal reported that US Secretary of State Marco Rubio expressed reservations during private talks with Cuban dissidents in Miami this week regarding military intervention in Cuba, citing a lack of clear objectives and an exit strategy. Rubio warned that the United States could find itself bogged down indefinitely in tasks involving the delivery of food aid and the management of basic services in the country.",
-    "by": "n8n"
-  },
-  "2026-12-25-ae0hpw-whme5k-524": {
-    "sourceHash": "436cb265523bb89e0a396e05a0252173b07633093fdd889f57d31909779d4fd4",
-    "english": "An oil tanker is attacked by an unknown projectile in the northern Arabian Gulf off the Saudi coast\n\nThe United Kingdom Maritime Trade Operations stated that it received a report of a tanker being attacked 66 nautical miles northeast of the city of Al-Jubail in Saudi Arabia, which led to a fire that was brought under control. The agency confirmed the safety of all crew members and reported no environmental impact from the incident, calling on vessels in the area to exercise caution and report any suspicious activity.",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
