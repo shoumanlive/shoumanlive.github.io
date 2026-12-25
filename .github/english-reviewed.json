@@ -299,6 +299,31 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
+  "2026-12-25-1lv94gh-12jium3-268": {
+    "sourceHash": "a7cf19f185370a430d7a5e8eb5209ab7a6390ed9e22a64ba0744ed180ad00d6f",
+    "english": "US President Donald Trump says Ukraine will soon receive American interceptor air‑defence missiles\n\nPresident Donald Trump said Ukraine will receive a new shipment of US Patriot missiles through its NATO allies, noting Kyiv's urgent need for the missiles to bolster its air defences.",
+    "by": "n8n"
+  },
+  "w6091": {
+    "sourceHash": "724f7c10a3cad8190480791e888f308a2719da0dbf97b59471fd9b58c31719f1",
+    "english": "US President Donald Trump secures release of 121 Americans held abroad\n\nA US official said the release was the result of negotiations led by President Trump.",
+    "by": "n8n"
+  },
+  "w6083": {
+    "sourceHash": "3ac698238faff241ba0e9da6d379181d7a9dfb2881a42cfbb669c1e7ed21801f",
+    "english": "Civilian injured in airstrike in Al‑Qabita district, Lahj governorate\n\nReports said a civilian was wounded after a Saudi‑led coalition air raid hit the Al‑Qabita district in Lahj.",
+    "by": "n8n"
+  },
+  "2026-12-24-1swz4od-1ubegp3-419": {
+    "sourceHash": "7a03598e651e51679faa8cf17853f0f7073b6e53040b976258387be6bd443485",
+    "english": "At least 34 migrants have died in US detention centers in 2026\n\nThe Arab Jerusalem newspaper reported that the death toll among migrants held by US Immigration and Customs Enforcement has risen to 34 since the start of the year, after the deaths of two new detainees from Honduras and Mexico, amid growing criticism of President Donald Trump's policies on expanded arrests, deportations and detention conditions.",
+    "by": "n8n"
+  },
+  "w6087": {
+    "sourceHash": "27599a28a5ba3f88d331a05069750cb7a293f5e59088aae76f43908c913dd6ee",
+    "english": "Three siblings arrested on human‑trafficking charges in Saidiyah, Baghdad\n\nIraqi security authorities said they detained a family of two brothers and a sister on suspicion of involvement in human‑trafficking cases in the Saidiyah district of Baghdad.",
+    "by": "n8n"
+  },
   "w6088": {
     "sourceHash": "28751ed676162911277b57597db75648cb890af7fb020b60d557a2119b66075e",
     "english": "Iraqi Prime Minister: Someone has started thinking about assassinating me, and this strengthens my resolve rather than weakening it",
@@ -322,11 +347,6 @@
   "w6081": {
     "sourceHash": "074853d35b8a2433bfec68ded7dbb11f400c9c3a90d4502ce2415000bae50757",
     "english": "Anti‑government protests in Israel spread to homes of coalition MPs\n\nProtests were organized at various locations across Israel, including gatherings of demonstrators in front of the homes of several parliamentarians belonging to the governing coalition.",
-    "by": "n8n"
-  },
-  "w6079": {
-    "sourceHash": "ead3de412df0da8ebf5263e4c57bde1f3ff4ab5cc4bcd55dc9469c82c6e2f666",
-    "english": "Trump denies serious damage to US bases in Middle East\n\nPresident Donald Trump said in press statements that US bases in the region have not suffered any notable damage, calling reports of such damage \"pure fantasy\" and noting that the real damage has been inflicted on the Iranian side.",
     "by": "n8n"
   },
   "w6075": {
@@ -987,41 +1007,6 @@
   "w5865": {
     "sourceHash": "a69d1e349d51d54acb1b723f0d7800f1b384ba5b0930dd6242204891c9d3bbf4",
     "english": "Protesters trample pictures of officials in Israel during anti‑government rally in Kiryat Gat\n\nThe city of Kiryat Gat in Israel saw an anti‑government demonstration during which protesters trampled images of Prime Minister Gadi Eisenkot and Interior Minister Yaïr Golani.",
-    "by": "n8n"
-  },
-  "w5864": {
-    "sourceHash": "33dc971104f81ab5dbb91c0f6d282df1728e763114c6c1b61099f826c75957e9",
-    "english": "Suspicions of doctors' involvement in killing of former Hyundai Group chairman\n\nThere are rumors that a number of medical personnel were involved in the death of Choi Suk-rai, former chairman of the South Korean industrial conglomerate Hyundai Group, using drugs described as 'lethal'.",
-    "by": "n8n"
-  },
-  "w5859": {
-    "sourceHash": "371bd6dfcf797d5a7097f47ea798fe6a5df46e0cc9b9cb3065ede1690d289f6a",
-    "english": "Israeli army raids West Bank areas and arrests Palestinians\n\nOn Thursday evening, the Israeli army entered the Far'a refugee camp south of Tubas and the village of Nabi Saleh north‑west of Ramallah in the occupied West Bank. Reports also said three Palestinians were arrested south of Hebron after settlers attacked Palestinian homes in the area.",
-    "by": "n8n"
-  },
-  "w5861": {
-    "sourceHash": "937471f1e5de9fd820ae6c491acc29c50c4b368c378b428c324c5a2603559838",
-    "english": "Palestinian crowds celebrate Christmas Eve in Bethlehem's Manger Square\n\nCrowds gathered on Thursday in Manger Square amid an atmosphere of joy and hope despite the humanitarian crisis in Gaza and difficulties in the West Bank. Bethlehem mayor Hanna Samir Hananaya said he hopes more tourists will return to the city, emphasizing that it enjoys safety and calm.",
-    "by": "n8n"
-  },
-  "w5856": {
-    "sourceHash": "2d7f663136f33fb59d676e35d4581e78cb49f0e5e0dc59d2891ac98ba60648f7",
-    "english": "US President Donald Trump says decision on possible military action against Cuba will come in weeks\n\nMedia reports said US President Donald Trump stated that the United States will make a decision within a few weeks on whether to implement military measures against Cuba.",
-    "by": "n8n"
-  },
-  "w5848": {
-    "sourceHash": "47bbaf998c9db84768b29d544679eabbba99d95010e740307807176b98497ae6",
-    "english": "Settlers storm village of Aqrata south of Nablus in West Bank under Israeli army protection\n\nGroups of settlers entered the village in the occupied West Bank with direct protection from Israeli army forces.",
-    "by": "n8n"
-  },
-  "w5849": {
-    "sourceHash": "7b1da4e4b5e767ce76b1a929a697907a75274644cf9d7ec23f4ef02df0eaa5f0",
-    "english": "Citizens gather in Al‑Taybeh, West Bank, in solidarity with MP Ahmad al‑Tayebi\n\nThe entrance to Al‑Taybeh saw a crowd of residents gathering in support of Ahmad al‑Tayebi, a member of the Israeli parliament, who was present in an effort to calm tensions between youths and Israeli forces.",
-    "by": "n8n"
-  },
-  "w5850": {
-    "sourceHash": "90aaa9527d2235c7697339ca3eea6c63f2c1ce50faaa47a52923fd55011943fb",
-    "english": "Israeli Defense Minister Avigdor Lieberman accuses Iran of meddling in anti‑government protests\n\nLieberman claimed that the Shin Bet's announcement of Iranian involvement in the protests proves that the Iranian Revolutionary Guard and Israel's opposition leader Benjamin Netanyahu share the goal of toppling the state.",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
