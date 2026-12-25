@@ -299,6 +299,21 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
+  "2026-12-24-5r65ty-7uuqmk-281": {
+    "sourceHash": "208c787855860ebedd9d9d966e46df37fdde0d2b69664b0ea03df8d2f011c7c5",
+    "english": "Former Mossad chief reveals details of Ismail Haniyeh's assassination and Doha strike\n\nFormer head of intelligence in Israel, David Barnea, disclosed details for the first time about the assassination of Hamas political bureau chief Ismail Haniyeh in Tehran during July 2024, and the air strike Israel carried out on Doha in September 2025.",
+    "by": "n8n"
+  },
+  "2026-12-24-16uch8w-1066ncy-132": {
+    "sourceHash": "f1f3a578dd5cfa7bbdf7d97f92bfe0afead02ee9ef117c68cc543d97ac5a713d",
+    "english": "Settlers breach perimeter of Palestinian family's home in Masfar Yatta south of Hebron in the West Bank\n\nReports said a group of settlers entered the front area of a Palestinian family's house in Masfar Yatta in the occupied West Bank.",
+    "by": "n8n"
+  },
+  "w6049": {
+    "sourceHash": "d8f1a3270d43d8e9e30a03291aacbd32d76be1fd5c82eaadedf705e3e0f63c3d",
+    "english": "Activity detected of five refueling aircraft and a US and Emirati reconnaissance plane over the Gulf\n\nReports indicated the detection of activity of five aerial refueling aircraft, four American and one Emirati, as well as a US maritime surveillance and reconnaissance aircraft over Gulf waters.",
+    "by": "n8n"
+  },
   "2026-12-24-jfgipz-8o1ohd-162": {
     "sourceHash": "636bdfa0eb622d78c8cc26ec08215cc2f289bd9154edc615b1ac3b06baeb9533",
     "english": "Yemeni government forces seize most villages in Sabir al-Mawadim district\n\nThe advance follows battles fought by the forces against Saudi‑backed factions, while troops continue clashes on the outskirts of the Mushriqah and Hadnan districts in preparation for their siege.",
@@ -407,11 +422,6 @@
   "w5988": {
     "sourceHash": "d5e2a716d49d693392fc40bdecb2485ade8da5e55c84450dfd265abcd682d525",
     "english": "President Donald Trump downplays cost of war in Iran versus Venezuela earnings\n\nPresident Donald Trump said the cost of a war in Iran is negligible, describing it as very small compared with the money the United States earns from Venezuela.",
-    "by": "n8n"
-  },
-  "w5989": {
-    "sourceHash": "fa6106b7381e336f3420b95fea145ac1832493bdb6ddd6be5b48a1c95194a8ec",
-    "english": "President Donald Trump claims US control over Iran's oil\n\nPresident Donald Trump said his country could profit from Iran if it chose that path, claiming the United States controls oil there.",
     "by": "n8n"
   },
   "w5990": {
@@ -997,41 +1007,6 @@
   "w5816": {
     "sourceHash": "742a9a44206081e0c56cc1fa2473de505d67d71fc5fe7e3dc3231ca909735685",
     "english": "Russia condemns attack on funeral in Khyber Pakhtunkhwa province, Pakistan\n\nThe Russian embassy in Islamabad said it strongly condemns the attack that targeted mourners during a funeral in Pakistan's Khyber Pakhtunkhwa province on Thursday.",
-    "by": "n8n"
-  },
-  "w5814": {
-    "sourceHash": "442436cd392b9c8013308549bf7882bdd07acd0d0a6ac0478cd79de99eeceaaf",
-    "english": "Thousands of Palestinians gather in al-Tira in solidarity with MP Ahmad al-Tibi\n\nThe gathering came in response to a call by former security minister in the Israeli government Itamar Ben-Gvir to rally protesters in front of al‑Tibi's house. Palestinian sources accuse Ben‑Gvir and Israeli opposition leader Benjamin Netanyahu of directing protesters to carry out attacks against Palestinians in the 48 occupied territories.",
-    "by": "n8n"
-  },
-  "w5812": {
-    "sourceHash": "7b3310283a4a59dd264a60bfdc6e64b18ed5857d5643bb7375c3cfd06a40068f",
-    "english": "Warplane spotted over Basra province in southern Iraq",
-    "by": "n8n"
-  },
-  "2026-12-24-tnmew9-jnpmo1-45": {
-    "sourceHash": "6451a891ac5cc301b232698a901d58c63734982a391746b5e3c5d002c5164bf3",
-    "english": "Artillery shelling by Israel's army hits the town of Al-Mansouri in southern Lebanon",
-    "by": "n8n"
-  },
-  "w5807": {
-    "sourceHash": "7241b3d07cb4e11749beeeed100a404b0d4008f44bea359a5ba171669a8ac9de",
-    "english": "| Yemeni government forces: warplanes target Houthi militia on Al‑Khamsin Street northwest of Taiz",
-    "by": "n8n"
-  },
-  "2026-12-24-1puau75-13lrbrp-290": {
-    "sourceHash": "a0f2e755e497573fabca9d62930c6cd2c48c693408e8911a409b871a45c64362",
-    "english": "Israeli Defense Minister claims Washington was a partner in planning the military attacks\n\nIsraeli Defense Minister Israel Katz, Prime Minister of Israel Gadi Eisenkot accused of endangering Israel's security, claiming Washington was aware of all details of the military targets. Katz also said the Israeli army was ready to carry out joint strikes, warning that Israel may have to act alone if US support wanes.",
-    "by": "n8n"
-  },
-  "w5808": {
-    "sourceHash": "35f640f55c4a502701dc5dffd833ef5b5593c919501c3a303abc270f011b398b",
-    "english": "Sources say aircraft targeted two vehicles in the Jurf al‑Nasr area of Iraq, launching from a neighboring country",
-    "by": "n8n"
-  },
-  "2026-12-24-1sj9hvu-1chys4s-369": {
-    "sourceHash": "7b6a41995d5d91ebb327961d81ca5c16582e572707eb19890c8517ae2f34fc64",
-    "english": "US President Donald Trump rules out military intervention in Cuba due to lack of economic incentives\n\nThe Wall Street Journal reported that US President Donald Trump said Cuba lacks economic incentives to justify a US military intervention like in Venezuela, noting its lack of oil. Trump added that Cuba has a beautiful coastline, but it is not worth oil.",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
