@@ -299,6 +299,11 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
+  "2026-12-25-14v4lym-1sp7zx0-500": {
+    "sourceHash": "b3ef84c3e792d0df41d30db286a49e4d80a38265299639491075b9a49a159710",
+    "english": "US Secretary of State Marco Rubio expresses reservations over any military intervention in Cuba\n\nThe Wall Street Journal reported that US Secretary of State Marco Rubio expressed reservations during private talks with Cuban dissidents in Miami this week regarding military intervention in Cuba, citing a lack of clear objectives and an exit strategy. Rubio warned that the United States could find itself bogged down indefinitely in tasks involving the delivery of food aid and the management of basic services in the country.",
+    "by": "n8n"
+  },
   "2026-12-25-ae0hpw-whme5k-524": {
     "sourceHash": "436cb265523bb89e0a396e05a0252173b07633093fdd889f57d31909779d4fd4",
     "english": "An oil tanker is attacked by an unknown projectile in the northern Arabian Gulf off the Saudi coast\n\nThe United Kingdom Maritime Trade Operations stated that it received a report of a tanker being attacked 66 nautical miles northeast of the city of Al-Jubail in Saudi Arabia, which led to a fire that was brought under control. The agency confirmed the safety of all crew members and reported no environmental impact from the incident, calling on vessels in the area to exercise caution and report any suspicious activity.",
@@ -962,86 +967,6 @@
   "w6336": {
     "sourceHash": "bc158828280f4d6e1724f4521a9247f4e9a9345d4e6da4d6c524add7d074069b",
     "english": "Iranian Parliament Speaker Mohammad Bagher Ghalibaf announces the provision of special facilities for the passage of Chinese ships through the Strait of Hormuz.",
-    "by": "n8n"
-  },
-  "w6338": {
-    "sourceHash": "72b7f30996f04db8cac421f0f580ca7fd8efadd40e45392005ca8b9e3c56cb0b",
-    "english": "US AI chip restrictions threaten trade truce with China\n\nUS President Donald Trump intends to sign a bill tightening export restrictions on artificial intelligence chips to China, threatening a renewed trade confrontation between the two countries despite the existing truce.",
-    "by": "n8n"
-  },
-  "2026-12-25-1ns85yj-zzrb8p-362": {
-    "sourceHash": "f231318b84be408469d0d553fb3edae440feede2a0fb1cba6ac437a0db3c835b",
-    "english": "Diplomatic efforts to end the war on Iran remain stalled as Tehran insists on demands to lift the US naval blockade and end sanctions, while US President Donald Trump continues to threaten the possibility of resuming military strikes, pointing to the \"Venezuela model,\" and Iranian officials point to \"the Iranian public's lack of trust\" in the negotiation process amid ongoing US threats.\n\nDetails:",
-    "by": "n8n"
-  },
-  "w6335": {
-    "sourceHash": "2d73436d3a3dc28bada2dac828f745ae2b528a456d315fb21ec3ae42d88f1070",
-    "english": "Settlers pursue a Palestinian in the village of Abu Ghosh in Jerusalem\n\nFootage documented a number of settlers pursuing a Palestinian in the village of Abu Ghosh in occupied Jerusalem, in an incident that began as a chase and escalated into an attempt to run him over.",
-    "by": "n8n"
-  },
-  "2026-12-25-1xnjing-zmc7we-117": {
-    "sourceHash": "c9b1b89cb8c8413aac792112dd380c7b7b7a286b235cf2427461f3df2ef7ec1c",
-    "english": "Ukrainian General Staff accuses Russia of violating Christmas truce in Ukraine\n\nThe Ukrainian General Staff announced that Russian forces committed more than 100 violations of the declared Christmas truce, resulting in martyrs and injuries, while the Ukrainian Emergency Service reported that a Russian drone strike targeted a residential building in the city of Kherson overnight.",
-    "by": "n8n"
-  },
-  "2026-12-25-16xrto7-1xzdvj9-185": {
-    "sourceHash": "d52f216f0835b0e9d04a40828a7f1782011c1c19993c7b7232e168606af7e1e9",
-    "english": "Civilians martyred in Russian strike targeting residential building in Ukrainian city of Kherson\n\nThe Ukrainian Emergency Service reported that the strike was carried out by a drone overnight, despite the ongoing declared Christmas truce.",
-    "by": "n8n"
-  },
-  "w6328": {
-    "sourceHash": "b92d44314dd96975bd4acb27941c4ca052ae035702891ff7268d3233df5de1ed",
-    "english": "Bahraini C-130J military transport aircraft arrives in Dubai, UAE",
-    "by": "n8n"
-  },
-  "w6334": {
-    "sourceHash": "67d726a86d73c01708d7fe2c4587d8b628e50cc2b0b80a0e1f5b24e8b396964c",
-    "english": "Iraq incurs 700 million dollars in losses due to oil tanker targeting\n\nIraqi authorities in the capital Baghdad announced that drone attacks targeted 13 Iraqi oil tankers in territorial waters over the past few days, resulting in material losses amounting to 700 million dollars.",
-    "by": "n8n"
-  },
-  "2026-12-25-13h3whg-1i10rak-50": {
-    "sourceHash": "deee076b2c8afd01566ed7a5ef7d8bc9e2ac78f4157c537a32431775bb8d3c36",
-    "english": "An explosion occurs at an energy facility in the US state of New York",
-    "by": "n8n"
-  },
-  "w6326": {
-    "sourceHash": "48f9f894286b8963cf93a7fd4d1dfe568e645b8b5e2e3c60a4fc4f8469507dc0",
-    "english": "Settlers burn 5 cars and write hostile slogans in a village south of Nablus in the West Bank\n\nIsraeli settlers set fire to vehicles and scrawled slogans on the walls of buildings in the Palestinian village during the night hours.",
-    "by": "n8n"
-  },
-  "w6327": {
-    "sourceHash": "ec09ce7bfef1b121ad5913dc68c67403518a114c179c7ba1b8d3ee5ca0b378d2",
-    "english": "Russia's permanent representative to international organizations in Austria Mikhail Ulyanov reveals a diplomatic confrontation in Vienna\n\nRussia's permanent representative to international organizations in Austria, Mikhail Ulyanov, reported that Moscow faced opposition from 15 Western representatives against the appointment of a Russian expert as deputy director of the International Atomic Energy Agency during a closed session.",
-    "by": "n8n"
-  },
-  "w6321": {
-    "sourceHash": "ea606ef29d58fda19fe9765cdce42755547e004f971e52321e366223d237259c",
-    "english": "The rituals of the fourth Christmas in Gaza City in the Gaza Strip are limited to prayers without festive atmospheres\n\nReports stated that the celebration of Christmas at the Holy Family Church in Gaza City was limited to holding prayers for peace and justice, amid wishes that this would be the last Christmas under the weight of war.",
-    "by": "n8n"
-  },
-  "w6322": {
-    "sourceHash": "f12b2f3b3f498a60873040c4ef9b7ff1a8c5af540fb14edbfbbfe9cb208de7c0",
-    "english": "Libyan National Army commander Khalifa Haftar relinquishes the general command in favor of his son Saddam Haftar\n\nLibyan National Army commander Field Marshal Khalifa Haftar announced the hand-over of the banner of the general command of the armed forces to Lieutenant General Saddam Khalifa Al-Qasim Haftar, based on his assignment by the House of Representatives, noting that this step came after decades of struggle for Libya and the dignity of its people.",
-    "by": "n8n"
-  },
-  "2026-12-25-1mq7ynv-4yloev-507": {
-    "sourceHash": "4f3fff3cb2cb6194349cb57f98f81220763cea51dc7b11b0fcc23a5c86e5a6e9",
-    "english": "The Israeli army announces the killing of a captive soldier in Gaza by friendly fire in 2023\n\nAn Israeli army spokesperson reported that the results of the investigation into the circumstances of the death of Master Sergeant Tamir Nimrodi, who was abducted on October 7, 2023 from the Erez site, indicate with high probability that he was killed as a result of an airstrike launched by the Israeli army on October 9, 2023. The army explained that the estimates are based on the analysis of strike performance and intelligence data, noting that it did not have information about the presence of detainees in the targeted building at the time of the attack.",
-    "by": "n8n"
-  },
-  "w6313": {
-    "sourceHash": "bf0973564c6508f0a33a39d3bbf41d28c1fddcf1e8ce6fd4defbb2263ee3c4da",
-    "english": "Najran and Jizan airports have remained suspended from receiving flights for more than 1,919 hours, and Sharurah airport for more than 1,454 hours.",
-    "by": "n8n"
-  },
-  "w6325": {
-    "sourceHash": "519d0767a3cf75e53726701df27bc8b08882f37710caff20c482325da9c680a8",
-    "english": "Israeli army acknowledges captive soldier killed in Gaza by air strike in October 2023\n\nThe Israeli army announced the results of an investigation revealing that the captive soldier Tamir Nimrodi, who was abducted on October 7, 2023, from the Gaza Division headquarters site, was killed as a result of an air strike carried out by the Israeli army on the 9th of the same month.",
-    "by": "n8n"
-  },
-  "w6308": {
-    "sourceHash": "e89266ec004028a79c8f3f19cf2f3b4891624cbb8321376a84e931675865191b",
-    "english": "Lebanese President Joseph Aoun stresses that the Taif Agreement is a red line and calls for prioritizing the logic of the state\n\nLebanese President Joseph Aoun affirmed, following his meeting with Maronite Patriarch Cardinal Bechara Boutros al-Rahi, his openness to dialogue within the framework of constitutional institutions, stressing that the state is diligent in its decisions and not lax. Aoun pointed out that the Lebanese army receives international praise while facing attacks from within, calling for prioritizing the power of logic and affirming that relations with Arab countries are steadfast. He also praised Parliament Speaker Nabih Berri, describing him as a statesman.",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
