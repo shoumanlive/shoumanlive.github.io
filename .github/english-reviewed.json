@@ -299,6 +299,36 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
+  "2026-12-25-1bgfvjk-eacljc-77": {
+    "sourceHash": "c39d9cfc33b1205e9f4cd2237c47dae92c54debc9624cea4f31b5150e5ad3462",
+    "english": "A missile is fired from Iran toward violating ships east of the Strait of Hormuz\n\nLoud explosions were heard east of the Strait of Hormuz following the launch of a missile from Iranian territory toward ships deemed in violation in the area.",
+    "by": "n8n"
+  },
+  "w6592": {
+    "sourceHash": "0a8e1c0814d417d2501897edd67e72890ce2e0f9a656b7bf4fa13e089eb7a206",
+    "english": "Russia criticizes Hungary over its stance on the Christmas truce in Ukraine\n\nIn a statement regarding the attacks that preceded the entry into force of the Christmas truce in Ukraine, the Russian embassy in Budapest accused the Hungarian Foreign Ministry of bias.",
+    "by": "n8n"
+  },
+  "w6589": {
+    "sourceHash": "5fdf223a146fcf8410f5511821c150e6023af6bc8d64f49fdd1e1892f382f405",
+    "english": "Israeli tanks open heavy fire in the Al-Qarara area south of the city of Khan Younis in the Gaza Strip",
+    "by": "n8n"
+  },
+  "w6587": {
+    "sourceHash": "e81d7087e25c7eddb281a3518bc73965b8791b54d4587966f35a6cf0abdb5f4c",
+    "english": "The Iranian ambassador in Baghdad considers US strikes in Dhi Qar Governorate a violation of Iraq's sovereignty\n\nThe Iranian ambassador in Baghdad affirmed that the strikes carried out by the United States in Dhi Qar Governorate are a flagrant violation of the sovereignty of the Iraqi state.",
+    "by": "n8n"
+  },
+  "w6541": {
+    "sourceHash": "f93ffcff28d0c756c73ede30ff85ac44c59102bf75e1d676e8e0d6de7bc127bc",
+    "english": "Lebanese President Joseph Aoun affirms that the Taif Agreement is a red line and there is no stepping back from government decisions\n\nLebanese President Joseph Aoun stressed adherence to the Taif Agreement as a red line, affirming that there is no stepping back from the decisions taken by the government.",
+    "by": "n8n"
+  },
+  "w6513": {
+    "sourceHash": "16997981702e8e260822647063057bc546a32539ca8dadc5d5e69f5db8afeb32",
+    "english": "Settlers burn 5 Palestinian vehicles in the village of Majdal Bani Fadil south of Nablus in the West Bank\n\nSettlers burned the vehicles and sprayed racist slogans on the walls of houses in the village after storming it.",
+    "by": "n8n"
+  },
   "2026-12-25-t8n66u-pnbvq0-186": {
     "sourceHash": "98e5e455248471913e51a9e6e8aa5c6af423065aebb9564285eb81248a68bb90",
     "english": "Israeli government continues field control policy and attacks on Lebanon, and Eisenkot proposes conditional withdrawals\n\nIsraeli Prime Minister Gadi Eisenkot put forward a proposal involving withdrawal from certain security zones in exchange for security agreements that guarantee Israel freedom of military action, as the government continues its approach of field control and ongoing attacks on Lebanon.",
@@ -372,6 +402,11 @@
   "x-2136445504821281073": {
     "sourceHash": "1046282b321602bc3178d3665837eadefae0fb6294044a6625765adc98c5f23d",
     "english": "Merry Christmas to everyone.",
+    "by": "n8n"
+  },
+  "2026-12-25-1yduk7t-c0uk7n-208": {
+    "sourceHash": "c956f9866894d6af4175c418c24e323cc41fea40fd622e61d4b2136c40223e40",
+    "english": "An airstrike targets a fuel ship in the port of Ras Issa in Yemen's Hodeidah Governorate\n\nReports indicated that an airstrike targeted a ship attempting to unload a fuel shipment for the Houthis in the port of Ras Issa in Al-Salif District in Hodeidah Governorate today.",
     "by": "n8n"
   },
   "2026-12-25-14v4lym-1sp7zx0-500": {
@@ -1007,11 +1042,6 @@
   "w6341": {
     "sourceHash": "488f87da8c40a9b88fcda1788cc329846256fed262cc5105845d806e3ec73931",
     "english": "Cyberattack causes data leak of 300,000 people in Japan\n\nJapanese media reported that a cyberattack led to the leakage of personal data of about 300,000 individuals.",
-    "by": "n8n"
-  },
-  "2026-12-25-14407df-1d35ks9-72": {
-    "sourceHash": "0bbb0f6db414edc46acd81ff35136de594c78e99248ba86f50f5d02fafc3ad59",
-    "english": "One citizen was martyred and 10 others were wounded in a Saudi-led coalition airstrike on Ras Issa port in Yemen's Hudaydah\n\nReports indicated that three of the injuries were described as critical following the raids targeting the port.",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
