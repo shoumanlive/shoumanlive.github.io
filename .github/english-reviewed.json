@@ -299,6 +299,21 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
+  "2026-12-25-1v9v6ou-10j7mjg-202": {
+    "sourceHash": "241bbb6187756122705d7690a0413d6c172950bc9f0f9e2316fc4d638870ec8e",
+    "english": "Houthis announce targeting oil facilities in Saudi Arabia's Yanbu\n\nThis announcement refocused attention on Yanbu's economic importance and its status among cities under international scrutiny because of its role in the energy sector.",
+    "by": "n8n"
+  },
+  "2026-12-25-100r3g1-1pzbenb-121": {
+    "sourceHash": "2fe4abaca37545dbf11ce7655420853d329bd3f405f6dc245fb9931e9609011c",
+    "english": "Israeli army demolishes homes in Gaza and targets Khan Younis\n\nThe Israeli army demolished residential houses in eastern Gaza City and the northern sector on Friday, and its machines opened heavy fire toward the center of Khan Younis in the southern sector.",
+    "by": "n8n"
+  },
+  "2026-12-25-z7j976-151jdae-47": {
+    "sourceHash": "f3def62f66e81f36bd6865acf77f6c8fb8ca84716cd6f9e756357c202eab54ad",
+    "english": "Israeli army launches air strike on Wadi Zaqbain in southern Lebanon",
+    "by": "n8n"
+  },
   "w6200": {
     "sourceHash": "21c53c8bcfc6cc5352c5a3db3064784709a9c2e9a199581e58b45ee125ff9593",
     "english": "Three Palestinians killed and injured in scattered Israeli army bombing of Gaza Strip\n\nField reports said 22 Palestinians, including five children, were killed by cold and storms since the start of winter in Gaza, with more than 400,000 displaced people in flood‑threatened locations. Hospitals in the Strip, including Al‑Aqsa Martyrs Hospital and Al‑Rantisi Hospital, reported a sharp decline in operational capacity because of fuel shortages and limited resources, amid reports of a reduction in the number of aid trucks arriving.\n\nIn the West Bank, the Israeli army carried out a wide‑scale arrest campaign that included an elderly woman and a child, coinciding with the demolition of a house in Hebron and injuries in Beira. Hamas leader Naeem, in a letter to the Pope, called for an international move to protect holy sites and stop the killing in Palestine. Separately, the Palestinian finance minister said international support for the Authority’s treasury fell to $500 million in 2026, down from $800 million the previous year.",
@@ -982,56 +997,6 @@
   "w5980": {
     "sourceHash": "5e874db03ff0d39ebd69b4b2b0e217942d365bcdd9193fb7d5e8929803e11ed0",
     "english": "Intense fighting on the outskirts of Taiz as Yemeni government forces say they have retaken areas around Qat al‑Arus",
-    "by": "n8n"
-  },
-  "2026-12-24-1nat92z-hner2p-157": {
-    "sourceHash": "94b14ea5e8d63d1a442bb3443e7c9a196a47b1a80f22e4d347445840061b8ca1",
-    "english": "US President Donald Trump downplays effectiveness of Iranian drones containing Nvidia chips\n\nHe made the comment in response to a New York Times report that found Nvidia‑made chips inside Iranian drones, saying the chips are not high‑quality because they do not cause significant damage.",
-    "by": "n8n"
-  },
-  "2026-12-24-13n71sb-412ppb-188": {
-    "sourceHash": "2437d95ab5e8fb2ef7eebdcdf65a0336767a14368702f17ff8306c6a1986af09",
-    "english": "US President Donald Trump comments on reports of Nvidia chips in Iranian drones\n\nTrump said the chips are not highly efficient and do not cause much damage, following a New York Times disclosure of the chips being found inside some Iranian drones.",
-    "by": "n8n"
-  },
-  "2026-12-24-11qlsqj-18try8j-104": {
-    "sourceHash": "7288530c126afe3d5a29719698be0763b8bb1f58cd20457eb35e0e1d2cf84c49",
-    "english": "US President Donald Trump says he hopes ceasefire in Ukraine will not be broken\n\nHe made the comment in response to a question about possible consequences if the ceasefire agreement were breached.",
-    "by": "n8n"
-  },
-  "2026-12-24-1wvaaxt-1kn9lfb-232": {
-    "sourceHash": "881b33506290a5bb666f559a7e94a718ae4519b7770ee85b1f6b892e133463bb",
-    "english": "Iranian Revolutionary Guard threatens to halt oil and gas production in the region if air attacks on Iran resume\n\nThe Revolutionary Guard said that resuming air strikes against Iran would halt production of 25 million barrels of oil and two billion cubic metres of gas per day in the region, adding that oil and gas output across the entire Middle East could be paralyzed for two to three years.",
-    "by": "n8n"
-  },
-  "w5965": {
-    "sourceHash": "284b28e7e70b4eef8ca3ca594dead7e5594803c6dc98c11c5445555491894ae3",
-    "english": "US President Donald Trump says he will decide on possible military operations in Cuba within weeks\n\nThe newspaper Le Monde reported that Trump said in statements during a phone call on Christmas Eve that he does not expect any military intervention against Cuba before the end of the current year, contrary to earlier media reports that his administration was studying a nearer timetable.",
-    "by": "n8n"
-  },
-  "w5940": {
-    "sourceHash": "f2ca14967efdb1d2afae1acdfbd35978fd38c2f0d85924e9ed7e0b2765271088",
-    "english": "Egypt welcomes Trump's announcement of a temporary ceasefire between Russia and Ukraine",
-    "by": "n8n"
-  },
-  "2026-12-24-1cc490a-1unz4rs-296": {
-    "sourceHash": "823aea7f7efec26e93065a8bff55c4a7bddd17fb01d833767fb56e2b05e13ecf",
-    "english": "Israeli Prime Minister Gadi Eisenkot gives US President Donald Trump a stone from Gaza's Jabalia\n\nEisenkot presented Trump with a stone from the Jabalia area in Gaza, where his son Gal was killed in 2023, and adorned the stone with an olive tree made from parts of rockets claimed to have been launched by Hamas, together with a bottle of olive oil from the Megdal settlement.",
-    "by": "n8n"
-  },
-  "w5970": {
-    "sourceHash": "3de3331aeda68fe52616a2a9368a6fe723acba8a1c767226c4999956132f16e0",
-    "english": "Russian President Vladimir Putin says both sides are observing the ceasefire on its first day\n\nPutin said, citing the defence ministry and chief of staff, that Russian territory has not seen artillery, missile or air strikes, noting that the minor violations recorded have no substantive impact at this stage.",
-    "by": "n8n"
-  },
-  "w5963": {
-    "sourceHash": "4c14b6f3da238f58d9a23da52b8e2b7faee1e2700e93ba7dd33b78cedfa68d39",
-    "english": "US Treasury Secretary Scott Pace claims the operation \"Epic Fury\" sank the entire Iranian navy\n\nPace said the operation resulted in the sinking of the whole Iranian navy, while also confirming that the Strait of Hormuz remains open to international shipping.",
-    "by": "n8n"
-  },
-  "w5964": {
-    "sourceHash": "4188c640a9278c4b24fafaa1632a4cbad8c7ec186550f3ef22367bbdbbd646fd",
-    "english": "Christians in Gaza celebrate Christmas Eve amid ongoing war\n\nThe Latin Holy Family Church in Gaza lit up Christmas decorations and a holiday tree, as Christians gathered to mark Christmas Eve and pray for peace and security next year, while the Israeli army's military escalation in the strip continues.",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
