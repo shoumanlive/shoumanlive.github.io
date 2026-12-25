@@ -299,6 +299,26 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
+  "2026-12-25-7sw9ql-1i1nid3-22": {
+    "sourceHash": "c7aa84a0321fb3f637d094bac27222c9351ea5c17176618f85df920c705b2418",
+    "english": "Explosions heard in the Strait of Hormuz\n\nReports indicated that explosions took place in the Strait of Hormuz area, with no additional details available yet regarding the nature of the incident or the affected parties.",
+    "by": "n8n"
+  },
+  "w6374": {
+    "sourceHash": "6d2939d32c755e7088b6f98123f2347302ab959346700fbae64727e4e121cb05",
+    "english": "Russia affirms its commitment to truce terms in its military operation zone despite Ukrainian violations\n\nKremlin spokesperson Dmitry Peskov affirmed that Russia intends to continue fulfilling the terms of the truce in the special military operation zone, despite violations recorded by Moscow on the part of Ukrainian forces.",
+    "by": "n8n"
+  },
+  "w6375": {
+    "sourceHash": "91e5e10f956d04b962ba9c20647fb8062371944ff7e38c8f15cb5f728f4ea28e",
+    "english": "US President Donald Trump intends to sign legislation tightening restrictions on AI chip exports to China\n\nThe legislative package approved by the US Congress includes expanding oversight on the export of advanced chips, requiring exporters to verify the destination of shipments and report any attempts to divert their course. This step comes at a time when Washington is seeking to push its allies in the Netherlands and Japan to tighten restrictions on the sale of chip manufacturing equipment to China, despite the two countries' agreement to extend the trade truce until July 10, 2027, as a US official affirmed that export controls fall outside the scope of this truce.",
+    "by": "n8n"
+  },
+  "w6373": {
+    "sourceHash": "43e0cce7a07a54c671c1eb46289eb7e6727080a2e3a943cff7122e75697b8405",
+    "english": "The Israeli army and Shin Bet announce the destruction of weapon manufacturing sites in the northern Gaza Strip\n\nThe Israeli army and the Shin Bet general security service announced the destruction of two rocket and explosive device manufacturing sites in the Daraj and Tuffah areas, in addition to a weapons warehouse in Jabalia in the northern Gaza Strip, claiming they belong to the military wing of the Hamas movement.",
+    "by": "n8n"
+  },
   "w6357": {
     "sourceHash": "529ef8fd564a4f846641880ea0cb56fb89e60586932157eb14c62f94d43a7a5c",
     "english": "Widespread anger after an image circulates of Israeli border police officers taking a selfie with an unconscious Palestinian woman\n\nCriticism of Israeli border police has renewed following the spread of a photo showing officers taking a selfie with a Palestinian woman who appeared to be unconscious, which has brought renewed attention to abusive practices documented and published on social media platforms.",
@@ -1017,16 +1037,6 @@
   "w6146": {
     "sourceHash": "f723f32091d401f755d97d073e0d758f6d42de33b3d732498801e164c2cf2d94",
     "english": "Media reports suggest Kyiv may exploit Christmas ceasefire\n\nPress reports indicated speculation that Kyiv authorities could use the Christmas ceasefire period for military purposes.",
-    "by": "n8n"
-  },
-  "2026-12-25-12e0gev-646qcb-175": {
-    "sourceHash": "794978bdade7a63b6243387e2bed94e245c3c476f3f0714c3198beaaad57014a",
-    "english": "Israeli forces arrest eight Palestinians during raid on Bal‘a east of Tulkarm\n\nThe detainees are: Hani Jamal, Anwar Amir, Hani al-Zar‘i, Nasser Abu Diya, Hussein Yaqub, Ali Yaqub, Bahaa Abu Sitta, and the young man Hamouda Abu Sitta.",
-    "by": "n8n"
-  },
-  "2026-12-25-1ot9q8k-aepjpq-123": {
-    "sourceHash": "49ed279ca647a70ea954e63df2818e22dc8d6a794eaae7f5a0a6d86715cd3b26",
-    "english": "Reports say Israel uneasy after brief meeting between US President Donald Trump and Israeli Prime Minister Gadi Eisenkot\n\nMedia reports said the short meeting between US President Donald Trump and Israeli Prime Minister Gadi Eisenkot raised concerns among circles in Israel, describing the encounter as bearing negative signals.",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
