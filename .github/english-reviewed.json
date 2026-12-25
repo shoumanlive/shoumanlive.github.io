@@ -299,6 +299,31 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
+  "2026-12-25-1lzj61j-meilb7-263": {
+    "sourceHash": "de608a0210168d976c4147f4d8c451c16ba4aa188cb5d591071b3339cb0d0ca5",
+    "english": "38 Palestinians martyred in Israeli army attacks across the Gaza Strip over 5 days\n\nReports indicated that 38 Palestinians, including four women and two children, were martyred as a result of attacks launched by the Israeli army in various parts of the Gaza Strip over the past five days, amid the continued violation of the ceasefire agreement by the Israeli government and threats to launch further attacks.",
+    "by": "n8n"
+  },
+  "2026-12-25-fsou6d-19kdfv7-204": {
+    "sourceHash": "38fc69efc63abca34bc2de55e0a297a79622ad18a2f0866aea7550ea69a35f3e",
+    "english": "The coalition intercepts and destroys a drone launched by the Houthi group toward the Riyadh region in Saudi Arabia",
+    "by": "n8n"
+  },
+  "w6228": {
+    "sourceHash": "b03c3bc245c8e637ae05c5fbbd0476d56809bb81eccd78014aab26ddfb675f65",
+    "english": "Sudanese army commander Abdel Fattah al-Burhan issues a decree changing the army's name to the \"People's Armed Forces\"\n\nSudanese army commander Abdel Fattah al-Burhan issued a constitutional decree changing the name of the military institution from the \"Armed Forces\" to the \"People's Armed Forces,\" a designation that was used during the era of former President Jaafar Nimeiri. This step comes amid the ongoing war in the country, amid questions about the political motives behind this decision, its timing, and its relationship to the independence of military decision-making.",
+    "by": "n8n"
+  },
+  "w6225": {
+    "sourceHash": "d1bbdb434d6f398c8caef69d807e8b5d84a3cb49ca085e04f6734cf14f31b6b0",
+    "english": "Sanaa forces enter the areas of Siyah, Mashraah, and Hadnan south of the Yemeni city of Taiz",
+    "by": "n8n"
+  },
+  "w6226": {
+    "sourceHash": "5cb5e3f1498aa3b8e50b37c3ac66abc2115cd15147779fa743e5ba3fa7acf79e",
+    "english": "The Israeli army acknowledges the likely martyrdom of one of its captives in Gaza in a 2023 airstrike\n\nThe Israeli army acknowledged that one of its captives held in the Gaza Strip was likely martyred as a result of an airstrike launched by the Israeli army on October 9, 2023.",
+    "by": "n8n"
+  },
   "2026-12-25-lg6b1d-10zkktd-72": {
     "sourceHash": "57f5999c15e39b09c36eab0be58e528a086fb7a5f8227b89d386e4699fff4d04",
     "english": "Yemeni armed forces announce targeting the Saudi capital Riyadh with a drone",
@@ -997,31 +1022,6 @@
   "w5874": {
     "sourceHash": "af9f55161519db2584930a469c0c41db8200378dfecdddf23af1b3a0c60dfba3",
     "english": "Explosion hits two trucks in Jurf al-Sakhra, Babil province\n\nThe Iraqi armed forces reported an explosion involving two Toyota Hilux trucks in an area under the responsibility of the 72nd Brigade of the Border Guard in Jurf al-Sakhra, noting that the cause of the blast remains unknown.",
-    "by": "n8n"
-  },
-  "2026-12-24-1fpjthc-1sk3m8y-99": {
-    "sourceHash": "b4fd30fa2095319f5a7cff30caf212b92fae906b5a357bd3edee56d46718693d",
-    "english": "Two drones target Houthi sites in Taba al‑Salal east of Taiz, Yemen\n\nReports said heavy shelling hit the area, followed by secondary explosions believed to be from a weapons depot, and fires remain burning at the site.",
-    "by": "n8n"
-  },
-  "w6005": {
-    "sourceHash": "d8c8da0efa6550314dcc934d9ea1f992720ace73df3e26acb31ff810eb1e4b10",
-    "english": "Gunfire heard and masked gunmen appear at event attended by Knesset member Ahmad al‑Tibi\n\nReports said gunfire was fired into the air by masked gunmen during a public activity in which Knesset member for the United Arab List Ahmad al‑Tibi participated, with no reports of injuries.",
-    "by": "n8n"
-  },
-  "w6001": {
-    "sourceHash": "ab5c33f615b7e8463d4436719915d96de9a954c1e4b0886386c6f520210feb6b",
-    "english": "Israel seizes cryptocurrency wallets linked to Iran\n\nIsraeli authorities said Thursday they seized 53 crypto wallets worth $6 million, claiming they were connected to the Iranian Revolutionary Guard, Lebanon's Hezbollah and Gaza's Hamas movement.",
-    "by": "n8n"
-  },
-  "w6003": {
-    "sourceHash": "8b224fcc18874e2e7a23544675fb9162573a12fd88622e846e34de12421f88b6",
-    "english": "US President Donald Trump agrees to bill restricting China's access to AI chips\n\nPresident Donald Trump said he will sign a congressional bill that imposes limits on China's access to advanced US chip technology, noting he is doing so reluctantly. The decision is part of the administration's push to tighten control over sensitive technology exports, with further decisions on possible military moves in Cuba expected in the coming weeks.",
-    "by": "n8n"
-  },
-  "w6000": {
-    "sourceHash": "d87b862424382e0117251e64f44570c8973ec1f4865437633a36ebd285491640",
-    "english": "Iranian Revolutionary Guard criticises US policy toward Tehran\n\nThe Revolutionary Guard addressed the American public, questioning why US political leaders refuse what it called the legitimate conditions Iran proposed to end the war. The Guard claimed Washington's ruling elite relies on what it described as fictitious and exaggerated reports from Israel and is swayed by unrealistic expectations from Iranian actors abroad, deeming the US gamble on triggering economic crises inside Iran to force surrender a wrong bet.",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
