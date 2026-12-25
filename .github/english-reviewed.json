@@ -299,6 +299,66 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
+  "w6526": {
+    "sourceHash": "b59f08de5dbb7564656ff35e03a7da1540077a759d35826aecd2651109388841",
+    "english": "A Bahraini Royal Court plane lands in the UAE\n\nFlight tracking data reported that a Boeing 767 aircraft belonging to the Bahraini Royal Court landed in the United Arab Emirates at 14:16 UTC.",
+    "by": "n8n"
+  },
+  "w6525": {
+    "sourceHash": "e65595ac40eb2c4fb330c9b01adac38b86fe97d2ff98e895710e2bfbf86ebba1",
+    "english": "Women in the Gaza Strip are denied fertility treatments via embryo transfer due to the destruction of specialized medical centers by the Israeli army",
+    "by": "n8n"
+  },
+  "w6520": {
+    "sourceHash": "f8d2ae5a234809ba3b9dc03b0dfddd9f22aeabe94831566c3c944405d6b3b5f7",
+    "english": "Details emerge of Hamas infiltrating the Israeli General Security Service (Shin Bet) through a double agent\n\nYedioth Ahronoth reported that Hamas successfully recruited a double agent in 2006, who managed to mislead the Shin Bet for two full years before the case was uncovered 20 years later.",
+    "by": "n8n"
+  },
+  "w6521": {
+    "sourceHash": "d7346c6a6b6dc409c84dc3c2d448046842411368def4ec021c078e5bb33918de",
+    "english": "A judge in the Israeli Supreme Court criticizes the Israeli army's inability to prevent settler attacks in the West Bank\n\nAl-Quds Al-Arabi newspaper reported that Israeli Supreme Court judge Dafna Barak-Erez questioned the reasons behind the Israeli army's inability to break up a confrontation involving a group of settlers who seized the homes of the Tubasi family in the West Bank village of Jaloud and set them on fire. The newspaper noted that the judge linked this failure to the settlers' commercial activity on social media platforms, which promotes the prosperity of settlements under the pretext of \"law and order\".",
+    "by": "n8n"
+  },
+  "w6522": {
+    "sourceHash": "f4d76fba049422a6b161309336339dd4376e4947f2d61a7d1d5b0b5e64f1bbb1",
+    "english": "China's central bank warns of risks in the bond market\n\nThe People's Bank of China affirmed that it will closely monitor irrational trading activities by large investors, noting growing market concern following a rally that led to an unprecedented decline in bond yields.",
+    "by": "n8n"
+  },
+  "w6523": {
+    "sourceHash": "0449718aed215983b765512a8fdc9da8be4e0b934cdb0fda8596b9c77a07cc2f",
+    "english": "Finland summons the Russian ambassador after a cruise missile breaches its airspace\n\nFinnish President Alexander Stubb announced that the flying object shot down by a Finnish fighter jet last Wednesday is likely a Russian \"Kh-101\" cruise missile loaded with explosives, while the Finnish Foreign Ministry summoned the Russian ambassador to demand an explanation for the incident.",
+    "by": "n8n"
+  },
+  "w6512": {
+    "sourceHash": "c240ed01e8be5b672185b1555e1877c9f768039e919ed3f4c41a3675a5fb1184",
+    "english": "Transport unions threaten to strike in protest against repeated attacks on Palestinian drivers inside Israel\n\nAreas inside the Green Line are witnessing a rise in repeated attacks against Palestinian drivers since the formation of the government of Israeli Prime Minister Gadi Eisenkot, amid union warnings that the transportation sector will be paralyzed if the strike is carried out.",
+    "by": "n8n"
+  },
+  "w6514": {
+    "sourceHash": "2d80e0a0770dd7130c619bb3c8f214735d9fbdca0bc65212631f87f47da2687c",
+    "english": "Russian President Vladimir Putin states that defense spending ranks third in the Russian budget\n\nPutin emphasized the need to maintain a balance between funding defense and civilian needs in the country.",
+    "by": "n8n"
+  },
+  "w6515": {
+    "sourceHash": "6e55c21aedad1f87b2b433b17c877adedb6e355f2cc626184cdf0b7e18b42ef5",
+    "english": "10 Palestinians, including a pregnant woman, injured by gas canisters fired by the Israeli army in Nablus\n\nThe Palestinian Red Crescent reported that citizens were injured during an incursion by Israeli army forces into the Talaat al-Tur area in the West Bank city of Nablus, where the canisters targeted residents' homes.",
+    "by": "n8n"
+  },
+  "w6516": {
+    "sourceHash": "0889e989673d5db15ac1e5308150c472c35df0e638bd96423316d1e8e60c9efb",
+    "english": "Palestinians perform Friday prayers in Umm al-Fahm in protest against the spread of crime and violence\n\nA number of Palestinians performed Friday prayers at the municipal stadium in the city of Umm al-Fahm inside the Green Line, as part of their protest against rising crime and violence rates in Arab society, demanding effective measures to curb this phenomenon.",
+    "by": "n8n"
+  },
+  "w6517": {
+    "sourceHash": "971092395e61c23ccfaa2eba783da37fb8c0bc1f6cbf589dd83e1bade463c567",
+    "english": "A coalition in the San Francisco Bay Area demands FedEx stop shipping military equipment to the Israeli army\n\nThe Oakland Weapons Embargo Coalition and the Palestinian Youth Movement in the San Francisco Bay Area, USA, demanded that FedEx halt the transport of military shipments destined for the Israeli army via Oakland International Airport.",
+    "by": "n8n"
+  },
+  "w6518": {
+    "sourceHash": "208a8cc685c27b64838109ebf0ac83130c2bfa224e89ceeb5f5176ea6829a97c",
+    "english": "A settler storms the eastern area of the town of Beit Furik, east of Nablus in the West Bank",
+    "by": "n8n"
+  },
   "w6507": {
     "sourceHash": "1e3f99ed550af5d22807f2a3a7139d8fcc3e5e01219addb390c570a2ad577eba",
     "english": "Hezbollah prepares to escalate street protest actions against Lebanese authorities\n\nAsharq Al-Awsat newspaper reported that Hezbollah intends to resume its protest actions with full force in the coming hours, following the end of the Christmas truce, to pressure Lebanese authorities to reverse their decisions referring the Dahr al-Baydar explosives file to the Judicial Council and imposing a ban on its security and military activities. The newspaper noted that the party's leadership informed unofficial intermediaries of its refusal to back down, at a time when the government insists on upholding its decisions, amid fears of a worsening political crisis and the paralysis of the cabinet's work.",
@@ -977,16 +1037,6 @@
   "2026-12-25-141jte5-1z0sylh-313": {
     "sourceHash": "c0b85d168ce0d41f481058046e5bc3093725a6a62cf3666b97a062fd0533ef61",
     "english": "Activists hold a solidarity vigil with Gaza in the city of Aberystwyth, Wales\n\nActivists gathered for a candlelight vigil on the occasion of Christmas, in solidarity with the Gaza Strip and in commemoration of the martyrs who ascended during the ongoing war waged by the Israeli army.",
-    "by": "n8n"
-  },
-  "2026-12-25-12uk68b-1ufu0yr-138": {
-    "sourceHash": "aaa3dd402885d9bef22abe4852adf622057735477e76dd47bbc3bd9900c03106",
-    "english": "US media indicate the possibility of the United States launching an attack on Cuba\n\nUS media reported that the potential attack may come against the backdrop of Cuba possessing reserves of nickel and cobalt, which are essential materials for artificial intelligence infrastructure.",
-    "by": "n8n"
-  },
-  "w6293": {
-    "sourceHash": "2f5b540a6d68663ce415d58356d2b2cbef85ec9a7ba7498cb2d2787873f38044",
-    "english": "Israeli army investigation suggests a captive soldier was killed in Gaza in an airstrike\n\nAn investigation conducted by the Israeli army on Friday indicated the likely death of First Sergeant Tamir Nimrodi during his captivity in the Gaza Strip, as a result of an airstrike launched by the army on the Strip two days after his capture on October 7, 2023. The army stated in a statement that it briefed the soldier's family on the results of the investigation into the circumstances of his death.",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
