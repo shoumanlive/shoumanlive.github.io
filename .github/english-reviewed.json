@@ -299,6 +299,36 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
+  "2026-12-25-1n3jc3s-1dpl7qa-34": {
+    "sourceHash": "66bff026325e38cb5af0ccc76de35c0cadd4ce8f25da29f599618baf497b0492",
+    "english": "Emirati ports targeted by booby-trapped drones",
+    "by": "n8n"
+  },
+  "w6761": {
+    "sourceHash": "a0577a28588602f35542f265a77a38df97b764f131aba1e137864d21d007cf66",
+    "english": "Military assessments in Israel indicate Hezbollah rebuilt its capabilities within six months\n\nMedia reports citing a senior officer in the Israeli army's Northern Command stated that estimates indicate Hezbollah has rebuilt many of the capabilities it lost as a result of the attacks, pointing out that Israel needs another two to three years to be able to defend against the party's FPV drones.",
+    "by": "n8n"
+  },
+  "w6758": {
+    "sourceHash": "5b660553850b78100b5800366dc152e7f37aa9e155a78a2ea606d76bf5cdf6ad",
+    "english": "US military: Russia and Ukraine halt major long-range attacks as part of Christmas truce\n\nReporting from the US European Command stated that the truce led to a rare quiet in Ukrainian cities, despite recorded battlefield clashes and drone attacks near the front line.",
+    "by": "n8n"
+  },
+  "w6754": {
+    "sourceHash": "499095f4d790831e8030b43b9a987f3e2e11ba54c653760ac5d5c4e0c6af4212",
+    "english": "Two injuries in a fire in displaced persons' tents in the Palestinian city of Rafah\n\nRafah's Civil Defense stated that its crews are dealing with a fire that broke out in displaced persons' tents near the Culture and Free Thought Center in the Mawasi area of Khan Younis in the Gaza Strip to bring it under control, noting that the fire resulted in two injuries in moderate condition.",
+    "by": "n8n"
+  },
+  "w6755": {
+    "sourceHash": "56ba0b0b9a6276ee50330613330d78eb35ecf371785ec91ce8951db112893052",
+    "english": "Young man arrested in Baqa al-Gharbiye in Israel on charges of threatening a female Knesset member\n\nReports stated that Israeli police arrested a young man from the city of Baqa al-Gharbiye inside Israel on suspicion of issuing threats to Knesset member Sumaya Bashir, who belongs to the Democrats party.",
+    "by": "n8n"
+  },
+  "w6757": {
+    "sourceHash": "fcc6ba77140c12f18160484f0fa6d4a6bc19f04ddf55df7421f6eb3010eab614",
+    "english": "Warning in Israel of a political assassination due to internal political escalation\n\nA high-ranking figure from the ruling coalition in Israel warned during a television programme that the country is one step away from another political assassination if the opposition does not take a clear stance on the demonstrations, pointing out that the continuation of the current situation will exact a heavy toll.",
+    "by": "n8n"
+  },
   "2026-12-25-1nj4nt4-xalam6-33": {
     "sourceHash": "5ba7584b6b350fbb6832b778c7feb556b5940cdef0d550c911d1c9ee1469e777",
     "english": "Explosions heard in Kuwait's ports",
@@ -992,31 +1022,6 @@
   "w6521": {
     "sourceHash": "d7346c6a6b6dc409c84dc3c2d448046842411368def4ec021c078e5bb33918de",
     "english": "A judge in the Israeli Supreme Court criticizes the Israeli army's inability to prevent settler attacks in the West Bank\n\nAl-Quds Al-Arabi newspaper reported that Israeli Supreme Court judge Dafna Barak-Erez questioned the reasons behind the Israeli army's inability to break up a confrontation involving a group of settlers who seized the homes of the Tubasi family in the West Bank village of Jaloud and set them on fire. The newspaper noted that the judge linked this failure to the settlers' commercial activity on social media platforms, which promotes the prosperity of settlements under the pretext of \"law and order\".",
-    "by": "n8n"
-  },
-  "w6522": {
-    "sourceHash": "f4d76fba049422a6b161309336339dd4376e4947f2d61a7d1d5b0b5e64f1bbb1",
-    "english": "China's central bank warns of risks in the bond market\n\nThe People's Bank of China affirmed that it will closely monitor irrational trading activities by large investors, noting growing market concern following a rally that led to an unprecedented decline in bond yields.",
-    "by": "n8n"
-  },
-  "w6523": {
-    "sourceHash": "0449718aed215983b765512a8fdc9da8be4e0b934cdb0fda8596b9c77a07cc2f",
-    "english": "Finland summons the Russian ambassador after a cruise missile breaches its airspace\n\nFinnish President Alexander Stubb announced that the flying object shot down by a Finnish fighter jet last Wednesday is likely a Russian \"Kh-101\" cruise missile loaded with explosives, while the Finnish Foreign Ministry summoned the Russian ambassador to demand an explanation for the incident.",
-    "by": "n8n"
-  },
-  "w6512": {
-    "sourceHash": "c240ed01e8be5b672185b1555e1877c9f768039e919ed3f4c41a3675a5fb1184",
-    "english": "Transport unions threaten to strike in protest against repeated attacks on Palestinian drivers inside Israel\n\nAreas inside the Green Line are witnessing a rise in repeated attacks against Palestinian drivers since the formation of the government of Israeli Prime Minister Gadi Eisenkot, amid union warnings that the transportation sector will be paralyzed if the strike is carried out.",
-    "by": "n8n"
-  },
-  "w6514": {
-    "sourceHash": "2d80e0a0770dd7130c619bb3c8f214735d9fbdca0bc65212631f87f47da2687c",
-    "english": "Russian President Vladimir Putin states that defense spending ranks third in the Russian budget\n\nPutin emphasized the need to maintain a balance between funding defense and civilian needs in the country.",
-    "by": "n8n"
-  },
-  "w6515": {
-    "sourceHash": "6e55c21aedad1f87b2b433b17c877adedb6e355f2cc626184cdf0b7e18b42ef5",
-    "english": "10 Palestinians, including a pregnant woman, injured by gas canisters fired by the Israeli army in Nablus\n\nThe Palestinian Red Crescent reported that citizens were injured during an incursion by Israeli army forces into the Talaat al-Tur area in the West Bank city of Nablus, where the canisters targeted residents' homes.",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
