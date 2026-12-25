@@ -14,3 +14,32 @@ html:root [data-tone=breaking] .hc-tag::before,html:root [data-tone=breaking] .d
 @media(min-width:1001px){html:root main.wrap .cards article.np[data-tone]>a:first-child{grid-template-areas:"tag" "title" "meta";grid-template-rows:auto auto auto}html:root .cards article.np[data-tone] .hc-tag{grid-area:tag;margin:0}}
 html:root .cards article.np[data-tone] h3,html:root :is(#news,#news-videos,#lead) .card[data-tone]:not(:has(img)) h3 button{color:#fff!important;text-shadow:none}
 html:root .cards article.np[data-tone] time,html:root :is(#news,#news-videos,#lead) .card[data-tone]:not(:has(img)) :is(time,p){color:#dbe2ea!important}
+
+/* Compact two-column mobile previews. Keep full stories in the reader. */
+@media (max-width: 700px) {
+  html:root main.wrap .cards article[data-tone]:not(.movie) > a:first-child h3 {
+    display: -webkit-box !important;
+    -webkit-box-orient: vertical !important;
+    -webkit-line-clamp: 3 !important;
+    overflow: hidden !important;
+    max-height: 3lh;
+  }
+  html:root main.wrap .cards article.np[data-tone]:not(.movie) > a:first-child h3 {
+    -webkit-line-clamp: 5 !important;
+    max-height: 5lh;
+  }
+  /* Channel graphics typically place their caption below the photograph. */
+  html:root main.wrap .cards article[data-tone]:not(.movie):not(.np) > a:first-child .thumb {
+    aspect-ratio: 2.8 !important;
+    height: auto !important;
+    min-height: 0 !important;
+    overflow: hidden !important;
+    flex: none;
+  }
+  html:root main.wrap .cards article[data-tone]:not(.movie) > a:first-child .thumb img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover !important;
+    object-position: center top !important;
+  }
+}
