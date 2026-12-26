@@ -299,6 +299,41 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
+  "2026-12-26-1eg9mz8-1fzmvda-125": {
+    "sourceHash": "ab6fd49efc910a6ea0629019869eee109b6a0c296298049e1fe0b4e47adab8bc",
+    "english": "Freed prisoner Shakeeb al-Awiwi martyred in Israeli army shelling in central Gaza City.\n\nFreed prisoner Shakeeb al-Awiwi, nicknamed \"Abu Baher\" and originally from the West Bank city of Hebron, who serves as the head of Hamas's West Bank office in the Gaza Strip, was martyred as a result of an Israeli army targeting of the vicinity of the al-Tayaran junction in central Gaza City.",
+    "by": "n8n"
+  },
+  "2026-12-26-1tve5qu-wuoo24-109": {
+    "sourceHash": "648caa9d15145ae550e7c1377c553aaff3e83a94c28aae2aa32dd0a9e3d6e714",
+    "english": "A Palestinian martyred as a result of Israeli aircraft shelling west of Gaza City.\n\nThe body of the martyr arrived at the Al-Shifa Medical Complex following an Israeli aircraft targeting of a citizen in the vicinity of the al-Tayaran junction west of Gaza City.",
+    "by": "n8n"
+  },
+  "2026-12-26-1ll8e38-1v2rtio-155": {
+    "sourceHash": "9317e7994229d5c8e4bcd5f0b64dded8e383d010b1ba35231d6c43bf2f94d942",
+    "english": "Freed prisoner Shakeeb al-Awiwi martyred in an Israeli army drone strike in central Gaza City.\n\nPalestinian sources reported that al-Awiwi, who is from the city of Hebron, served as the head of Hamas's West Bank office in the Gaza Strip, at a time when the Israeli army and the Shin Bet claimed they targeted a prominent Hamas leader in the Gaza Strip.",
+    "by": "n8n"
+  },
+  "w7598": {
+    "sourceHash": "19806fe8d48259556f94e884edc6922ed967787df49a9fee64bcdeb4535f0ba1",
+    "english": "Democrats in the United States pressure the Justice Department to release additional Jeffrey Epstein files.\n\nDemocratic Representative Robert Garcia accused the administration of US President Donald Trump of a clear intention to cover up the files of the late financier, while Deputy Assistant Attorney General Stanley Woodward responded by describing the accusations as extraordinary, pointing to Garcia's limited visits to the ministry's reading room.",
+    "by": "n8n"
+  },
+  "w7593": {
+    "sourceHash": "b2e29ada2dfcb5d1bace21b8e4280d97f3ede1ea9cae69eb002e5d53f8df9b12",
+    "english": "Qalibaf reveals Iran's efforts to exit the state of \"neither war nor peace\"\n\nIranian Parliament Speaker Mohammad Bagher Qalibaf affirmed that Washington and its allies have failed in the confrontation with Iran, revealing a new direction aimed at exiting the state of \"neither war nor peace\" under the guidance of the Supreme Leader.",
+    "by": "n8n"
+  },
+  "w7594": {
+    "sourceHash": "301f5c880266a02123509a522f64384c430f0343ebcdce3c71b4ecb6360a2a9a",
+    "english": "Turkish President Recep Tayyip Erdogan affirmed in Turkey the continued resolute work to achieve complete independence in the field of defense industries.\n\nTurkish President's remarks came on Saturday, amid ongoing efforts to develop domestic military and technical capabilities.",
+    "by": "n8n"
+  },
+  "w7591": {
+    "sourceHash": "e980c2ac24cd87eb339e44150ff6186dcabf9687feeb601ed6f54a63d4270823",
+    "english": "Israel's National Security Minister Itamar Ben-Gvir demands the police chief impose immediate penalties on demonstrators concealing their faces.\n\nThis came in an urgent letter addressed by Ben-Gvir, demanding the punishment of demonstrators who conceal their faces in the town of Tira in the same manner applied in Kfar Kanna, while emphasizing the need to carry out immediate arrests against them.",
+    "by": "n8n"
+  },
   "2026-12-26-aiqbk6-1co3me6-71": {
     "sourceHash": "17593fb6803f60376245601d83b271961508d8992269960b09da2ec1bc9b70d0",
     "english": "Death toll in the Gaza Strip rises to 9 due to ongoing strikes\n\nReports indicated that the death toll in the Gaza Strip rose as a result of ongoing strikes launched by the Israeli army on various areas of the Strip.",
@@ -337,6 +372,11 @@
   "2026-12-26-cgy9n9-17x8h9h-829": {
     "sourceHash": "f22a9ff55374427ed706608aa2d062c605b7bee3e141e5218b758f185d9f01f7",
     "english": "Finnish Air Force Commander Major General Timo Herranen stated that Russia notified Finland in advance of an unidentified object approaching its airspace.\n\nFinnish Air Force Commander Major General Timo Herranen confirmed that Finland raised unnecessary concern regarding Russian missiles downed inside the country, indicating that the regional air traffic control center in St. Petersburg issued a prior warning to the Finnish authorities regarding the approach of the unidentified object.",
+    "by": "n8n"
+  },
+  "w7577": {
+    "sourceHash": "a1d1c6fd0506917a5fcbca3fef8303fcf2f0750ed33122bb04fce6879f3b1fa9",
+    "english": "Traffic blocked on the Jalala bridge with burning tires in Lebanon",
     "by": "n8n"
   },
   "w7558": {
@@ -412,11 +452,6 @@
   "2026-12-26-1nhfes3-19cz9dx-189": {
     "sourceHash": "4b6f6442bf5185e139452a848f40ce8d8bfb483e58518bd0b918b26b6132af3f",
     "english": "A child martyred by Israeli forces fire in the Al-Fakhoura area of Jabalia in the northern Gaza Strip\n\nFootage documented the farewell of a Palestinian child who was martyred by Israeli forces fire in the Al-Fakhoura area of the Jabalia camp in the northern Gaza Strip.",
-    "by": "n8n"
-  },
-  "w7548": {
-    "sourceHash": "076d570fb11443f0617504c2e5759360a93215ec1fe4e1520b5f5a8349ccda2f",
-    "english": "Russia uses North Korean missiles against a power plant in Ukraine\nUkrainian President Volodymyr Zelenskyy said that Russia used North Korean ballistic missiles against a power plant in the Ukrainian capital Kyiv.",
     "by": "n8n"
   },
   "x-2136864035089887713": {
@@ -992,31 +1027,6 @@
   "w7320": {
     "sourceHash": "436199c9c7afba8de9ea5fede98f7689e8d7627de024637ab578fd322615de25",
     "english": "Eisenkot granted Hamas a deadline until next April as a final date to disarm and threatened to resume the war\n\nGaza Strip",
-    "by": "n8n"
-  },
-  "w7307": {
-    "sourceHash": "53d1fec0a35707ddfe63693cf2acb800d104f4bbbc372ac533a80011dcdf3952",
-    "english": "The Coordination Framework in Iraq calls for an urgent meeting in the capital, Baghdad\n\nLeaders of the Coordination Framework called for holding an emergency meeting in Baghdad to discuss current political and security developments.",
-    "by": "n8n"
-  },
-  "w7303": {
-    "sourceHash": "6f324466341adc78a88ae34a040e68588d7e0ede0ef4092868166c2b9046aa80",
-    "english": "The four presidencies in Iraq discussed pending files between Baghdad and Erbil and ways to reach understandings\n\nThis came during a meeting held by the four presidencies to discuss contentious issues and work on finding mechanisms for consensus between the federal government and the Kurdistan Regional Government.",
-    "by": "n8n"
-  },
-  "2026-12-26-d63ti1-1djh9w5-1246": {
-    "sourceHash": "5e8c5e16f23b7fcdc189d2174f07874fa9698c5cd45c62ed44b6b8ae042bc276",
-    "english": "Iraqi Hezbollah Brigades call on residents in the vicinity of the US embassy in Baghdad to stay away from it.\n\nThe Iraqi Hezbollah Brigades called on residents in the vicinity of the US embassy in Baghdad to stay away from it by a distance of no less than 250 meters starting from six o'clock this evening, against the backdrop of what it described as the Iraqi authorities' detention of elements in the faction. The brigades also threatened to take measures against a bank and companies affiliated with Prime Minister Ali Al-Zaidi, demanding depositors withdraw their money and employees leave their jobs within 3 days. For its part, the Iraqi Ministry of Defense affirmed that it will firmly confront any threat to Iraq's security and the safety of its citizens, stressing its commitment to protect vital facilities and interests.",
-    "by": "n8n"
-  },
-  "2026-12-26-1kmds13-10lharp-273": {
-    "sourceHash": "21a197661f2f597831740922814aa95689bc88281529f5779780ecef87acc485",
-    "english": "US ambassador to Israel Mike Huckabee calls for targeting American youth to promote Zionism.\n\nThe US ambassador to Israel, Mike Huckabee, called on supporters of Israel to focus on targeting the youth category in the United States, with the aim of turning them into supporters of Zionism, using the phrase \"hook them while they're young\".",
-    "by": "n8n"
-  },
-  "2026-12-26-e5jpp0-1o6cl50-97": {
-    "sourceHash": "d73f5758772bbf29ad79c7d5251f322d33253fcbc679dd4fd06316b25f07fddf",
-    "english": "A Palestinian is martyred by Israeli army gunfire in the Al-Fakhora area of Jabalia town in the northern Gaza Strip.\n\nThe body of the martyr from the Abu Omeira family arrived at the hospital after he was wounded by Israeli army forces' gunfire in the aforementioned area.",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
