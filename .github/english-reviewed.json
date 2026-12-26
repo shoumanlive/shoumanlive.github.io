@@ -299,6 +299,31 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
+  "2026-12-26-1uir8w-2pge4k-159": {
+    "sourceHash": "3f1365b3f63b761086e70c5364ee09226b230dbcc2fdb1e4b78d41bc557e3605",
+    "english": "Houthi group forces take control of sites in the Yemeni city of Taiz\n\nForces of the Houthi group announced their control of Wadi Sala and the neighborhoods of Al-Najd and Al-Sharaf, in addition to the Sala center and station in the city of Taiz, noting that their forces coming from the Hasanat area joined forces stationed in Wadi Sala and Al-Silal.",
+    "by": "n8n"
+  },
+  "2026-12-26-gv495n-o98gv3-78": {
+    "sourceHash": "9fa36b92d8597833ef2608ee475b64fc901d0d4da6039eaf1da2303e765f979e",
+    "english": "Protest marches take place in Lebanese regions rejecting the Lebanese authority's decisions\n\nSeveral regions in Lebanon witnessed crowds of supporters of the Islamic Resistance taking to the streets to express their protest against decisions taken by the Lebanese authority.",
+    "by": "n8n"
+  },
+  "w7138": {
+    "sourceHash": "2507330daaf33e66ac652e0f45fe894098cfd229f380a009d37e7ac4f05e840e",
+    "english": "Indonesia denies having plans to buy the S-400 air defense system from Turkey\n\nThis came in an official statement reported by Reuters, where the Indonesian authorities confirmed the inaccuracy of reports speaking of their intention to complete this deal.",
+    "by": "n8n"
+  },
+  "w7139": {
+    "sourceHash": "0f5d336ca0cdd228c35c8f4b5101fec9dca4ac0c076f9dd21a90014313e40177",
+    "english": "The GCC calls on Iraq to take decisive measures to stop attacks against Kuwait\n\nIn a statement, the council called on the Iraqi government to take decisive and concrete steps to ensure the cessation of all violations and attacks targeting the State of Kuwait.",
+    "by": "n8n"
+  },
+  "w7141": {
+    "sourceHash": "470cb6c2a196befb06f459abac6ae0d84dd1695a1e8068e96635ac025c07bb23",
+    "english": "Algerian commentator Hafeez Derradji responds to statements by the Israeli foreign minister regarding Algeria\n\nAlgerian commentator Hafeez Derradji affirmed that Algeria is not an arena for settling regional scores or a pawn in alliances, stressing that his country determines its relations and chooses its partners of its own will without asking permission from anyone, in response to the Israeli foreign minister's claims that Algeria has become an Iranian zone of influence.",
+    "by": "n8n"
+  },
   "2026-12-26-zpf6s8-mae2bk-80": {
     "sourceHash": "f70e8037d2de611e64a669029d5868210e9de034a4e9421bbb7a1cb4e7b57fd0",
     "english": "Israeli airstrike targets the vicinity of the Engineers Syndicate in the Sheikh Radwan neighborhood of Gaza City\n\nField reports indicated that an airstrike carried out by Israeli warplanes took place near the Engineers Syndicate building in the Sheikh Radwan neighborhood, northwest of Gaza City.",
@@ -554,11 +579,6 @@
     "english": "American academic report calls for tighter oversight of 17 Turkish organizations providing aid to Gaza\n\nA report issued by a program at George Washington University in the US stated that the Turkish organizations in question provide aid to the Gaza Strip, alleging links between them and the Hamas movement, and demanding the imposition of additional restrictions on their donations.",
     "by": "n8n"
   },
-  "w7065": {
-    "sourceHash": "d575336dec8bda440de02fdaa1c3efecbb93abecd50304e1a6279444d58e23ef",
-    "english": "Yemen's Houthi group announces its fighters have advanced into neighborhoods in the center of Taiz city",
-    "by": "n8n"
-  },
   "2026-12-26-x1gny8-1yekwww-186": {
     "sourceHash": "1ec67b51ce0fcd95067ed389d94d3a195177b5e661888c468c88ccb5a9541575",
     "english": "Two Palestinians martyred in an Israeli army bombardment in the northern Gaza Strip\n\nThe two Palestinians were martyred this morning after the Israeli army targeted a group of citizens in Beit Lahiya in the northern Gaza Strip, and their bodies were transferred to Al-Shifa Hospital.",
@@ -582,11 +602,6 @@
   "2026-12-26-1h62x81-j6i95z-126": {
     "sourceHash": "ffe24c73a1dc9310aea953adf56f42795fc7a3fd7c3b1f43d02c561084065403",
     "english": "The number of Christians in the Gaza Strip drops to 537 people since the start of the war\n\nReports indicated that the number of Christians in the Gaza Strip declined from 1,017 people at the start of the war to 537 currently, as a result of continuous bombardment, lack of medicine, and the departure of hundreds of them from the Strip.",
-    "by": "n8n"
-  },
-  "w7059": {
-    "sourceHash": "546d33ab49ab75361d3c2d90e669850f2529b7291ca0e0fe05f08b31f183c9dc",
-    "english": "Yemeni government forces advance into Taiz city and take control of the Al-Damgha and Al-Majaliya neighborhoods\n\nThe forces are advancing towards the Al-Jahmaliya area as part of their field operations within the city.",
     "by": "n8n"
   },
   "w7055": {
@@ -1017,16 +1032,6 @@
   "2026-12-26-19d265d-zo4e3h-222": {
     "sourceHash": "1a3ec1e40ea46be30c14240257ac7e2829be823ed441623131fdb3db88d618ef",
     "english": "US President Donald Trump avoids accusing Moscow over Serbian plant explosions\n\nThe statement comes after reports that U.S. and Western intelligence agencies suspect Russian involvement in the incident, while Moscow denies responsibility for the explosions.",
-    "by": "n8n"
-  },
-  "2026-12-25-10zcuid-hp8yab-124": {
-    "sourceHash": "57ceb7013b689f87670c89381f4a520928f6461d7a38e7107004ae616628165b",
-    "english": "Russian missile strikes resume on Kyiv after 48‑hour ceasefire\n\nRussia has resumed rocket attacks on Ukraine’s capital Kyiv following the end of a 48‑hour truce.",
-    "by": "n8n"
-  },
-  "w6927": {
-    "sourceHash": "42b877f2e163f8517b7df041d71777dca48ad52c363410b383c33764d1a65b58",
-    "english": "Suspected meningitis cases in Gaza rise to four times last year\n\nThe increase occurs amid worsening flood crises and water contamination in the enclave, with infants accounting for the majority of reported cases.",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
