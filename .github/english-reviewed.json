@@ -309,6 +309,26 @@
     "english": "Young men injured during clashes and a settler attack near Ramallah in the West Bank\n\nData indicated that a number of young men were injured during violent clashes and residents confronting an attack launched by dozens of settlers on the outskirts of the village of Abu Falah east of the city of Ramallah.",
     "by": "n8n"
   },
+  "w7454": {
+    "sourceHash": "a52ded576c1b0c98f7af7c7f01f5d05df307f174052c453c8c45fcb9b48ed26e",
+    "english": "Gaza health ministry warns of Israeli attacks' impact on women's reproductive health\n\nDeputy Gaza Health Minister Maher Shamiya reported that attacks by the Israeli army have damaged or destroyed 94% of hospitals, exacerbating the health crisis due to severe shortages of medical supplies, clean water, and nutrition. Shamiya called for urgent international intervention to ensure the safety of childbirth operations, restore health services, and investigate the noticeable rise in miscarriage rates and congenital malformations.",
+    "by": "n8n"
+  },
+  "w7451": {
+    "sourceHash": "367124c2e05b578bde059fa83d646f1be64b67967e214b5fb8c40ed8ce191881",
+    "english": "Saudi-led coalition announces dealing with four vessels smuggling vital materials to Ras Issa port in Yemen",
+    "by": "n8n"
+  },
+  "w7449": {
+    "sourceHash": "705b562e1064a459d3fa26bb0bdd23bdb4fe8a44afc11f3b495d71fc5d32662f",
+    "english": "Two Palestinian martyrs carried in funeral procession in Gaza City following an Israeli drone strike on a house in Al-Shati camp\n\nPalestinians carried the bodies of two martyrs in Gaza City, following an Israeli army drone strike targeting the roof of a house in Al-Shati camp west of the city.",
+    "by": "n8n"
+  },
+  "w7448": {
+    "sourceHash": "356734d0739cccfaad6dbf4af34efe61f06abc0547482077b0ef314479e84b13",
+    "english": "Arab Parliament calls for unified and decisive stance toward Houthi group attacks\n\nArab Parliament Speaker Saad Al-Otaibi called for a unified Arab parliamentary stance toward what he described as grave violations committed by the Houthi group in Yemen and its attacks on Saudi Arabia, stressing the need to hold accountable the parties supporting it. During its second general session, the parliament approved a proposal to include an emergency item condemning these attacks, emphasizing that targeting civilian facilities and threatening energy security represents a threat to Arab national security.",
+    "by": "n8n"
+  },
   "2026-12-26-10zxaq-1et32mo-105": {
     "sourceHash": "3e0118d7b16d3288e6bb4a6cafc38119ff908c0f5dac24fc9168a5e0c3cebb0b",
     "english": "Lebanese justice minister tells Al Jazeera the Judicial Council will soon begin discussing the port explosion file and ruling on responsibilities and immunities",
@@ -997,31 +1017,6 @@
   "w7165": {
     "sourceHash": "632571754aaa1c3956c8355aa4f70daa894918a5bba1463bf539381fc21b7aa9",
     "english": "Protesters block the Rafic Hariri International Airport road in the Lebanese capital Beirut\n\nHezbollah supporters have closed one of the lanes of the road leading to the airport south of Beirut, as part of protest actions rejecting government decisions concerning the party.",
-    "by": "n8n"
-  },
-  "w7167": {
-    "sourceHash": "bf2dc5f3cb5cf47adc4097dd2c1d3dbe29213274a6a4c760c331cdf82367dfa5",
-    "english": "An organizing body for popular movements calls for a sit-in on the airport road in Lebanon next Saturday\n\n1The organizing body for popular movements in Lebanon has called for demonstrations and a sit-in on the airport road on Saturday, December 26, 2026, starting at 12:30 PM, in protest against the authorities' decisions and the positions of the president and prime minister.",
-    "by": "n8n"
-  },
-  "w7169": {
-    "sourceHash": "19fbddf0f42bf2d69a0009954150cfc976541b88e7b152b42230e35a2bd9e649",
-    "english": "Hezbollah supporters close one of the lanes of the Rafic Hariri Airport road in Beirut\n\nField reports indicated that machinery has arrived at the road leading to the airport in the Lebanese capital Beirut, where protesters used dirt to close the lane.",
-    "by": "n8n"
-  },
-  "w7185": {
-    "sourceHash": "404bfc58bbe90ce78e81e6fc195d342a60f185c8eec8db111a03d01bbb03957f",
-    "english": "Sudan's foreign minister calls eastern border attacks a declaration of war while Ethiopia denies\n\nSudan's foreign minister described the attacks witnessed on Sudan's eastern border as a \"declaration of war,\" while Ethiopia denied using its territory to launch any attacks against Sudan.",
-    "by": "n8n"
-  },
-  "2026-12-26-uy6abp-14c3ijb-49": {
-    "sourceHash": "d5738bebf5e8793ce37e1cfd3438431c159fac765e0fa73cf03a825c2a3e0ee7",
-    "english": "Iran's Islamic Revolutionary Guard Corps announces targeting and burning of two ships in the Strait of Hormuz\n\nIran's Islamic Revolutionary Guard Corps navy reported that two oil tankers suffered an explosion this morning following collisions with sea mines west of the Strait of Hormuz.",
-    "by": "n8n"
-  },
-  "2026-12-26-1f9dj4f-1ofj2md-307": {
-    "sourceHash": "39cedc3a1b24d4aa0794a5480cb4f448c047269ab0ab5de3564e302caef96d81",
-    "english": "Demonstrators organize a march in the Japanese city of Kyoto in solidarity with the Gaza Strip\n\nParticipants in the march demanded an end to what they described as the \"genocide\" committed by Israel in the Gaza Strip, and called for boycotting the occupation",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
