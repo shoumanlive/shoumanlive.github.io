@@ -299,9 +299,29 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
+  "2026-12-26-v17cp8-ohruhq-274": {
+    "sourceHash": "701beefe47b0721fe121de556a7dedff95805e238c7b5a7b9f750b49a5a6aec2",
+    "english": "Lebanese authorities suspend all flights in and out of Beirut Airport\nThe decision follows Hezbollah supporters blocking the roads to the airport since Saturday noon, using debris and burning tires, forcing some travelers to walk to the terminal with their luggage.",
+    "by": "n8n"
+  },
+  "2026-12-26-1mewrb0-x6gqm-42": {
+    "sourceHash": "0f562e35e392b8b6638798f256b6144fb81330ae7eaf3cd6314001c7e3240b19",
+    "english": "Additional documentation of the strike site in Lebanon",
+    "by": "n8n"
+  },
+  "w7802": {
+    "sourceHash": "5cabb889a0df053f5fa1b9028475d28426cddb4cef7708939b707ef270bfa518",
+    "english": "Air traffic suspended at Beirut's Rafik Hariri International Airport on Dec. 27\nThe airport authority said the suspension will last from 6 a.m. to 12 p.m. local time due to staff shortages caused by road closures preventing employees from reaching the airport.",
+    "by": "n8n"
+  },
   "2026-12-26-1hr3xdi-jj8ojq-40": {
     "sourceHash": "26f12a33e39540d335db2701b460588e8e5f75463ffc615f46814261f2d7e80a",
     "english": "Saudi‑led coalition launches air raids targeting Yemen’s capital Sana’a",
+    "by": "n8n"
+  },
+  "w7797": {
+    "sourceHash": "1e64058b9f70f827dde60f3168b6c37b6595b6750dfb0bc43105d113994b1eca",
+    "english": "Artillery shelling resumes in Ukraine after two days of calm\nReports say the sound of guns has returned to parts of Ukraine, ending the lull that prevailed during the Christmas ceasefire.",
     "by": "n8n"
   },
   "w7833": {
@@ -382,11 +402,6 @@
   "w7787": {
     "sourceHash": "c5a7e6113f41e6818bf3472b66113c4b2d007b2cdc671cb243029b1ce41fda48",
     "english": "Tunisia sees ongoing political tug‑of‑war and rising challenges to freedoms and rights in 2026\n\nThe political and rights landscape in Tunisia has been marked by continued legal prosecutions targeting political figures, lawyers, journalists and civil‑society activists, amid growing criticism over judicial independence, freedom of expression and the right to organize, alongside political, union and social moves that reflected a climate of tension in the country.",
-    "by": "n8n"
-  },
-  "w7782": {
-    "sourceHash": "30117817285440a21c9dbc11e468031c20feb862ea861e239491f5ff60c110d0",
-    "english": "Five Israeli police officers injured and 10 protesters arrested during protests in Tel Aviv\n\nPolice used water hoses to disperse protesters on the Ayalon Highway in Tel Aviv, after fireworks were set off during the demonstrations.",
     "by": "n8n"
   },
   "w7757": {
@@ -952,86 +967,6 @@
   "w7527": {
     "sourceHash": "297acd701fd000f360cdc66ef159501cf65a0306aea47431abb3e58c48c57433",
     "english": "Protesters begin setting up tents on the airport road in Lebanon in preparation for overnight stay\n\nProtesters in the Lebanese capital Beirut began setting up tents on the airport road in preparation for staying overnight and continuing their actions through the night.",
-    "by": "n8n"
-  },
-  "w7530": {
-    "sourceHash": "bff7e11f6b0d89811752d89f5984f011b8f6a0efe9d39a2ad753e419be2f49ef",
-    "english": "Iraq's National Security Service affirms there is no immunity for anyone who threatens security or cover for anyone who incites chaos\n\nThe Iraqi service stressed that there is no leniency with any attempts to target official institutions in the country.",
-    "by": "n8n"
-  },
-  "2026-12-26-1s2g2rt-qv37xr-162": {
-    "sourceHash": "f21efd12b6fda30562dc7f2fa1959b9fd90b7d6eae468ff5da3c7f39312abd2a",
-    "english": "Explosions heard near Gaza Strip border due to Israeli army operations\n\nReports indicated that residents of communities near the Gaza Strip border may hear explosion sounds during the coming hours, as Israeli forces carry out military operations inside the Gaza Strip.",
-    "by": "n8n"
-  },
-  "2026-12-26-1wor9n7-1q14jqh-139": {
-    "sourceHash": "bb45ec3bf2ec2c733c0418395dbadaf6918e1874607833c0da74e3a39a49c4b0",
-    "english": "Nine Palestinians martyred in the Gaza Strip since dawn today due to separate bombardment and targeting\n\nData indicated the martyrdom of two people in the town of Beit Lahiya, two others in the Al-Shati camp, three people from the Al-Safawi area, in addition to a martyr in the Jabalia camp and another in the Al-Mawasi area of Khan Yunis.",
-    "by": "n8n"
-  },
-  "w7521": {
-    "sourceHash": "e51cd69ee2462d63028e87353d1805d7bd284297b7e68f4ee11fa93eae8769bc",
-    "english": "Jordanian Foreign Ministry condemns Houthi cruise missile attack on Riyadh\n\nThe ministry affirmed in a statement Jordan's absolute solidarity with the Kingdom of Saudi Arabia against all threats to its security and territorial integrity.",
-    "by": "n8n"
-  },
-  "w7519": {
-    "sourceHash": "5e52ea4a3f25645f9b4fd6f2a24ddb838d4d6227abedba337434e6fdd373badf",
-    "english": "Israeli Prime Minister Gadi Eisenkot denies discussing withdrawal from Syria with Trump\n\nIsraeli Prime Minister Gadi Eisenkot confirmed that he did not discuss any withdrawal from Syria with US President Donald Trump, noting that he informed the security establishment of Israel's commitment to the Druze community in Syria.",
-    "by": "n8n"
-  },
-  "w7513": {
-    "sourceHash": "d11adb181595b73e468ec2bf91fb0aa7093d33c0b2940cf40b1b46688a6f3f7c",
-    "english": "Hezbollah cuts off roads leading to Rafic Hariri International Airport in Lebanon in protest against government decisions\n\nAsharq Al-Awsat newspaper reported that Hezbollah supporters blocked all roads leading to the airport using rubble, burning tires, and concrete blocks, causing confusion in traveler movement and forcing them to walk on foot. These actions came after the end of the truce period for the Christmas holiday, in protest against the Lebanese authorities' decisions against the party and the positions of President Joseph Aoun and Prime Minister Nawaf Salam. They were accompanied by security tension in the Khalde area and heavy gunfire before the Lebanese army intervened and security forces deployed.",
-    "by": "n8n"
-  },
-  "w7512": {
-    "sourceHash": "a8c14993dcb345cf8f409bc297572e984a5e6530874ed9250d21739f0415228f",
-    "english": "Kuwait condemns Houthi attacks on Riyadh that resulted in two deaths and injuries\n\nThe Kuwaiti Ministry of Foreign Affairs expressed its strong condemnation and denunciation of the attacks, calling for a firm international stance to halt these assaults.",
-    "by": "n8n"
-  },
-  "w7506": {
-    "sourceHash": "ae931651200e0719014fb92718e3711510d87624c19a2b1a94f9a8fdd45d57a6",
-    "english": "Iranian Foreign Minister Abbas Araghchi expresses to his Iraqi counterpart Fuad Hussein Tehran's concern over recent developments in Iraq\n\nDuring a phone call with the Iraqi Foreign Minister, the Iranian Foreign Minister expressed his country's concern over the situation and ongoing developments on the Iraqi scene.",
-    "by": "n8n"
-  },
-  "w7507": {
-    "sourceHash": "852154217fa77d3beb05f72bea74b8fa51c52c1cebbd43b5ea65c71f4938c9fd",
-    "english": "US warning of funding difficulties the Pentagon may face next spring\nReports indicated that the US Department of Defense may face difficulties in securing funding for its personnel by the spring if the budget approval falters.",
-    "by": "n8n"
-  },
-  "w7508": {
-    "sourceHash": "165ecd4ac68998ded2a9d32ae743406b476b1effeb51b577ad69ec02afcf560a",
-    "english": "Energy facilities in the Ukrainian capital Kyiv suffer damage due to Russian strikes\n\nUkrainian President Volodymyr Zelenskyy announced that a number of energy facilities in the country had suffered damage, following strikes carried out by the Russian armed forces after the end of the Catholic Christmas truce.",
-    "by": "n8n"
-  },
-  "w7503": {
-    "sourceHash": "1b2e2f2e7359004297548c106a6dcb5b1ef899622a32e8f63b184729e58ed172",
-    "english": "Incursions, arrests, settler attacks, and a military order to seize land in the West Bank\n\nVarious areas of the West Bank witnessed incursions by the Israeli army accompanied by an arrest campaign, coinciding with settlers carrying out 22 attacks within 24 hours, in addition to the issuance of a military order to seize about 31 dunums in Tubas governorate.",
-    "by": "n8n"
-  },
-  "2026-12-26-159kwu7-6ai72d-129": {
-    "sourceHash": "6a5ef2b2852e43541a1ad2d0a2cbeab7bdeb76bffb8de09ead70b62b71858352",
-    "english": "Israel confirms Al-Qassam Brigades' narrative regarding the death of a captive soldier in the Gaza Strip\n\nIsraeli media outlets confirmed the narrative of the Ezzedine al-Qassam Brigades, the military wing of the Islamic Resistance Movement (Hamas), acknowledging the death of a captive soldier in the Gaza Strip.",
-    "by": "n8n"
-  },
-  "2026-12-26-d3m1go-lyshia-441": {
-    "sourceHash": "5918d0ed0c35cff4ab14f0bc0dcf441248cfa8835bc0e21f64e3520e61d6331c",
-    "english": "10 Palestinians martyred in the Gaza Strip as a result of attacks launched by the Israeli army.\n\nReports indicated that the martyrs fell in four separate attacks carried out by the Israeli army using artillery shelling and machine-gun fire.",
-    "by": "n8n"
-  },
-  "w7494": {
-    "sourceHash": "e07d6779c44b0e9ec075b0944f32fc884eb4e065c265e643f5c4abbb33df8846",
-    "english": "Tom Barrack: The fate of Iraq is decided by Iraqists and we support its sovereignty\n\nUS Special Envoy Tom Barrack affirmed that the fate of Iraq is a matter for Iraqis themselves to decide, stressing his country's support for Iraq's sovereignty.",
-    "by": "n8n"
-  },
-  "w7500": {
-    "sourceHash": "ebd6a407ba48c2bc08e129ac4ec7a718435b53bf723f063b73dd09b50d46bd03",
-    "english": "Lebanese Justice Minister: Hezbollah is struggling with contradictions in its position on the indictment in the port explosion",
-    "by": "n8n"
-  },
-  "w7491": {
-    "sourceHash": "b4856d350595d27ee28b0fc6aadabe34e7fa8845e470ad4ca7c1be6532fa3833",
-    "english": "Russian Defense Ministry announces targeting of Preobrazhensky Bridge in Zaporizhzhia, Ukraine.\n\nThe ministry explained that its forces carried out a series of precise strikes using Geran attack drones targeting the bridge on December 19, 21, and 23, with the aim of cutting off military supplies to the Kyiv regime forces.",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
