@@ -133,7 +133,7 @@
     if(media){image({photo:media.url,msg:media.related?'':p.msg},box);if(media.related)box.append(el('span','صورة من تغطية الخبر ذاته','news-media-credit'));}
     else if(p.photo)image(p,box);
     // Dec 21, 2026: a video with no picture used to show an empty dark box; fetch its fresh preview frame from the channel post.
-    else if(p.video&&/^\d+$/.test(String(p.msg||'')))image({photo:'https://n8n-150-136-33-164.sslip.io/webhook/site-photo?m='+p.msg,msg:p.msg},box);
+    else if(/^\d+$/.test(String(p.msg||'')))image({photo:'https://n8n-150-136-33-164.sslip.io/webhook/site-photo?m='+p.msg,msg:p.msg},box); // no photo: video still, or a labelled archive picture
     else if(!p.video) return null;
     return box;
   }
@@ -210,6 +210,10 @@
       const figure = el('figure', '', 'reader-source-media');
       image({photo:media?.url || p.photo},figure);
       if(media?.related)figure.append(el('figcaption','صورة من تغطية الخبر ذاته'));
+      body.append(figure);
+    } else if (!p.video && /^\d+$/.test(String(p.msg||''))) {
+      const figure = el('figure', '', 'reader-source-media');
+      image({photo:'https://n8n-150-136-33-164.sslip.io/webhook/site-photo?m='+p.msg,msg:p.msg},figure);
       body.append(figure);
     }
     const id=String(p.msg||p.id||'');
