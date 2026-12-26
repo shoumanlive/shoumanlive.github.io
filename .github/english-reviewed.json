@@ -299,6 +299,21 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
+  "w7852": {
+    "sourceHash": "ce591a37188acf39e99a2e14bc92e1748af02486f4d27af01721faea3ecd3d98",
+    "english": "Lebanese army gives Hezbollah two hours to reopen road to Beirut airport\n\nSources said the Lebanese army told Hezbollah it must reopen the road to Beirut International Airport within a two‑hour deadline, confirming it will force it open with force if the deadline passes without a response.",
+    "by": "n8n"
+  },
+  "w7847": {
+    "sourceHash": "5ed3d837cfb2c138c492668cbaa2d730c72a42a68a587953ee0bf41e331a3a61",
+    "english": "Fire breaks out at Houthi central security camp in al‑Huban, east of Taiz, Yemen",
+    "by": "n8n"
+  },
+  "w7658": {
+    "sourceHash": "cae58fef66d14d6fee4e61638e71a71234786ca94a1736afead56b37c4fa3f66",
+    "english": "Protest launches against Israeli government in Tel Aviv\n\nThe protest rally condemning the government began in Tel Aviv, Israel, amid a heavy deployment of Israeli police at the demonstration site.",
+    "by": "n8n"
+  },
   "2026-12-26-f13o87-1l8r72d-145": {
     "sourceHash": "fe7e692b89de57f82bbaa8bbfe19006d93908573a08f924596b85c57cc3e5f47",
     "english": "King Abdullah II says Jordanians' resolve and unity are the hallmark of the nation's march and its source of strength",
@@ -997,36 +1012,6 @@
   "w7568": {
     "sourceHash": "a98af937a1a70f3ce28787fa1abdc11041ecd25db281481d46289d602801be05",
     "english": "Coalition forces: It has been proven to us that the four ships support the Houthi military effort and operations",
-    "by": "n8n"
-  },
-  "w7570": {
-    "sourceHash": "ada42ba443ff02a36166cb7488c5465f2768ae14fcabee108334718a91754535",
-    "english": "Hezbollah supporters pitch tents on the airport road in Beirut after it was closed for hours",
-    "by": "n8n"
-  },
-  "w7571": {
-    "sourceHash": "baac5b663f24db7ec12644d11e782cb099964bb80b41c564d98372f2b9adb509",
-    "english": "Iranian Foreign Minister Araghchi:\n\nWe offer assistance to de-escalate tension in Iraq",
-    "by": "n8n"
-  },
-  "w7560": {
-    "sourceHash": "e68ed3df612eab59c4321d5ef816d49dc1505599b4e231aecb151bc0e787e9a2",
-    "english": "The expansion of protests called for by opposition leader in Israel Benjamin Netanyahu to include Jerusalem and Haifa\n\nMedia outlets expect the participation of thousands in the demonstrations amid a wide security deployment, while Israeli Prime Minister Gadi Eisenkot prepares to chair a meeting to discuss how to deal with the protests and the risks of escalation",
-    "by": "n8n"
-  },
-  "w7561": {
-    "sourceHash": "df4b1d31b883cff80921c674821a175eb6e6c213e62ddc48fdf0a836190275a3",
-    "english": "Lebanon: A warning of the continuation of protests and advice to reschedule travel if necessary and avoid roads leading to Beirut airport\n\nThe organizing body of the protest movements against the government decisions in Lebanon announced, on Saturday, the continuation of its protests, which include a peaceful sit-in on the Beirut International Airport road. It advised citizens who are not forced to travel to reschedule their flight dates to avoid travel difficulties, and also called on airlines to reconsider their flight times in light of the continued blocking of roads leading to the airport.",
-    "by": "n8n"
-  },
-  "w7563": {
-    "sourceHash": "299c8e972f5e6ba2f2ea1c2ffa02a112fb497751f2626d2496d2d6341ca18f04",
-    "english": "The performance of the military space systems \"Starshield\" deteriorates again in Ukraine\n\nFormer adviser to the Ukrainian Minister of Defense Serhii Sternenko reported that the performance of \"Starshield\" systems, the military version of the \"Starlink\" space communications network, witnessed a new decline in Ukraine, which led to disrupting the calculations of the Ukrainian forces.",
-    "by": "n8n"
-  },
-  "w7554": {
-    "sourceHash": "c3b7622962951b94a3b9ca7f12fc1499db10249ab790a33ea6069c1671449d2f",
-    "english": "The Iranian Foreign Minister affirms the Supreme Leader's adherence to the fatwa banning nuclear weapons\nIranian Foreign Minister Abbas Araghchi said in statements to Uzbek media during his visit to Tashkent that Iranian Supreme Leader Mojtaba Khamenei has not yet changed the religious fatwa issued by his father regarding banning the development or use of nuclear weapons.",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
