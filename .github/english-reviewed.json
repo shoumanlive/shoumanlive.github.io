@@ -299,9 +299,24 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
+  "w7113": {
+    "sourceHash": "c6b8c9337a885ed65f572971da004c69c8f9ce9b53ee5da13329173c9f9712fe",
+    "english": "US President Donald Trump's administration steps up pressure on the Cuban government to weaken it\n\nThe Washington Post reported that Washington continues to exert intensive pressure on Havana, noting that US Secretary of State Marco Rubio believes that ending the communist regime in Cuba will be a cumulative process rather than a single event.",
+    "by": "n8n"
+  },
+  "2026-12-26-mjikvd-1v3ii3p-225": {
+    "sourceHash": "f362a8b0349f4391e9ac66de75b4ac82744e073c8d9ca554ea374ba1260cd511",
+    "english": "The Israeli army announces it has detected balloons crossing from Egypt toward the Gaza Strip in a potential smuggling attempt\n\nThe Israeli army announced that it monitored balloons crossing the border from Egypt toward the Gaza Strip, indicating they may be part of a smuggling attempt, without specifying where they landed.",
+    "by": "n8n"
+  },
   "2026-12-26-12dzf2u-1ep37pm-128": {
     "sourceHash": "967c56e63fdfa9bd09d3f3aa05a7b7196c931b89b7e5ff96b7e63820d83f1953",
     "english": "Continued detention of Palestinian female prisoner Baraa Abu Khadija from Tulkarm in Israeli prisons\n\nPalestinian female prisoner Baraa Abu Khadija, who is eight months pregnant, remains detained in Israeli prisons since August 27, amid harsh detention conditions.",
+    "by": "n8n"
+  },
+  "w7087": {
+    "sourceHash": "ac669fbe20fa7e79bb8d938f46c60d559a2a54d96ffdc7faf1588befd1d075cf",
+    "english": "The Indonesian Ministry of Defense denies plans to purchase the Russian S-400 system from Turkey",
     "by": "n8n"
   },
   "2026-12-26-1rl6kpi-1evq658-106": {
@@ -1002,31 +1017,6 @@
   "w6858": {
     "sourceHash": "4819475a304f32613680141373c09e12ab313e9b3fb74c66fc354d93f9e70a68",
     "english": "Calls for large protests in Israel tomorrow against government policies\n\nActivists called for a central demonstration at 8:30 p.m. tomorrow under the slogan “Save Democracy,” protesting what they described as “government practices” and rising political and security tensions in Israel.",
-    "by": "n8n"
-  },
-  "w6859": {
-    "sourceHash": "1b0825a208313a1c2e1efda610a891c110db0a2232b8039cbc48ff666ff6df46",
-    "english": "Palestinian girl in Nuseirat camp lacks medical equipment for diagnosis\n\nGirl Jana is waiting for a chance to have her health condition diagnosed amid the collapse of the medical system and a shortage of essential equipment in the Gaza Strip.",
-    "by": "n8n"
-  },
-  "w6860": {
-    "sourceHash": "1c8b33bb69e5c0036252346a539361c6be4cdc54a54aa95319c1766496e2b971",
-    "english": "Lawyer Khaled Mahajna warns of severe violations against Palestinian women prisoners in Israel\n\nLawyer Khaled Mahajna said Palestinian women prisoners in Israeli jails face oppressive conditions and deprivation of basic needs, adding they are subjected to ongoing violations of their privacy and human dignity.",
-    "by": "n8n"
-  },
-  "2026-12-25-139rxft-1a39z2v-88": {
-    "sourceHash": "27de682a31c2ebdade25930aed0d03fcacea61b055577693bab75d401b3de170",
-    "english": "Christmas ceasefire ends in Lebanon's capital Beirut and clashes resume in front of the government palace",
-    "by": "n8n"
-  },
-  "2026-12-25-1d06qcf-l3z8bb-44": {
-    "sourceHash": "16600e4da0eb94b664a5219521abd34f8dbd5e81efeb337d895a6eb80f7e62e3",
-    "english": "Israeli army forces storm the village of Anza south of Jenin in the West Bank.\n\nIsraeli army forces deployed sound bombs during the raid on the town.",
-    "by": "n8n"
-  },
-  "w6868": {
-    "sourceHash": "d20fdd1bdb5a3df07db0d88d56b6e1c0463f6752c0eb0a0b5d2ce43dc2507b8a",
-    "english": "Qatar condemns the targeting of the tanker \"Al-Shamal\" and sends a message to the United Nations and the Security Council.\n\nThe Qatari foreign ministry condemned the targeting of the oil tanker \"Al-Shamal\" and sent an official message to the United Nations and the Security Council about the incident.",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
