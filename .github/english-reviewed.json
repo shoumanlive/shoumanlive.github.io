@@ -299,6 +299,21 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
+  "2026-12-26-zpf6s8-mae2bk-80": {
+    "sourceHash": "f70e8037d2de611e64a669029d5868210e9de034a4e9421bbb7a1cb4e7b57fd0",
+    "english": "Israeli airstrike targets the vicinity of the Engineers Syndicate in the Sheikh Radwan neighborhood of Gaza City\n\nField reports indicated that an airstrike carried out by Israeli warplanes took place near the Engineers Syndicate building in the Sheikh Radwan neighborhood, northwest of Gaza City.",
+    "by": "n8n"
+  },
+  "2026-12-26-1y8g3q4-l7lql0-205": {
+    "sourceHash": "28451c2947b306cf416c1037749e53fd04a4878a670199a816a0425767c1389b",
+    "english": "Two Palestinians are martyred and others wounded in Israeli army artillery shelling on Beit Lahia in the northern Gaza Strip\n\nMujahid Rajab Ghaben (19 years old) and Allam Raafat Ghaben (23 years old) were martyred as a result of Israeli army artillery targeting areas in Beit Lahia, and the shelling also resulted in a number of injuries among Palestinians.",
+    "by": "n8n"
+  },
+  "2026-12-26-8bbgqc-10eupjw-82": {
+    "sourceHash": "48c3fde93e44846a1c8dedf8fb7b17750fcf7b908b34dbbc12ece776add2bebc",
+    "english": "Two Palestinians are martyred in an Israeli drone strike targeting a house in the Beach camp west of Gaza City\n\nThis brings the number of Palestinian martyrs in the Gaza Strip since this morning to four martyrs.",
+    "by": "n8n"
+  },
   "2026-12-26-j32bvd-16qut3n-186": {
     "sourceHash": "b97225dd2ed7ca9436dd61e505a135f96f12421ffaa009edbde6e2aff5f9332c",
     "english": "4 Palestinians martyred by Israeli forces' fire in Gaza City and Beit Lahia\n\nSources in Gaza Strip hospitals reported the martyrdom of 4 Palestinians as a result of gunfire by Israeli forces since this morning.",
@@ -307,6 +322,16 @@
   "2026-12-26-1ejfm1v-1tij0w5-339": {
     "sourceHash": "86f9e49f31a6e6eb6c4f5efcdac76f2cd0b5defc1a1900697410ef60ab9f008e",
     "english": "Ukraine's population drops to 21 million according to estimates by a former official\n\nFormer Ukrainian Prosecutor General Yuriy Lutsenko reported that Ukraine's population has dropped to 21 million, after being estimated at about 22 to 25 million last May.",
+    "by": "n8n"
+  },
+  "w7131": {
+    "sourceHash": "afd8551f8e43ad789adfe4d2920cb3454fbd1254aca2f0f956bd1ecd7adf9d35",
+    "english": "Hezbollah issues a statement criticizing the course of judicial investigations into the Beirut port explosion\n\nHezbollah affirmed in a statement issued by its media relations department that the indictment in the Beirut port explosion case revealed selectivity in charging and a violation of the constitution, stressing that the explosion resulted from professional and administrative negligence rather than a deliberate bombing. The party also criticized what it described as the political exploitation of the case and the media incitement directed against it over the past six years, demanding the holding accountable of those who misled public opinion and emphasizing the need for the judiciary to adhere to constitutional standards in prosecuting officials.",
+    "by": "n8n"
+  },
+  "w7132": {
+    "sourceHash": "3df9fdafb96e786727d6bea7b742838b6d81793b3b9fae109bd67ac29d2ebc18",
+    "english": "Iraqi government forces attempt to search headquarters belonging to the Harakat al-Nujaba movement on Palestine Street in the capital, Baghdad.",
     "by": "n8n"
   },
   "2026-12-26-1q76amu-1bywvoe-97": {
@@ -1002,21 +1027,6 @@
   "w6927": {
     "sourceHash": "42b877f2e163f8517b7df041d71777dca48ad52c363410b383c33764d1a65b58",
     "english": "Suspected meningitis cases in Gaza rise to four times last year\n\nThe increase occurs amid worsening flood crises and water contamination in the enclave, with infants accounting for the majority of reported cases.",
-    "by": "n8n"
-  },
-  "2026-12-25-1kbkhix-sp7cm1-187": {
-    "sourceHash": "640a9ce72f840cc203803ca212a4654fcb0936ac10d9fc7cd112aa284d51c287",
-    "english": "Widespread destruction hits residential block in Al‑Fawakhir area of Gaza city\n\nFootage documenting the effects of the strike carried out by the Israeli army on the area shows the extensive damage inflicted on residential buildings in the Al‑Fawakhir area of the Gaza Strip.",
-    "by": "n8n"
-  },
-  "w6933": {
-    "sourceHash": "6cd25e80991debb821993a89b2ce88e10fff9f84b2c39bbaac100ae68ad9fd60",
-    "english": "Tensions flare again with gunfire around the government palace in Beirut\n\nGunfire rang out around the government palace in Beirut as supporters of Hezbollah blocked Salim Salam Street, following a brief lull in the capital during the Christmas holidays.",
-    "by": "n8n"
-  },
-  "w6917": {
-    "sourceHash": "e089781714c246050b115bf821ec6258107428d803f59e246a464601f52aadd6",
-    "english": "Peace Council denies meeting between Jared Kushner and Khalil al-Hayya in Istanbul\n\nThe council denied the accuracy of media reports that claimed a meeting between US special envoy Jared Kushner and Hamas leader Khalil al-Hayya in the Turkish city of Istanbul.",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
