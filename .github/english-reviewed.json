@@ -299,14 +299,24 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
+  "2026-12-25-10zcuid-hp8yab-124": {
+    "sourceHash": "57ceb7013b689f87670c89381f4a520928f6461d7a38e7107004ae616628165b",
+    "english": "Russian missile strikes resume on Kyiv after 48‑hour ceasefire\n\nRussia has resumed rocket attacks on Ukraine’s capital Kyiv following the end of a 48‑hour truce.",
+    "by": "n8n"
+  },
+  "2026-12-25-1kbkhix-sp7cm1-187": {
+    "sourceHash": "640a9ce72f840cc203803ca212a4654fcb0936ac10d9fc7cd112aa284d51c287",
+    "english": "Widespread destruction hits residential block in Al‑Fawakhir area of Gaza city\n\nFootage documenting the effects of the strike carried out by the Israeli army on the area shows the extensive damage inflicted on residential buildings in the Al‑Fawakhir area of the Gaza Strip.",
+    "by": "n8n"
+  },
+  "w6933": {
+    "sourceHash": "6cd25e80991debb821993a89b2ce88e10fff9f84b2c39bbaac100ae68ad9fd60",
+    "english": "Tensions flare again with gunfire around the government palace in Beirut\n\nGunfire rang out around the government palace in Beirut as supporters of Hezbollah blocked Salim Salam Street, following a brief lull in the capital during the Christmas holidays.",
+    "by": "n8n"
+  },
   "w6924": {
     "sourceHash": "ca598efebe0be777cafa98b18ac2e1135cd8760ffc4bb31a14a090aa1e0b21d8",
     "english": "Kiev hit by ballistic missile attack after Christmas ceasefire ends in Ukraine\n\nReports said explosions shook the Ukrainian capital Kyiv, moments after the 48‑hour ceasefire for Christmas ended at around midnight on 26 December. Kyiv mayor Vitali Klitschko confirmed the explosions, while reports indicated Russia resumed its attacks using ballistic missiles and drones that also targeted Zaporizhzhia and Donetsk.",
-    "by": "n8n"
-  },
-  "w6921": {
-    "sourceHash": "57ceb7013b689f87670c89381f4a520928f6461d7a38e7107004ae616628165b",
-    "english": "Russian rocket attacks resume on Ukrainian capital Kyiv after 48‑hour ceasefire ends",
     "by": "n8n"
   },
   "w6917": {
@@ -1007,31 +1017,6 @@
   "w6689": {
     "sourceHash": "3c71199c3e96008c8b3e260e8ba24c3e5c6a42a4554fdc59d36fba4c23a82a0f",
     "english": "Governor of Sudan's Blue Nile region says Rapid Support Forces targeted Peace camp with a drone\n\nThe governor of the Blue Nile region in Sudan reported that the Rapid Support Forces targeted the Peace camp for displaced persons with a drone coming from the Ethiopian border, resulting in civilian deaths and injuries to 50 others.",
-    "by": "n8n"
-  },
-  "w6655": {
-    "sourceHash": "8ab1e92b47a26cd0466e997eb83ae4b09f7f17db46ba5dad2951f1cda5e44e67",
-    "english": "Stellantis to halt its factory in the French city of Rennes throughout February due to declining sales\n\nThe factory produces Peugeot and Citroen cars, with the possibility of extending the shutdown period.",
-    "by": "n8n"
-  },
-  "w6696": {
-    "sourceHash": "41756c5327b2a0c4bdd58654c9c59b317aff2ee9a367dd8bb43c7a02fa42fa9a",
-    "english": "Egypt aims to quintuple the mining sector's contribution to its economy\n\nEgypt aims to transform the mining sector into one of the drivers of economic growth through legislative and procedural reforms that attract investments and accelerate exploration and prospecting work.",
-    "by": "n8n"
-  },
-  "2026-12-25-1kpjni3-5huu11-651": {
-    "sourceHash": "d6de8cb4121cfec27922020a1702744380e810be872080d237d83c92901139bc",
-    "english": "Fierce battles break out in Yemen's Taiz following Houthi attempts to storm the city's neighborhoods\n\nYemen's city of Taiz is witnessing fierce clashes below Saber mountain, following the Houthi group's control over the Saber Al-Mawadim area. Government forces are confronting the group's attempts to storm the city's neighborhoods from the direction of Saber mountain, amid artillery shelling launched by the Houthis on residential neighborhoods.",
-    "by": "n8n"
-  },
-  "w6680": {
-    "sourceHash": "32e7b02c468f660db82e4846bf22499a5efefc177dfc0bdbf38ebcc65bfed779",
-    "english": "Yemeni Foreign Minister Afrah Al-Zuba calls on the international community to pressure the Houthis to lift the siege of Taiz\n\nIn a post on the \"X\" platform, Al-Zuba accused the Iran-backed Houthi group of continuing to shell residential neighborhoods in Yemen's city of Taiz, sniping civilians, and using starvation as a weapon against them. She considered these practices to be war crimes that do not statute-bar, noting that she discussed with a number of foreign ministers of sisterly and friendly countries the humanitarian situation, ways to protect civilians, and breaking the siege that has lasted for more than 11 years.",
-    "by": "n8n"
-  },
-  "w6672": {
-    "sourceHash": "572072ef5a3f8e4485eb71530348e1caeccb02be65f62abedec626232f93dd7a",
-    "english": "Israeli Prime Minister Gadi Eisenkot announces the study of all upcoming fronts and the return to unachieved goals",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
