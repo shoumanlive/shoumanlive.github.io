@@ -299,6 +299,21 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
+  "2026-12-26-biy3h7-jf4hfj-93": {
+    "sourceHash": "3829c4751be88260a96c1d4c60758de1d58f685c9b098dd01cb358b96596af3f",
+    "english": "Saudi-led coalition warplanes launch 3 airstrikes on a factory in Bani Matar district in Yemen\n\nThe airstrikes targeted the Muthanna plastic basket factory in the village of al-Qalad in Bani Matar district in Sanaa governorate.",
+    "by": "n8n"
+  },
+  "2026-12-26-1iltwbo-185w46w-63": {
+    "sourceHash": "ad88e46022750cb698f30eb49ef53ef331fa828824178d35feac1fe625e29d96",
+    "english": "Security deployment in the vicinity of the Iranian embassy in the Iraqi capital Baghdad\n\nThe area surrounding the Iranian embassy in Baghdad has witnessed an intense security deployment.",
+    "by": "n8n"
+  },
+  "2026-12-26-tfdvt0-1l0hmfc-106": {
+    "sourceHash": "e44121b052284d9960204942a1538f90380233c3311623e74cdd536e0ebfd46d",
+    "english": "Iraqi security forces raid headquarters of armed factions in Iraq and arrest a number of their leaders and members\n\nReports stated that Iraqi security forces carried out raid operations targeting headquarters belonging to the al-Nujaba Movement and Hezbollah Brigades, resulting in the arrest of dozens of leaders and members belonging to the two factions.",
+    "by": "n8n"
+  },
   "2026-12-26-9mb0pp-p50xsf-87": {
     "sourceHash": "8ee02af92afa84a64dc778734d1a0cff451bc9c9aeb84bf93e79c2cf53f13624",
     "english": "Injuries including one critical case resulting from shelling by the Israeli army near the Al-Ahli Club in Nuseirat camp in the central Gaza Strip",
@@ -327,11 +342,6 @@
   "w7186": {
     "sourceHash": "2f00c810ba7ebd0d04c4088bd592dabcb5fc1aaea2c62c64d5bc9195459f2c57",
     "english": "Hezbollah criticizes the indictment in the Beirut port blast case and accuses the Lebanese authorities of weaponizing the judiciary\n\nHezbollah demanded that the Lebanese judiciary reveal the standards it adopted in summoning and prosecuting certain officials while exempting others in the Beirut port blast file, stressing the right of the victims' families and public opinion to know the basis of these procedures. It also described the indictment as revealing selectivity in the charges and a violation of the constitution.",
-    "by": "n8n"
-  },
-  "w7176": {
-    "sourceHash": "a830568bca83de9873570c7a0da7c2bdc3989f4c193c50a39a6bc428b6343a30",
-    "english": "All entrances to Beirut-Rafic Hariri International Airport in Lebanon closed",
     "by": "n8n"
   },
   "w7179": {
@@ -1007,31 +1017,6 @@
   "w6962": {
     "sourceHash": "40580fd555a13210e79a1cdbaade6a21ca5f0ab99d915c3ff260d1e8302212ca",
     "english": "China warns of chaos in global supply chains due to US chip law\n\nChina warned that the American legislation on electronic chips will, once it comes into force, cause widespread disruptions and chaos in international supply chains, stressing that the United States must bear full responsibility for it.",
-    "by": "n8n"
-  },
-  "w6960": {
-    "sourceHash": "07b9e504ffd5458834d0ba1e884d9b3351c94ead699acc0d8d89e05a4026f598",
-    "english": "Russian President Vladimir Putin meets Bilal Erdogan in Moscow\n\nRussian President Vladimir Putin held a meeting with Bilal Erdogan, son of Turkish President Recep Tayyip Erdogan, in the Russian capital Moscow. Turkish media reports said the meeting was private and did not disclose discussion details, noting that the Turkish president's son is acting as head of the World Federation of Traditional Sports, preparing for an international festival scheduled to be held in Russia in 2027.",
-    "by": "n8n"
-  },
-  "2026-12-26-4lt259-n9wsn-68": {
-    "sourceHash": "9e35a7cebfff49393ea8dbeaa393fd8beaa1992ca02fbe8c0f699f34f5d6da27",
-    "english": "Intense gunfire from 'Quadcopter' drones south of Khan Younis in southern Gaza",
-    "by": "n8n"
-  },
-  "2026-12-26-1j6iyd3-9zjxtx-275": {
-    "sourceHash": "55b8d43947c81edf671e8515547c922811a5eb41ddab3dd4bbc8b68bc75dfbaa",
-    "english": "Solidarity march in Düsseldorf calls for Palestinian freedom and an end to the war in Gaza",
-    "by": "n8n"
-  },
-  "w6958": {
-    "sourceHash": "f71e7374abee898138d74f854962d0f4f2ec2962b945b7a9ed8d229beb102d22",
-    "english": "Iraqi Interior Ministry says 15 containers seized with weapons, rockets and ammunition in Maysan province\n\nThe seizure occurred during a security operation carried out by Iraqi forces in the province in southeastern Iraq",
-    "by": "n8n"
-  },
-  "2026-12-26-1qegz3q-1bgcn9y-105": {
-    "sourceHash": "4d1d6c99f610186b299788621062ff404b6cd8102a66dd685408a772c10368b7",
-    "english": "Pro-Palestinian march runs along Avenida de la Constitución in Seville, Spain",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
