@@ -299,6 +299,36 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
+  "w7513": {
+    "sourceHash": "d11adb181595b73e468ec2bf91fb0aa7093d33c0b2940cf40b1b46688a6f3f7c",
+    "english": "Hezbollah cuts off roads leading to Rafic Hariri International Airport in Lebanon in protest against government decisions\n\nAsharq Al-Awsat newspaper reported that Hezbollah supporters blocked all roads leading to the airport using rubble, burning tires, and concrete blocks, causing confusion in traveler movement and forcing them to walk on foot. These actions came after the end of the truce period for the Christmas holiday, in protest against the Lebanese authorities' decisions against the party and the positions of President Joseph Aoun and Prime Minister Nawaf Salam. They were accompanied by security tension in the Khalde area and heavy gunfire before the Lebanese army intervened and security forces deployed.",
+    "by": "n8n"
+  },
+  "w7512": {
+    "sourceHash": "a8c14993dcb345cf8f409bc297572e984a5e6530874ed9250d21739f0415228f",
+    "english": "Kuwait condemns Houthi attacks on Riyadh that resulted in two deaths and injuries\n\nThe Kuwaiti Ministry of Foreign Affairs expressed its strong condemnation and denunciation of the attacks, calling for a firm international stance to halt these assaults.",
+    "by": "n8n"
+  },
+  "w7506": {
+    "sourceHash": "ae931651200e0719014fb92718e3711510d87624c19a2b1a94f9a8fdd45d57a6",
+    "english": "Iranian Foreign Minister Abbas Araghchi expresses to his Iraqi counterpart Fuad Hussein Tehran's concern over recent developments in Iraq\n\nDuring a phone call with the Iraqi Foreign Minister, the Iranian Foreign Minister expressed his country's concern over the situation and ongoing developments on the Iraqi scene.",
+    "by": "n8n"
+  },
+  "w7507": {
+    "sourceHash": "852154217fa77d3beb05f72bea74b8fa51c52c1cebbd43b5ea65c71f4938c9fd",
+    "english": "US warning of funding difficulties the Pentagon may face next spring\nReports indicated that the US Department of Defense may face difficulties in securing funding for its personnel by the spring if the budget approval falters.",
+    "by": "n8n"
+  },
+  "w7508": {
+    "sourceHash": "165ecd4ac68998ded2a9d32ae743406b476b1effeb51b577ad69ec02afcf560a",
+    "english": "Energy facilities in the Ukrainian capital Kyiv suffer damage due to Russian strikes\n\nUkrainian President Volodymyr Zelenskyy announced that a number of energy facilities in the country had suffered damage, following strikes carried out by the Russian armed forces after the end of the Catholic Christmas truce.",
+    "by": "n8n"
+  },
+  "w7503": {
+    "sourceHash": "1b2e2f2e7359004297548c106a6dcb5b1ef899622a32e8f63b184729e58ed172",
+    "english": "Incursions, arrests, settler attacks, and a military order to seize land in the West Bank\n\nVarious areas of the West Bank witnessed incursions by the Israeli army accompanied by an arrest campaign, coinciding with settlers carrying out 22 attacks within 24 hours, in addition to the issuance of a military order to seize about 31 dunums in Tubas governorate.",
+    "by": "n8n"
+  },
   "2026-12-26-159kwu7-6ai72d-129": {
     "sourceHash": "6a5ef2b2852e43541a1ad2d0a2cbeab7bdeb76bffb8de09ead70b62b71858352",
     "english": "Israel confirms Al-Qassam Brigades' narrative regarding the death of a captive soldier in the Gaza Strip\n\nIsraeli media outlets confirmed the narrative of the Ezzedine al-Qassam Brigades, the military wing of the Islamic Resistance Movement (Hamas), acknowledging the death of a captive soldier in the Gaza Strip.",
@@ -1002,16 +1032,6 @@
   "w7228": {
     "sourceHash": "4f7039d101b893ee52c8af91b45ddea87c6efd0df58a92798144b2620c91964a",
     "english": "The security official of Hezbollah Brigades in Iraq issues threats to workers in Al-Zaidi companies and bank\n\nThe security official in Hezbollah Brigades demanded that workers in Al-Zaidi companies leave work, and that depositors in Al-Janoub Bank, affiliated with Al-Zaidi, withdraw their deposits within a maximum period of three days.",
-    "by": "n8n"
-  },
-  "w7229": {
-    "sourceHash": "a32686ebe618209940b9f4e9579c429c59f9d83bcabc1f501525888273ba64a2",
-    "english": "The security official of the Iraqi Hezbollah Brigades declares an open war with the Iraqi authority\n\nThis announcement came against the backdrop of the Iraqi authorities arresting a number of the brigades' members, as the security official considered this measure to represent a crossing of red lines.",
-    "by": "n8n"
-  },
-  "w7220": {
-    "sourceHash": "13ee55f132062e460db8a6cd09d603a92271715632857f2a2754349b89ba83f1",
-    "english": "Road closed at the Khalde triangle in Lebanon with dirt berms\n\nReports stated that Hezbollah members closed the road at the Khalde triangle south of Beirut using dirt berms.",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
