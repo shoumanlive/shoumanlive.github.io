@@ -309,6 +309,16 @@
     "english": "6 Palestinians martyred in attacks launched by the Israeli army on the Gaza Strip",
     "by": "n8n"
   },
+  "w7339": {
+    "sourceHash": "062cf46f4220c010a9080899577936c5c63305ddad0dcaaa1441e2d2c0bf821f",
+    "english": "British MP Lara Bird accuses her government of inaction regarding what she described as genocide in Gaza\n\nMP Bird stressed that mere statements of displeasure do not save lives",
+    "by": "n8n"
+  },
+  "w7338": {
+    "sourceHash": "1e0bb39984a619b3ae5a474cf4d9db3c21c68eaec6265ee15ede97e3dcf2c121",
+    "english": "Protesters gather in front of the Beirut airport entrance in Lebanon\n\nA number of Hezbollah supporters gathered in front of the entrance to Beirut Rafic Hariri International Airport in protest against what they described as the Lebanese authorities' compliance with Tom Barrack's orders",
+    "by": "n8n"
+  },
   "w7352": {
     "sourceHash": "4f1822b60c8e72d077619cd79a7c760a8ff6778be3cda9d00ec81acc7672ff5f",
     "english": "Sudanese army chief of staff announces repelling a Rapid Support Forces attack via the Al-Qallabat axis\n\nThe chief of staff confirmed that army forces repelled the attack launched by the Rapid Support Forces today, noting that the attackers retreated in failure.",
@@ -997,41 +1007,6 @@
   "w7105": {
     "sourceHash": "979792b00a13ae9153ba098e914990c9b1bc7f23dee29fb6132b7ab27a543915",
     "english": "The Ministry of Economy in Gaza bans the entry of goods via \"informal coordination\"\n\n錘he ministry announced a ban on passing goods within humanitarian aid, vowing to close violators' facilities and refer them to the judiciary.",
-    "by": "n8n"
-  },
-  "w7107": {
-    "sourceHash": "9b8fd34c32a952d3c0468ad9dc430f0e1796712797b48d53c6eafa0d7f2f601a",
-    "english": "22 Palestinians die due to the cold and weather depressions in the Gaza Strip\n\nThe Ministry of Social Development in Gaza announced that more than 1,150,000 displaced persons are living in the open, noting that about 230,000 families reside in tents after 2,209 shelters and accommodation sites were damaged or flooded, and that the victims include 5 children.",
-    "by": "n8n"
-  },
-  "w7108": {
-    "sourceHash": "de98f40db46966ef4c28da832824947807560a7d12625c242bb53f47e5d727b5",
-    "english": "US military movements monitored off the coast of Cuba amid escalating tensions between the two countries\n\nReports indicated that the US Navy floating base ship USS Hershel \"Woody\" Williams and another warship were monitored off the northern coast of Cuba, coinciding with the US Southern Command conducting naval and amphibious exercises near Guantanamo Bay. The US Federal Aviation Administration also imposed restrictions on air traffic in Miami and neighboring airports until December 27. In a related context, The Wall Street Journal reported that Cuba has installed camouflaged missile launchers about 16 kilometers from the US base in Guantanamo Bay.",
-    "by": "n8n"
-  },
-  "w7092": {
-    "sourceHash": "a760f6323b6c54ca1855ccca4aead010414b35ba5d2ce0ef1662096809808bef",
-    "english": "Iranian navy says oil tanker caught fire east of the Strait of Hormuz\n\nThe Iranian navy reported that a violating oil tanker caught fire at dawn today after colliding with a sea mine, following its entry into the restricted zone east of the Strait of Hormuz without complying with warnings and specified regulations.",
-    "by": "n8n"
-  },
-  "w7094": {
-    "sourceHash": "52500e98e7505babdb76dc53d1b09bec07d3566d03d202a6dc90d0c64de52275",
-    "english": "Russian Defense Ministry announces targeting of 5 Ukrainian cargo ships carrying weapons and military equipment\n\nThe Russian Defense Ministry reported that its forces carried out a series of airstrikes targeting 4 dry cargo ships and a cargo vessel, noting that these ships were being used to transport weapons, equipment, and items for military purposes in favor of the Kyiv regime's forces.",
-    "by": "n8n"
-  },
-  "w7095": {
-    "sourceHash": "015a3580dc3ee4042518b9467109185d9a21c94a401188fccb84adffce368e55",
-    "english": "One person killed and 14 others injured in Russian attacks on the Ukrainian capital, Kyiv\n\nUkrainian authorities announced the death of one person and the injury of 14 others, including 7 in critical condition, following a series of Russian attacks targeting the capital, Kyiv.",
-    "by": "n8n"
-  },
-  "w7096": {
-    "sourceHash": "acb36044b2591b2b16be58bde3af4879b8362d7e7b00869cae21451dedf59425",
-    "english": "Ukraine announces recording more than 7,000 Russian violations of the holiday truce",
-    "by": "n8n"
-  },
-  "w7097": {
-    "sourceHash": "4b5b72df7221efb219f8699696e5ffb313e44ac076e542df6b33d410175a1d2c",
-    "english": "Intense Russian shelling targets energy facilities in the Ukrainian capital, Kyiv\n\nThe shelling that occurred last night following the end of the truce led to a complete power outage in the capital.",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
