@@ -299,6 +299,36 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
+  "2026-12-26-1msfkal-1iqg0bj-444": {
+    "sourceHash": "65f866f98dd62758f2ecaa8586a74be37f80dbf0b87fa3bc46f35f27427a6743",
+    "english": "French army chief says Tiger helicopters participated in protecting the UAE from Iranian drones\n\nFrench Army Chief of Staff General Jacques de Mongreville confirmed in an interview with the French newspaper La Croix that French Tiger helicopters contributed to missions protecting the United Arab Emirates from Iranian drone threats. General de Mongreville stressed the need for France to accelerate its preparations to face the possibilities of high-intensity wars, affirming that strengthening military capabilities requires developing the industrial and production base to ensure national sovereignty.",
+    "by": "n8n"
+  },
+  "w7092": {
+    "sourceHash": "a760f6323b6c54ca1855ccca4aead010414b35ba5d2ce0ef1662096809808bef",
+    "english": "Iranian navy says oil tanker caught fire east of the Strait of Hormuz\n\nThe Iranian navy reported that a violating oil tanker caught fire at dawn today after colliding with a sea mine, following its entry into the restricted zone east of the Strait of Hormuz without complying with warnings and specified regulations.",
+    "by": "n8n"
+  },
+  "w7094": {
+    "sourceHash": "52500e98e7505babdb76dc53d1b09bec07d3566d03d202a6dc90d0c64de52275",
+    "english": "Russian Defense Ministry announces targeting of 5 Ukrainian cargo ships carrying weapons and military equipment\n\nThe Russian Defense Ministry reported that its forces carried out a series of airstrikes targeting 4 dry cargo ships and a cargo vessel, noting that these ships were being used to transport weapons, equipment, and items for military purposes in favor of the Kyiv regime's forces.",
+    "by": "n8n"
+  },
+  "w7095": {
+    "sourceHash": "015a3580dc3ee4042518b9467109185d9a21c94a401188fccb84adffce368e55",
+    "english": "One person killed and 14 others injured in Russian attacks on the Ukrainian capital, Kyiv\n\nUkrainian authorities announced the death of one person and the injury of 14 others, including 7 in critical condition, following a series of Russian attacks targeting the capital, Kyiv.",
+    "by": "n8n"
+  },
+  "w7096": {
+    "sourceHash": "acb36044b2591b2b16be58bde3af4879b8362d7e7b00869cae21451dedf59425",
+    "english": "Ukraine announces recording more than 7,000 Russian violations of the holiday truce",
+    "by": "n8n"
+  },
+  "w7097": {
+    "sourceHash": "4b5b72df7221efb219f8699696e5ffb313e44ac076e542df6b33d410175a1d2c",
+    "english": "Intense Russian shelling targets energy facilities in the Ukrainian capital, Kyiv\n\nThe shelling that occurred last night following the end of the truce led to a complete power outage in the capital.",
+    "by": "n8n"
+  },
   "w7113": {
     "sourceHash": "c6b8c9337a885ed65f572971da004c69c8f9ce9b53ee5da13329173c9f9712fe",
     "english": "US President Donald Trump's administration steps up pressure on the Cuban government to weaken it\n\nThe Washington Post reported that Washington continues to exert intensive pressure on Havana, noting that US Secretary of State Marco Rubio believes that ending the communist regime in Cuba will be a cumulative process rather than a single event.",
@@ -977,46 +1007,6 @@
   "w6882": {
     "sourceHash": "a617203e24b96192be8b3e41ed9fce50832ef9c847b0d9061fb7b018d2a24b88",
     "english": "Hezbollah urges Lebanese government to lift ban on its military and security activities\n\nHezbollah in Lebanon is demanding that the government rescind the decree issued on 2 March 2026 that bans its military and security activities, and is also seeking to reverse the referral of the Dahar al‑Baidar explosives case to the judicial council. Party secretary‑general Sheikh Naeem Qasim said before supporters that the party is moving to undermine U.S. influence in Lebanon.",
-    "by": "n8n"
-  },
-  "w6879": {
-    "sourceHash": "03f02665afe3f7d207bad18bf7c0cf857849095b3b7700b5e910a5b7cb653571",
-    "english": "Civilian aircraft circle Iraqi airspace awaiting landing permission\n\nReports said several aircraft arriving from Turkey and London are circling Iraqi airspace while awaiting clearance to land.",
-    "by": "n8n"
-  },
-  "w6880": {
-    "sourceHash": "ffd01035c27759e002dfac1d65abd81f33c4e359c77fac622fabea160ceb6ec7",
-    "english": "Funding shortfall deepens and food aid to Gaza dwindles\n\nHumanitarian concerns are growing in the Gaza Strip as a continued lack of funding for relief agencies leads to a sharp decline in the amount of food assistance available to residents under the current conditions.",
-    "by": "n8n"
-  },
-  "w6885": {
-    "sourceHash": "e6e64d2362d705de9a4b9f735679c9483b06b0a221bc902c69756bc6e558eacf",
-    "english": "Saudi-led coalition airstrike hits Zayed Park in Sabir al-Mawadim district, Taiz governorate, Yemen",
-    "by": "n8n"
-  },
-  "w6876": {
-    "sourceHash": "a184ed49a11cc57a7327fde2fdbdee62531c313465448d7f3a16c9442cc715a4",
-    "english": "Explosion heard near government palace in Beirut\n\nPreliminary reports say an explosion occurred near the government palace in Beirut, with no further details on the nature of the blast or any injuries so far.",
-    "by": "n8n"
-  },
-  "2026-12-25-mqtjdo-rgfako-91": {
-    "sourceHash": "89f2b6e586bdba10b652437c673c0c8ca86332d7eac37d618798e5dfb7b0f39e",
-    "english": "Water shortages continue in the Gaza Strip.\n\nPalestinians line up in long queues on Salah al-Din Street alongside the yellow line in the Gaza Strip, as the water crisis persists.",
-    "by": "n8n"
-  },
-  "w6866": {
-    "sourceHash": "7f26e7a51126caff3c44c34a0e7dc2a13df0990c18d8ff27ce9276efaf15c12b",
-    "english": "Iraq's anti‑terrorism unit raises alert to level C\n\nThe anti‑terrorism unit in Iraq announced raising the alert level to (C).",
-    "by": "n8n"
-  },
-  "w6862": {
-    "sourceHash": "a8a017c2e346eb4b593825f26fa0ba1a016bc27cfc1b765b30d14355415e769c",
-    "english": "Egyptian water minister warns of worsening water challenges in 13 Arab states\n\nWater and irrigation minister Hani Swelim said the Arab region is among the world’s most water‑challenged areas, noting that per‑capita water availability falls below 500 cubic metres per year in 13 Arab countries.",
-    "by": "n8n"
-  },
-  "w6858": {
-    "sourceHash": "4819475a304f32613680141373c09e12ab313e9b3fb74c66fc354d93f9e70a68",
-    "english": "Calls for large protests in Israel tomorrow against government policies\n\nActivists called for a central demonstration at 8:30 p.m. tomorrow under the slogan “Save Democracy,” protesting what they described as “government practices” and rising political and security tensions in Israel.",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
