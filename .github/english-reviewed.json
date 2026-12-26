@@ -299,9 +299,49 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
+  "2026-12-26-incmqj-1317uz9-139": {
+    "sourceHash": "fc49081e8ae1f242c1effa3f3b1fa077511c2ca6605f8cf00afff7eb046fda34",
+    "english": "Palestinian martyr and others wounded in Israeli army raid east of Gaza City\n\nThe raid targeted a group of Palestinians near the Candle Mosque in the Olive neighborhood east of Gaza City",
+    "by": "n8n"
+  },
+  "2026-12-26-1nyoa5l-1ymc6nb-204": {
+    "sourceHash": "bc8a7d0928dd8b9cd6810c06f39246648f1c827ab286161834f81fb4098920ed",
+    "english": "U.S. UN ambassador calls Cuban government \"shaky\" and isolated\n\nThe ambassador said the assessment comes as the United States is bolstering its military forces in the region, amid warnings from Republican lawmakers about the consequences of any campaign",
+    "by": "n8n"
+  },
+  "2026-12-26-1oqoluh-rbolkt-84": {
+    "sourceHash": "0ffeb671b11382447a7ba137cdc5ebc95c136e61bc88f60a2f9ffcd8596210d7",
+    "english": "Satellite images show damage to Riyadh Power Plant No. 8 in Saudi Arabia\n\nSatellite images captured show the plant damaged after an attack carried out by Yemeni forces",
+    "by": "n8n"
+  },
+  "w7905": {
+    "sourceHash": "bf251de58d6fe70c3745e662dc2f67d06fec68e0a27949b86477de61003fa47e",
+    "english": "Lebanese prime minister Nawaf Salam and president Joseph Aoun suspend flights between Lebanon and Iran\n\nBy decision of Prime Minister Nawaf Salam and President Joseph Aoun, flights between Lebanon and Iran have been suspended in both directions",
+    "by": "n8n"
+  },
+  "w7903": {
+    "sourceHash": "5b4fdec5095f20d6c8280f0188434d9999cb65ebe274f98a06aaa24e5b315652",
+    "english": "Person arrested at Iraq's al-Shalamja border crossing\n\nSecurity reports said a person was arrested at the al-Shalamja border crossing linking Iraq and Iran, without providing additional details about the individual's identity or the reasons for the arrest",
+    "by": "n8n"
+  },
   "2026-12-26-5l41vo-r9qesi-102": {
     "sourceHash": "8cd118a73ca6bf88767579e64701e9e4814e8e3f640e3896f4d27a2fccfe3021",
     "english": "Lebanese army gives Hezbollah two hours to open Beirut International Airport road\n\nLebanese sources say the Lebanese army warned Hezbollah that it must open the airport road within a maximum of two hours, hinting at the use of force if it does not comply.",
+    "by": "n8n"
+  },
+  "w7856": {
+    "sourceHash": "295cf0a8725a715fa8b6ef96dde338632c3fcff57dceed90fa1c0ee1f72748e2",
+    "english": "Iraqi parliament speaker Haibat al-Halabusi uses \"Al-Batriq\" instead of \"Patriarch\" during church visit\n\nDuring his visit to a church, Iraqi parliament speaker Haibat al-Halabusi replaced the word \"Patriarch\" with \"Al-Batriq\"",
+    "by": "n8n"
+  },
+  "w7890": {
+    "sourceHash": "e8367413af2bc6b35f20f83cf3407a9a68f42e0f2311d95b7f65c2e5c2c4a27f",
+    "english": "Right‑wing protesters in Israel set fires near buildings on Elon Street\n\nReports said right‑wing demonstrators ignited fires around several buildings on Elon Street inside the occupied territories",
+    "by": "n8n"
+  },
+  "w7893": {
+    "sourceHash": "f84ce769460cfb7c2cfe0b690adbe8e1a5b6d404bb2026fd073aaf9f81085457",
+    "english": "Israeli police begin using plastic ties for arrests during protests\n\nReports said police forces have exhausted their traditional restraints, prompting them to resort to plastic ties in detaining participants",
     "by": "n8n"
   },
   "w7885": {
@@ -372,16 +412,6 @@
   "w7658": {
     "sourceHash": "cae58fef66d14d6fee4e61638e71a71234786ca94a1736afead56b37c4fa3f66",
     "english": "Protest launches against Israeli government in Tel Aviv\n\nThe protest rally condemning the government began in Tel Aviv, Israel, amid a heavy deployment of Israeli police at the demonstration site.",
-    "by": "n8n"
-  },
-  "2026-12-26-f13o87-1l8r72d-145": {
-    "sourceHash": "fe7e692b89de57f82bbaa8bbfe19006d93908573a08f924596b85c57cc3e5f47",
-    "english": "King Abdullah II says Jordanians' resolve and unity are the hallmark of the nation's march and its source of strength",
-    "by": "n8n"
-  },
-  "2026-12-26-19vd35h-psp5vj-1674": {
-    "sourceHash": "79f683e466d370e08c7a31546832a7a12fdc9eaa58b3862e832961455d91d850",
-    "english": "Israel's army says it targeted Bilal Abu Isa, whom it describes as \"Hezbollah chief of staff\", in the southern suburbs of Beirut.\n\nIsrael's army said its warplanes carried out an airstrike based on intelligence, hitting a site in the southern suburbs of Beirut, claiming it killed Bilal Abu Isa. The army said Abu Isa assumed the post about a year ago and previously held military and security positions in the party, including leading the \"Special Force\" in southern Lebanon, overseeing coordination with the Palestinians, and serving as head of operations and deputy commander of the Al‑Radwan force.",
     "by": "n8n"
   },
   "2026-12-26-d5y7jp-p3cz8t-105": {
@@ -1012,11 +1042,6 @@
   "2026-12-26-9z71nz-k81c85-117": {
     "sourceHash": "fd0c90be087cdc41e1e213eaf0ad82c0056b1907cb0588925ef0d82cc1af732c",
     "english": "Sixteen people wounded in Saudi-led coalition airstrikes in the Yemeni capital\n\nThe Yemeni Ministry of Health reported that 16 citizens, including a woman, were wounded as a result of airstrikes launched by Saudi-led coalition warplanes targeting a hangar in the Bani Al-Harith district of the capital, Sanaa.",
-    "by": "n8n"
-  },
-  "w7578": {
-    "sourceHash": "b9396f9d68ba20fbbcec24c29d7dc2eb20fa3c41f26afcc82de1e9aef6f64ed9",
-    "english": "Iraqi warning that any threat to security and sovereignty will be met with a deterrent legal response\n\nSpokesperson for the Commander-in-Chief of the Iraqi Armed Forces Sabah al-Numan stated that any threat to Iraq's security or sovereignty will be met with a deterrent legal response, stressing in a Facebook post that there is no place for imposing wills by weapons or harming state institutions and diplomatic missions. In the same context, the Iraqi National Security Service affirmed that it will confront any threat to the state with the utmost firmness and strength, warning that the state is not subject to bargaining or blackmail.",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
