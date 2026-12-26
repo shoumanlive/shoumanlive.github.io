@@ -304,11 +304,6 @@
     "english": "Israeli army conducts sweep operations after report of gunfire in southern Syria\n\nThe Israeli army said it heard gunfire near one of its military sites in southern Syria, noting that it is conducting sweep operations in the area.",
     "by": "n8n"
   },
-  "w7925": {
-    "sourceHash": "2e558edabb0fa5167c03fdbd55a676453aa4363b2281d728a0b9536da39b389d",
-    "english": "Israeli army forces target Wadi al‑Riqad in western Daraa countryside, Syria, with artillery shells",
-    "by": "n8n"
-  },
   "w7920": {
     "sourceHash": "a8958a10750a0170caa8a52ec09ab1ef12ae9be843f77b2005ba5fa74afd16d8",
     "english": "Yemeni government forces say they shelled Houthi militia sites in Al‑Jawf and Sarwah in Marib",
@@ -1032,21 +1027,6 @@
   "w7607": {
     "sourceHash": "cff2cfcffda1e6a2b712d3346152c05c89be29ab1c93328977e4495f18b319e0",
     "english": "Poland announces its fighter jets intercepted a Russian reconnaissance plane in international airspace\n\nPolish Defense Minister Władysław Kosiniak-Kamysz announced that two Polish fighter jets intercepted a Russian Il-20 reconnaissance aircraft over the Baltic Sea.",
-    "by": "n8n"
-  },
-  "2026-12-26-1ki5t6i-f6bqok-95": {
-    "sourceHash": "69763d64eaaeb68a5bdd5eb001b1d0c75ee4614aaa3302c61bff4de2e126037c",
-    "english": "Russia uses North Korean ballistic missiles to target Kyiv\nUkrainian President Volodymyr Zelenskyy announced that Russia used North Korean ballistic missiles to target a power generation plant in the Ukrainian capital, Kyiv.",
-    "by": "n8n"
-  },
-  "2026-12-26-1eg9mz8-1fzmvda-125": {
-    "sourceHash": "ab6fd49efc910a6ea0629019869eee109b6a0c296298049e1fe0b4e47adab8bc",
-    "english": "Freed prisoner Shakeeb al-Awiwi martyred in Israeli army shelling in central Gaza City.\n\nFreed prisoner Shakeeb al-Awiwi, nicknamed \"Abu Baher\" and originally from the West Bank city of Hebron, who serves as the head of Hamas's West Bank office in the Gaza Strip, was martyred as a result of an Israeli army targeting of the vicinity of the al-Tayaran junction in central Gaza City.",
-    "by": "n8n"
-  },
-  "2026-12-26-1tve5qu-wuoo24-109": {
-    "sourceHash": "648caa9d15145ae550e7c1377c553aaff3e83a94c28aae2aa32dd0a9e3d6e714",
-    "english": "A Palestinian martyred as a result of Israeli aircraft shelling west of Gaza City.\n\nThe body of the martyr arrived at the Al-Shifa Medical Complex following an Israeli aircraft targeting of a citizen in the vicinity of the al-Tayaran junction west of Gaza City.",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
