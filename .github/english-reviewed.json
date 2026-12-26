@@ -299,6 +299,16 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
+  "2026-12-26-1f9dj4f-1ofj2md-307": {
+    "sourceHash": "39cedc3a1b24d4aa0794a5480cb4f448c047269ab0ab5de3564e302caef96d81",
+    "english": "Demonstrators organize a march in the Japanese city of Kyoto in solidarity with the Gaza Strip\n\nParticipants in the march demanded an end to what they described as the \"genocide\" committed by Israel in the Gaza Strip, and called for boycotting the occupation",
+    "by": "n8n"
+  },
+  "2026-12-26-12wvsp3-1mh2wsl-141": {
+    "sourceHash": "3eb1d7199beb8898f6c2691800f1ce23ad0282231ccc1405f120cb5a8d0a6ddf",
+    "english": "A number of Palestinians are injured as a result of a raid launched by an Israeli army drone on the Al-Jalaa area in Gaza City",
+    "by": "n8n"
+  },
   "2026-12-26-1uir8w-2pge4k-159": {
     "sourceHash": "3f1365b3f63b761086e70c5364ee09226b230dbcc2fdb1e4b78d41bc557e3605",
     "english": "Houthi group forces take control of sites in the Yemeni city of Taiz\n\nForces of the Houthi group announced their control of Wadi Sala and the neighborhoods of Al-Najd and Al-Sharaf, in addition to the Sala center and station in the city of Taiz, noting that their forces coming from the Hasanat area joined forces stationed in Wadi Sala and Al-Silal.",
@@ -307,6 +317,16 @@
   "2026-12-26-gv495n-o98gv3-78": {
     "sourceHash": "9fa36b92d8597833ef2608ee475b64fc901d0d4da6039eaf1da2303e765f979e",
     "english": "Protest marches take place in Lebanese regions rejecting the Lebanese authority's decisions\n\nSeveral regions in Lebanon witnessed crowds of supporters of the Islamic Resistance taking to the streets to express their protest against decisions taken by the Lebanese authority.",
+    "by": "n8n"
+  },
+  "w7149": {
+    "sourceHash": "e9d445702258acaceb240764d42d21b6b65de73dfc6ccd1a36f0e3ea61a4e25c",
+    "english": "Protest movements begin by resistance supporters in the Lebanese capital Beirut in preparation for cutting off roads\n\nThese movements come in protest against the Lebanese authorities' decisions regarding the resistance",
+    "by": "n8n"
+  },
+  "w7144": {
+    "sourceHash": "2411b1e6f16badb9e5d606a5c8db1c02fca9f29e378f36819736c83e231c0466",
+    "english": "UNRWA warns of the increasing dangers of the cold on newborns and infants in the Gaza Strip\n\nThe United Nations Relief and Works Agency for Palestine Refugees in the Near East (UNRWA) reported that mass displacement and the lack of adequate shelters in the Gaza Strip increase the exposure of newborns and infants to the dangers of the cold, amid the harsh humanitarian conditions experienced by the population",
     "by": "n8n"
   },
   "w7138": {
@@ -332,11 +352,6 @@
   "2026-12-26-1y8g3q4-l7lql0-205": {
     "sourceHash": "28451c2947b306cf416c1037749e53fd04a4878a670199a816a0425767c1389b",
     "english": "Two Palestinians are martyred and others wounded in Israeli army artillery shelling on Beit Lahia in the northern Gaza Strip\n\nMujahid Rajab Ghaben (19 years old) and Allam Raafat Ghaben (23 years old) were martyred as a result of Israeli army artillery targeting areas in Beit Lahia, and the shelling also resulted in a number of injuries among Palestinians.",
-    "by": "n8n"
-  },
-  "2026-12-26-8bbgqc-10eupjw-82": {
-    "sourceHash": "48c3fde93e44846a1c8dedf8fb7b17750fcf7b908b34dbbc12ece776add2bebc",
-    "english": "Two Palestinians are martyred in an Israeli drone strike targeting a house in the Beach camp west of Gaza City\n\nThis brings the number of Palestinian martyrs in the Gaza Strip since this morning to four martyrs.",
     "by": "n8n"
   },
   "2026-12-26-j32bvd-16qut3n-186": {
@@ -377,11 +392,6 @@
   "w7124": {
     "sourceHash": "9c16b4b148adf5d2004c2eba850257c3fca4df4b05fb283a57b53ac3e77e4178",
     "english": "Russian Defense Ministry announces its forces' commitment to the ceasefire in Ukraine on December 24 and 25\n\nThe Russian Defense Ministry reported that troop formations in the special military operation zone adhered to the ceasefire during the aforementioned dates, pointing out that no strikes were carried out by either the Russian or Ukrainian sides. In contrast, the ministry claimed that 5,924 ceasefire violations were recorded by the Ukrainian side during that period.",
-    "by": "n8n"
-  },
-  "w7128": {
-    "sourceHash": "971d74ba92d32bdf8c5878bd389389c3ffa5ad4244e0f2a44f8dfe8103ef0718",
-    "english": "Solidarity activists organize a solidarity march with Palestine in the Japanese city of Kyoto\n\nActivists in the Japanese city of Kyoto continued their weekly marches in support of Palestine, marking the 159th demonstration organized since October 7, 2023.",
     "by": "n8n"
   },
   "w7122": {
@@ -607,11 +617,6 @@
   "w7055": {
     "sourceHash": "255f6ffc5badcbdf352394239fa9e9916f4fb61ff3396eaa959bcac58b9a24cf",
     "english": "Yemeni government forces advance in Taiz province's Saber Al-Mawdakhah district\n\nGovernment forces control new areas in the strategic Mount Saber overlooking the city of Taiz, which was considered the last stronghold of forces loyal to the Saudi-led coalition in the region.",
-    "by": "n8n"
-  },
-  "w7053": {
-    "sourceHash": "88a3a49d18cdac305a8500f81977337e1e8f93104148f205dfd72c29c771e761",
-    "english": "Demonstrators organize protest vigils in New York in solidarity with Gaza\n\nPro-Palestinian activists organized protest vigils in the American city of New York on Christmas Day, in front of St. Patrick's Cathedral and Rockefeller Center, where they raised Palestinian flags and chanted slogans demanding an end to Israel's attacks on Palestinians, and urged Christians to show solidarity with the Gaza Strip.",
     "by": "n8n"
   },
   "w7062": {
@@ -1007,31 +1012,6 @@
   "w6936": {
     "sourceHash": "d7b1dd850d68eccff9c28d05b1b9da570ce8d93b586e4247e902ac826f3afce8",
     "english": "Finland detects new airspace violation by a suspected Russian military aircraft\n\nThe Finnish Ministry of Defence said it detected the aircraft over the Gulf of Finland near the southern city of Porvoo, hours after Helsinki announced that an aerial object shot down by its fighters this week was most likely a Russian missile carrying explosives.",
-    "by": "n8n"
-  },
-  "2026-12-26-d2izcz-1ovr2md-80": {
-    "sourceHash": "5f5369fe27610c7e2857f811d8bc5c36b3701544a2d0635c1926030649e7d78e",
-    "english": "Palestinian children play among Gaza displacement tents despite harsh living conditions",
-    "by": "n8n"
-  },
-  "2026-12-25-nr4kdl-jn5sj3-223": {
-    "sourceHash": "842e98329a4561392f41e0dc2f4b489c01ee69eb23a795faa4466d44a1977686",
-    "english": "Israeli soldier warns Syrian forces could face violent attacks\n\nFormer commander of Israel's internal front, Yitzhak Gereshon, urged efforts to close the Syrian front through security agreements and arrangements with the new leadership in Damascus.",
-    "by": "n8n"
-  },
-  "w6929": {
-    "sourceHash": "c2d7c12300f1565ad5fdc334826b358e6d182d13f34e4736a72b989aead64932",
-    "english": "US President Donald Trump uses Christmas message to tout administration achievements and attack Democrats\n\nPresident Donald Trump used a Christmas greeting to promote what he described as his administration's achievements in fighting crime, to attack cities led by Democrats, and to downplay Republican losses in the midterm elections. In a post on his Truth Social platform, Trump claimed the United States recorded its lowest homicide rates.",
-    "by": "n8n"
-  },
-  "w6928": {
-    "sourceHash": "9752cf14095cbf668318fa03185d8c43189a5c83aeefb25404c4a1d1999ea58a",
-    "english": "US President Donald Trump begins Christmas break at Mar-a-Lago in Florida\n\nThe New York Times reported that President Donald Trump turned his work holiday at Mar-a-Lago into a platform to express dissatisfaction with the level of recognition he believes he deserves, noting that he sent signals indicating readiness for political confrontations over the next two years.",
-    "by": "n8n"
-  },
-  "2026-12-26-19d265d-zo4e3h-222": {
-    "sourceHash": "1a3ec1e40ea46be30c14240257ac7e2829be823ed441623131fdb3db88d618ef",
-    "english": "US President Donald Trump avoids accusing Moscow over Serbian plant explosions\n\nThe statement comes after reports that U.S. and Western intelligence agencies suspect Russian involvement in the incident, while Moscow denies responsibility for the explosions.",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
