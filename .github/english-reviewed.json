@@ -299,9 +299,19 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
+  "w7062": {
+    "sourceHash": "c6f5d81003870e65e8c09fa751a0fe3b8cef122459f48ab4faf2f49b83a6f4e0",
+    "english": "Sudanese Sovereign Council presidential adviser discusses Ethiopian drone attacks using 107 drones on five Sudanese cities\n\nThe adviser to the head of Sudan's Sovereign Council said five Sudanese cities were hit by attacks carried out by Ethiopian drones, noting that 107 drones were used in those attacks.",
+    "by": "n8n"
+  },
   "2026-12-26-127wtsz-6f4gs9-142": {
     "sourceHash": "ea833f5811db726e4c6a5f3681031eddcfcfe5996070a6aa82aa65c853bd7c04",
     "english": "Two Palestinians martyred and others wounded in Israeli army artillery strike on Beit Lahiya, northern Gaza\n\nA number of displaced persons in the Al‑Jawazat area west of Gaza City also survived after evacuating a house damaged by a previous Israeli strike, just moments before its collapse.",
+    "by": "n8n"
+  },
+  "w7052": {
+    "sourceHash": "ffe24c73a1dc9310aea953adf56f42795fc7a3fd7c3b1f43d02c561084065403",
+    "english": "Christian population in Gaza falls to 537 since war began\n\nReports say the number of Christians in the Gaza Strip has dropped from 1,017 at the start of the war to 537 now, due to continuous bombing, a shortage of medicines, and hundreds leaving the enclave.",
     "by": "n8n"
   },
   "w7054": {
@@ -1022,16 +1032,6 @@
   "w6826": {
     "sourceHash": "e272351fb38d8b50e7b5dcff7fbcc5d6939254b44517b0a434af9801c15dd29b",
     "english": "Citizen discovers bomb explosion inside a trash container in the Mallah area of Beirut\n\nLebanon",
-    "by": "n8n"
-  },
-  "w6825": {
-    "sourceHash": "e2fe13633648d5917321649e241929931d9738352fdb53d851077b75e55a8769",
-    "english": "Houthis launch five ballistic missiles toward Taiz",
-    "by": "n8n"
-  },
-  "x-2136563158756045291": {
-    "sourceHash": "e45480bd381b6ba02f6189762d3cd2defb6cd81a54e4b039259f5f622178447d",
-    "english": "Massive explosions occur in Yemen's Ibb city",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
