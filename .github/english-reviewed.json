@@ -299,6 +299,11 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
+  "2026-12-26-1sz7p3n-bo634r-171": {
+    "sourceHash": "f644d1396ccc1e62b8554d09c3ca1f9ba5fa872af95557a00d1740d4fddcb38d",
+    "english": "Israeli army acknowledges captive soldier was killed in a 2023 airstrike\n\nThe Israeli army acknowledged that the captive soldier Tomer Nimrod was killed as a result of an airstrike launched by the Israeli army two days after his capture on October 7, 2023, the exact narrative that the Al-Qassam Brigades had previously announced.",
+    "by": "n8n"
+  },
   "2026-12-26-kpvxqd-1l3k1wv-254": {
     "sourceHash": "27919d434e42ca471b2ea196cf31d28cc1957ce115e048071d96d41790e45314",
     "english": "Israel fails to comply with the ceasefire agreement regarding the entry of aid into the Gaza Strip\n\nIsraeli military data indicated that the humanitarian aid and commercial goods shipments entering the Gaza Strip remain below the minimum threshold agreed upon in the US-backed ceasefire agreement.",
@@ -1002,46 +1007,6 @@
   "w6994": {
     "sourceHash": "5ee7f9993f73a6d092668d57a6f023e1e371544f21a3dc3b011a2d2b3d437962",
     "english": "US aircraft activity intensifies toward Florida amid rising tensions with Cuba\n\nReports say up to 19 fuel tankers belonging to the US Air Force were spotted in Florida, coinciding with President Donald Trump’s review of possible military options against Cuba.",
-    "by": "n8n"
-  },
-  "w6995": {
-    "sourceHash": "7e58def3efd7a01a1865f9b953ea82eee6ca9250ba5f61d2f2188a9ff06933ba",
-    "english": "Senator Bill Cassidy says Congress must approve any preemptive strike on Cuba\n\nRepublican Senator Bill Cassidy said there is no evidence that Cuba poses a major security threat to the United States, emphasizing that any preemptive military action would require congressional approval unless there is an imminent threat.",
-    "by": "n8n"
-  },
-  "2026-12-26-13lz60d-p0lzkd-130": {
-    "sourceHash": "7fa3c66249ba5d229c3332a14a3c19c302ccda55eb91b1f181c9fa09827e736d",
-    "english": "Russia launches attacks on Ukrainian capital Kyiv after Christmas ceasefire ends\n\nRussia and Ukraine exchanged accusations of committing thousands of violations during the ceasefire period announced for Christmas.",
-    "by": "n8n"
-  },
-  "2026-12-26-293ja5-1qjw46x-80": {
-    "sourceHash": "1efb28c88bd7855f34dc3b3eb04304e3728f6bbba0c32d556e417725e0cff767",
-    "english": "Iranian parliament speaker accuses Trump of seeking to impose land, air and sea blockades and says Tehran rejects them",
-    "by": "n8n"
-  },
-  "w6984": {
-    "sourceHash": "a335184a1644e324e62ee01289326c46e687872e1b44670d75df153d9452ed8e",
-    "english": "US National Intelligence Director threatens federal intervention to curb crime in New York\n\nNational Intelligence Director Jay Clayton warned that the federal government would intervene to address crime in New York City if local and state authorities fail to provide security, following a deadly assault at a subway station.",
-    "by": "n8n"
-  },
-  "2026-12-26-1bu3c3l-1agfsl1-990": {
-    "sourceHash": "1b2cf079e9706fe588ee7fc9c866f341e920b076dc21b627e3c6a628663b2945",
-    "english": "Iran says China involved in diplomatic track with United States\n\nIranian parliament speaker Mohammad Baqer Qalibaf disclosed a Chinese role in the diplomatic track between Tehran and Washington, noting that his country has been in contact with Beijing on the matter without specifying its nature. In response, US President Donald Trump warned Iran of severe consequences if it does not \"improve its behavior,\" while Iranian foreign minister Abbas Araghaji demanded a halt to US attacks and an end to the war before the Strait of Hormuz can be opened.",
-    "by": "n8n"
-  },
-  "w6980": {
-    "sourceHash": "ae5de852497b60dd6ba78e5c4091fe7589c1511411c10071e7d1b0372e6e5522",
-    "english": "Major banks differ on Fed rate outlook for 2027\n\nMajor banks Morgan Stanley, Citi, J.P. Morgan, Bank of America and Goldman Sachs forecast different paths for interest rates, ranging from repeated hikes to cuts, following two rate increases in 2026 contrary to earlier expectations. Estimates vary from the rate reaching 5% by next April according to Morgan Stanley, to falling to 3.75% or lower by the end of 2027 according to Citi estimates reported by Coin Peru.",
-    "by": "n8n"
-  },
-  "w6974": {
-    "sourceHash": "2ee5a8f989d5233c9839bd10ac845123b6f980a26ac6e211e6ea7fb359d1ce70",
-    "english": "US Justice Department charges Ukrainian man over stone thrown at Hawaiian monk seal\n\nThe US Department of Justice announced that Igor Litvintsevich, a Ukrainian-born man, faces up to two years in prison and a fine of up to $150,000 after he threw a coconut‑sized stone at a Hawaiian monk seal that was playing near a tree trunk on a beach on Maui, narrowly missing its head. According to the department, the defendant pleaded guilty to both charges.",
-    "by": "n8n"
-  },
-  "w6978": {
-    "sourceHash": "970da1a2b2061d225b2171afdf64dbc870cafb9327a97c55ff655589a98f29c3",
-    "english": "Japanese parliament approves record budget near $1 trillion\n\nJapanese parliament approved the highest budget in the country's history, close to $1 trillion, with a 50% increase in defense spending and a higher Tokyo contribution to hosting US forces\nReport: Mona Selim",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
