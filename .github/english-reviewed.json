@@ -299,9 +299,49 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
+  "2026-12-26-1k0ulq2-1uurt2s-252": {
+    "sourceHash": "96ae5b3240d6cfd39a97f2a54a208703317c655bf02f0a40843c156036b66123",
+    "english": "A child is seriously injured after being shot in the town of Kafr Kanna inside Israel\nReports indicated that a 10-year-old child sustained critical and unstable injuries after being shot in the head by a bullet, and was transferred to the hospital to receive treatment.",
+    "by": "n8n"
+  },
+  "2026-12-26-1sjt1fb-1rrouq3-138": {
+    "sourceHash": "cf5d7f406b12da4cd2791b222a5ceff97973c0cb1f6ed9889ce75b2ff70e52d8",
+    "english": "Israel's army says it targeted a senior Hezbollah military official in Lebanon\nThe Israeli army said it struck a senior Hezbollah military official in the Mount Lebanon area, claiming to have removed an immediate threat.",
+    "by": "n8n"
+  },
+  "2026-12-26-mwu0lu-qg36c0-47": {
+    "sourceHash": "cba09031a23e8b4d6fb08c239f60bdcdf17625f4e34901054a3dbf4788944bdb",
+    "english": "Israeli airstrike hits areas in southern Lebanon",
+    "by": "n8n"
+  },
   "2026-12-26-q2u8xl-1bmcpxx-226": {
     "sourceHash": "41e4ac0407794c2f132ba9f81d8034d38fd85853a5264b1562fd40d15c4a4813",
     "english": "Russian drone enters Polish airspace due to Ukrainian electronic warfare\n\nThe Operational Command of the Armed Forces in Poland stated that a Russian drone entered Polish airspace at 7:24 this evening, suggesting this may have resulted from Ukrainian electronic warfare activity. It added that ground search teams are conducting sweeping operations to search for the object near the Polish town of Hrubieszow.",
+    "by": "n8n"
+  },
+  "w7661": {
+    "sourceHash": "08d31ffbc58d4caf1b8a661a9e7a951b5fddfa3a38eb62184173df85565fa7de",
+    "english": "Widespread Arab and regional condemnation of Houthi cruise missile attack on Riyadh\n\nThe Middle East newspaper reported that Gulf and Arab states, as well as regional and international organisations, condemned the Houthi group's continued attacks on Saudi Arabia after a cruise missile struck the Riyadh area. The missile was intercepted and destroyed, but debris killed two women and injured 24 others, prompting calls for a firm international stance to hold the perpetrators accountable.",
+    "by": "n8n"
+  },
+  "w7662": {
+    "sourceHash": "bfca0e5622761c362da9c1bada063879cef753d040e31c3c5f0185b2d3187c13",
+    "english": "Former Israeli army commander calls for security pact with Syria\n\nReserve Major General Isaac Jerry Gerschon, former head of the Israeli army's internal front, urged the signing of an agreement with the new Syrian leadership to close the northern front and ease the burden on the army.",
+    "by": "n8n"
+  },
+  "w7652": {
+    "sourceHash": "68974a441e285cbf357c7ff42ce42a7c6f79f8c4bc23e82eece82885644bf530",
+    "english": "Israel arrests Palestinians in Kafr Dan west of Jenin\nIsraeli army forces detained several Palestinians during a raid on the town of Kafr Dan, west of the city of Jenin in the occupied West Bank.",
+    "by": "n8n"
+  },
+  "w7654": {
+    "sourceHash": "553d470f2aeced29a0eb1d0e7a183619b2d6315628ae2e6d736d92aaddaaa210",
+    "english": "Acute shortage of generator oil threatens patients at Nasser Medical Complex in Gaza\nThe Nasser Medical Complex in the Gaza Strip reported that a severe shortage of generator oil directly endangers patients' lives, particularly in intensive care units and dialysis departments.",
+    "by": "n8n"
+  },
+  "w7655": {
+    "sourceHash": "4b195dde504dcc1bac02506ac916b87b4f22a090099806378447b330957ab2d3",
+    "english": "Maldives imposes permanent ban on Israeli passport holders\n\nReports say the Maldives has officially enacted a permanent ban on entry for holders of Israeli passports, including dual nationals using foreign passports. The move builds on restrictions first imposed in April 2025 in solidarity with the Palestinian people, and tightens verification of travelers' data and flight histories through electronic entry declarations and approved screening mechanisms.",
     "by": "n8n"
   },
   "w7667": {
@@ -982,36 +1022,6 @@
   "w7369": {
     "sourceHash": "0e344c84e78585d1ad5e6664ba4382d0e2559889c1f05bac1d8a2d185dfa0d6e",
     "english": "Russia launches ballistic missile attack on Ukrainian capital Kyiv\n\nReports stated that the Russian attack targeted Kyiv immediately after the end of the Christmas ceasefire period.",
-    "by": "n8n"
-  },
-  "w7366": {
-    "sourceHash": "4c80c37e544d1f6ab9638c5046cc099a16418b35164a322e249b56b0ac1b5599",
-    "english": "Head of the Fatah Alliance in Iraq Hadi al-Amiri cuts short his visit to Tehran and returns to Baghdad",
-    "by": "n8n"
-  },
-  "w7363": {
-    "sourceHash": "34a3010c52ed9c0cf72c76406f33ce06326ab3cc9f60a55ccb142c0431743f6b",
-    "english": "Security force deployed in front of the Southern Islamic Bank in Iraq's Babylon governorate\n\nThe security force is present in the vicinity of the bank located in the governorate, without additional details regarding the reasons for this deployment.",
-    "by": "n8n"
-  },
-  "w7364": {
-    "sourceHash": "e71dad46c9b4c030f624ded6c3e0c6acdae86ecc40e08858c098da2f664e9c40",
-    "english": "Iraqi armed forces raise security alert and combat readiness status to the highest degree in all governorates and cities\n\nThe armed forces called on citizens to report any suspicious movements and fully cooperate with the security agencies.",
-    "by": "n8n"
-  },
-  "w7297": {
-    "sourceHash": "1da54c995be2700e7b687279ad18e207e76eb773d085c7ead2ac664600230664",
-    "english": "Ukrainian General Staff announces recording more than 7,000 truce violations in 7 oblasts\n\nThe General Staff reported that the violations included 6,213 drone attacks, 1,041 shelling operations and 129 offensive operations, resulting in the death of a civilian and the injury of 12 others.",
-    "by": "n8n"
-  },
-  "w7353": {
-    "sourceHash": "adccd7f8fd8eba9ba59bb1429126cac1e95ab66180a6ea524cae7f4fe8600060",
-    "english": "Warnings in Lebanon over the sliding of protests into field confrontations between citizens\n\nReports stated that Lebanon is witnessing a state of public tension with the continuation of Hezbollah's protests and the emergence of counter-movements in several areas, raising security concerns that clashes could move to the street. Members of the Lebanese parliament warned against dragging citizens into confrontations, while Lebanese Forces party leader Samir Geagea called for taking proactive security measures and arresting those involved in blocking roads. MP Ashraf Rifi also indicated that Hezbollah's behavior threatens to drag the country into field frictions, calling on security agencies to play their role in deterrence.",
-    "by": "n8n"
-  },
-  "w7354": {
-    "sourceHash": "3f1c23547a719fc92442d495fa8f3e22a39777322855a4b08d8d061e4ddcf3da",
-    "english": "Ethiopia denies Khartoum's accusations regarding facilitating Rapid Support Forces attacks across its border\n\nIn a statement, the Ethiopian Ministry of Foreign Affairs affirmed its commitment to securing its border, in response to accusations by the Sudanese Foreign Minister that Ethiopia allowed the Rapid Support Forces to launch attacks on Sudanese territory originating from Ethiopian territory.",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
