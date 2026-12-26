@@ -304,6 +304,41 @@
     "english": "Israeli army conducts demolition strikes on buildings east of Gaza City as gunfire erupts\n\nIsraeli army vehicles have been carrying out demolition operations in the eastern areas of Gaza City since dawn and the morning of Saturday, coinciding with gunfire from military vehicles in the same area and northeast of Khan Younis in the southern Gaza Strip.",
     "by": "n8n"
   },
+  "w7041": {
+    "sourceHash": "b1c411b11971ea346df57b9d102275baf6cd4a2e9f29566d13d2d87d3cf0bb7f",
+    "english": "Jordan's cash reserves reached $26.3 billion as 7,477 new companies were registered in 2026\n\nJordanian economic indicators for 2026 showed growth in the number of registered companies, alongside stable foreign reserves at $26.3 billion.",
+    "by": "n8n"
+  },
+  "w7042": {
+    "sourceHash": "bc397bea1e973ff7a93807c25bf4fd3cc39b8e24f4ec672ed428783df1c37ad6",
+    "english": "A group of Palestinian students from Gaza arrived in the United Kingdom to continue their university studies\n\nThe Guardian reported that about 120 Palestinian students managed to leave the Gaza Strip through a complex coordination effort involving the embassies of their destination countries, Israeli authorities, and Jordanian authorities who allowed their crossing to complete vital procedures, with assistance from UNICEF. The newspaper noted that students who received scholarships faced difficulties in departure procedures due to the lack of facilities for collecting vital data inside the enclave, prompting international coordination to facilitate their travel to overseas study destinations.",
+    "by": "n8n"
+  },
+  "w7035": {
+    "sourceHash": "a4b839b3b30b81c4ae539e90a4b486b6dac855dada12bf14251fc794a8860cf8",
+    "english": "Iranian Revolutionary Guard chief General Ahmed Vahidi conducts an inspection tour of the country's western border\n\nBrigadier General Mohammad Karami, commander of the Revolutionary Guard's ground forces, accompanied Vahidi on his tour to assess field conditions in the border areas.",
+    "by": "n8n"
+  },
+  "w7036": {
+    "sourceHash": "1163903a17897817fe442324d1ef630ba9bd6817fc959e6b71fff708c758206c",
+    "english": "Air raid sirens sounded in Ukraine's capital Kyiv",
+    "by": "n8n"
+  },
+  "w7037": {
+    "sourceHash": "65c20f48f2e5127741f60005f6570d5e280bf37b1c39fe77d08e4accb6f90083",
+    "english": "Activists protest in San Francisco Bay area over FedEx's transport of military equipment to Israel\n\nPro‑Palestinian activists staged a protest dressed as Santa Claus in the San Francisco Bay area, demanding an end to FedEx's role in shipping military cargo bound for Israel through Oakland International Airport.",
+    "by": "n8n"
+  },
+  "w7038": {
+    "sourceHash": "84aa7d75a0e84712b55290d81d1e227380f361294a939d66d44c048f2a9ce798",
+    "english": "Activists in Japan's Okinawa hold a solidarity protest with Palestinians against a U.S. military base\n\nActivists in the Henoko area of Okinawa staged a protest on Saturday to express their opposition to the construction of a new U.S. military base in the region, while announcing their solidarity with the Palestinian people.",
+    "by": "n8n"
+  },
+  "w7040": {
+    "sourceHash": "7246cce42479e7faebcb97105e1d127dcab749036f9b115a7d03745031f0c37e",
+    "english": "215 violations by Israeli forces recorded in Gaza between Dec. 11 and Dec. 20\n\nThe violations included 91 shootings, 81 bombings, 35 house demolitions, as well as 5 incursions and 4 arrests.",
+    "by": "n8n"
+  },
   "2026-12-26-18jaf8i-ks126w-139": {
     "sourceHash": "0180ef51f6cd62b2413887ae949f03401451d7fe71511104f44d49877961bdc4",
     "english": "Pro‑Palestinian demonstrators organized a march in New York demanding that Israel halt its operations.\n\nParticipants raised Palestinian flags and chanted slogans calling for an end to Israeli military actions, coinciding with Christmas celebrations.",
@@ -982,31 +1017,6 @@
   "w6822": {
     "sourceHash": "72db8c4738463fcc2567a8d0ba6f9355b3bc3b24b865a3bcbd2e965dda0a4eb2",
     "english": "Kuwaiti foreign ministry: Thursday's drone attack on Kuwait originated from Iraqi territory",
-    "by": "n8n"
-  },
-  "x-2136529406759993812": {
-    "sourceHash": "8cf7ea19ea8c0595ab239678dcf3516cf6b7604bb6e9798cb6b62365db167ba0",
-    "english": "Why does modern history deny us similar moments!\nWhy must we remain at the tail of progress!\nWhat are we lacking!\n\nWhen will that nation awaken?",
-    "by": "n8n"
-  },
-  "2026-12-25-mhht3v-1ok0bh-269": {
-    "sourceHash": "dd10f501bb548d2789b8b64888a7ee04c7546954c7500c153e0106e6019209b4",
-    "english": "Iranian reports say Iranian weapons shipment detained in Pakistan\n\nIranian media, citing sources, reported that a weapons shipment purchased by the Iranian air defense forces from the black market in Nigeria is stuck in Pakistan with its fate undecided. The shipment, valued at about $30 million, includes at least 60 shoulder‑mounted launchers, 450 HVM missiles and 50 air‑defence radars.",
-    "by": "n8n"
-  },
-  "w6817": {
-    "sourceHash": "268b675d88523f506eb08d73a6b23c31ccc74ccd72499daf683ee64072ea0e3c",
-    "english": "Iraqi Prime Minister Ali al‑Zaydi orders removal of all pictures from streets except the Iraqi flag\n\nZaydi said the Iraqi flag is the symbol that unites Iraqis, stressing that Kurdistan will not be abandoned and remains part of Iraq, and noting that disputes between the federal government and the regional government should not affect the people of the region.",
-    "by": "n8n"
-  },
-  "w6811": {
-    "sourceHash": "4800ce44cd90297f5a0c8641cca33669b4201ed65f7a295e3c816c9c31276864",
-    "english": "Iranian Revolutionary Guard broadcasts footage of a ship catching fire in the Strait of Hormuz\n\nThe Iranian Revolutionary Guard said it detected a violating ship in the Strait of Hormuz and broadcast footage showing the vessel on fire, without providing further details about the ship's identity or the cause of the incident.",
-    "by": "n8n"
-  },
-  "w6813": {
-    "sourceHash": "3a7d4e8e76b6d554a8a8a06c400679ec27916c8adf64ed2cc92a9a0177c7db4e",
-    "english": "Disagreements in Israel over the Syrian arena between Lieberman and Eisenkot\n\nReports say Israeli Prime Minister Gadi Eisenkot sees the possibility of reaching an agreement that would stall the Syrian front, while Avigdor Lieberman believes the leadership in Syria is preparing an army to fight Israel in the future.",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
