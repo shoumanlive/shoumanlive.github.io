@@ -299,6 +299,36 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
+  "2026-12-26-127wtsz-6f4gs9-142": {
+    "sourceHash": "ea833f5811db726e4c6a5f3681031eddcfcfe5996070a6aa82aa65c853bd7c04",
+    "english": "Two Palestinians martyred and others wounded in Israeli army artillery strike on Beit Lahiya, northern Gaza\n\nA number of displaced persons in the Al‑Jawazat area west of Gaza City also survived after evacuating a house damaged by a previous Israeli strike, just moments before its collapse.",
+    "by": "n8n"
+  },
+  "w7054": {
+    "sourceHash": "419d314c6c79f783f6cfc94641bd3d3808c4f89aee310bf4e5dd639e59ca032f",
+    "english": "Government forces say they repelled Houthi attacks on multiple fronts in Taiz\nDetails with the Arab TV correspondent",
+    "by": "n8n"
+  },
+  "w7047": {
+    "sourceHash": "29b5cb1ddd499affbfdfca19760e9932cca332b5072c33741ad7e7f98dba2c2d",
+    "english": "Iraqis begin returning to Al‑Awja, Saddam Hussein’s birthplace, after 12 years of displacement\n\nIraqi citizens have started checking their homes in Al‑Awja in Salah al‑Din province, which had been under the control of Iran‑aligned armed factions, amid hopes of reviving life in the town that turned during years of displacement into a ghost town.",
+    "by": "n8n"
+  },
+  "w7046": {
+    "sourceHash": "fffdc6c803d9f7c8e636b382136b25a392dafd55e488914a0e2191feb9f34f58",
+    "english": "Israeli army claims dismantling five Hezbollah tunnels in southern Lebanon\n\nThe Israeli army spokesperson released footage showing sweeping and detonating underground passages in Lebanese territory, claiming they are part of its ongoing military operations.",
+    "by": "n8n"
+  },
+  "w6992": {
+    "sourceHash": "6e894b7354844ff6c1224dc995ea5b8367b62c713584c7efe5625d846d4fc2cd",
+    "english": "Islamic Jihad movement spokesperson denies claims about its Gaza military wing\n\nSpokesperson Muhammad al‑Haj Musa categorically rejected online reports about the movement’s military wing in the Gaza Strip, stating the publications are pure fabrication. He said the spread of such news is part of distortion campaigns targeting the Palestinian arena, emphasizing that the movement’s positions and statements are issued exclusively through its official channels.",
+    "by": "n8n"
+  },
+  "w6993": {
+    "sourceHash": "34bcd261e06fb402625c566dd39c76c71c754767324ce80b3eac608bdcf28cdc",
+    "english": "Hamas political adviser Taher al‑Nuno denies reports of meeting between Khalil al‑Hayya and Jared Kushner\n\nAl‑Nuno affirmed that the reports of a recent meeting between Hamas leader Khalil al‑Hayya and Jared Kushner in Istanbul in recent days are false, urging media outlets to verify accuracy and credibility and not to circulate news based on unknown sources.",
+    "by": "n8n"
+  },
   "2026-12-26-1u9ch8x-1xev699-138": {
     "sourceHash": "c5bafb3aef41704e5fc3017ae9e4caf4bbde866495b00e034903360d213dd578",
     "english": "Israeli army conducts demolition strikes on buildings east of Gaza City as gunfire erupts\n\nIsraeli army vehicles have been carrying out demolition operations in the eastern areas of Gaza City since dawn and the morning of Saturday, coinciding with gunfire from military vehicles in the same area and northeast of Khan Younis in the southern Gaza Strip.",
@@ -337,11 +367,6 @@
   "w7040": {
     "sourceHash": "7246cce42479e7faebcb97105e1d127dcab749036f9b115a7d03745031f0c37e",
     "english": "215 violations by Israeli forces recorded in Gaza between Dec. 11 and Dec. 20\n\nThe violations included 91 shootings, 81 bombings, 35 house demolitions, as well as 5 incursions and 4 arrests.",
-    "by": "n8n"
-  },
-  "2026-12-26-18jaf8i-ks126w-139": {
-    "sourceHash": "0180ef51f6cd62b2413887ae949f03401451d7fe71511104f44d49877961bdc4",
-    "english": "Pro‑Palestinian demonstrators organized a march in New York demanding that Israel halt its operations.\n\nParticipants raised Palestinian flags and chanted slogans calling for an end to Israeli military actions, coinciding with Christmas celebrations.",
     "by": "n8n"
   },
   "2026-12-26-15w3yg9-14b97cd-106": {
@@ -1007,16 +1032,6 @@
   "x-2136563158756045291": {
     "sourceHash": "e45480bd381b6ba02f6189762d3cd2defb6cd81a54e4b039259f5f622178447d",
     "english": "Massive explosions occur in Yemen's Ibb city",
-    "by": "n8n"
-  },
-  "w6823": {
-    "sourceHash": "a07122916be2bc0b109cb015c1e0093cf36ad0ef4e2b086f4dc18530a2e82f31",
-    "english": "Iraqi Hezbollah Brigades claim the attack that targeted Kuwait on Thursday\n\nKuwait",
-    "by": "n8n"
-  },
-  "w6822": {
-    "sourceHash": "72db8c4738463fcc2567a8d0ba6f9355b3bc3b24b865a3bcbd2e965dda0a4eb2",
-    "english": "Kuwaiti foreign ministry: Thursday's drone attack on Kuwait originated from Iraqi territory",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
