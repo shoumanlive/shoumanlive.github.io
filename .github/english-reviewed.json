@@ -299,6 +299,16 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
+  "2026-12-26-10k5gsf-1sezzwl-327": {
+    "sourceHash": "bf97c2d0f7e5b02bc643e0c0c579fdeaedd3df05f238f30dee1239c0704a6c41",
+    "english": "Gaza hospitals cut services to less than half because of blockade\n\nContinuing the blockade imposed by Israel and the ban on entry of medical supplies and fuel has reduced health services in Gaza Strip hospitals to less than half, threatening the continued provision of medical care to patients.",
+    "by": "n8n"
+  },
+  "w7023": {
+    "sourceHash": "99a79cb1532afa6d149bf3cd8e8ee36dcc07a802b24248ff4b4154e3bf886516",
+    "english": "A delegation led by Hadi Al-Amri heads to Tehran\n\nMedia office director for Hadi Al-Amri, Mohammed Raad, said the delegation will depart for Tehran shortly.",
+    "by": "n8n"
+  },
   "w7019": {
     "sourceHash": "0462002c924a372beb7a9ab13ca401a142120945caacd67405c609572092fef5",
     "english": "Poll reveals majority in Israel fear outbreak of internal violence and division over confidence in government\n\nA poll published by the website \"Walah\" showed that 71% of respondents in Israel fear an outbreak of violence between political camps, while 78% expressed fear of clashes between Jews and Arabs, amid a split over confidence in the government's performance.",
@@ -342,11 +352,6 @@
   "w7014": {
     "sourceHash": "027147b34006d3f58677b40e6fb6bfed3f34227b58e8492d026bab49ed827ce9",
     "english": "South Korean president Lee Jae‑myung announces start of nuclear‑powered submarine project\n\nPresident Lee Jae‑myung said on Saturday that South Korea will soon begin work on developing a nuclear‑propulsion submarine, noting that talks with the United States are ongoing to secure the nuclear fuel needed for the project.",
-    "by": "n8n"
-  },
-  "w7004": {
-    "sourceHash": "bf97c2d0f7e5b02bc643e0c0c579fdeaedd3df05f238f30dee1239c0704a6c41",
-    "english": "Gaza hospitals cut services to less than half because of blockade\n\nThe ongoing Israeli blockade and the ban on medical supplies and fuel have forced Gaza’s hospitals to reduce health services to under half capacity, threatening the continued provision of medical care to patients.",
     "by": "n8n"
   },
   "2026-12-26-13fm3qq-9penx6-90": {
@@ -759,11 +764,6 @@
     "english": "Funding shortfall deepens and food aid to Gaza dwindles\n\nHumanitarian concerns are growing in the Gaza Strip as a continued lack of funding for relief agencies leads to a sharp decline in the amount of food assistance available to residents under the current conditions.",
     "by": "n8n"
   },
-  "w6881": {
-    "sourceHash": "d44ad1b2f9d960884886abefb5ea707799baf1d9645d4972d562b045cf454f07",
-    "english": "1197 violations by Israeli forces and settlers recorded in West Bank and Jerusalem in a week\n\nThe Palestinian Media Center documented 1,197 violations committed by Israeli forces and settlers across the occupied West Bank and Jerusalem between 18 and 24 December, coinciding with restrictions imposed on activists and released prisoners.",
-    "by": "n8n"
-  },
   "w6885": {
     "sourceHash": "e6e64d2362d705de9a4b9f735679c9483b06b0a221bc902c69756bc6e558eacf",
     "english": "Saudi-led coalition airstrike hits Zayed Park in Sabir al-Mawadim district, Taiz governorate, Yemen",
@@ -1017,21 +1017,6 @@
   "w6801": {
     "sourceHash": "7c03216a44bd2e8335ae80befdbd18b163335fabb7af727cd7d724df50fa9253",
     "english": "Five ballistic missiles launched toward Taiz governorate in Yemen",
-    "by": "n8n"
-  },
-  "2026-12-25-16a15pm-451a02-528": {
-    "sourceHash": "44b7e4b03f0a8935928631047fd24fe9b1568ad4cec73d421a27873f3a089d9c",
-    "english": "Houthi group takes control of strategic Mount Sabr overlooking Yemen's Taiz city\n\nField reports stated that the Houthi group took control of Mount Sabr, which overlooks the Yemeni city of Taiz, home to about 1.5 million people, resulting in the encirclement of the city—which is under the control of the Saudi-backed Yemeni government forces—from all directions. Taiz, Yemen's third-largest city and one of its most prominent economic centers, is under a tight siege that is expected to lead to its fall soon into the hands of the group, in a development that comes after their control of the Bab al-Mandab Strait.",
-    "by": "n8n"
-  },
-  "w6795": {
-    "sourceHash": "7f59b8bd3a8f9c38db9a7afa4dd1ea98cabf5e337d526acf9e6a82f9630f3336",
-    "english": "Two oil tankers catch fire east of the Strait of Hormuz",
-    "by": "n8n"
-  },
-  "w6791": {
-    "sourceHash": "c5b6a6b320eddc64973ec47450a94b94e994db798c5d4dec3dda36c8b355b946",
-    "english": "Sanaa government head Mahdi al-Mashat orders activation of amnesty for fighters in Yemen's Taiz city\n\nSanaa government head Mahdi al-Mashat ordered the armed forces and security to activate the general amnesty for fighters who abandon fighting and return to their homes, or those wishing to move to the city of Aden via designated routes. The directives clarified that implementation begins at 8:00 AM until 8:00 PM tomorrow, Saturday, December 26, 2026, while ensuring the safety of those covered by the amnesty and securing their travel routes.",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
