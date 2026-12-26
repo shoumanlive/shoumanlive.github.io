@@ -299,6 +299,21 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
+  "2026-12-26-14fct9b-1jchohx-223": {
+    "sourceHash": "705b562e1064a459d3fa26bb0bdd23bdb4fe8a44afc11f3b495d71fc5d32662f",
+    "english": "Two Palestinian martyrs carried in a funeral procession in Gaza City following an Israeli drone strike on a house in the Shati camp\n\nPalestinians carried the bodies of two martyrs in a funeral procession in Gaza City, after an Israeli army drone targeted the roof of a house in the Shati camp west of the city.",
+    "by": "n8n"
+  },
+  "w7480": {
+    "sourceHash": "aba25e87399d70422e23856b2d86bf37667904e14326d78061b84325398de57e",
+    "english": "Protesters continue to block the airport road",
+    "by": "n8n"
+  },
+  "w7469": {
+    "sourceHash": "844c226f5055f8088824fac02d7be6957d051986acf7785017ed9f21301325a2",
+    "english": "Iraqi ambassador to Tehran confirms talks with the Iranian side are continuing in a positive atmosphere\n\nThe Iraqi ambassador to Iran reported that discussions with the Iranian side are ongoing, describing the atmosphere as positive and within the framework of constructive dialogue.",
+    "by": "n8n"
+  },
   "2026-12-26-1c3ydwl-6gnxr9-225": {
     "sourceHash": "046b9346423a8dfac361bf21f1915168acbbf8d5c2c87108093780c7aeddedd7",
     "english": "Nine Palestinians martyred by Israeli fire and bombardment in the Gaza Strip\n\nMedical sources reported that 9 Palestinians, including a child, have been martyred as a result of Israeli army fire and bombardment in various areas of the Gaza Strip since this morning.",
@@ -382,11 +397,6 @@
   "w7451": {
     "sourceHash": "367124c2e05b578bde059fa83d646f1be64b67967e214b5fb8c40ed8ce191881",
     "english": "Saudi-led coalition announces dealing with four vessels smuggling vital materials to Ras Issa port in Yemen",
-    "by": "n8n"
-  },
-  "w7449": {
-    "sourceHash": "705b562e1064a459d3fa26bb0bdd23bdb4fe8a44afc11f3b495d71fc5d32662f",
-    "english": "Two Palestinian martyrs carried in funeral procession in Gaza City following an Israeli drone strike on a house in Al-Shati camp\n\nPalestinians carried the bodies of two martyrs in Gaza City, following an Israeli army drone strike targeting the roof of a house in Al-Shati camp west of the city.",
     "by": "n8n"
   },
   "w7448": {
@@ -1002,36 +1012,6 @@
   "2026-12-26-1st25m6-1kp93vg-82": {
     "sourceHash": "ae4534df6070b5c48b4b75fc8730054b26b64fde6a286f95b9a40aef306411d1",
     "english": "Palestinians martyred and wounded in an airstrike by Israeli reconnaissance aircraft near the Al-Ahli Club south of the Nuseirat camp in the central Gaza Strip.",
-    "by": "n8n"
-  },
-  "2026-12-26-141z5mn-nr56yz-97": {
-    "sourceHash": "7230946c6cafae53c598c9447746236f189528ac41299e49fd6f5664aa4de77f",
-    "english": "A Palestinian citizen was martyred in an Israeli army bombardment in the central Gaza Strip.\n\nCitizen Wissam Maher Al-Daalis was martyred as a result of an Israeli army targeting on Al-Dahdouh Street in the Nuseirat camp in the central Gaza Strip.",
-    "by": "n8n"
-  },
-  "2026-12-26-biy3h7-jf4hfj-93": {
-    "sourceHash": "3829c4751be88260a96c1d4c60758de1d58f685c9b098dd01cb358b96596af3f",
-    "english": "Saudi-led coalition warplanes launch 3 airstrikes on a factory in Bani Matar district in Yemen\n\nThe airstrikes targeted the Muthanna plastic basket factory in the village of al-Qalad in Bani Matar district in Sanaa governorate.",
-    "by": "n8n"
-  },
-  "w7204": {
-    "sourceHash": "d39a1d08ae39e8759d1706bf5251139d63e316758ff95f29a8472b19793b0751",
-    "english": "Supporters of the ousted prime minister of Bangladesh demonstrate ahead of the date of her return from India.\n\nThousands of supporters of ousted Bangladeshi Prime Minister Sheikh Hasina took to the streets in marches across the country, and police reported that protesters threw firebombs. These movements come ahead of the announced date for Sheikh Hasina's return from her exile in India, amid calls by the banned Awami League party to organize gatherings and torchlight marches across the country.",
-    "by": "n8n"
-  },
-  "w7199": {
-    "sourceHash": "d6459332303e9acb81d35bc47e0f98465612438c4e33527f1ed89b64fb749ffa",
-    "english": "Hezbollah calls on its supporters to close the airport road in Lebanon.",
-    "by": "n8n"
-  },
-  "2026-12-26-1iltwbo-185w46w-63": {
-    "sourceHash": "ad88e46022750cb698f30eb49ef53ef331fa828824178d35feac1fe625e29d96",
-    "english": "Security deployment in the vicinity of the Iranian embassy in the Iraqi capital Baghdad\n\nThe area surrounding the Iranian embassy in Baghdad has witnessed an intense security deployment.",
-    "by": "n8n"
-  },
-  "2026-12-26-tfdvt0-1l0hmfc-106": {
-    "sourceHash": "e44121b052284d9960204942a1538f90380233c3311623e74cdd536e0ebfd46d",
-    "english": "Iraqi security forces raid headquarters of armed factions in Iraq and arrest a number of their leaders and members\n\nReports stated that Iraqi security forces carried out raid operations targeting headquarters belonging to the al-Nujaba Movement and Hezbollah Brigades, resulting in the arrest of dozens of leaders and members belonging to the two factions.",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
