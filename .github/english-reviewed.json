@@ -299,9 +299,34 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
+  "2026-12-26-1a9b6fh-zbe8b7-122": {
+    "sourceHash": "435defdae75620a2738d342cf8d838c9282e92464e86c3622303a7191b1e8eaa",
+    "english": "A cruise missile launched by the Houthis toward the Saudi capital Riyadh is intercepted and destroyed",
+    "by": "n8n"
+  },
+  "2026-12-26-10za75e-6gsgje-168": {
+    "sourceHash": "d80937ebbbf9ce6601f2ac9e1e5a9a88064aa23c9ecc3a4f3d1a0faa0ba0c93d",
+    "english": "An unidentified Boeing 737 flight tracked from Havana to Miami\n\nEstimates indicate that the flight may be linked to negotiations between the United States and Cuba.",
+    "by": "n8n"
+  },
+  "2026-12-26-8bbgqc-10eupjw-82": {
+    "sourceHash": "48c3fde93e44846a1c8dedf8fb7b17750fcf7b908b34dbbc12ece776add2bebc",
+    "english": "Two Palestinians are martyred in an Israeli drone strike targeting a house in the Beach camp west of Gaza City\n\nThis brings the number of Palestinian martyrs in the Gaza Strip since this morning to four martyrs.",
+    "by": "n8n"
+  },
   "2026-12-26-u7i0wf-px7e1p-32": {
     "sourceHash": "54583335e71b97e075041ac5e3769e280fbaa3d3d70c8f545a73f45c8b5c678a",
     "english": "Gunfire targets protesters in the Khaldeh area in Lebanon.\n\nField reports indicated that a gunfire incident targeted a gathering of protesters in the Khaldeh area south of the Lebanese capital, Beirut.",
+    "by": "n8n"
+  },
+  "w7210": {
+    "sourceHash": "250d3299bb1e6b801c82b30d2bb81904e8656904e0c68c1eda12e189ae90b235",
+    "english": "Finland says an object downed in its airspace is likely a Russian-made missile\n\nThe Finnish president announced that air defenses shot down an object that violated the country's airspace, suggesting it was a Russian-made Kh-101 cruise missile. He added that investigations have not yet shown any indication that the penetration was intentional or directed against Finland, while Helsinki summoned the Russian ambassador to demand clarification, and the European Union and NATO condemned the incident.",
+    "by": "n8n"
+  },
+  "w7208": {
+    "sourceHash": "8183b88da3f9a4d833289ae38b3a602f82b7f92c85278c7f999dfdead6031f85",
+    "english": "Israeli authorities seize more than 31 dunums of Palestinian land in Tubas in the West Bank\n\nReports indicated that Israeli authorities issued a military order to seize the land under the pretext of \"border modification,\" in a step that comes within ongoing settlement expansion policies that include plans to establish three new settlements and more than 3,000 settlement units.",
     "by": "n8n"
   },
   "2026-12-26-1bk1ww7-vavxez-56": {
@@ -992,46 +1017,6 @@
   "2026-12-26-16nkd0v-azve51-264": {
     "sourceHash": "621b0e0750265213350bc7e40dc661576237ce49c258c4818482dd007b4ad313",
     "english": "Israeli Prime Minister Gadi Eisenkot announces agreement with United States to create forum to discuss war goals in Iran\n\nPrime Minister Gadi Eisenkot said the agreement came after his meeting with U.S. President Donald Trump earlier this week to discuss the long‑term objectives of the war in Iran.",
-    "by": "n8n"
-  },
-  "2026-12-26-bd4gsz-xgdh31-254": {
-    "sourceHash": "d8eddc841d6687b0c38ee1ca4879d17d25d0039c87628cf8165af99e041b2b8c",
-    "english": "Clashes erupt on the outskirts of Yemen's city of Taiz amid tension\n\nReports indicate that the Houthi group may launch a broad offensive to seize the city from Presidential Leadership Council forces in the coming days if a peaceful settlement for its handover is not reached.",
-    "by": "n8n"
-  },
-  "w6969": {
-    "sourceHash": "97cac72b343e1e4a13402766c5b0f1e0a2d0b68013e5a96e9ae230bea274b504",
-    "english": "Israeli Prime Minister Gadi Eisenkot meets opposition leader Benjamin Netanyahu\n\nThe office of the Israeli Prime Minister said Gadi Eisenkot met his predecessor Benjamin Netanyahu in the presence of his military secretary, noting his aim to revive the tradition of regular briefings between the government and the opposition.",
-    "by": "n8n"
-  },
-  "2026-12-26-sqsoqt-98jzh5-2078": {
-    "sourceHash": "356135ae24262b657820eb3a0223b76a4819ee3e80450b87ff84d42a40a0e093",
-    "english": "Iran classifies Australian navy as terrorist organization in political retaliation\n\nThe Iranian government announced the classification of the Royal Australian Navy as a terrorist organization, in response to Australia’s designation of the Iranian Revolutionary Guard Corps as a terrorism‑sponsoring entity. The Iranian foreign minister said the move is a response to what he described as Australia’s violation of international law principles and its continued anti‑Iran stance, holding the Australian government responsible for the consequences of the decision.\n\nAustralia’s Department of Foreign Affairs and Trade said Iran remains a destabilising force through its nuclear programme and support for regional actors, stressing that the Australian government will not allow Iran to undermine the security of Australians or sow division in society. Australia had designated the Iranian Revolutionary Guard Corps as a terrorism‑sponsoring entity in November 2025, following accusations that Iran was involved in deliberately set arson attacks targeting the \"Adas Israel\" synagogue in Melbourne and a restaurant in Sydney in 2024.",
-    "by": "n8n"
-  },
-  "w6971": {
-    "sourceHash": "7d5f3898ed75c4e7d3ade9b9424e8c8dc6250c78c37ece4c5ac601a279065782",
-    "english": "Egypt condemns breach of Sudan’s eastern border and calls on neighboring states to halt interventions\n\nEgypt denounced in the strongest terms the crossing of Rapid Support Forces elements into Sudan’s eastern border from Ethiopian territory, calling it an assault on Sudan’s sovereignty and an escalation that threatens regional security. The Arab League also condemned the attacks on Sudan’s sovereignty, warning that the war could turn into a regional conflict, and urged neighboring countries to prevent the use of their territory and airspace for attacks against Sudan.",
-    "by": "n8n"
-  },
-  "2026-12-26-1o8kmkf-pas3ib-87": {
-    "sourceHash": "4d1adc3c8f320c417058bb7d3737ce5714035c6d1f4729e5de8b788ab7c727cc",
-    "english": "Lebanese army commander Joseph Aoun says government sticks to its decisions and keeps weapons in state hands\n\nHe made the statement affirming the Lebanese government's commitment to its official decisions, foremost among them keeping arms under the control of the Lebanese state.",
-    "by": "n8n"
-  },
-  "w6968": {
-    "sourceHash": "6d9e82e0d3f76a97c05dbf521b746d3aaab45bf22459e834c2cb480aed8f000a",
-    "english": "US warship Herchel Woody Williams spotted off Cuba’s coast\n\nReports said the US warship was detected off Cuba’s coast amid concerns about a possible US military invasion of the island.",
-    "by": "n8n"
-  },
-  "w6966": {
-    "sourceHash": "cafefea842e8ec60c9528630084c77c33de9d13d9177307365e4c7c4a4038ad4",
-    "english": "Russian president criticizes British prime minister's bringing up of Ukraine issue at G20 summit\n\nRussian President Vladimir Putin criticized British Prime Minister Andy Burnham, describing the latter's raising of the war in Ukraine during the G20 summit in Miami, United States as \"inappropriate\". Burnham had used his first participation in the meeting to urge Putin to end the conflict.",
-    "by": "n8n"
-  },
-  "w6967": {
-    "sourceHash": "572dfe74b30cc4a96f9348aa1302a410dc049c35f0d9e1c345ade073d39b37fe",
-    "english": "US president says he will decide soon on possible military intervention against Cuba\n\nPresident Donald Trump said US Secretary of State Marco Rubio held intensive talks with the Cuban side, stressing Washington's rejection of Havana acquiring military capabilities that could threaten the United States. In contrast, Cuban President Miguel Diaz-Canel announced that his country had reached an advanced level of combat readiness, while China called on the United States to halt its military threats and end the blockade of Cuba.",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
