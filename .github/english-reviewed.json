@@ -299,9 +299,29 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
+  "2026-12-26-r7ddlm-14du5ki-449": {
+    "sourceHash": "48d7e8ca999112530f9e9c6044ddaafd8f8625f0a5885d6f899e00f26e7e0be1",
+    "english": "Saudi airstrikes hit Yemen 197 times in 24 hours leaving dozens of martyrs and wounded\n\nYemeni government forces military spokesperson Brigadier General Yahya Saree reported that Saudi warplanes launched 197 airstrikes and missile attacks over the past twenty-four hours targeting civilian objects in the capital Sanaa and the governorates of Taiz, Lahij, Al-Bayda, Ibb, Amran, Hajjah, Saada, Al-Hodeidah, Al-Mahwit, Al-Dhale and Al-Jawf using F-15 and Typhoon aircraft that took off from Khamis Mushait and Taif bases, in addition to missile bombardment from Najran, leaving dozens of martyrs and wounded including women and children, bringing the total number of strikes since the beginning of the escalation to 9494 airstrikes and missile attacks.",
+    "by": "n8n"
+  },
+  "2026-12-26-czzrek-dig7ou-245": {
+    "sourceHash": "4a7ada1f865ab03083d101a49df3478383d3a85ed9bf9d5e37261d88e912a75d",
+    "english": "Suspect arrested in Israel for plotting to target former government head Gadi Eisenkot\nReports indicated that Israel's General Security Service arrested a 20-year-old suspect during a nighttime raid who was planning to target Israeli government head Gadi Eisenkot, according to the broadcasting authority. The Honenu legal aid organization stated that the suspect will remain in custody until the third of next January.",
+    "by": "n8n"
+  },
   "2026-12-26-1qs8p31-bb2f8l-134": {
     "sourceHash": "a963a0d70eac68b9017c01c062fd01ef0d698b50da7cb9efd111f8e8eb418211",
     "english": "51 martyrs and wounded in airstrikes and bombardment carried out by Saudi forces in Yemen\n\nThe Ministry of Health in Sanaa reported that 51 people were martyred and wounded as a result of Saudi forces' attacks and military buildups in the provinces of Taiz, Saada, Hodeidah, Lahj, Amran, and Ibb over the past 48 hours.",
+    "by": "n8n"
+  },
+  "w7618": {
+    "sourceHash": "e994c3952d5d78a85c7640bf7c24d3224713f8fa78000dcbd91292138ae3ef13",
+    "english": "Intensive Arab and Egyptian diplomatic moves to contain escalation between Sudan and Ethiopia\n\nThe Arab League and other Arab parties, including Egypt, are intensifying their contacts and diplomatic moves to control the escalating tension between Khartoum and Addis Ababa.",
+    "by": "n8n"
+  },
+  "w7614": {
+    "sourceHash": "698f35199af6648b8590525d97edea3bc3cfc34de4a8aac5c615d2f5a185e68b",
+    "english": "Israeli arrested in Tel Aviv for threatening to kill the Minister of Internal Security\n\nReports indicated that Israeli police arrested a 29-year-old man on suspicion of making death threats against Minister of Internal Security Yair Golan, which included the phrase \"you deserve a bullet in the head\".",
     "by": "n8n"
   },
   "2026-12-26-9p2ztz-6cpxqd-207": {
@@ -332,11 +352,6 @@
   "2026-12-26-1tve5qu-wuoo24-109": {
     "sourceHash": "648caa9d15145ae550e7c1377c553aaff3e83a94c28aae2aa32dd0a9e3d6e714",
     "english": "A Palestinian martyred as a result of Israeli aircraft shelling west of Gaza City.\n\nThe body of the martyr arrived at the Al-Shifa Medical Complex following an Israeli aircraft targeting of a citizen in the vicinity of the al-Tayaran junction west of Gaza City.",
-    "by": "n8n"
-  },
-  "w7603": {
-    "sourceHash": "d08fcd7d67331c0d3f35b70c709fe4dac0f1d6ebc9fa8f3bfbad71f059521760",
-    "english": "Lebanese media figure Fadi Boudia is released in Lebanon",
     "by": "n8n"
   },
   "w7599": {
@@ -382,11 +397,6 @@
   "2026-12-26-9z71nz-k81c85-117": {
     "sourceHash": "fd0c90be087cdc41e1e213eaf0ad82c0056b1907cb0588925ef0d82cc1af732c",
     "english": "Sixteen people wounded in Saudi-led coalition airstrikes in the Yemeni capital\n\nThe Yemeni Ministry of Health reported that 16 citizens, including a woman, were wounded as a result of airstrikes launched by Saudi-led coalition warplanes targeting a hangar in the Bani Al-Harith district of the capital, Sanaa.",
-    "by": "n8n"
-  },
-  "w7604": {
-    "sourceHash": "1d4017b77644cece16b8c100e1a72551da03f15a80b11642c30c66ede474d824",
-    "english": "Footage published by Lebanese media outlets, which they said documents travelers crossing to Rafic Hariri International Airport in Beirut across earth mounds placed by Hezbollah supporters to block the airport road following the resumption of their protests.",
     "by": "n8n"
   },
   "w7578": {
@@ -627,11 +637,6 @@
   "w7490": {
     "sourceHash": "117f8f5e5251f8e9607361efbd021738fef2ea9955863381814e8ed002c34e2d",
     "english": "Large fire breaks out in the outskirts of the Beiji refinery in Saladin Governorate, Iraq",
-    "by": "n8n"
-  },
-  "w7380": {
-    "sourceHash": "654f68c6a7d78f81f23dad150a81b3a0f3dc29c104d90558128cf992ee02f437",
-    "english": "Despite the closure of all entrances leading to Beirut airport with rubble, Hezbollah supporters are helping travelers carry their luggage. The protesters had blocked the airport road in protest against the authority's decisions.",
     "by": "n8n"
   },
   "2026-12-26-14fct9b-1jchohx-223": {
@@ -1012,26 +1017,6 @@
   "2026-12-26-f6wv3u-yshclu-123": {
     "sourceHash": "e33ec8bb407da658c2751d8d63d466325a10d2ef3c15b34f4eca2863a6779dd0",
     "english": "Seven people are martyred in a strike targeting a school in Yemen's Taiz province\n\nMedical sources reported that seven people were martyred as a result of an airstrike that hit a school in Taiz province in central Yemen.",
-    "by": "n8n"
-  },
-  "2026-12-26-1whodzg-iqtl3c-81": {
-    "sourceHash": "4fcda302b1cc326fa0e8d3ff07f0c8697463c1c613172bad1cd1ba31fc857f26",
-    "english": "Columns of smoke rise from the Eastern Province in Saudi Arabia following an attack by Yemeni armed forces\n\nThe Yemeni armed forces announced the execution of an attack targeting the Eastern Province in Saudi Arabia, which led to columns of smoke rising at the site.",
-    "by": "n8n"
-  },
-  "w7329": {
-    "sourceHash": "032af022609ba3407483cda37536188787fcfdae85790c6dc664ffb5c5bc431b",
-    "english": "The Yemeni government demands international action to end the Houthi siege of Taiz city\n\nDuring talks in Moscow, Yemeni Foreign Minister and Expatriates Affairs Afrah Al-Zouba demanded international pressure to open roads and crossings in Taiz, ensure the freedom of movement of residents, and secure the delivery of humanitarian aid. The minister stressed that the siege imposed by the Houthis affects more than one million citizens, calling for practical measures that go beyond international condemnations, and emphasizing the necessity of ending Iranian interference and enforcing the arms embargo on the group.",
-    "by": "n8n"
-  },
-  "w7328": {
-    "sourceHash": "9531f8a282403fea5a6ca4bae75ec672864df686ef7bdeea0c50f9199fe2a11f",
-    "english": "Jordanian lawyer Mohammad Al-Subaihi describes the House of Representatives vote as an \"administrative\" decision subject to appeal\n\nAl-Subaihi considered in a legal intervention that the vote by Jordanian House of Representatives members is an administrative decision subject to appeal before the judiciary, in the context of a legal debate surrounding the nature of parliamentary decisions.",
-    "by": "n8n"
-  },
-  "w7324": {
-    "sourceHash": "058633644c3f7c38d63d3080e38a1922a87cb12f0fd2fc411cb767337dc95b85",
-    "english": "Turkish billionaire Fuat Tosyali plans to expand his steel complex in Algeria\n\nThe Turkish billionaire intends to invest $1.5 billion to build a blast furnace at his complex in the city of Oran, with the aim of raising its production capacity to 10 million tons annually, which will make his production in Algeria exceed the volume of his production inside Turkey.",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
