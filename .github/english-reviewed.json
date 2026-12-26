@@ -304,6 +304,36 @@
     "english": "Houthi forces announce targeting of two power plants in Riyadh and a radar in Khamis Mushait in Saudi Arabia\n\nThe Houthi-affiliated armed forces announced the execution of three military operations, the first and second of which targeted power plants No. 8 and No. 5 in the Saudi capital, Riyadh, while the third targeted a radar in the city of Khamis Mushait, pointing out that there were direct hits on the targeted sites.",
     "by": "n8n"
   },
+  "w7278": {
+    "sourceHash": "070573dab26767c65f2fb082e35f51e144cd71c409ab7215dae1c7bc2561ad49",
+    "english": "Russian forces destroy the Preobrazhensky bridge in Ukraine's Zaporizhzhia region\n\nThe Russian Ministry of Defense announced the destruction of the bridge, which was used to transport Ukrainian military equipment, explaining that the strikes were carried out on December 19, 21, and 23 of this month, before the Christmas truce came into effect.",
+    "by": "n8n"
+  },
+  "w7268": {
+    "sourceHash": "fcb0540e2cd34a3848ebbd08e0d088c21564a7bc11a51c8f8963894b2a6b0005",
+    "english": "Iraqi Interior Ministry announces raising security alert level for all sectors in the capital, Baghdad\n\nThe ministry reported the reinforcement of security measures across all areas of the capital.",
+    "by": "n8n"
+  },
+  "w7271": {
+    "sourceHash": "83bf4e931a7a4b92a51dfa8ad01852328165b035b69d721411b26d84196549df",
+    "english": "Iraqi Interior Minister directs all units to deploy across the capital, Baghdad\n\nIraqi Interior Minister Abdul Amir al-Shammari directed all security units to deploy in all areas of the capital, Baghdad, as part of reinforcing security measures.",
+    "by": "n8n"
+  },
+  "w7272": {
+    "sourceHash": "83fc9a57510e270c7b1f406c703d061cff0e510b85a540f5185d20676ee6e792",
+    "english": "Movements of US Air Force refueling aircraft monitored heading toward Florida\n\nFlight tracking data showed movements of several US Air Force refueling aircraft toward Florida between 21:00 GMT on December 25 and 07:00 GMT on December 26.",
+    "by": "n8n"
+  },
+  "w7277": {
+    "sourceHash": "60dee426def136ab1063f41e17af8e1d40fa818b3a44c30da77f06ffa9e8f803",
+    "english": "Serbian presidential candidate Radomir Lajic warns against preempting investigations into the Serbian factory explosion\n\nRadomir Lajic warned against blaming Russia for the explosion that occurred on December 12 of this month and left 20 people dead, considering speculating on responsibility before knowing the causes to be irresponsible and superficial. He noted that any proven foreign involvement would significantly harm bilateral relations, at a time when reports indicated that US intelligence attributed the explosion to Russian military intelligence, which Moscow denies.",
+    "by": "n8n"
+  },
+  "w7259": {
+    "sourceHash": "6ded7c2e15cd5f3c728baaa87fdea192c39bd287348ed04fa1185de635138ccc",
+    "english": "Iraqi security forces arrest Iranian advisors working with Kataib Hezbollah in Iraq",
+    "by": "n8n"
+  },
   "2026-12-26-3t3zst-1uhsyj1-71": {
     "sourceHash": "5c4c9689b3469817631d3ebb475c619f69d2d3c6fd18afc872f9937c59fd97ff",
     "english": "Several Palestinians are wounded in a drone strike by the Israeli army on the Al-Safawi neighborhood in northern Gaza City.\n\nTwo Palestinians were also martyred in another strike by the Israeli army targeting the Al-Shati camp in Gaza City, and their bodies were transferred to Al-Shifa Hospital.",
@@ -992,26 +1022,6 @@
   "2026-12-26-15w3yg9-14b97cd-106": {
     "sourceHash": "dc628d92e23f06326c678bbe6fdd39491c572d766815eb3ae128a782f0726128",
     "english": "Israel committed 216 ceasefire violations in Gaza over just 10 days (Dec 11‑20), causing 55 martyrs and 181 injured",
-    "by": "n8n"
-  },
-  "2026-12-26-qalodz-hfx8hl-148": {
-    "sourceHash": "0c33a17abe41e40ce3f4258905f84f8e966b9974c957a32050ae049b6c2a6dbe",
-    "english": "1197 violations by the Israeli army and its settlers in the West Bank and Jerusalem recorded over a week.\n\nThe Ma'ata Center reported that the documented violations last week included arrests, raids and assaults carried out by the Israeli army and settlers in various locations in the West Bank and Jerusalem.",
-    "by": "n8n"
-  },
-  "w7028": {
-    "sourceHash": "75a7b2b299d408c3756495889d1ff715bed7f19c87b96e199c94f34e885fa138",
-    "english": "Sudanese foreign minister told Al Jazeera: We have been making contacts with our counterparts and organization leaders since the attack on our country.",
-    "by": "n8n"
-  },
-  "2026-12-26-10k5gsf-1sezzwl-327": {
-    "sourceHash": "bf97c2d0f7e5b02bc643e0c0c579fdeaedd3df05f238f30dee1239c0704a6c41",
-    "english": "Gaza hospitals cut services to less than half because of blockade\n\nContinuing the blockade imposed by Israel and the ban on entry of medical supplies and fuel has reduced health services in Gaza Strip hospitals to less than half, threatening the continued provision of medical care to patients.",
-    "by": "n8n"
-  },
-  "w7031": {
-    "sourceHash": "61e39fc99022835a3d1c88e02ed3da057bdc6f508ca547e16297eba3d0b7b7e5",
-    "english": "An Iraqi delegation led by Hadi al-Amri arrived in Iran to discuss security conditions between the two countries.\n\nThe delegation includes Iraqi officials to hold talks on joint security coordination between Iraq and Iran.",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
