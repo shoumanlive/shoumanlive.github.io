@@ -299,9 +299,49 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
+  "2026-12-26-kwcypo-1374c34-26": {
+    "sourceHash": "3e47bd32d0a11983815aee5cd5143fe9aa0b7f09fe746c8fefbe0cf8a30e88e6",
+    "english": "Explosions heard in the Yemeni capital, Sanaa\n\nReports indicated that explosions were heard in Sanaa, with no further details available regarding the nature of these explosions or the party responsible for them.",
+    "by": "n8n"
+  },
   "2026-12-26-1msfkal-1iqg0bj-444": {
     "sourceHash": "65f866f98dd62758f2ecaa8586a74be37f80dbf0b87fa3bc46f35f27427a6743",
     "english": "French army chief says Tiger helicopters participated in protecting the UAE from Iranian drones\n\nFrench Army Chief of Staff General Jacques de Mongreville confirmed in an interview with the French newspaper La Croix that French Tiger helicopters contributed to missions protecting the United Arab Emirates from Iranian drone threats. General de Mongreville stressed the need for France to accelerate its preparations to face the possibilities of high-intensity wars, affirming that strengthening military capabilities requires developing the industrial and production base to ensure national sovereignty.",
+    "by": "n8n"
+  },
+  "w7110": {
+    "sourceHash": "f69159cf5444918b122ebeca0ee3abd239b44e598eb7aa91b9017ff02dfe03d3",
+    "english": "Ukraine legally prosecutes Russian officials on charges of ecocide due to the war\n\nA Le Monde investigation revealed that Ukraine is waging an unprecedented legal battle to prosecute Russian officials for crimes committed against the environment during the war, in an effort to establish the concept of \"ecocide\" and hold those involved in the destruction of natural systems accountable, by documenting damage and gathering evidence in cooperation with judicial and scientific institutions and civil society organizations.",
+    "by": "n8n"
+  },
+  "w7101": {
+    "sourceHash": "953999b2e191e6d202dc3b76c79ac0ecf506564391e30f914aef34db2ff98496",
+    "english": "The Central Bank of Iran announces an agreement with two Russian banks to facilitate import operations\n\nThe head of the Central Bank of Iran announced that two major Russian banks have expressed readiness to open letters of credit for Iranian banks, allowing Iranian importers to purchase goods from Russia under a deferred purchase system and long-term credit financing with the support of the central bank.",
+    "by": "n8n"
+  },
+  "w7102": {
+    "sourceHash": "c31e685562d53c4cd4228db32dec86791b77fc99d20339bfa04c0d02666d43a9",
+    "english": "Israeli army forces close the main entrance to the city of Salfit in the West Bank\n\nThe closure of the city's main entrance caused severe traffic congestion in the area.",
+    "by": "n8n"
+  },
+  "w7104": {
+    "sourceHash": "401cf53fc64e843363881c70a7f32b1eadd057d29c6afcf39aff54a8744a1c16",
+    "english": "The Israeli army spokesperson officially acknowledges the crossing of balloons from Egypt and not from the western border\n\nThe Israeli army spokesperson reported that this is the first time it has been officially acknowledged that balloons crossed from Egyptian territory.",
+    "by": "n8n"
+  },
+  "w7105": {
+    "sourceHash": "979792b00a13ae9153ba098e914990c9b1bc7f23dee29fb6132b7ab27a543915",
+    "english": "The Ministry of Economy in Gaza bans the entry of goods via \"informal coordination\"\n\n錘he ministry announced a ban on passing goods within humanitarian aid, vowing to close violators' facilities and refer them to the judiciary.",
+    "by": "n8n"
+  },
+  "w7107": {
+    "sourceHash": "9b8fd34c32a952d3c0468ad9dc430f0e1796712797b48d53c6eafa0d7f2f601a",
+    "english": "22 Palestinians die due to the cold and weather depressions in the Gaza Strip\n\nThe Ministry of Social Development in Gaza announced that more than 1,150,000 displaced persons are living in the open, noting that about 230,000 families reside in tents after 2,209 shelters and accommodation sites were damaged or flooded, and that the victims include 5 children.",
+    "by": "n8n"
+  },
+  "w7108": {
+    "sourceHash": "de98f40db46966ef4c28da832824947807560a7d12625c242bb53f47e5d727b5",
+    "english": "US military movements monitored off the coast of Cuba amid escalating tensions between the two countries\n\nReports indicated that the US Navy floating base ship USS Hershel \"Woody\" Williams and another warship were monitored off the northern coast of Cuba, coinciding with the US Southern Command conducting naval and amphibious exercises near Guantanamo Bay. The US Federal Aviation Administration also imposed restrictions on air traffic in Miami and neighboring airports until December 27. In a related context, The Wall Street Journal reported that Cuba has installed camouflaged missile launchers about 16 kilometers from the US base in Guantanamo Bay.",
     "by": "n8n"
   },
   "w7092": {
@@ -987,26 +1027,6 @@
   "2026-12-25-161to3h-1jfv5wn-140": {
     "sourceHash": "356ed5a9c1a1665663014e278c64c6457f0a829a46c7dc96db84e959adef5ccf",
     "english": "Sanaa forces seize historic Qasr al‑Qahira in Yemen’s Taiz governorate\n\nField reports said the takeover came after Yemeni government troops backed by the Saudi‑led coalition withdrew, amid ongoing air strikes aimed at halting the advance.",
-    "by": "n8n"
-  },
-  "w6888": {
-    "sourceHash": "494ec42586afb8a82dda151e073260b5ccab2358fcc2e324b164b84c52ff1cf7",
-    "english": "Security forces launch tear‑gas bombs intensively in the Zaqaq al‑Balat area of Beirut",
-    "by": "n8n"
-  },
-  "w6884": {
-    "sourceHash": "a6bbab35248082449f3497967fc4e1e1bf604521d9d527af047a8e8d33eee42d",
-    "english": "Iraqi officials to visit Tehran tomorrow\n\nReports said that the director of the office of the Iraqi Armed Forces chief of staff, Iraqi national security adviser Qasim al-Araji, the head of the Popular Mobilization Forces Falih al-Fayyad, and the head of the al-Fath coalition Hadi al-Amri will travel tomorrow to the Iranian capital Tehran.",
-    "by": "n8n"
-  },
-  "w6883": {
-    "sourceHash": "665de80207bf8301b9570d808bf56a5e346275ee8edd5b85fe375a2136d4a9b8",
-    "english": "Christmas ceasefire between Russia and Ukraine ends\n\nReports said the 48‑hour ceasefire between Moscow and Kyiv has ended, with both sides accusing each other of violating the truce during that period.",
-    "by": "n8n"
-  },
-  "w6882": {
-    "sourceHash": "a617203e24b96192be8b3e41ed9fce50832ef9c847b0d9061fb7b018d2a24b88",
-    "english": "Hezbollah urges Lebanese government to lift ban on its military and security activities\n\nHezbollah in Lebanon is demanding that the government rescind the decree issued on 2 March 2026 that bans its military and security activities, and is also seeking to reverse the referral of the Dahar al‑Baidar explosives case to the judicial council. Party secretary‑general Sheikh Naeem Qasim said before supporters that the party is moving to undermine U.S. influence in Lebanon.",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
