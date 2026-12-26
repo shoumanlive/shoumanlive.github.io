@@ -299,6 +299,56 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
+  "2026-12-26-2qpbor-2hx4ax-261": {
+    "sourceHash": "79fa5aaf76dba87e40f5ce50814b8b0fa2e0401e0dc14aac4de8c883b9db82d4",
+    "english": "Wreckage of a drone found east of Sudan's Sennar state near the border with Ethiopia\n\nReports stated that the wreckage of a Turkish-Pakistani-made \"YIHA-III\" drone was found east of the Dinder area in Sennar state in Sudan. Reports indicate that the drone was shot down by the \"Sudan Shield Forces\" allied with the Sudanese army, after it had taken off from Ethiopian territory.",
+    "by": "n8n"
+  },
+  "2026-12-26-51s7uf-15pzc3p-113": {
+    "sourceHash": "1bedaf430c92df5ea41078b1766f47793e769960aa99dd5a18580239b08ea222",
+    "english": "6 Palestinians martyred in attacks launched by the Israeli army on the Gaza Strip",
+    "by": "n8n"
+  },
+  "w7352": {
+    "sourceHash": "4f1822b60c8e72d077619cd79a7c760a8ff6778be3cda9d00ec81acc7672ff5f",
+    "english": "Sudanese army chief of staff announces repelling a Rapid Support Forces attack via the Al-Qallabat axis\n\nThe chief of staff confirmed that army forces repelled the attack launched by the Rapid Support Forces today, noting that the attackers retreated in failure.",
+    "by": "n8n"
+  },
+  "2026-12-26-1ix0cva-yg2j6i-71": {
+    "sourceHash": "91b7dfeeda36939082251615afa4ab9074648d7b14bb1a691be4dce0089bbc3a",
+    "english": "Israeli army artillery shelling targets the town of Al-Qantara in southern Lebanon",
+    "by": "n8n"
+  },
+  "2026-12-26-1lv47uc-5c0bu8-78": {
+    "sourceHash": "a027724c5532b77f6b4f5f84943b3397c54291cea6504cd53d05b9c56cae6851",
+    "english": "A Palestinian child martyred by Israeli army gunfire west of Jabalia in the northern Gaza Strip\n\nMedical sources reported the martyrdom of a 12-year-old child as a result of gunfire by Israeli forces west of Jabalia.",
+    "by": "n8n"
+  },
+  "2026-12-26-szqkot-2uvx17-142": {
+    "sourceHash": "2108012a3417fdacde4a34a372ae6c4846382937c8945764d2873636aa8dec58",
+    "english": "Settlers attack Palestinians during olive harvesting in the town of Deir Istiya in Salfit\n\nReports indicated that settlers attacked Palestinian farmers and foreign solidarity activists while they were working on harvesting olive fruits in the town of Deir Istiya, west of the Salfit governorate in the West Bank.",
+    "by": "n8n"
+  },
+  "w7336": {
+    "sourceHash": "efada5dddc0b840a6b35c0829ed07dfc318a7cac7934733048331305d9089e40",
+    "english": "Iranian media denies circulating reports regarding the return of Hadi al-Amiri to Iraq",
+    "by": "n8n"
+  },
+  "w7335": {
+    "sourceHash": "ab637473e6ae6aa7264ecfc634be72b508034d7c7bd632a0969ef60ecde7ae22",
+    "english": "A Palestinian family escapes death following the collapse of a building damaged by storms in the Gaza Strip\n\nA Palestinian family in the Gaza Strip escaped death after a building they were sheltering in collapsed as a result of severe winter storms that hit the region. Reports stated that the building was already damaged from previous Israeli army attacks, and it collapsed just one hour after the family's children were rescued, burying all their belongings under the rubble despite repeated civil defense warnings of the necessity to evacuate.",
+    "by": "n8n"
+  },
+  "w7332": {
+    "sourceHash": "6f23fbb23d3affa90388e7f5bd43b5afaedfc7111204360ea9367fcee7d76505",
+    "english": "Large military columns move from the Taji area toward the Al-Shula highway heading to the Green Zone in the Iraqi capital, Baghdad",
+    "by": "n8n"
+  },
+  "w7273": {
+    "sourceHash": "a3d10e498443cf92e9de8087d58f6bdc70419a0dc8c35ae171112b1b5d5bf9c5",
+    "english": "Iraqi security forces arrest the general military commander of Kataib Hezbollah and high-ranking leaders in Iraq\n\nIraqi media reports stated that the arrest operation took place this morning during a security campaign carried out by Iraqi forces.",
+    "by": "n8n"
+  },
   "2026-12-26-f6wv3u-yshclu-123": {
     "sourceHash": "e33ec8bb407da658c2751d8d63d466325a10d2ef3c15b34f4eca2863a6779dd0",
     "english": "Seven people are martyred in a strike targeting a school in Yemen's Taiz province\n\nMedical sources reported that seven people were martyred as a result of an airstrike that hit a school in Taiz province in central Yemen.",
@@ -417,11 +467,6 @@
   "x-2136771960616914951": {
     "sourceHash": "afcf1889f0ec9055b191ad9d46144ddafdb5d4d9fc5a654feb4d144e2d6070ea",
     "english": "The imam of Al-Dawa Mosque in Minnesota issued a call for Muslims to attend prayer, noting that some fear praying in the mosque, and affirming that they are now ready for anyone seeking to attack the mosque.",
-    "by": "n8n"
-  },
-  "x-2136779739423441140": {
-    "sourceHash": "796dcc0c06f9792a602ef06dc6f3b27ecb37a7a472370729f109e0cf3eefeaca",
-    "english": "Despite the ban, blockade and US pressure, Cuba launched a new drug today to treat Alzheimer's disease.\n\nThe drug, developed by Cuban scientists, showed an ability to stabilize the disease's condition in the majority of patients, with a sustainable effect and good tolerance. Behind this result stand researchers such as Dr. Teresita Rodríguez Obaya, who dedicated years to developing national solutions to treat dementia.\n\nThis is important news for people living with Alzheimer's disease and their families, in Cuba and abroad. The NeuralCIM drug also illustrates what scientific cooperation between Cuba and the United States can achieve when mutual respect prevails.",
     "by": "n8n"
   },
   "2026-12-26-135wzzu-6k3mva-71": {
@@ -987,21 +1032,6 @@
   "w7097": {
     "sourceHash": "4b5b72df7221efb219f8699696e5ffb313e44ac076e542df6b33d410175a1d2c",
     "english": "Intense Russian shelling targets energy facilities in the Ukrainian capital, Kyiv\n\nThe shelling that occurred last night following the end of the truce led to a complete power outage in the capital.",
-    "by": "n8n"
-  },
-  "w7113": {
-    "sourceHash": "c6b8c9337a885ed65f572971da004c69c8f9ce9b53ee5da13329173c9f9712fe",
-    "english": "US President Donald Trump's administration steps up pressure on the Cuban government to weaken it\n\nThe Washington Post reported that Washington continues to exert intensive pressure on Havana, noting that US Secretary of State Marco Rubio believes that ending the communist regime in Cuba will be a cumulative process rather than a single event.",
-    "by": "n8n"
-  },
-  "2026-12-26-mjikvd-1v3ii3p-225": {
-    "sourceHash": "f362a8b0349f4391e9ac66de75b4ac82744e073c8d9ca554ea374ba1260cd511",
-    "english": "The Israeli army announces it has detected balloons crossing from Egypt toward the Gaza Strip in a potential smuggling attempt\n\nThe Israeli army announced that it monitored balloons crossing the border from Egypt toward the Gaza Strip, indicating they may be part of a smuggling attempt, without specifying where they landed.",
-    "by": "n8n"
-  },
-  "2026-12-26-12dzf2u-1ep37pm-128": {
-    "sourceHash": "967c56e63fdfa9bd09d3f3aa05a7b7196c931b89b7e5ff96b7e63820d83f1953",
-    "english": "Continued detention of Palestinian female prisoner Baraa Abu Khadija from Tulkarm in Israeli prisons\n\nPalestinian female prisoner Baraa Abu Khadija, who is eight months pregnant, remains detained in Israeli prisons since August 27, amid harsh detention conditions.",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
