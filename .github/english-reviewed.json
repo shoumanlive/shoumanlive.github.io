@@ -299,9 +299,44 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
+  "2026-12-26-174d08b-3fcedh-381": {
+    "sourceHash": "d2155010438f0ab121c0af1e1be8d520322b20c5c40a2aace534295c1c89cd8e",
+    "english": "Hamas West Bank office member Shakib Al-Awaiwi martyred in an Israeli strike in Gaza\n\nFormer prisoner Shakib Al-Awaiwi was martyred as a result of a strike carried out by Israeli forces in the Rimal neighborhood of Gaza City, and 9 other Palestinians were also martyred in various areas of the Strip since dawn today.",
+    "by": "n8n"
+  },
+  "2026-12-26-1vsg39h-ows65r-73": {
+    "sourceHash": "1d4ce94a84f0a5f92b6a23127fe9acbcff32feb61ca98863bf5f4da187593a1f",
+    "english": "The Israeli army announces targeting a prominent Hezbollah commander in the Mount Lebanon area\n\nThe Israeli army spokesman reported that the attack targeted a Hezbollah commander in the Mount Lebanon area under the pretext of removing an immediate threat, while Israeli media reports stated that the target is Hezbollah's chief of staff.",
+    "by": "n8n"
+  },
+  "w7709": {
+    "sourceHash": "51844536b0e71345f88a724a39cb025b641c91f3276b73496435322c765f0b68",
+    "english": "Reports of an assassination operation in Beirut, Lebanon\n\nReports emerged of an assassination operation in the Lebanese capital Beirut, with no additional details available yet regarding the identity of the target or the results of the operation.",
+    "by": "n8n"
+  },
+  "2026-12-26-blncse-46vqgu-495": {
+    "sourceHash": "b7ef7cb8638a38077874185f12dad0bec4b052d6127c68b58035894a801f6da6",
+    "english": "11 Palestinians including a child martyred by Israeli army fire in the Gaza Strip\n\nThe Civil Defense reported that 11 Palestinians, including a 12-year-old child, were martyred as a result of Israeli army bombardment in the Gaza Strip. For its part, the Israeli army claimed it launched strikes against gunmen in the Strip and targeted a Hamas movement commander.",
+    "by": "n8n"
+  },
+  "w7703": {
+    "sourceHash": "b185871c1963a22403099c8c69f905749f1544ce9078b27b08d993ddfbbd9b9e",
+    "english": "A number of people martyred and injured in an Israeli strike on the Douhet El Hoss area south of the Lebanese capital Beirut",
+    "by": "n8n"
+  },
   "2026-12-26-14mkp42-lgv7lk-435": {
     "sourceHash": "05a83d0b11ebc0c33a094bab84086e547d01a57d1df2d9b3c3edf0000ecb2d8f",
     "english": "Two Palestinians injured in settler attack on Abu Falah village northeast of Ramallah\n\nTwo Palestinians were injured in a settler attack on the village of Abu Falah northeast of Ramallah.\n\nMore than 150 settlers attacked the village with bullets and stones, assaulting residents and their homes, before the Israeli army entered the village after the settlers withdrew.",
+    "by": "n8n"
+  },
+  "w7679": {
+    "sourceHash": "ff5bd619ce567f7fd4dc8cee399176b6fa4f6a4981091d97aca0e957df657987",
+    "english": "The road to Rafic Hariri International Airport in Beirut remains closed in protest against authority policies\n\nReports indicated that the road to Beirut International Airport in Lebanon has remained closed since Saturday morning against the backdrop of protests by Hezbollah supporters who blocked the roads leading to the airport, coinciding with scenes of Lebanese soldiers helping travelers carry their luggage.",
+    "by": "n8n"
+  },
+  "w7694": {
+    "sourceHash": "4bf129e516fc02b2bb93f3f0f5b9afebde426395c622c6cd10e91002c37712ab",
+    "english": "Columns of smoke rise from a targeted site in the southern suburb of Beirut",
     "by": "n8n"
   },
   "2026-12-26-1gxlvxo-ia7z1u-132": {
@@ -322,11 +357,6 @@
   "2026-12-26-1qxvcbe-5mi5zo-50": {
     "sourceHash": "e2bc53153ae3971dced1171cd2c363d6b2bd2ad398de726f00fd532e98b7b28d",
     "english": "Israeli army carries out attack around Beirut",
-    "by": "n8n"
-  },
-  "w7686": {
-    "sourceHash": "2ba2b11cac26307d5652a910a6198cb5890bc5c92d12fad573cabfd90e5c204a",
-    "english": "Prominent Hezbollah military wing leader targeted in the Lebanon mountains",
     "by": "n8n"
   },
   "2026-12-26-1k0ulq2-1uurt2s-252": {
@@ -987,41 +1017,6 @@
   "w7398": {
     "sourceHash": "3bef51fc8d31b6953cadec075e9f31537089a5cebc7686fa205fad2510416c30",
     "english": "Intensive helicopter flights over the skies of the Iraqi capital, Baghdad",
-    "by": "n8n"
-  },
-  "w7397": {
-    "sourceHash": "2dbe0a5076efe011e9316f52df23e451949b98f9660aaf79a3263f18fbcd48f3",
-    "english": "Governor of Taiz in Sanaa government announces facilitation for those departing via the Hanger checkpoint\n\nThe Governor of Taiz in the Sanaa government, Ahmed Amin al-Masawa, reported that the necessary facilities have been provided for cases that left via the Hanger checkpoint since this morning, in accordance with the announcement issued yesterday.",
-    "by": "n8n"
-  },
-  "w7394": {
-    "sourceHash": "132ebb5455736781a7fb60aea3161ca73efd4b01e87aeafada84012d51f6d8bf",
-    "english": "Reports of an Emirati decision to terminate the residency of patients from the Gaza Strip in its hospitals\n\nReports stated that the Emirati authorities informed a number of Palestinian patients coming from the Gaza Strip of the necessity to leave the hospitals where they are receiving treatment within a specified period of 30 days, a step that has raised questions and criticism regarding its consequences for their health conditions.",
-    "by": "n8n"
-  },
-  "w7391": {
-    "sourceHash": "08fc86f4acc79235a19b8907031ad861f2e9eb8473bfe73fed75c470ad3bcfed",
-    "english": "Opposition leader in Israel Benjamin Netanyahu calls for new protests against the government\n\nThe opposition leader in Israel, Benjamin Netanyahu, called for the organization of new protests against the government a week after violent clashes occurred. This comes within the framework of Netanyahu's ongoing campaign since the victory of Israeli Prime Minister Gadi Eisenkot, as Netanyahu describes the current ruling coalition as \"illegitimate\" due to its reliance on parties representing the Arab minority in Israel.",
-    "by": "n8n"
-  },
-  "w7386": {
-    "sourceHash": "aa600fe71d1082209fdacb8a6f7b957c29bde13c186d94ab268085a800df068d",
-    "english": "Israeli army forces cut down dozens of olive and forest trees in the town of Deir Ballut in Salfit Governorate in the West Bank",
-    "by": "n8n"
-  },
-  "w7387": {
-    "sourceHash": "099f189950fbdef048b999d44c5c2ffc91914a90f48324d79db65610f2007b0a",
-    "english": "Intensive Iraqi security deployment around the South Bank in Babylon Governorate and other cities\n\nIraqi security forces deployed around the South Bank in Babylon Governorate, owned by the Al-Zaidi family, and the security reinforcements also included the capital, Baghdad, and other cities.",
-    "by": "n8n"
-  },
-  "2026-12-26-hgoopn-1dsszwp-101": {
-    "sourceHash": "84d89e836bef0452be7f02735251aa55d2c8e7f39088eb4249cd23977206b855",
-    "english": "A young Palestinian man and his nephew are martyred in an attack on a house in the Shati refugee camp west of Gaza City\n\nReports stated that the young man Ahmed Abdel Karim al-Jabair and his nephew Ibrahim were martyred following a bombardment targeting a house in the Shati refugee camp west of Gaza City.",
-    "by": "n8n"
-  },
-  "w7399": {
-    "sourceHash": "005e2b21f8f995c23b122d5c55a8171533ac65f2cc6111056ca4afe57276422e",
-    "english": "The Iraqi National Intelligence Service confirms confronting groups targeting the prime minister and state institutions",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
