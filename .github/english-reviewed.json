@@ -299,6 +299,21 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
+  "2026-12-27-1ylaj8f-u6pfy5-136": {
+    "sourceHash": "6ea5841265ceaf7b00fc4d26f469531eeadadfad7977eb3b12387ae9a800da32",
+    "english": "Explosion in Beirut caused by sonic bomb in Shatila tunnel\n\nReports said the blast heard in Lebanon's capital Beirut resulted from a sonic bomb being thrown into the Shatila tunnel, confirming that the incident is unrelated to any Israeli military activity.",
+    "by": "n8n"
+  },
+  "2026-12-27-104qlus-8ty2f8-187": {
+    "sourceHash": "5f97e18eee9e68b48285abae50bd4f501525b5dfa940f177965354fc92d2806c",
+    "english": "US President Donald Trump says he will not sign 2026 export controls update law\n\nPresident Trump said he will not sign the law, calling it unnecessary, while noting that he will allow it to enter into force and become effective without his signature.",
+    "by": "n8n"
+  },
+  "w8930": {
+    "sourceHash": "1994619f9d593dc91bf2b7c6f4694e68cfe78b227cee8a85a8d54849080c0f0c",
+    "english": "Iraq says it will not tolerate attempts to destabilize the country or target diplomatic missions\n\nThe Iraqi government affirmed its commitment to protect diplomatic missions, stressing that it will not tolerate any attempts aimed at destabilizing the country or compromising the security of diplomatic premises.",
+    "by": "n8n"
+  },
   "2026-12-27-15iq9o2-y7xjdc-356": {
     "sourceHash": "20be41deaee6a7dce761127d5121ba44eb7c7b6032e152fbb8dc30f61b4a9c7d",
     "english": "Office of the commander of Yemen's fourth military region, Major General Hamdi Shukri Al-Subaihi, denies report of his martyrdom.\n\nThe denial came after press reports claimed that Major General Al-Subaihi was injured and that one of his companions was martyred when his vehicle was hit by a guided thermobaric missile fired by the Houthis as he advanced on one of the frontlines.",
@@ -309,14 +324,29 @@
     "english": "Cuban President\n\nWe do not pose a threat to the United States and any military attack against us would be unjustified, illegitimate and illegal\n\nWe do not want war but we are not afraid of it and we will defend our sovereignty and the unity of our lands to the end",
     "by": "n8n"
   },
+  "w8906": {
+    "sourceHash": "a43e2053d4199e9e321c9faa23d2d11889db952d5805b759412ae4b351a56d48",
+    "english": "French report warns of economic crisis in Syria linked to reconstruction\n\nAn analytical report from the French \"Noria Research\" network revealed an economic paradox in Syria, pointing to financial challenges facing the country two years after the fall of the Assad regime, amid signs that economic deals are concentrated in the hands of a limited group.",
+    "by": "n8n"
+  },
   "2026-12-27-eqf9bw-1h90rls-247": {
     "sourceHash": "a82297fe840a7f786648cb152d8c0fbe2bd40464fd3459239456e0a17d0b5fae",
     "english": "66 military aircraft observed in the area over the past 24 hours\n\nThe air activity included two transport aircraft from outside the area (American and French), three regional military transport aircraft, 26 refueling aircraft, 10 spy aircraft, 23 military transport aircraft inside the area, as well as two military helicopters.",
     "by": "n8n"
   },
+  "w8849": {
+    "sourceHash": "1425f90c8f6d39bdac4560e5a6e3b7267f0f2460ac178c43276bd7016a4bf801",
+    "english": "Trump calls on Eisenkot to normalize relations with Syria for regional peace\n\nTrump said he asked Gadi Eisenkot to normalize relations with Syria to achieve peace throughout the region.",
+    "by": "n8n"
+  },
   "2026-12-27-xnpnty-oscj9a-67": {
     "sourceHash": "7e8cfb2e76fc59685774fa7854fbab01631e7637aeb96f40cb2b5f8a96434325",
     "english": "Explosion sound heard in southern Beirut suburb due to sound barrier breach\n\nReports said the sound heard in Beirut resulted from a warplane breaking the sound barrier over the airport road.",
+    "by": "n8n"
+  },
+  "w8920": {
+    "sourceHash": "1b263731acfcd86fda752601fceb15609d0718a5bf817f66c93768ecaae92511",
+    "english": "Reports of explosion heard in Lebanon's capital Beirut",
     "by": "n8n"
   },
   "2026-12-27-kggz5q-12h7dns-125": {
@@ -327,6 +357,11 @@
   "2026-12-27-512ds9-xqub6v-102": {
     "sourceHash": "7d2bca138040f3fd4c4e79a6da0bd775056df8fb320c6698fd2fefc28d2b88bc",
     "english": "Belarusian defence minister warns of tough next year\n\nDefence Minister Viktor Khrenin said the coming year will be difficult because of what he described as aggressive statements made by politicians in Western countries.",
+    "by": "n8n"
+  },
+  "w8902": {
+    "sourceHash": "fe27760d936925d5f571aedfddfe4b2d309eb361dba57444176fd533d63a4cc5",
+    "english": "Caribbean states offer to mediate between Cuba and United States to avoid military clash\n\nThe Guardian reported that US President Donald Trump claimed during a phone call that Cuba is developing drones and missiles that pose a direct threat to the United States, expressing his displeasure. In response, the Caribbean Community (CARICOM) said it is ready to mediate between the sides to reduce tensions and avoid military confrontation, as US military movements in the region—including reinforcements in Florida and at Guantanamo Bay—were described by a Southern Command official as naval and amphibious exercises.",
     "by": "n8n"
   },
   "w8839": {
@@ -982,41 +1017,6 @@
   "w8532": {
     "sourceHash": "308d0e4b0d4c47953990df6333a50bbcb41dc65194ecd77bf75a1626bbb87cbc",
     "english": "Houthi siege cuts off Jabal Sabir products from markets in Taiz, Yemen\n\nMiddle East newspaper reported that the Houthi siege and military escalation in the Jabal Sabir area overlooking Taiz has halted the flow of goods to markets for the first time in years, raising concerns among the city’s roughly 1.6 million residents amid ongoing fighting and shelling. The siege office said the casualty count in various parts of Taiz and its suburbs rose to four martyrs and eight wounded, including three children and two women, due to Houthi sniping and bombardment.",
-    "by": "n8n"
-  },
-  "w8674": {
-    "sourceHash": "9c8170fcfb412dd038e8945491272c1e79376b540bbf70cb6b74b3567805f265",
-    "english": "Ethiopia sends message to UN Security Council over Sudanese drone attacks\n\nA message sent by Ethiopia to the United Nations Security Council said the Sudanese army carried out drone attacks inside Ethiopian territory, resulting in deaths and injuries.",
-    "by": "n8n"
-  },
-  "2026-12-27-8sqmie-1p048y-179": {
-    "sourceHash": "06c92ddd5a3172d20e0ac101a2d269e0ef2262a65bca5881d0395b04efff5765",
-    "english": "Jet drone crosses the border from Ukraine to Moldova for a short period\n\nThe National Army's air operations center in Moldova reported that a jet drone crossed from Ukrainian territory into Moldova for one minute before returning back toward Ukraine.",
-    "by": "n8n"
-  },
-  "w8663": {
-    "sourceHash": "6abde7e38c36170139c1eed5a8d4b0e1da0a16b55f2ae1713de0b79fe6564136",
-    "english": "Israeli Prime Minister Gadi Eisenkot says Tel Aviv faces threats in north and south\n\nHe said the army is working to thwart them.\n\nEisenkot praised the execution of assassination operations in Gaza and Lebanon.",
-    "by": "n8n"
-  },
-  "w8664": {
-    "sourceHash": "08a982d78e89a390f2c2e235ce646732c71fca7764a1be49d0df5ff0019bdc5e",
-    "english": "Zelensky announces military first with strike on Russian factory using domestic missiles\n\nUkrainian President Volodymyr Zelensky said in Ukraine on Sunday that his forces bombed a Russian factory that produces missile components during the night using only domestically‑made missile technology, calling it the first time such an operation has been carried out in the war that has been ongoing for about five years.",
-    "by": "n8n"
-  },
-  "w8658": {
-    "sourceHash": "d02a3783e9f25786d07b49332efb5a1a1337de6ff965dffbb469c6e27c280907",
-    "english": "Palestinian factions in Cairo agree on single cease‑fire package\n\nA number of Palestinian factions, during meetings held in Egypt’s capital Cairo, agreed to stick to their position rejecting the division of the cease‑fire agreement’s implementation phases and to address the ‘Peace Council’ on the matter, following new statements by council leaders that adopted the narrative promoted by the Israeli army. Over two days, the Egyptian capital hosted meetings that brought together the leadership of Hamas with several Palestinian factions present there.",
-    "by": "n8n"
-  },
-  "w8657": {
-    "sourceHash": "bbc0fc876c00f73f35e2f60c10539f1eced809a266b6902bd15f9b417cd9cb23",
-    "english": "More than 1,800 Palestinians martyred in Gaza since cease‑fire agreement\n\nReports said more than 1,800 Palestinians have been martyred in the Gaza Strip since the cease‑fire agreement was signed in October 2025, amid thousands of field violations recorded by the Israeli army.",
-    "by": "n8n"
-  },
-  "2026-12-27-16hh12z-1jq574f-116": {
-    "sourceHash": "e3da0016b6af690bdc03402b985c466140f1878737245b15fc9001aec09d002a",
-    "english": "Palestinian injured by Israeli army gunfire in the West Bank city of Ramallah\n\nReports stated that Israeli army forces opened fire and injured a Palestinian in the Sateh Marhaba neighborhood of the city of Ramallah in the occupied West Bank.",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
