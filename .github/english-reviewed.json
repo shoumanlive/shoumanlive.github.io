@@ -304,6 +304,41 @@
     "english": "Three people martyred in an Israeli strike near Beirut in Lebanon\n\nLebanese authorities reported that three people were martyred as a result of a strike launched by the Israeli army in the vicinity of the capital Beirut on Saturday.",
     "by": "n8n"
   },
+  "w8193": {
+    "sourceHash": "73df59719a06747f03800f0a7a4e45294651f7be9e22f9f4510a0edd50ffd35d",
+    "english": "Air navigation resumes at Beirut's Rafic Hariri International Airport\n\nLebanese authorities announced on Sunday the resumption of flights at the airport, after Hezbollah supporters suspended a blockade of roads leading to it that had lasted for 18 hours.",
+    "by": "n8n"
+  },
+  "w8195": {
+    "sourceHash": "089933ffbed320b426ba6f24469d44f0a31247da0288659c867309c11dd82cb9",
+    "english": "Jordanian MPs participate in Arab Parliament meetings in Cairo to discuss unifying Arab ranks\n\nMPs Ali Al-Khalaileh, Mujhim Al-Sqour, and Atallah Al-Hunaiti participated in the Arab Parliament meetings held yesterday in the Egyptian capital, Cairo, where MP Ali Al-Khalaileh reiterated Jordan's steadfast position on Arab issues.",
+    "by": "n8n"
+  },
+  "w8196": {
+    "sourceHash": "1e683504d62a784ab56cde861aa86d5304be8398435ee4bef5399fa275efda56",
+    "english": "Russian diplomats commemorate Russian soldiers in Algeria amid historical tensions with France\n\nLe Point magazine reported that Russian diplomats laid a wreath in Algeria on December 19, in a move described by the magazine as exploiting the memory of Russian soldiers buried there to embarrass France, adding a new dimension to historical and political disputes between Algeria and France.",
+    "by": "n8n"
+  },
+  "w8198": {
+    "sourceHash": "4d1e39e23e36d82629323cfd48f8810d6e28a53e7a09324312a6ae427752f777",
+    "english": "Benjamin Netanyahu incites anti-Arab protests in Israel after losing elections\n\nAccording to The Washington Post, Israeli opposition leader Benjamin Netanyahu vowed to bring down the new government headed by Gadi Eisenkot, amid warnings from critics that his actions could push the country toward a \"civil war.\" Meanwhile, Tel Aviv witnessed clashes between Netanyahu supporters and police, resulting in injuries to several security personnel, while Netanyahu urged his supporters to continue demonstrating.",
+    "by": "n8n"
+  },
+  "w8199": {
+    "sourceHash": "e6105b5399fd9ef839b673c2f5b7425922f6b76a5c9c4802b9b2bbfb94175bea",
+    "english": "A Jordanian citizen subjected to a financial scam worth 1100 dinars via a fake investment ad\n\nReports indicated that a citizen in Jordan fell victim to a scam after being convinced by two people to invest 1100 dinars in trade in exchange for monthly profits, as the fraudsters used a company headquarters, employees, written contracts, and a WhatsApp group of about 700 people to deceive victims into believing the investment was genuine.",
+    "by": "n8n"
+  },
+  "w8191": {
+    "sourceHash": "cb1a837a92e08abd88a8035a91321800b858caab3af1338f672e2f88a26f8082",
+    "english": "A Palestinian human rights center records an increase in the rate of Palestinian martyrs since the Israeli government assumed office\n\nGaza Centre for Human Rights reported that the average daily number of Palestinian martyrs rose by 61% to reach 6.4 martyrs, compared to four martyrs in the period prior to Israeli Prime Minister Gadi Eisenkot's government assuming office on December 10. The centre called on the international community to take urgent action to stop crimes against Palestinians, stressing the need to maintain sanctions imposed on Israel and enhance efforts to prosecute perpetrators of crimes.",
+    "by": "n8n"
+  },
+  "w8182": {
+    "sourceHash": "992b12b79979e30ce2551642b33e25fb8b8844885aa2ae969d7b58ce79fcf380",
+    "english": "Lebanese Presidency: Aoun and Salam condemned the blocking of roads leading to Beirut airport",
+    "by": "n8n"
+  },
   "w8194": {
     "sourceHash": "82a3cc60fea0c01a4d03f70befa1f7312adfef4d9283de49e73a8149522817c8",
     "english": "Royal Jordanian studies adding Qlayaat Airport in Lebanon to its regional destination network\n\nRoyal Jordanian Airlines is studying the possibility of expanding its operations in Lebanon by adding Qlayaat Airport to its regional destination network, as part of the company's plans to enhance air connectivity in the region.",
@@ -1007,11 +1042,6 @@
   "w7940": {
     "sourceHash": "e20af7d4f0dc4ef3ec285bf681d9609677949b68bf7a33d25d611fdff88999e8",
     "english": "Ukraine fails to block Russia's IAEA board re‑election\nUkraine's attempts to block Russia's re‑election to the International Atomic Energy Agency Board of Governors have failed.\n\nRussia's permanent representative to international organizations in Vienna, Mikhail Olyanov, said Ukraine's efforts to hinder Russia's membership on the IAEA Board of Governors have failed.",
-    "by": "n8n"
-  },
-  "w7936": {
-    "sourceHash": "a2d83b3cee837a8675516d119d74fd61c568a217ca98c4d3d515e11a2623e5ed",
-    "english": "Israeli army conducts sweep operations after report of gunfire in southern Syria\n\nThe Israeli army said it heard gunfire near one of its military sites in southern Syria, noting that it is conducting sweep operations in the area.",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
