@@ -299,6 +299,56 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
+  "2026-12-27-j9juuk-1ura4jq-73": {
+    "sourceHash": "92b00d05830f5f1a3ef4e5fefa02149b3a4a596335aef9890328baa9f7a9390e",
+    "english": "16 tankers subjected to attacks in the Strait of Hormuz during December according to the Joint Maritime Information Center",
+    "by": "n8n"
+  },
+  "2026-12-27-1lbvnp2-v9xeeo-382": {
+    "sourceHash": "6f06b61e0385134bb2f27ec361f31f4dc13db1ff4cad47ba348cc26368cd78fe",
+    "english": "Three Palestinians martyred in raids launched by Israeli army drones on various areas in the Gaza Strip\n\nYoung man Subhi Al-Zaza, 19, was martyred following a raid near Al-Shamaa Mosque in Gaza City after midnight, Majid Sadiq was also martyred in a raid targeting the Jalal Street area in the center of Khan Yunis city in the southern Strip in the morning, and activist Ahmed Suhail Muhanna was martyred in a raid targeting the Al-Faluga area west of Jabalia in the northern Strip before this afternoon.",
+    "by": "n8n"
+  },
+  "2026-12-27-13rm5gb-14q4klh-201": {
+    "sourceHash": "0d80a7804d7ddee17f550cea3e2d660078ed67bf4db4bc0a5d4ec78ad50d3d70",
+    "english": "Israeli defense minister affirms continuation of targeting enemies without mercy and the end of the phase of waiting to initiate the attack\n\nThe Israeli defense minister said that the phase of waiting for the enemy to initiate the attack first has ended, affirming the continuation of targeting enemies without mercy.",
+    "by": "n8n"
+  },
+  "w8464": {
+    "sourceHash": "61edbb50ebd85b380899fe540a7a1341237be841e783257e4d660c8b8a71d213",
+    "english": "100 arrested and 31 police officers injured in Tel Aviv during protests against the Israeli government\n\nIsraeli police announced that 31 of its personnel were injured during riots accompanying demonstrations in Tel Aviv on Saturday against the government of Prime Minister Gadi Eisenkot. Security authorities reported the arrest of 100 people, while the ambulance service stated that it transferred 74 people to hospitals, and 49 others received treatment in the field. This is the third consecutive demonstration called for by opposition leader Benjamin Netanyahu since Gadi Eisenkot's government assumed office on December 10.",
+    "by": "n8n"
+  },
+  "w8465": {
+    "sourceHash": "10d9b2713d3c402ce529db21d9c3a75b3e946bfe37238ba79d12ba4139afe22c",
+    "english": "Iraqi politician criticizes federal government's handling of the Kurdistan region and demands unity of the Kurdish stance\n\nFormer Political Bureau member of the Patriotic Union of Kurdistan, Mala Bakhtiar, during a press conference held in the city of Erbil in the Iraqi Kurdistan Region, criticized the federal government in Baghdad for imposing its decisions on the region, stressing the necessity of unifying the Kurdish stance in the capital Baghdad to guarantee the region's rights and organize the constitutional relation between the two sides.",
+    "by": "n8n"
+  },
+  "w8466": {
+    "sourceHash": "2e6dd3c49d50f44a12e61908ef5383414316ab9bc134b7a30418f3e3d9b9c53e",
+    "english": "Hamas agrees with Palestinian factions in Cairo on adopting the roadmap without starting to restrict weapons\n\nA leading source in the Hamas movement confirmed that the Palestinian factions meeting in Cairo agreed to reject dealing with the \"restricting weapons\" clause individually, stressing the need for the integrated implementation of all clauses of the previously agreed roadmap. The source pointed out that there is a consensus rejecting any alternative plans, while stressing the factions' demand for guarantees to implement the commitments of the Israeli government regarding the withdrawal from the Gaza Strip and the humanitarian protocol, amid fears of continued escalation.",
+    "by": "n8n"
+  },
+  "w8467": {
+    "sourceHash": "ecc5689aae76aa0c774d4ee367719157d6bc403abb3d06b38e7b57c012e06e86",
+    "english": "Israeli central bank governor announces his resignation and estimates the cost of the war at 151 billion dollars\n\nIsraeli Central Bank Governor Amir Yaron announced his decision to resign from his position two years before the end of his second term, in a letter addressed to Israeli Prime Minister Gadi Eisenkot. Yaron revealed in his letter that the costs of the war waged by the Israeli army are estimated at about 500 billion shekels, equivalent to 151.1 billion dollars.",
+    "by": "n8n"
+  },
+  "w8462": {
+    "sourceHash": "212fdff61eb506a51e443474902221529e9ceb88eeba3a710faf5130757198da",
+    "english": "Former head of the Israeli General Security Service Ronin Bar accuses former Israeli Prime Minister Benjamin Netanyahu of obstructing the disclosure of facts\n\nThis came in Bar's response to Netanyahu's request to dismiss the lawsuit filed against him, where Bar pointed out that Israeli Prime Minister Gadi Eisenkot has the authority to release additional documents, similar to what Netanyahu did when he selectively disclosed classified materials before the State Comptroller.",
+    "by": "n8n"
+  },
+  "w8453": {
+    "sourceHash": "20f5aa636b623cbd011dd5fa0429c2c71e6a4161d1053598c15a3f98007fb209",
+    "english": "Settler calls for killing Arabs during a far-right demonstration in Tel Aviv in Israel\n\nA settler launched open calls to kill all Arabs and prevent them from entering the occupied Palestinian territories, during a demonstration organized by the far-right in the city of Tel Aviv.",
+    "by": "n8n"
+  },
+  "w8457": {
+    "sourceHash": "2bf8f94faec56eb11aa84a745f196950274a501d68df139242a0fb051d4a94ef",
+    "english": "Estimates in Israel claim that targeting Hezbollah's chief of staff aims to thwart a coup attempt in Lebanon\n\nMaariv newspaper claimed that estimates in Israel indicate that Bilal Abu Issa was behind setting up checkpoints in Beirut, expressing fears of a repetition of the scenario of Hamas taking control of the Gaza Strip in 2007.",
+    "by": "n8n"
+  },
   "2026-12-27-jnqpaf-17g6jip-237": {
     "sourceHash": "cb7c5acb2c445cc2187e70512ccd52ec17ea5dc5a0f41e7c5fc9865309cd052f",
     "english": "Saudi-led coalition announces a Houthi attack on a power distribution station in Jeddah\n\nThe Saudi-led coalition reported that an attack launched by the Houthis resulted in damage to a power transformer at an energy distribution station in the Saudi city of Jeddah, affirming its determination to respond firmly to attacks targeting civilians and civilian objects.",
@@ -977,36 +1027,6 @@
   "w8223": {
     "sourceHash": "9e00cee2bedd152fcaa905467d5ad2714ca5beba9399d02abab120ccf28cc963",
     "english": "A mass grave is found in the Al-Mahawil district of Iraq's Babylon province.\n\nReports indicated that the remains of nine people were found in an initial toll, including two high school students, a mother, and her infant, with estimates suggesting the grave dates back to 1991.",
-    "by": "n8n"
-  },
-  "2026-12-27-sr1w4r-6jzult-142": {
-    "sourceHash": "42add3c13d2eb82180acefd4c961e12477b5608d728e667e216c66c19a726689",
-    "english": "Satellite images show major damage to the Al-Mudhayah electricity station in the Jazan region of southwestern Saudi Arabia\n\nThe images showed that the station suffered severe damage as a result of being targeted by Yemeni forces.",
-    "by": "n8n"
-  },
-  "2026-12-27-1whtnzb-18p9tlv-207": {
-    "sourceHash": "4ff2e0c7ac2a2af787719ef98541ba289d7efc25f13b7ecac42e7af21c2b9568",
-    "english": "Russian Defense Ministry announces losses among Ukrainian forces and destruction of drones\n\nThe Russian Defense Ministry reported that units of the \"Center\" force group inflicted more than 390 casualties among Ukrainian troops, dead and wounded, while units of the \"East\" force group advanced deep into the defenses of Ukrainian forces, resulting in losses among them exceeding 180 soldiers. The ministry also announced that Russian air defense systems shot down 479 Ukrainian drones.",
-    "by": "n8n"
-  },
-  "2026-12-27-1y45b0b-jsbrij-58": {
-    "sourceHash": "153bea22e6e8b802ae085317fa321fd7947f7ab758e35c5908e5564fb782aae7",
-    "english": "A Palestinian is martyred as a result of an Israeli bombing in the center of Khan Younis city in the Gaza Strip\n\nMajed Abu Sadiq was martyred following a bombing that targeted the center of the city.",
-    "by": "n8n"
-  },
-  "w8218": {
-    "sourceHash": "3a296657bc06060683a9d2310bcf5467602b332596dff407a3071264b0e4bb2c",
-    "english": "Iranian Foreign Ministry in Iraq demands self-restraint over recent events\n\n-The Iranian Ministry of Foreign Affairs called on all parties in Iraq to exercise maximum self-restraint, in response to recent events witnessed in the country between the government and armed factions.",
-    "by": "n8n"
-  },
-  "w8220": {
-    "sourceHash": "79cd0b76d5877f5a0b329826c432c8ba70fab71ba75bd7073e363ae099165a7f",
-    "english": "Jordanian Finance Minister announces allocating 260 million dinars for salary increases within the 2027 budget\n\nJordanian Finance Minister Abdul Hakim Al-Shibli revealed the government's financial and economic directions for the next phase, aiming to reduce the public debt ratio to 80% of GDP by 2028, in parallel with increasing capital spending and maintaining social support and protection programs without imposing new taxes.",
-    "by": "n8n"
-  },
-  "2026-12-27-4nq4v2-pimdey-568": {
-    "sourceHash": "57f78a8dfdafde38b50f9e4719415c9988fc97c1513cfe22267434519b4cf011",
-    "english": "Two oil tankers explode after colliding with sea mines north of Ghanm Island and west of the Strait of Hormuz\n\nThe public relations department of the Islamic Revolutionary Guard Corps navy reported an explosion on two oil tankers that were conducting ship-to-ship crude oil transfer operations in the early hours of this morning. The Iranian navy warned that it will deal firmly with any attempt to cross unauthorized routes in the Strait of Hormuz without coordination with its control center.",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
