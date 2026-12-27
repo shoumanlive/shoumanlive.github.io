@@ -299,6 +299,26 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
+  "2026-12-27-1gz5amg-1tdihfu-540": {
+    "sourceHash": "16384a40eb3f603e0f36a07bf6e93d8dab65c539561f4adebf0f85b819a7cffb",
+    "english": "French media reports indicate that French politician Marine Le Pen sought support from Israel for the presidential election in France through a secret deal.\n\nAccording to press reports, Le Pen made a secret call last September with then-Israeli Foreign Minister Gideon Sa'ar, which included discussing reversing the recognition of the state of Palestine and lifting sanctions imposed on Israel if she is elected. The reports noted that the digital campaign of another candidate for the 2027 French presidential election, David Lisnard, is managed by a Tel Aviv-based advertising company.",
+    "by": "n8n"
+  },
+  "w8564": {
+    "sourceHash": "6a32dbce385a0fc7fbb846103f568a7fcedf13348fb6defc83f0d879d872a7c5",
+    "english": "Airport road closure postponed until after his funeral, as Hezbollah reveals the real name of its chief of staff following his assassination south of Beirut",
+    "by": "n8n"
+  },
+  "2026-12-27-1aae0oh-1tazs0r-85": {
+    "sourceHash": "c827815f79a46e0e2f30cbd6c0216978cf2543bf3bc23753ad9126385ec9ba33",
+    "english": "Columns of smoke rise in the Saudi city of Jeddah following an attack by the Yemeni armed forces.",
+    "by": "n8n"
+  },
+  "w8534": {
+    "sourceHash": "ab274be2ed99002b9777e9b1a8eb5c790e5e37255e5c6b7b12c59284626167df",
+    "english": "Panic in Tel Aviv following violent demonstrations by Netanyahu supporters against the Eisenkot government\n\nResidents in the Israeli city of Tel Aviv expressed panic over the violence that accompanied the right-wing demonstrations called for by opposition leader Benjamin Netanyahu against the government of Gadi Eisenkot, as protesters attacked homes and clashed with police. Israeli police announced the arrest of one hundred people and the injury of 31 of its officers, while the ambulance service reported that 74 injured people were transported to hospitals during the protests, which involved riots and the closure of the Ayalon Highway.",
+    "by": "n8n"
+  },
   "2026-12-27-64u43g-13pruxw-398": {
     "sourceHash": "bd277ec195302d1772619fc03af510c9698e46010a4b716776430bf949681131",
     "english": "US military downplays Iran munitions\nThe New York Times reported, based on a classified US Air Force study, that military leaders significantly underestimated the amount of munitions required for a bombing campaign against Iran.\n\nThe newspaper indicated that replenishing the offensive weapons used in the initial weeks, to reach the level necessary to fight a successful war against China, will take an estimated 5 to 10 years.",
@@ -992,41 +1012,6 @@
   "2026-12-27-31xmu5-1hs4fv1-52": {
     "sourceHash": "a7ba8b71351d668d5e2f835bec8f6ed031d9ecc47637cbf7ecee57cefff1d339",
     "english": "A French A400M military transport plane arrives in the Azraq area in Jordan",
-    "by": "n8n"
-  },
-  "2026-12-27-187fluy-1kk9sug-399": {
-    "sourceHash": "03b2d2c4b290cce4a5c80eed441d01dbd0d6aa73a8e6a7ba0b87c83fc3380fe3",
-    "english": "Moldova's Foreign Ministry condemns the intrusion of three unauthorized drones into its airspace\n\nThe Moldovan Foreign Ministry announced that three drones penetrated the country's airspace on Sunday, noting that one of them crashed and exploded near the Mihaileni area in the northern Briceni district. Police stated that the wreckage resembles a Geran-type drone, and that the explosion left a five-meter-wide crater about 250 meters away from the nearest house.",
-    "by": "n8n"
-  },
-  "2026-12-27-1c1m0hy-agut6q-80": {
-    "sourceHash": "abfeaf34bb323c363a5e35491c05ece64c51a61872e39c8b69c0ccda7a8b0ade",
-    "english": "Iran's Foreign Ministry condemns the attack carried out by Israel in the southern suburb of Beirut\n\nIn a statement, the Iranian Foreign Ministry condemned what it described as a terrorist attack carried out by Israel in the southern suburb of the Lebanese capital, Beirut.",
-    "by": "n8n"
-  },
-  "2026-12-27-ijn8yl-128b5qj-331": {
-    "sourceHash": "8b637fcba67190e4a019e38b77b7ce73d502ee7d7f3b3be1321270f845e5f998",
-    "english": "Injuries reported in Riyadh after the interception of a Houthi-launched missile\n\nCivilians in Saudi Arabia were wounded by falling shrapnel resulting from the interception of a missile launched by the Houthi group, while the group announced that its attacks come in response to Saudi airstrikes on areas under its control in Yemen. Meanwhile, Yemeni government forces accused the Houthis of shelling a shelter for displaced persons in Taiz Governorate, resulting in the martyrdom of seven civilians and the injury of 60 others.",
-    "by": "n8n"
-  },
-  "2026-12-27-11r7gpt-1tlnly3-440": {
-    "sourceHash": "0879bc1d6f808ed80518c7cafe1dd1491f12406042c3aa53083c002f81a2daea",
-    "english": "Israeli Prime Minister Gadi Eisenkot vows to carry out more assassinations in Lebanon and the Gaza Strip\n\nThis came at the beginning of the weekly government session, where Eisenkot claimed that Israel faces security challenges on both the northern and southern fronts, following the assassination of Hezbollah leader Mohammed Ali Sharaf and Hamas leader Shakib Al-Awiwi.",
-    "by": "n8n"
-  },
-  "w8291": {
-    "sourceHash": "dbcc8a54bfba020dc83831478b715d39484ace87b0771671a6fa66f563b49bba",
-    "english": "Massive demonstrations in Israel protest government policies\n\nSeveral areas in Israel witnessed massive demonstrations involving diverse segments of the public, amid calls for the continuation of the popular movement in the coming weeks and months.",
-    "by": "n8n"
-  },
-  "w8294": {
-    "sourceHash": "841dbe5b1c29ddda161d84f2bae76b638ee1dfa25e1f741578395177fc81f6f9",
-    "english": "Ukraine targets Elektrodetal plant in Russia's Bryansk region in missile attack\n\nReports indicated that the attack targeting the plant, located in the Russian city of Karachev, was carried out using at least two ballistic missiles. The plant is part of the Russian Rostec corporation and specializes in manufacturing connectors and wires used in Iskander and Kinzhal missiles, armored vehicles, and drones. The site is located about 115 kilometers from the Ukrainian border and had previously been hit in 2025.",
-    "by": "n8n"
-  },
-  "w8281": {
-    "sourceHash": "cf136771050bf62ebeb036110bda313831a411c1f5a6222da75851b544c3fdde",
-    "english": "The Central Bank of Jordan allows the use of banking applications from outside Jordan starting January 10\n\nThe Central Bank of Jordan announced that customers will be allowed to use electronic banking applications while they are outside the Kingdom, starting from the tenth of next January.",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
