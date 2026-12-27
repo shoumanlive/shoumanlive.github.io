@@ -299,6 +299,26 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
+  "2026-12-27-cif8of-v4zxo7-295": {
+    "sourceHash": "1641f2330d967cd212114611209e267a5d024859d8f08f70e5ffe82484c518e1",
+    "english": "Israeli army says it targeted a person in southern Syria, claiming he posed a threat\n\nThe Israeli army said a plane of its air force targeted a person near one of its positions in southern Syria, claiming he was firing, after initial reports of gunfire sounds in the area, and noted that its forces continue search operations.",
+    "by": "n8n"
+  },
+  "2026-12-27-jj2xqu-1hqnq10-134": {
+    "sourceHash": "22e799a67b3df1f08ae84e973bfe27b55900e01c043d18c900628e88c5bff894",
+    "english": "Israeli army forces raid Palestinian house in Badia, west of Salfit in the West Bank",
+    "by": "n8n"
+  },
+  "2026-12-27-1uvlszu-csk9fy-124": {
+    "sourceHash": "af4b8ce90d998e33d033f7ed7974ee4a382888bd1e8c0c09b4db2d41acfff0b8",
+    "english": "Israeli forces arrest three Palestinians during raid on Nur Shams camp in Tulkarm\n\nThe Israeli forces detained Sheikh Abu al-Arqam al-Ghul, Sheikh Nidal Abu Hilal, and Professor Os al‑Aref during a raid carried out in the Nur Shams camp in the city of Tulkarm in the West Bank.",
+    "by": "n8n"
+  },
+  "w7996": {
+    "sourceHash": "d352492fae485437c33278b8175f09314f9a5de83630b6aa73365ea4ee1daa85",
+    "english": "Iran rules out near‑term agreement with United States\n\nForeign Minister Abbas Araghaji said Iran rules out a near‑term agreement with Washington, denying the existence of serious negotiations on a cease‑fire. Army spokesman Colonel Mohammad Akrami Nia said negotiations and an agreement are off the table in the short term, accusing Washington of trying to stir up new unrest and violating the Islamabad Accord. Meanwhile, Speaker of Parliament Mohammad Baqer Qalibaf called for solutions to end the \"no war, no peace\" situation.",
+    "by": "n8n"
+  },
   "w7992": {
     "sourceHash": "cdc9a962e91cf61fd3cca7dfaab295ca6edb59f56b84c4a75f63e0e261508c71",
     "english": "Iraqi Hezbollah Brigades urge fighters to suspend operations\n\nThe Iraqi Hezbollah Brigades have called on their fighters to refrain from any actions until new orders are issued",
@@ -312,6 +332,11 @@
   "w7994": {
     "sourceHash": "43e1763624473ab0417509755ca96dbd39c8c74e0c9ebf72a9c6e7f760a8fc92",
     "english": "Jordanian Senate to debate budget bill on Sunday\n\nThe Senate will discuss the budget bill on Sunday\n\nJordan",
+    "by": "n8n"
+  },
+  "w7984": {
+    "sourceHash": "bdc435aea52a9b629481c73599504d75d89b992be5d7c0847e2e0e9296cb3023",
+    "english": "13 police injured in clashes between Israeli forces and protesters in Tel Aviv\n\nThe Washington Post reported that thousands of protesters answered a call by opposition leader Benjamin Netanyahu to demonstrate against the new government, with demonstrators breaching security barriers and reaching the main highway in Tel Aviv, amid warnings from officials over Netanyahu's refusal to acknowledge the election results.",
     "by": "n8n"
   },
   "w7985": {
@@ -347,11 +372,6 @@
   "x-2136930140533796992": {
     "sourceHash": "bfcfb884b641bcfe57a1e599ec2a654264fcaccab54acbdead14696217defe3c",
     "english": "Israeli media report assassination of Hezbollah chief of staff near Beirut amid fears of an Iranian response and Israeli security consultations to discuss the operation's repercussions\n\nLebanon",
-    "by": "n8n"
-  },
-  "x-2136932666708463722": {
-    "sourceHash": "bd7a4c18bab6311feb2ae7a376b36d40c98473295d1de9bcf2d793757d9dc6b5",
-    "english": "Netanyahu says he would attend protests but cites security concerns\n\nNetanyahu, who calls for demonstrations and urges the Eisenkot government and the Arabs to be toppled, does not take part in them himself. When asked why he does not join, a question posed by a Channel 14 reporter that appears to have been pre‑coordinated with Netanyahu after many opposition figures raised the issue, Netanyahu blamed Iran and gave this response:\n\nNetanyahu:\n\n\"I would like to be there [at the rally] but there is only one problem: I am the most threatened person on earth.\n\nI have one rival, one day it is him, another day it is me – that is President Donald Trump.\n\nThe Iranian Revolutionary Guard posted three coffin pictures at its sites, one for Trump and one for me, with a coffin for my wife underneath, and they sent an assassination cell to kill my son in Miami.\n\nThrough its agents they launched a missile at our house in Qaysaria, they want to assassinate me.\n\nAnd of course there is a security problem. I am working hard with security officials. But there is a reality that must be understood. I am not the only one who may be harmed, I am not the only one who could be a target for assassination.\n\nThat means dozens of people could also be killed, not only the guards around me and the main protesters who come to the square, so we are looking for a solution.\"",
     "by": "n8n"
   },
   "2026-12-27-7yhef7-1uz1cm3-107": {
@@ -1017,26 +1037,6 @@
   "w7694": {
     "sourceHash": "4bf129e516fc02b2bb93f3f0f5b9afebde426395c622c6cd10e91002c37712ab",
     "english": "Columns of smoke rise from a targeted site in the southern suburb of Beirut",
-    "by": "n8n"
-  },
-  "2026-12-26-1gxlvxo-ia7z1u-132": {
-    "sourceHash": "081f47f0c7adb0eb36262bc185da1b679afb11fc2371566477d2b083fad40427",
-    "english": "Israeli army targets Hezbollah leader south of Beirut\n\nLebanese sources said the strike hit the Doha al-Hass area about 13 km south of Beirut.",
-    "by": "n8n"
-  },
-  "2026-12-26-xwlxlw-148sl5w-238": {
-    "sourceHash": "b9a291b27705a4d9dc776286ae6252f4d007e4bd4e41b2dbb8d7cf96d3bebfc9",
-    "english": "Turkey places Hamas political bureau chief Khalil al-Hayya under protection over Israeli assassination fears\n\nA Palestinian official said Turkish authorities informed Khalil al-Hayya that they were tracking secret messages indicating an Israeli plot to assassinate Hamas leaders on Turkish soil.",
-    "by": "n8n"
-  },
-  "w7692": {
-    "sourceHash": "68b99ee625a20e959c16581b4228a251b725ed912b0668df7433f1e0defd8751",
-    "english": "Jordanian MPs call for holding officials accountable before imposing social security burdens on citizens\n\nMPs Andre al-Hawari and Suleiman al-Saud said the amendments approved by the House of Representatives to the draft amended Social Security Law for 2026 represent the least harmful option for contributors, aiming to balance rights protection with the institution’s financial sustainability.\n\nIn contrast, MP Ismail al-Mashaqba rejected the amendments, demanding that officials be held accountable for the institution’s financial situation before any additional burdens are placed on citizens.",
-    "by": "n8n"
-  },
-  "2026-12-26-1qxvcbe-5mi5zo-50": {
-    "sourceHash": "e2bc53153ae3971dced1171cd2c363d6b2bd2ad398de726f00fd532e98b7b28d",
-    "english": "Israeli army carries out attack around Beirut",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
