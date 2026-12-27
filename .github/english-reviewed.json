@@ -299,6 +299,51 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
+  "w8281": {
+    "sourceHash": "cf136771050bf62ebeb036110bda313831a411c1f5a6222da75851b544c3fdde",
+    "english": "The Central Bank of Jordan allows the use of banking applications from outside Jordan starting January 10\n\nThe Central Bank of Jordan announced that customers will be allowed to use electronic banking applications while they are outside the Kingdom, starting from the tenth of next January.",
+    "by": "n8n"
+  },
+  "w8282": {
+    "sourceHash": "d21f6f6a99fb461ae5e12b45d20f86c820ec8891044f43141d29af34e408e787",
+    "english": "Demonstrations in Tel Aviv against the Israeli government and the opposition leader accuses it of restricting freedom of expression\n\nHundreds participated in demonstrations in the city of Tel Aviv in protest against the Israeli government headed by Gadi Eisenkot, where protesters blocked main roads and set fire to plastic barriers. In a video message, opposition leader Benjamin Netanyahu accused the government of restricting freedom of expression and demonstration, accusations rejected by the ruling coalition which relies on the support of Arab parties.",
+    "by": "n8n"
+  },
+  "w8283": {
+    "sourceHash": "416facd508ab16f51db013a80baf07eddc9bf39b861133f9cbc7efc7062687c4",
+    "english": "Injuries in clashes between Israeli police and supporters of opposition leader Benjamin Netanyahu in Tel Aviv\n\nReports stated that 123 people were injured during clashes that broke out between Israeli police and protesters in Tel Aviv, coinciding with demonstrations against the government of Prime Minister Gadi Eisenkot. Israeli Environmental Protection Minister Noam Tibon accused opposition leader Benjamin Netanyahu of seeking to \"burn Tel Aviv,\" while Netanyahu accused the government of restricting freedom of expression and demonstration.",
+    "by": "n8n"
+  },
+  "w8285": {
+    "sourceHash": "9b9bf80b8091dd7d5f412ce40f4afcefbf3b3bb148f619a821504f96e81d254b",
+    "english": "US President Donald Trump concludes the process of reshaping the US judiciary\n\nAccording to The Washington Post, the judicial appointment process led by US President Donald Trump is nearing its end, noting that the long-term impact of these appointments will continue given the young age of the judges who have been confirmed in their positions. The newspaper explained that the president's upcoming appointments will face significant obstacles in light of the Democratic majority in Congress.",
+    "by": "n8n"
+  },
+  "w8274": {
+    "sourceHash": "c4b14336169dbc64f1bebb0efba5abb8e02e0d1f03c9b008125f1517cdd9cdd1",
+    "english": "MP Mudar al-Karwi sentenced to one year in prison\n\nA judicial ruling was issued sentencing MP Mudar al-Karwi to one year in prison.",
+    "by": "n8n"
+  },
+  "w8276": {
+    "sourceHash": "2fd5a6e30bf34c3a968090e2b20593e736d5603f11cf9352f83d057322cf434e",
+    "english": "Activists demonstrate in Stockholm denouncing Sweden's support for the Israeli army\n\nPro-Palestine activists organized a demonstration in the Swedish capital, Stockholm, during which they role-played Swedish government officials and played audio recordings of Palestinian children, including Hind Rajab. The demonstrators condemned Sweden's support for the Israeli army, denouncing what they described as government complicity in the genocide committed by Israel in the Gaza Strip.",
+    "by": "n8n"
+  },
+  "w8277": {
+    "sourceHash": "7799bb57c4f65e619d365edc197aece15f926f6d3be9ff32502be615e9034bc9",
+    "english": "Two years since the Israeli army arrested Dr. Hussam Abu Safiya, director of Kamal Adwan Hospital\n\nThe Israeli army continues to detain Dr. Hussam Abu Safiya since December 27, 2024, without charge or trial, following his arrest from inside Kamal Adwan Hospital in the northern Gaza Strip.",
+    "by": "n8n"
+  },
+  "w8271": {
+    "sourceHash": "cc0ce08c11233f575aceb107dfddfd878906eadfd6dd11ce5f7c34175c356ffb",
+    "english": "Israeli Defense Minister announces their intention to operate in all arenas to prevent their enemies from recovering",
+    "by": "n8n"
+  },
+  "w8272": {
+    "sourceHash": "c9c8ba0e45349ebd302b16f8eedc83da96f319cc1d5143744de984e5872e5fc5",
+    "english": "Citizens in Gaza risk their lives to clear the rubble of a cracked building\n\nCitizens in the Gaza Strip are using primitive equipment and without any safety means to try to clear the rubble of a cracked and collapsing building.",
+    "by": "n8n"
+  },
   "2026-12-27-jh07nk-lu71ti-238": {
     "sourceHash": "5ba94cbc477c422a1be2ff3c30a198af58a080ab92cac30f2d772ac85e9b1b2f",
     "english": "Hezbollah military commander martyred in Israeli strike in Mount Lebanon\n\nMohammed Ali Sharaf, a commander in Hezbollah's military wing known as Abu Issa, was martyred following a strike carried out by the Israeli army on Saturday evening in the Mount Lebanon area south of the capital Beirut. Hezbollah announced the suspension of its sit-in on the Beirut airport road on Sunday morning to allow for the funeral procession of the martyr's body, after Middle East Airlines canceled more than 30 flights due to the protests.",
@@ -992,16 +1037,6 @@
   "w8029": {
     "sourceHash": "6bc5ebbbc24f8fa80472719e4ef8ace82de039cf1010421f2d2d8ba959106c3c",
     "english": "Israeli army vehicles open fire heavily on displaced persons' tents east of Khan Younis\n\nField reports said the gunfire targeted the central and western parts of the city in the Gaza Strip.",
-    "by": "n8n"
-  },
-  "w8024": {
-    "sourceHash": "504bd63210e242506869acae43b86554f500d3f27962387c79df4e6a9a632997",
-    "english": "Opposition leader in Israel Benjamin Netanyahu threatens to continue protests to topple the new government\n\nNetanyahu accused the current government of yielding to the control of Arab parties.",
-    "by": "n8n"
-  },
-  "2026-12-27-emnqds-pd02q-342": {
-    "sourceHash": "8e13a4033381eddd4d155c9c42b508aef9ce686a2a31c3a88acedb4b0232f643",
-    "english": "Hamas delegation discusses ceasefire developments in Gaza in Cairo\n\nA senior Hamas delegation met with leaders of Palestinian forces and factions in Cairo on Saturday to discuss the latest on implementing the ceasefire agreement in the Gaza Strip and the roadmap for applying its second phase. Palestinian sources said the current moves aim to prepare for a new round of indirect talks with Israel, likely to begin in the second week of January.",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
