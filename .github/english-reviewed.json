@@ -299,9 +299,39 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
+  "2026-12-27-1dh44f7-d9n06r-128": {
+    "sourceHash": "b62974859b7db2b35a0ad4cd5357feb5d897a84bc3db10b37282250920b822b7",
+    "english": "Airstrikes target Houthi military build-ups and vehicles on Mount Sabr in Yemen's Taiz governorate.",
+    "by": "n8n"
+  },
+  "2026-12-27-tfmgil-1yu9fqb-79": {
+    "sourceHash": "c027d3454a871da09720e73162f0dbfa3ca9c56d6a1f61f91a6e1fce7ebed8dd",
+    "english": "Casualties reported in a strike by an Israeli army drone on the Al-Faluga area west of Jabalia in the northern Gaza Strip.\n\nField reports indicated casualties resulting from a drone targeting the Al-Faluga area, at a time when the Israeli army continues its military operations in the northern part of the strip.",
+    "by": "n8n"
+  },
+  "2026-12-27-fi1e5t-1uahh3r-74": {
+    "sourceHash": "d004ff80ac176dca2f48b8500fd4dd605b980d453f890893f8ba7bed888b8718",
+    "english": "A Palestinian girl is martyred by Israeli army gunfire east of Deir al-Balah in the central Gaza Strip.",
+    "by": "n8n"
+  },
   "2026-12-27-11kpj5m-10fqi10-50": {
     "sourceHash": "9ccf2071229430bc696a10ec9cb36e8835141cad363c17dc431bc3c3b969f81e",
     "english": "Missiles are launched from Bahrain as part of US military drills.",
+    "by": "n8n"
+  },
+  "w8424": {
+    "sourceHash": "1e6b0a32a95b0a70ce7a0ad67a200d4c4da5792b992623357f6e9f46b6b8798d",
+    "english": "Three Yemenis are martyred and 10 others wounded in an airstrike by the Saudi-led coalition targeting the Sharab crossroads market in Taiz governorate.\n\nThe Yemeni Ministry of Health stated that the toll is preliminary, noting that there are children among the wounded from the bombing.",
+    "by": "n8n"
+  },
+  "w8418": {
+    "sourceHash": "cacf87bb0b8747452bd26fda35008790f41ce3bc2cf0665ca68d1e0d2cb9992f",
+    "english": "Injuries reported in clashes between pro-Netanyahu protesters and police in Tel Aviv.\n\nIsraeli riot police used stun grenades as hundreds of protesters breached barriers and reached the main highway in Tel Aviv.",
+    "by": "n8n"
+  },
+  "w8415": {
+    "sourceHash": "0bf199668d044bba0e57e47cc5211f0efa6058d0bec05d8f397764601a1fe7b2",
+    "english": "Israeli Prime Minister Gadi Eisenkot holds a security meeting with Public Security Minister Yair Golan in Jerusalem.\n\nThe Israeli Prime Minister's Office announced that the meeting addressed personal and national security issues, ahead of a National Security Council session later today.",
     "by": "n8n"
   },
   "2026-12-27-1odrl6j-1pkfomr-113": {
@@ -1002,21 +1032,6 @@
   "2026-12-27-12q3a3r-unhabp-147": {
     "sourceHash": "051c831a38340bfdaf021925fc49391e3bebfed59cf8d692312345db75c75f4d",
     "english": "The Iraqi Hezbollah Brigades announce pausing attacks on the US embassy in the Iraqi capital, Baghdad",
-    "by": "n8n"
-  },
-  "w8139": {
-    "sourceHash": "a0f2998d3baa26d9967c07ff3250c0e87e5a1650d67f4acab7a1963a3ba9a3f1",
-    "english": "Democratic lawmakers press the US Department of Justice to disclose Jeffrey Epstein case documents\n\nLawmakers are intensifying their pressure amid accusations that US President Donald Trump's administration is covering up key evidence related to the case involving the late sex offender financier.",
-    "by": "n8n"
-  },
-  "2026-12-27-1riet0a-1mah0e6-88": {
-    "sourceHash": "a6eece76cd3dd3c7cdbb7a4be60c7e1fca2b9deb47a8c24d522680afffc5ce15",
-    "english": "The Israeli army launches an airstrike on a building in the town of Al-Nabi Sheet in Lebanon's Baalbek-Hermel governorate\n\nThe strike came following Israeli army warnings to evacuate the building.",
-    "by": "n8n"
-  },
-  "2026-12-27-zks1b0-5of8ly-562": {
-    "sourceHash": "4921419e12cf08f84d591ec258f51e9175199cc27150e24b88e80ef93dfd27db",
-    "english": "Cargo ship attacked by an unknown projectile northeast of Al-Jubail in Saudi Arabia\n\nUK Maritime Trade Operations reported receiving a report that a cargo ship was attacked by an unknown projectile in the engine room 69 nautical miles northeast of the Saudi city of Al-Jubail, causing a fire on the upper deck. The agency confirmed that the ship's crew is safe and no environmental impact has been reported, noting that authorities have launched an investigation into the incident.",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
