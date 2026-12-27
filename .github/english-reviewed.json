@@ -299,6 +299,21 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
+  "2026-12-27-1y45b0b-jsbrij-58": {
+    "sourceHash": "153bea22e6e8b802ae085317fa321fd7947f7ab758e35c5908e5564fb782aae7",
+    "english": "A Palestinian is martyred as a result of an Israeli bombing in the center of Khan Younis city in the Gaza Strip\n\nMajed Abu Sadiq was martyred following a bombing that targeted the center of the city.",
+    "by": "n8n"
+  },
+  "2026-12-27-4nq4v2-pimdey-568": {
+    "sourceHash": "57f78a8dfdafde38b50f9e4719415c9988fc97c1513cfe22267434519b4cf011",
+    "english": "Two oil tankers explode after colliding with sea mines north of Ghanm Island and west of the Strait of Hormuz\n\nThe public relations department of the Islamic Revolutionary Guard Corps navy reported an explosion on two oil tankers that were conducting ship-to-ship crude oil transfer operations in the early hours of this morning. The Iranian navy warned that it will deal firmly with any attempt to cross unauthorized routes in the Strait of Hormuz without coordination with its control center.",
+    "by": "n8n"
+  },
+  "2026-12-27-o11jlj-18dkq9p-217": {
+    "sourceHash": "e9de12a191b1bb2cb23145420c3e817557d4e4163ac0362a97efbe0bf9f9c8de",
+    "english": "The Israeli army announces the assassination of Hezbollah chief of staff Bilal Abu Issa in Lebanon\n\nThe Israeli army announced the assassination of Hezbollah chief of staff Bilal Abu Issa in the Mount Lebanon area, claiming the operation came to eliminate an immediate threat. The Israeli army also issued evacuation warnings to residents of buildings in the village of Al-Nabi Sheet in the Bekaa region of eastern Lebanon prior to carrying out strikes in the area.",
+    "by": "n8n"
+  },
   "2026-12-27-1dgu6qu-1o3et1e-85": {
     "sourceHash": "2138ff3ac91b9f62a1c028db26c14455ea31af2792606af75c108e441dffd439",
     "english": "Iranian armed forces spokesperson claims over 30 countries support the US in its attacks on Iran",
@@ -1007,36 +1022,6 @@
   "w7958": {
     "sourceHash": "82a061f1ecc0f332ce113b8b2ed8adf6e62887db9742b24d7bc20f7921fa62ec",
     "english": "Reports say a Hezbollah military leader was martyred in an airstrike in Lebanon",
-    "by": "n8n"
-  },
-  "w7952": {
-    "sourceHash": "5f9b5b4574ee7f5fd89122dc8cf02c2b5888ef796b76b2907e856c1f31d99d18",
-    "english": "Injured count rises to 123 in Tel Aviv protests in Israel, including 27 police\n\nIsrael's ambulance services said the number of injuries during the ongoing Tel Aviv demonstrations reached 123, noting that 27 of them were police officers",
-    "by": "n8n"
-  },
-  "2026-12-26-r0xlc5-1nych2x-96": {
-    "sourceHash": "39321c6453155385fcc385efe6b2c9a0f6768afba7f630f4b157d9eef6981e11",
-    "english": "Satellite images show damage to a gas facility in Khamis Mushait, Saudi Arabia\n\nSatellite images showed damage to a gas plant in the southwestern Saudi city of Khamis Mushait following an attack claimed by the Houthis.",
-    "by": "n8n"
-  },
-  "w7951": {
-    "sourceHash": "2524b60c9b7cd861656588a671f41a3223b052dd94685e876d90a7c72e154517",
-    "english": "Syria condemns Houthi attacks on Saudi Arabia\n\nThe Syrian Foreign Ministry condemned in a statement the attacks launched by the Houthi group against Saudi territory, most recently the strike on Riyadh, calling them a violation of the kingdom’s sovereignty and a threat to regional security and stability. The ministry affirmed Damascus’s solidarity with Saudi Arabia and its support for measures taken to protect its sovereignty, security and citizens.",
-    "by": "n8n"
-  },
-  "w7947": {
-    "sourceHash": "ecd6a803dcaa560a7f6c01bfd963fe62cec7d39f3daa5e52e40eb9ac7894d5d3",
-    "english": "Israeli police cavalry withdraw after being pelted with projectiles by protesters\n\nThe cavalry units of the Israeli police withdrew from a protest site after demonstrators pelted them with objects.",
-    "by": "n8n"
-  },
-  "w7948": {
-    "sourceHash": "78d8695a1ba754360db53d2a1869729b74b1fb6b7426033f24138d6361ec367b",
-    "english": "Israeli UN envoy calls on Lebanese leadership to disarm Hezbollah\n\nThe Israeli permanent representative to the United Nations affirmed Israel's commitment to negotiations, while stressing its refusal to allow Hezbollah to rearm, and urged the Lebanese leadership to act to prevent escalation.",
-    "by": "n8n"
-  },
-  "w7913": {
-    "sourceHash": "801b4cf5f5a1edaffb8ae9f9d84cc4b9f9082afaaa5bfefd35d167bf561dcc0c",
-    "english": "National Security Minister Itamar Ben-Gvir attacks government during anti-government rally\n\nItamar Ben-Gvir, head of the Otzma Yehudit party, criticized the government's performance during his participation in a rally against it, directing his criticism at the city of Tayibe inside Israel.",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
