@@ -299,6 +299,21 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
+  "2026-12-27-2a7ol5-1hnwrll-365": {
+    "sourceHash": "176b492c89ed530bff243539ab5c96ec512cd94c579e579949788716146b15d4",
+    "english": "Israeli strikes target Lebanon's Bekaa and a Hezbollah commander is assassinated in Beirut.\n\nThe Israeli army launched airstrikes targeting areas in the Bekaa and the Eastern Mountain Range in Lebanon, following an airstrike that targeted the southern suburb of Beirut, which led to the martyrdom of Hezbollah commander Mohammed Ali Sharaf, known as Bilal Abu Issa. Meanwhile, Hezbollah suspended its protests on the airport road ahead of the funeral procession, amid anticipation of its stance on the military escalation and the fate of the sit-ins, while Lebanese authorities are studying options for running flights through Qulayaat Airport in the north of the country.",
+    "by": "n8n"
+  },
+  "w8420": {
+    "sourceHash": "bfb35965882c58b053a36fa6f539518398bc47efc594c82e11304ff9ae56672e",
+    "english": "A Russian drone is heading toward the Ukrainian city of Sokal near the border with Poland.\n\nReports indicated that a jet-powered Russian drone was spotted heading toward the city of Sokal in Ukraine, in an area close to the border with Poland.",
+    "by": "n8n"
+  },
+  "w8421": {
+    "sourceHash": "1f152b4b79fe5f63cdb1e07d138706a8dcb639654c43d4953c7a51c8b3ccb6ca",
+    "english": "Poland raises air defense alert status following a Russian air attack on Ukraine.\n\nThe Government Centre for Security in Poland announced that the alert status covers parts of the Lublin and Subcarpathian regions.",
+    "by": "n8n"
+  },
   "2026-12-27-1dh44f7-d9n06r-128": {
     "sourceHash": "b62974859b7db2b35a0ad4cd5357feb5d897a84bc3db10b37282250920b822b7",
     "english": "Airstrikes target Houthi military build-ups and vehicles on Mount Sabr in Yemen's Taiz governorate.",
@@ -977,61 +992,6 @@
   "2026-12-27-1f6wn0b-1ilsf8f-190": {
     "sourceHash": "1d9457ba2a355b9745c7ce7edd00a747240f4dc08b108bccb17f940c35e239e0",
     "english": "Israeli airstrikes hit eastern Lebanon\nReports stated that Israeli warplanes carried out a series of about 15 raids targeting the eastern region of Lebanon, specifically the vicinity of the villages of Chaat and Al-Nabi Sheet, with the participation of 6 fighter jets, and the raids are still ongoing.",
-    "by": "n8n"
-  },
-  "2026-12-27-1blofwj-1vf13ir-92": {
-    "sourceHash": "8708c276e3861d2a35bb18b6c9158f1ed09faeec90f957eb73ab027a5e44403b",
-    "english": "Simultaneously with fire belts targeting Lebanon now, the Lebanese president states:\n\nThe attack on Lebanon is a violation of its sovereignty..",
-    "by": "n8n"
-  },
-  "w8165": {
-    "sourceHash": "0462a180ab49d1188e1181aac934c51cbba3d9a33d6a5558539b6ba5d497980f",
-    "english": "Voters in Serbia begin casting their ballots to elect a new president of the country\n\nThe elections come amid a political vacuum and government crisis, with chemistry professor Radomir Sajcic leading the race, as the fallout from the ammunition factory explosion near the capital Belgrade dominates the campaign atmosphere.",
-    "by": "n8n"
-  },
-  "2026-12-27-13ea12c-1k951l8-365": {
-    "sourceHash": "dc64b20b638b5d23697defb5e80043d9617751a0d97b17d0215ef2ddea09e6eb",
-    "english": "123 people injured and 29 arrested in clashes in the city of Tel Aviv in Israel\n\nDemonstrators against the government of Israeli Prime Minister Gadi Eisenkot breached police barriers and blocked the Ayalon Highway, one of the main streets in Tel Aviv, following calls by opposition leader Benjamin Netanyahu and his far-right allies, while police used water cannons and stun grenades to disperse the protesters.",
-    "by": "n8n"
-  },
-  "2026-12-27-103ki6u-x8l4e8-68": {
-    "sourceHash": "a6f20dd8899021b177d5358980ca7391a6681346c359af5ce9385403cc61191f",
-    "english": "British navy announces second oil tanker targeted in Strait of Hormuz",
-    "by": "n8n"
-  },
-  "2026-12-27-1f2b53r-1qs8qfx-48": {
-    "sourceHash": "f730c818b0020aa6590ee85a00f1b22af681b6477eb9512c29d79eb86df2d666",
-    "english": "A ship targeted in the Strait of Hormuz\n\nReports indicate that a violating ship was targeted in the Strait of Hormuz near the Sultanate of Oman.",
-    "by": "n8n"
-  },
-  "w8154": {
-    "sourceHash": "b10de30c7c7bad88f0f9c36ee919fc212203029a1398ba78380a0ad6e5835b37",
-    "english": "Indictment filed against resident of Netanya in Israel for assaulting police officer during right-wing protests\n\nThe legal action came as part of ongoing investigations into violence and clashes that accompanied demonstrations organized by the right wing in the area.",
-    "by": "n8n"
-  },
-  "w8156": {
-    "sourceHash": "2a1a40a4216bb561e63d43231d9a77c1d4890c9ad834ef880a3fc7b793c65237",
-    "english": "Amman Municipality in Jordan renews call to benefit from financial exemptions before end of 2026\n\nGreater Amman Municipality renewed its call to citizens wishing to settle financial dues owed to the municipality and municipalities to benefit from discounts and exemptions granted before the end of working hours on December 31, 2026. The municipality explained that the decision comes based on the cabinet decision issued on June 14, 2026, which includes extending the period for benefiting from those facilities.",
-    "by": "n8n"
-  },
-  "w8149": {
-    "sourceHash": "918e81ac9dec031c8e28d3dd5c2190afa3f58c9fd3db26166c09a4a871c25efd",
-    "english": "Settlers attack Palestinian farmers in Masafer Yatta in the West Bank\n\nSettlers attacked Palestinian farmers in the Umm al-Kheir area of the Yatta desert in Masafer Yatta, concurrently with Israeli army forces firing live bullets into the air.",
-    "by": "n8n"
-  },
-  "w8150": {
-    "sourceHash": "0013796a8f34b5ab93f11b760de38dd9822fb8f6536b48c8b0531c7c2ed27e13",
-    "english": "Pro-Palestine activists organize protest in front of New York Times CEO's home in the United States\n\nActivists organized a specially themed protest on the occasion of Christmas in front of Joe Kahn's residence, where they performed modified hymns in solidarity with Palestine.",
-    "by": "n8n"
-  },
-  "w8153": {
-    "sourceHash": "13b436bb6b5ec4e87dffe3bc34d327f545174db308f0b54e7e2d7f61c20a4cc9",
-    "english": "102 Palestinians martyred by Israeli army fire since Gadi Eisenkot assumed premiership\n\nA statistical report stated that 102 Palestinians have been martyred by Israeli forces since Israeli Prime Minister Gadi Eisenkot took office on December 10, including 99 martyrs from the Gaza Strip and three martyrs from the West Bank.",
-    "by": "n8n"
-  },
-  "2026-12-27-12q3a3r-unhabp-147": {
-    "sourceHash": "051c831a38340bfdaf021925fc49391e3bebfed59cf8d692312345db75c75f4d",
-    "english": "The Iraqi Hezbollah Brigades announce pausing attacks on the US embassy in the Iraqi capital, Baghdad",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
