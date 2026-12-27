@@ -299,6 +299,26 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
+  "2026-12-27-1bpmav1-2ep58b-189": {
+    "sourceHash": "bd7f8482f55402228db08cc517e582e5e1117879491406c319aa8b95a957ae95",
+    "english": "US Army redeploys about 22 refueling aircraft in Florida\n\nAn analysis of flight data showed that the US Army moved these aircraft from various locations across the United States to bases in Florida near Cuba in the past hours.",
+    "by": "n8n"
+  },
+  "x-2136932666708463722": {
+    "sourceHash": "bd7a4c18bab6311feb2ae7a376b36d40c98473295d1de9bcf2d793757d9dc6b5",
+    "english": "Netanyahu says he would attend protests but cites security concerns\n\nNetanyahu, who calls for demonstrations and urges the Eisenkot government and the Arabs to be toppled, does not take part in them himself. When asked why he does not join, a question posed by a Channel 14 reporter that appears to have been pre‑coordinated with Netanyahu after many opposition figures raised the issue, Netanyahu blamed Iran and gave this response:\n\nNetanyahu:\n\n\"I would like to be there [at the rally] but there is only one problem: I am the most threatened person on earth.\n\nI have one rival, one day it is him, another day it is me – that is President Donald Trump.\n\nThe Iranian Revolutionary Guard posted three coffin pictures at its sites, one for Trump and one for me, with a coffin for my wife underneath, and they sent an assassination cell to kill my son in Miami.\n\nThrough its agents they launched a missile at our house in Qaysaria, they want to assassinate me.\n\nAnd of course there is a security problem. I am working hard with security officials. But there is a reality that must be understood. I am not the only one who may be harmed, I am not the only one who could be a target for assassination.\n\nThat means dozens of people could also be killed, not only the guards around me and the main protesters who come to the square, so we are looking for a solution.\"",
+    "by": "n8n"
+  },
+  "w8029": {
+    "sourceHash": "6bc5ebbbc24f8fa80472719e4ef8ace82de039cf1010421f2d2d8ba959106c3c",
+    "english": "Israeli army vehicles open fire heavily on displaced persons' tents east of Khan Younis\n\nField reports said the gunfire targeted the central and western parts of the city in the Gaza Strip.",
+    "by": "n8n"
+  },
+  "w8024": {
+    "sourceHash": "504bd63210e242506869acae43b86554f500d3f27962387c79df4e6a9a632997",
+    "english": "Opposition leader in Israel Benjamin Netanyahu threatens to continue protests to topple the new government\n\nNetanyahu accused the current government of yielding to the control of Arab parties.",
+    "by": "n8n"
+  },
   "2026-12-27-emnqds-pd02q-342": {
     "sourceHash": "8e13a4033381eddd4d155c9c42b508aef9ce686a2a31c3a88acedb4b0232f643",
     "english": "Hamas delegation discusses ceasefire developments in Gaza in Cairo\n\nA senior Hamas delegation met with leaders of Palestinian forces and factions in Cairo on Saturday to discuss the latest on implementing the ceasefire agreement in the Gaza Strip and the roadmap for applying its second phase. Palestinian sources said the current moves aim to prepare for a new round of indirect talks with Israel, likely to begin in the second week of January.",
@@ -332,11 +352,6 @@
   "2026-12-27-1nh4bqf-d97tol-1039": {
     "sourceHash": "4c6c87c8a8fdcc4aecdcdc65a22642fcd44ec4ae0ea03e33875c5b2626720867",
     "english": "Protests intensify in Israel's streets as clashes erupt between demonstrators and police\n\nReports said police deployed about 2,000 officers to secure the demonstrations, with 13 additional officers injured and three people arrested during the past night, while opposition leader Benjamin Netanyahu continues his calls for protests against the new government.",
-    "by": "n8n"
-  },
-  "w8016": {
-    "sourceHash": "30d4c83117d99f51079d3bf5cd578345a20fd53cf35e8423bb1b20de81141336",
-    "english": "Israeli army says a fighter martyred after opening fire on a military site in southern Syria\n\nThe Israeli army said its forces continue sweeping operations in the area following the incident.",
     "by": "n8n"
   },
   "2026-12-27-ti30g-ztyowe-926": {
@@ -1022,21 +1037,6 @@
   "2026-12-26-1jzbnp8-1ozdkke-66": {
     "sourceHash": "b0a027f5525fa23dd308df11192da3100941402e565ba7015d023be0e50f4a59",
     "english": "Ambulances rush to site of Israeli raid in southern Beirut suburb\n\nAmbulances are heading to the location of an Israeli strike in the southern suburb of Beirut, Lebanon.",
-    "by": "n8n"
-  },
-  "w7713": {
-    "sourceHash": "39a556e4d367bd7c3a4ad79ae659afb663716f987c90a11bcdf7a3eb0d077856",
-    "english": "Eight arrested in Iraq\n\nReports said Iraq's anti‑terrorism forces detained eight people, including senior leaders of the Hezbollah Brigades, during raids carried out in the eastern part of Baghdad early Saturday.",
-    "by": "n8n"
-  },
-  "w7699": {
-    "sourceHash": "ae48e229081827b44d554d0655ce8af834c5d30526a8746f5da5723c2f1a53e4",
-    "english": "Poland warns Lublin region residents of possible air attack\n\nPolish authorities issued a warning for residents of parts of the eastern Lublin region, anticipating a potential air strike.",
-    "by": "n8n"
-  },
-  "2026-12-26-1ncod6j-137lst1-317": {
-    "sourceHash": "ed4792d987ea9136b7b1a486aacf87cfc2b1989d379db07212bf5428e2ae973f",
-    "english": "US President Donald Trump issues final warning to Cuban President Miguel Díaz-Canel\n\nPresident Donald Trump gave Cuban President Miguel Díaz-Canel and the Havana leadership seven days to resign and prepare for a power transition, threatening a US military invasion if they do not comply.",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
