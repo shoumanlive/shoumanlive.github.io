@@ -299,6 +299,11 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
+  "2026-12-27-tn5ta8-odw1p4-40": {
+    "sourceHash": "b86eeeae1e5e470a76de99dbaa3018f0507b6925a8ff1725faa0a650f9206325",
+    "english": "Air traffic halted at Kuwait International Airport",
+    "by": "n8n"
+  },
   "2026-12-27-cif8of-v4zxo7-295": {
     "sourceHash": "1641f2330d967cd212114611209e267a5d024859d8f08f70e5ffe82484c518e1",
     "english": "Israeli army says it targeted a person in southern Syria, claiming he posed a threat\n\nThe Israeli army said a plane of its air force targeted a person near one of its positions in southern Syria, claiming he was firing, after initial reports of gunfire sounds in the area, and noted that its forces continue search operations.",
@@ -312,6 +317,11 @@
   "2026-12-27-1uvlszu-csk9fy-124": {
     "sourceHash": "af4b8ce90d998e33d033f7ed7974ee4a382888bd1e8c0c09b4db2d41acfff0b8",
     "english": "Israeli forces arrest three Palestinians during raid on Nur Shams camp in Tulkarm\n\nThe Israeli forces detained Sheikh Abu al-Arqam al-Ghul, Sheikh Nidal Abu Hilal, and Professor Os al‑Aref during a raid carried out in the Nur Shams camp in the city of Tulkarm in the West Bank.",
+    "by": "n8n"
+  },
+  "w7999": {
+    "sourceHash": "53f7675db0727f221f4a6e4cc49b78006c22f8fc871804563f3016b724308626",
+    "english": "Protesters close the \"Ayalon\" Highway in Israel and set fire on the road\n\nReports say left‑wing demonstrators blocked the highway and ignited a fire in its middle, amid questions about the lack of police intervention at the site.",
     "by": "n8n"
   },
   "w7996": {
@@ -1027,16 +1037,6 @@
   "2026-12-26-14mkp42-lgv7lk-435": {
     "sourceHash": "05a83d0b11ebc0c33a094bab84086e547d01a57d1df2d9b3c3edf0000ecb2d8f",
     "english": "Two Palestinians injured in settler attack on Abu Falah village northeast of Ramallah\n\nTwo Palestinians were injured in a settler attack on the village of Abu Falah northeast of Ramallah.\n\nMore than 150 settlers attacked the village with bullets and stones, assaulting residents and their homes, before the Israeli army entered the village after the settlers withdrew.",
-    "by": "n8n"
-  },
-  "w7679": {
-    "sourceHash": "ff5bd619ce567f7fd4dc8cee399176b6fa4f6a4981091d97aca0e957df657987",
-    "english": "The road to Rafic Hariri International Airport in Beirut remains closed in protest against authority policies\n\nReports indicated that the road to Beirut International Airport in Lebanon has remained closed since Saturday morning against the backdrop of protests by Hezbollah supporters who blocked the roads leading to the airport, coinciding with scenes of Lebanese soldiers helping travelers carry their luggage.",
-    "by": "n8n"
-  },
-  "w7694": {
-    "sourceHash": "4bf129e516fc02b2bb93f3f0f5b9afebde426395c622c6cd10e91002c37712ab",
-    "english": "Columns of smoke rise from a targeted site in the southern suburb of Beirut",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
