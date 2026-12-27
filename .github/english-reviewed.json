@@ -299,9 +299,19 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
+  "2026-12-27-zks1b0-5of8ly-562": {
+    "sourceHash": "4921419e12cf08f84d591ec258f51e9175199cc27150e24b88e80ef93dfd27db",
+    "english": "Cargo ship attacked by an unknown projectile northeast of Al-Jubail in Saudi Arabia\n\nUK Maritime Trade Operations reported receiving a report that a cargo ship was attacked by an unknown projectile in the engine room 69 nautical miles northeast of the Saudi city of Al-Jubail, causing a fire on the upper deck. The agency confirmed that the ship's crew is safe and no environmental impact has been reported, noting that authorities have launched an investigation into the incident.",
+    "by": "n8n"
+  },
   "2026-12-27-cgt8h2-mk4wx0-78": {
     "sourceHash": "525940f13e012f44a76a6c2dd073836c1f57788282f33797b7491b1da71b823e",
     "english": "Several aircraft unable to land at Saudi Arabia's Jeddah International Airport due to Yemeni attacks.\n\nReports said a large number of aircraft were unable to land at Jeddah International Airport following attacks carried out by the Houthi group.",
+    "by": "n8n"
+  },
+  "w8129": {
+    "sourceHash": "c7c8e39049f43df214ce9a6b38dc2507de40402a0ae5dccfeeac8409d0276dea",
+    "english": "Restrictions imposed on entry of basic food supplies into Gaza Strip alongside price hikes for available goods\n\nThese conditions come as UN institutions downsize their budgets allocated to support the Strip",
     "by": "n8n"
   },
   "2026-12-27-4ow4jt-1s3zs49-48": {
@@ -1027,21 +1037,6 @@
   "2026-12-26-d5y7jp-p3cz8t-105": {
     "sourceHash": "9035a137152b49c6e3bff237827527b7a2e0679da0b53ff76ffc022ca29854a8",
     "english": "Martyrdom of 10 Palestinians in Israeli army bombing of Gaza City, Beit Lahiya, Shati camp and Khan Younis\n\nA medical source reported the martyrdom of ten Palestinians as a result of airstrikes carried out by the Israeli army on various locations in the Gaza Strip.",
-    "by": "n8n"
-  },
-  "2026-12-26-ufgqi0-17pha9i-83": {
-    "sourceHash": "9d757a5e5483f3b44ed246042ed31cc7a5b2cecc378a1fb0e0bfd6b8e7ff80e4",
-    "english": "Two Palestinians martyred after Israel army shelling in northern Gaza Strip.\n\nThe two Palestinians were killed by a strike that hit the Safatawi area in northern Gaza.",
-    "by": "n8n"
-  },
-  "2026-12-26-c05efn-epnwet-425": {
-    "sourceHash": "94821c9e184a11bdaa8adae74ddcd948fd11c80435f2704bac342f58dfe44b73",
-    "english": "Battles near neighborhoods of Yemen's Taiz city and cross‑border attacks with the Saudi‑led coalition.\n\nMilitary and field sources said fighting between government forces and the Houthi group concentrated on the eastern front, the Mushriqa front and Mahandan in the southwestern Jabal Sabir area of Taiz governorate, as battles approached densely populated neighborhoods. The area also saw cross‑border attacks exchanged between the Houthi group and the Saudi‑led coalition, which targeted four vessels.",
-    "by": "n8n"
-  },
-  "w7845": {
-    "sourceHash": "01a02bd405c0f9d0af7f62cf03eeb7e0e305dcecd4ed180ea9b0e8c13b640afc",
-    "english": "Polish defence minister says a Russian drone that crashed in the Mecki‑Kłonia area south of Hrubieszów, Poland, has been found.\n\nThe minister announced the discovery of the wreckage of the drone, which entered Polish airspace for about 20 kilometres for roughly two and a half minutes before crashing away from residential areas, confirming no injuries. Earlier, the Polish operational command had reported that the drone had entered the country's airspace, suggesting it may have resulted from Ukrainian electronic‑warfare activities.",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
