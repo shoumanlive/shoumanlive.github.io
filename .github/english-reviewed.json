@@ -304,6 +304,11 @@
     "english": "Saudi-led coalition airstrike targets a power generator in Yemen's Hajjah governorate\n\nReports say the strike hit a power‑generation facility in the governorate, with no further details on civilian or material losses so far.",
     "by": "n8n"
   },
+  "w8963": {
+    "sourceHash": "c77e8860fdb448b6ac9deb406752e629bd012d1b6ae3fef4ad0462408e412aed",
+    "english": "Saudi stocks record lowest daily liquidity in about 16 years\n\nTrading value in the Saudi market at the close of today's session on Sunday was about 1.4 billion riyals, the lowest level since August 2010.",
+    "by": "n8n"
+  },
   "2026-12-27-17a1b6y-1igsrpw-179": {
     "sourceHash": "097565abc4171c1f95737245075848bf5a56290dc3857619a95e5254bb039ee1",
     "english": "Attacking force commander Hamdi Shukri martyred with Salafi leaders in failed attack in Yemen's Taiz\n\nReports say Hamdi Shukri and several Salafi leaders were killed after a failed assault launched by Saudi‑aligned forces early yesterday, in an attempt to break the siege imposed on their troops in Yemen's Taiz governorate.",
@@ -317,6 +322,11 @@
   "2026-12-27-1lmj6t-meykcr-122": {
     "sourceHash": "eca0d183bd33966847ad1f021221e78f1c796aeea18d61b091375982049eee5b",
     "english": "Five Palestinians, including a child, martyred in Gaza as hospital generators halt; youth wounded near Ramallah\n\nFive Palestinians, among them a child, were killed by Israeli army shelling in the Gaza Strip, amid warnings that hospital generators could stop. In the West Bank, a Palestinian youth was seriously injured by Israeli army fire near Ramallah.",
+    "by": "n8n"
+  },
+  "w8924": {
+    "sourceHash": "ecafa9db21acfcc3e8ddac785b837bc7231554113d3629f941c13748f064c4c6",
+    "english": "US President Donald Trump warns Chinese invasion of Taiwan has become inevitable\n\nThe Wall Street Journal reported that US President Donald Trump warned that the export‑control legislation passed by Congress could lead to a \"third world war\", but he also said he would allow the measure to become law.",
     "by": "n8n"
   },
   "2026-12-27-1cppejf-1ij8ks3-76": {
@@ -992,51 +1002,6 @@
   "w8713": {
     "sourceHash": "1aa987421c5b76630a1b9baa64de777f8f9efa86796ee19a6bd0ed5c6eec7a8c",
     "english": "Donald Trump Jr. says he opposes US and Israeli war on Iran\n\nThe son of former U.S. President Donald Trump said in media statements that he did not support the military operations that began in February, noting the difficulty of rallying popular support and the economic impact on American voters. Press reports said Trump Jr. had been skeptical of foreign intervention from the start, despite his earlier defense of his father's policies toward Tehran.",
-    "by": "n8n"
-  },
-  "w8714": {
-    "sourceHash": "b4880d23906df7db51e559dd8655ba9e8aa3c3f27a66e15c1728df56e62e6e99",
-    "english": "Tunisian authorities refuse to receive former French President Nicolas Sarkozy\n\nThe reasons for the Tunisian authorities' refusal to host Sarkozy remain unclear, as both Tunisian and French sides have remained completely silent and have not issued any official clarification on the decision.",
-    "by": "n8n"
-  },
-  "w8716": {
-    "sourceHash": "96e829720075f02192b28adf5134e7d6a244b13a203c8155d69b8d45f106f0cd",
-    "english": "Hamas accuses 'Peace Council' of inaction, calls it political cover for Israeli crimes in Gaza\n\nIn a statement by spokesperson Hazem Qasim, the movement urged Arab and Islamic countries participating in the council to assume their political and moral responsibilities, criticizing what it described as the council's silence on monitoring the ceasefire in the Gaza Strip.",
-    "by": "n8n"
-  },
-  "w8717": {
-    "sourceHash": "5fd20a05579f7f7e51c885cbcf7b50f9073b093e28a590828ffcdd945fd201e9",
-    "english": "Arab American Communities Council urges President Abdel Fattah al-Sisi on Yemeni residents in Egypt\n\nThe council called for consideration of the humanitarian situation of Yemeni residents in Egypt as new instructions on entry and residency procedures are set to be implemented.",
-    "by": "n8n"
-  },
-  "w8720": {
-    "sourceHash": "ff9e804003f882171ad256153ef78ca02c76d6d55f36c9022623d01055d028ba",
-    "english": "US President Donald Trump says he will issue executive order banning money transfers from US to Somalia\n\nTrump said the move is based on considerations related to US national security.",
-    "by": "n8n"
-  },
-  "w8705": {
-    "sourceHash": "ba66dc7c95fb4369ece9e5c9f71953936f82009093f141b424cf32ce2e0bc6d2",
-    "english": "123 injured in protests in Israel's Kablon area\n\nReports say the number of injuries was recorded in a single day of protests, noting that a similar toll previously took about 30 weeks of demonstrations. Voices called for the formation of an investigative committee to examine the reasons for the surge in violence within less than two weeks.",
-    "by": "n8n"
-  },
-  "w8706": {
-    "sourceHash": "ab4cf9b77dc4513a71a83951378a90ccc63029560577332363fdddb454444268",
-    "english": "Israeli army prepares broad target list in Lebanon ahead of possible Hezbollah response\n\nReports say the Israeli army is compiling an extensive list of targets inside Lebanese territory as part of preparations for a potential Hezbollah retaliation following the recent assassination operation.",
-    "by": "n8n"
-  },
-  "w8707": {
-    "sourceHash": "cc459e6cc8e5b428502c3e266b88435f1b3beb844f581560b6fbee8a7dd24c50",
-    "english": "US vice president and treasury secretary propose direct talks with Iran to avoid escalation\n\nReports say US Vice President J.D. Vance and Treasury Secretary Scott Petersen sent a message to Iran proposing direct negotiations to break the diplomatic deadlock and prevent a new war. The message informed Tehran that President Donald Trump had authorized them to represent the United States, stressed that Washington would no longer communicate with Iran through intermediaries, and said the US has a ready plan for dealing with Iran that it is prepared to present directly to Iranian negotiators.",
-    "by": "n8n"
-  },
-  "w8708": {
-    "sourceHash": "b656e73fad72361c6d94dad1f3af2cf9f02cb9555e805ccbcabd5387ba7eb14d",
-    "english": "Opposition leader Netanyahu says protests will continue until new government falls\n\nBenjamin Netanyahu affirmed that protests in Israel will persist until the government headed by Gadi Eisenkot departs.",
-    "by": "n8n"
-  },
-  "w8702": {
-    "sourceHash": "22b78b348935102a352996df300698356e2861b044c177da14d375cdc26b20f3",
-    "english": "US officials send Iran message demanding direct talks to avoid escalation\n\nReports say US Vice President J.D. Vance and National Security Advisor Scott Petersen sent a message to Iran on Dec. 5 requesting the identification of an Iranian entity capable of expressing a unified stance for the regime. The message reiterated the refusal to resume communications through intermediaries and stressed that the US will not lift the blockade or ease sanctions on Iran.",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
