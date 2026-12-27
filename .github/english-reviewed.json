@@ -299,9 +299,74 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
+  "2026-12-27-crg6y0-199m2w-225": {
+    "sourceHash": "a22962b62fd33e86f44a81dfbe8132cc3af5f932a00b77d4aa72b7b287a1b9c6",
+    "english": "A Moroccan military medical visit to Israel to enhance joint medical cooperation\n\n Surgeon General of the Royal Moroccan Armed Forces Major General Mohammed Abbar visited Israel this week, where he met with Israeli army Surgeon General Brigadier General Dr. Zivan Aviad Peer, aiming to enhance cooperation between the medical corps of both sides' armies.",
+    "by": "n8n"
+  },
+  "2026-12-27-t59tvj-1k4qvbn-156": {
+    "sourceHash": "9e875785e899eae6afe5baf6e6090db516a7bf28181faa68ec54e4ce8604032f",
+    "english": "Bank of Israel Governor Amir Yaron informs Prime Minister Gadi Eisenkot of his intention to resign from his position\n\nBank of Israel Governor Amir Yaron announced his intention to step down from his position after eight years in the role.",
+    "by": "n8n"
+  },
+  "2026-12-27-feto6m-1h9rdsw-175": {
+    "sourceHash": "36c6cf296f990f795f6acd7901071c8d28901af11aab92a028126275a074c87d",
+    "english": "An indictment is filed against an Israeli air force reserve major for using classified information for betting\n\nReports stated that an Israeli air force reserve major is facing an indictment on charges of using classified operational information to place bets on the Polymarket platform.",
+    "by": "n8n"
+  },
   "2026-12-27-eil47h-kmx3df-85": {
     "sourceHash": "736c1e8284b91edb2a1a355bddfb6a79113229d62f33300f86772870ba83e7b1",
     "english": "Yemeni government forces enter Al-Salah district in Taiz\n\nReports indicated that Yemeni government forces entered the Al-Salah district in the city of Taiz after taking control of the area from forces loyal to the Saudi-led coalition.",
+    "by": "n8n"
+  },
+  "w8383": {
+    "sourceHash": "0096f318079cf98ba01980c029434b73e5925dd0629bda4fb5d922fd13bfced7",
+    "english": "Three Jordanians and a Mauritanian citizen are arrested in the US state of Michigan",
+    "by": "n8n"
+  },
+  "w8381": {
+    "sourceHash": "6203e6aae7d57a15d4c9069acc81c376339cca6199490fb384a66af0c2359061",
+    "english": "The Maldives reverses its decision to ban Christmas and New Year celebrations\n\nAuthorities in the Maldives reversed their decision on Saturday to ban all Christmas and New Year celebrations, following criticism from US Deputy Assistant Secretary of State Sarah Rogers, who warned that the decision could affect American tourists.",
+    "by": "n8n"
+  },
+  "w8372": {
+    "sourceHash": "802027c3760ede37dee026874c4739690536d309986f4ae1c9b43946f64232ee",
+    "english": "The Labor Committee in the Senate approves the Social Security Law draft as received from the Deputies\n\nJordan",
+    "by": "n8n"
+  },
+  "w8373": {
+    "sourceHash": "e7c82c4c40735e46ed987556723db826d799321d493055dd8589b345290910d3",
+    "english": "Comprehensive government service centers: A technical malfunction temporarily suspends civil status and passports and driver and vehicle licensing services\n\nJordan",
+    "by": "n8n"
+  },
+  "w8374": {
+    "sourceHash": "e8de89df5d89be515a042d84a09844e71c48a082d18595e23d101e8548cb2115",
+    "english": "An Iranian official: No retreat in the pace or scope of Tehran's nuclear activities",
+    "by": "n8n"
+  },
+  "w8377": {
+    "sourceHash": "7b82cf7107be99800862a631c532f3d81144b7c155342e2517510919d2b54a93",
+    "english": "The Lebanese president: The Israeli attack on Doha Al-Hoss is a dangerous escalation and a blatant violation of Lebanon's sovereignty",
+    "by": "n8n"
+  },
+  "w8368": {
+    "sourceHash": "91a8ddf679835dedac8771b93ced9fbfad4d97b806d46d479295a0ac141a058e",
+    "english": "Settlers block the road connecting the towns of Imatin and Asira al-Qibliya west of Nablus\n\nSettlers blocked the road connecting the towns of Imatin and Asira al-Qibliya west of the city of Nablus in the West Bank, under the protection of Israeli army soldiers.",
+    "by": "n8n"
+  },
+  "w8357": {
+    "sourceHash": "d3541e1a8bf4f2b8edfe9ec0f9cdef28081f735d0bc768a702c363664f7392aa",
+    "english": "Civil Defense in Gaza warns of a halt in responding to citizens' calls due to a shortage of motor oils\n\nGaza Civil Defense Spokesperson Mahmoud Basal confirmed that the severe shortage of motor oils is hindering the operation of generators necessary for the work of rescue and ambulance crews in the Strip.",
+    "by": "n8n"
+  },
+  "w8355": {
+    "sourceHash": "e7a0f6936d7d3cf3914cc47ff9feda47b1bf222c093bf55b24e9be9fe7e175d1",
+    "english": "The Lebanese prime minister condemns the airstrike launched by the Israeli army on Lebanon",
+    "by": "n8n"
+  },
+  "w8356": {
+    "sourceHash": "b666ee74323c711feffd6c617b5cb0f77a7f15b2d5f92b0df3c4dc13638de02b",
+    "english": "Media reports in Israel indicate the possible assassination of Hezbollah's chief of staff\n\nMedia outlets in Israel are circulating estimates indicating that an assassination operation targeting Hezbollah's chief of staff could lead to fundamental changes in the course of military confrontations.",
     "by": "n8n"
   },
   "2026-12-27-16hncbf-wdyxw5-387": {
@@ -967,21 +1032,6 @@
   "2026-12-27-4nten3-1d49o1x-249": {
     "sourceHash": "74e6c5ed9d52f11379329742b24a587456d2752cb379b3092c719a1c9decb907",
     "english": "Hamas leader Shakib al-Awiyawi martyred in Gaza assassination\n\nIsraeli forces continued their shelling of scattered locations across the Gaza Strip.",
-    "by": "n8n"
-  },
-  "w8098": {
-    "sourceHash": "a7543bcef216b1e2c74b3f5cd9aed06770f377139700f2c61d6a24f5ed626c15",
-    "english": "Saudi telecom group stc acquires 96% of Jordan’s Amnia Telecom.\n\nSaudi telecom group stc announced signing an agreement to acquire a 96 percent stake in Jordanian Amnia Telecom for up to $575 million. The deal includes the group's acquisition of Amnia's shares in FibreTech infrastructure company and U‑Wallet electronic wallet firm, a move aimed at strengthening the group's presence in Jordan's telecommunications and digital services sector.",
-    "by": "n8n"
-  },
-  "w8103": {
-    "sourceHash": "469daa3d350ff4cf30c51e634f7d42eb2df171baa118c032dc1f9b86e6114a13",
-    "english": "Israeli army says it killed gunman who fired on a military site in southern Syria\n\nThe Israeli army said an air force aircraft carried out a strike that killed the gunman, adding that sweep operations are ongoing to ensure no additional threats in the area.",
-    "by": "n8n"
-  },
-  "2026-12-27-nrbxwu-pgwcbm-132": {
-    "sourceHash": "d548243ea59f5a644b241d7963afb3d9a20576e7e8d25ac734702c5a22a33151",
-    "english": "Palestinian martyr dies from wounds sustained in Israeli army shelling in Khan Younis\n\nPalestinian Munther Muhammad al-Biyuk was martyred, succumbing to injuries he received in a previous Israeli army bombardment that targeted the city of Khan Younis in the southern Gaza Strip.",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
