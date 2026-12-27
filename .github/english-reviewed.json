@@ -299,6 +299,16 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
+  "2026-12-27-jh07nk-lu71ti-238": {
+    "sourceHash": "5ba94cbc477c422a1be2ff3c30a198af58a080ab92cac30f2d772ac85e9b1b2f",
+    "english": "Hezbollah military commander martyred in Israeli strike in Mount Lebanon\n\nMohammed Ali Sharaf, a commander in Hezbollah's military wing known as Abu Issa, was martyred following a strike carried out by the Israeli army on Saturday evening in the Mount Lebanon area south of the capital Beirut. Hezbollah announced the suspension of its sit-in on the Beirut airport road on Sunday morning to allow for the funeral procession of the martyr's body, after Middle East Airlines canceled more than 30 flights due to the protests.",
+    "by": "n8n"
+  },
+  "2026-12-27-xg8cib-4fiy95-79": {
+    "sourceHash": "0177c4cfa72571454a55b68f26538897a399804763971dee7576eefa88fed243",
+    "english": "Second Israeli strike targets the town of Nabi Chit in Lebanon\n\nRecorded footage documented the moment of the second strike on the town during a live broadcast.",
+    "by": "n8n"
+  },
   "2026-12-27-1vvxj5s-17zdkgy-361": {
     "sourceHash": "ec1ae323cec04804bf1aab10b0a71def96ec1650536f0b251ff7a8c073fb463c",
     "english": "Hezbollah's media relations denies statements attributed to an official source regarding the possibility of responding to the assassination of Mohammed Ali Sharaf\n\nThe media relations department affirmed that what the media circulated in this regard expresses the view of its author, stressing that the party's positions are issued exclusively via official statements.",
@@ -307,6 +317,21 @@
   "2026-12-27-1co4t1v-xfy60p-162": {
     "sourceHash": "8fe57273369b97a57b91219bc9d7af0d3a379c2db6495ef77dbc0990f9bce3de",
     "english": "More than 10 Palestinians wounded in a settler attack on the town of Abu Falah northeast of Ramallah\n\nEyewitnesses, paramedics, and the head of the village council reported that more than 150 settlers attacked the town, resulting in injuries including stab wounds.",
+    "by": "n8n"
+  },
+  "w8268": {
+    "sourceHash": "511f4d0a793180b4161499fef20b5bd8bb755f066df810f3eff0daf84c1eda4b",
+    "english": "Secretary of the Supreme National Security Council of Iran Mohsen Rezaei vows revenge for the killing of Iranians in Dhi Qar province in Iraq\n\nRezaei stressed during his meeting with the head of the Iraqi Al-Fatah Alliance Hadi al-Amiri in Tehran that his country will not allow Washington to harm relations between the Iranian and Iraqi peoples, in a reference to an airstrike that targeted Iranians in southern Iraq.",
+    "by": "n8n"
+  },
+  "w8265": {
+    "sourceHash": "b7a5fd1f35aee8d4e033cfd20ea793c5602e4fc9272886aeeab834971bee9b34",
+    "english": "Issuance of 17 arrest warrants against employees in the North Oil Company in Kirkuk and Nineveh provinces in Iraq",
+    "by": "n8n"
+  },
+  "w8266": {
+    "sourceHash": "5d296a3d80f50df89f6bec8ab5fc0fb5f19ba605c060da73c77122f5c54b85bd",
+    "english": "British refueling aircraft heads toward Yemen to support Saudi-led coalition operations",
     "by": "n8n"
   },
   "w8279": {
@@ -977,51 +1002,6 @@
   "2026-12-27-emnqds-pd02q-342": {
     "sourceHash": "8e13a4033381eddd4d155c9c42b508aef9ce686a2a31c3a88acedb4b0232f643",
     "english": "Hamas delegation discusses ceasefire developments in Gaza in Cairo\n\nA senior Hamas delegation met with leaders of Palestinian forces and factions in Cairo on Saturday to discuss the latest on implementing the ceasefire agreement in the Gaza Strip and the roadmap for applying its second phase. Palestinian sources said the current moves aim to prepare for a new round of indirect talks with Israel, likely to begin in the second week of January.",
-    "by": "n8n"
-  },
-  "2026-12-27-1vsuibr-ksa4cl-183": {
-    "sourceHash": "0cd3d900cb1aa488645c8789bdc09e5b31af81852c228a72ab68542a197ebfda",
-    "english": "Israel says it killed Hamas leader Shakib al-Awyawi in an airstrike on Gaza",
-    "by": "n8n"
-  },
-  "2026-12-27-1n6rko4-117jq4a-103": {
-    "sourceHash": "d649ffc8f9c1a28af0969c896f13e25d9f0ab14196428338dffd64967d05b944",
-    "english": "Yemeni government forces say they targeted Houthi sites and fuel supplies in Taiz and Lahj\n\nThe Houthi group's military spokesperson said the army's warplanes struck Houthi‑owned sites, warehouses and fuel‑transport trucks, noting that the operation occurred as the group was trying to move fuel from the Taiz countryside to areas under its control.",
-    "by": "n8n"
-  },
-  "w8017": {
-    "sourceHash": "9f8b0dbe42a75b834b822ac36f979db9195d9609fc2909a768e4698276179e2a",
-    "english": "Iranian foreign minister Abbas Araghaji says Tehran ready to facilitate dialogue between Baghdad and Iraqi factions\n\nThe comment came during a phone call between the Iranian foreign minister and his Iraqi counterpart Fuad Hussein.",
-    "by": "n8n"
-  },
-  "2026-12-27-y6zfip-1nd9fon-214": {
-    "sourceHash": "c4eb11190a7a4465b6fd87e50eb09a7905edb90b9e84278d2edd20b70b3f251a",
-    "english": "Palestinian Ministry of Agriculture says agricultural losses in the West Bank exceed $1.15 million in a week\n\nThe ministry said the losses resulted from attacks by Israeli forces and settlers, noting that its teams documented 86 violations affecting 33 farms in eight governorates in the West Bank.",
-    "by": "n8n"
-  },
-  "2026-12-27-1r3k87t-1mk8h9-784": {
-    "sourceHash": "6821479bf69abf5452d01e86b4bdba3156987f52d833a98a4887494ca1605318",
-    "english": "Yemeni government forces say they targeted Houthi fuel tankers in rural Taiz\n\nA spokesperson for the Yemeni government’s armed forces said the army hit oil‑transport tankers belonging to the Houthis while they were attempting to move fuel from rural Taiz to areas under the group’s control. The spokesperson added that the forces observed the Houthis withdrawing quantities of fuel from the Taiz countryside after being barred from entering the city, accusing them of using the fuel to support their military operations and worsening the population’s suffering.",
-    "by": "n8n"
-  },
-  "2026-12-27-1nh4bqf-d97tol-1039": {
-    "sourceHash": "4c6c87c8a8fdcc4aecdcdc65a22642fcd44ec4ae0ea03e33875c5b2626720867",
-    "english": "Protests intensify in Israel's streets as clashes erupt between demonstrators and police\n\nReports said police deployed about 2,000 officers to secure the demonstrations, with 13 additional officers injured and three people arrested during the past night, while opposition leader Benjamin Netanyahu continues his calls for protests against the new government.",
-    "by": "n8n"
-  },
-  "2026-12-27-ti30g-ztyowe-926": {
-    "sourceHash": "9bce1f1306c6945636b43fca49960f92421d3a4fbdcdb45a633780cb193182bb",
-    "english": "Hezbollah commander Bilal Abu Issa martyred in Israeli strike and flights cancelled in Beirut\n\nHezbollah chief of staff Bilal Abu Issa was martyred in an air strike carried out by the Israeli army on a residential apartment in the Doha Al‑Hass area of south Beirut. In a related development, Lebanese airline Middle East Airlines cancelled more than 30 flights scheduled for today, Sunday, after Hezbollah supporters blocked the roads leading to Beirut International Airport with debris and burning tires, preventing staff and flight crews from reaching their workplaces.\n\nThe Khaldeh area also saw a spread of masked gunmen and heavy gunfire, prompting a massive deployment by the Lebanese army to contain the tension.",
-    "by": "n8n"
-  },
-  "w8012": {
-    "sourceHash": "10ba1e1b6c6350fec3052608776ae75f5d6032e48f317df4e73526de87c2e699",
-    "english": "Tension in Iraq after arrests of members and leaders in armed factions\n\nThe arrests carried out by Iraqi authorities of members and leaders in armed brigades have escalated the crisis with the government, while Iranian authorities called for restraint and the primacy of dialogue.",
-    "by": "n8n"
-  },
-  "w8000": {
-    "sourceHash": "a2a41baabb2316db9723af9f7ed9f5a396f8ba7a6f621aa7dd30be3d677fe0d0",
-    "english": "US President’s adviser for Arab and African affairs Masaad Paul stresses importance of neighboring countries’ role in ending Sudan war\n\nPaul said Washington will continue to work with all parties to facilitate dialogue and achieve a lasting peace in Sudan.",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
