@@ -299,9 +299,29 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
+  "2026-12-27-1jfumz0-sumx6g-82": {
+    "sourceHash": "bfeb034acb49791b29a54c9586c4e2f832a3b3a58b5988ef6e1c6d5a47c70498",
+    "english": "Iranian army says it shot down an American MQM-170 drone over the southern Iranian island of Qeshm",
+    "by": "n8n"
+  },
+  "2026-12-27-w1hk5x-1xjk3yr-112": {
+    "sourceHash": "dfc8f67c2fcc53894b6d55ab2a6e555c198e9b73ce492437b40babe34564828e",
+    "english": "Airstrikes target Houthi sites east of Yemen's city of Taiz.\n\nField reports say Houthi positions in the eastern districts of Taiz governorate were hit by intensive bombing.",
+    "by": "n8n"
+  },
   "2026-12-27-bm2siz-1el9b9h-130": {
     "sourceHash": "955d9991194737adbc6c6b47dca5cae828498b5e244cf9aaffc32c3f4f75081a",
     "english": "Israeli Prime Minister Gadi Eisenkot announces assassinations in Lebanon and Gaza\n\nEisenkot said the killings were carried out over the weekend to eliminate what he described as immediate and serious threats to Israel's security.",
+    "by": "n8n"
+  },
+  "w8797": {
+    "sourceHash": "4944b13b8983d72e077907f7089813d2eb41e53ab8fc978be00f0e4610839962",
+    "english": "Hezbollah faces a strategic dilemma after the killing of commander “Abu Isa”.\n\nReports say the death of the Hezbollah leader known as “Abu Isa” has placed the group under complex challenges and strategic repercussions, amid broad regional reactions to the operation.",
+    "by": "n8n"
+  },
+  "w8783": {
+    "sourceHash": "94efd30b268a1fea3f06d920e391de959a29b53c24e7c95782878cb64178af4c",
+    "english": "Iraqi Ministry of Education revokes recognition of 84 Iranian universities",
     "by": "n8n"
   },
   "2026-12-27-1jh3t8l-1dkec3-70": {
@@ -314,6 +334,11 @@
     "english": "Houthi‑fired rockets fall on Yemen's city of Taiz",
     "by": "n8n"
   },
+  "w8784": {
+    "sourceHash": "4cddbb5c194b2cf1d7acbe10f55582c203f92d2f02a4b27e33e93edbbc08c1f4",
+    "english": "Sudanese defence minister says closing the airspace with Ethiopia depends on the presence of an aerial threat",
+    "by": "n8n"
+  },
   "2026-12-27-c5994p-1rjwn11-138": {
     "sourceHash": "102693f8c7602419f7a9b922eb1c266d348877bfa2c93aec1ace5f3939cc0977",
     "english": "Israeli judge Dafna Barak‑Erez claims the arrest of Hebrew University student Mahdi al‑Tunisi was due to his planning of a military activity that threatens regional security",
@@ -322,6 +347,21 @@
   "2026-12-27-pvis54-ncv30-160": {
     "sourceHash": "63d819e8730525fb0b85525bf58b407b1b505de93f6ec2b30769b25db7772753",
     "english": "Closing of Baghdad International Airport runway for four hours tomorrow, Saturday, due to military drills\nSources said take‑off and landing operations at the airport will be suspended on 28 December between 8 a.m. and 1 p.m. local Baghdad time.",
+    "by": "n8n"
+  },
+  "w8785": {
+    "sourceHash": "ab95282a279cc1400b022fcc07106cda0d58e53982da442657c16a26a0245c82",
+    "english": "Sudanese defence minister says Ethiopian air force is responsible for the attack on our border",
+    "by": "n8n"
+  },
+  "w8773": {
+    "sourceHash": "1893ae68b793aebba1f9da44e574b3d90e6dff011d828abf4a9746a958004a19",
+    "english": "Polling stations close in Serbia's presidential election.\n\nReports indicate a student candidate is considered the most likely to win.",
+    "by": "n8n"
+  },
+  "w8774": {
+    "sourceHash": "7f6f860876fd32da901fc8362d53464d8f9613c255c449219ba675758a78b7b8",
+    "english": "International appeals for the release of Palestinian doctor Hossam Abu Safieh, detained by the Israeli army.\n\nElias Abu Safieh, the doctor's son, urges the international community and human‑rights organisations to act to save his father's life on the second anniversary of his arrest from Kamal Adwan Hospital in northern Gaza.",
     "by": "n8n"
   },
   "2026-12-27-1jq7n1q-1ein7fu-57": {
@@ -972,21 +1012,6 @@
   "w8543": {
     "sourceHash": "d30937cbf07e4e35612c30af3f6903fd7c182cf4e58fb39c9656c9605bbbea5c",
     "english": "Sheep theft in the town of Aqraba in the West Bank\n\nReports stated that settlers stole 40 sheep in the town of Aqraba, south of Nablus in the West Bank, after attacking the owner's house.",
-    "by": "n8n"
-  },
-  "w8544": {
-    "sourceHash": "98900b869ab981ee07594461286eb9366566e63b99588c1e55e6e2aee1f9f749",
-    "english": "Release of two Palestinian prisoners from Israeli prisons via the Karem Abu Salem crossing\n The two released detainees, Ahmed Fathi Mohammed Salem (46 years old) from Jabalia and Mohammed Abdul Nasser Mohammed Adwan (40 years old) from Rafah, arrived at Nasser Medical Complex, coordinated by the International Committee of the Red Cross.",
-    "by": "n8n"
-  },
-  "2026-12-27-1gz5amg-1tdihfu-540": {
-    "sourceHash": "16384a40eb3f603e0f36a07bf6e93d8dab65c539561f4adebf0f85b819a7cffb",
-    "english": "French media reports indicate that French politician Marine Le Pen sought support from Israel for the presidential election in France through a secret deal.\n\nAccording to press reports, Le Pen made a secret call last September with then-Israeli Foreign Minister Gideon Sa'ar, which included discussing reversing the recognition of the state of Palestine and lifting sanctions imposed on Israel if she is elected. The reports noted that the digital campaign of another candidate for the 2027 French presidential election, David Lisnard, is managed by a Tel Aviv-based advertising company.",
-    "by": "n8n"
-  },
-  "w8564": {
-    "sourceHash": "6a32dbce385a0fc7fbb846103f568a7fcedf13348fb6defc83f0d879d872a7c5",
-    "english": "Airport road closure postponed until after his funeral, as Hezbollah reveals the real name of its chief of staff following his assassination south of Beirut",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
