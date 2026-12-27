@@ -299,6 +299,26 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
+  "2026-12-27-jnqpaf-17g6jip-237": {
+    "sourceHash": "cb7c5acb2c445cc2187e70512ccd52ec17ea5dc5a0f41e7c5fc9865309cd052f",
+    "english": "Saudi-led coalition announces a Houthi attack on a power distribution station in Jeddah\n\nThe Saudi-led coalition reported that an attack launched by the Houthis resulted in damage to a power transformer at an energy distribution station in the Saudi city of Jeddah, affirming its determination to respond firmly to attacks targeting civilians and civilian objects.",
+    "by": "n8n"
+  },
+  "w8484": {
+    "sourceHash": "5bba1713a46946c1f28ec0ca792bc8dccea6fd9ac45fb18c1d367dbf88c56e57",
+    "english": "Sudanese army repels Rapid Support Forces attack in the border area of Al-Qallabat\n\nThe Sudanese army announced that it repelled an attack launched by the Rapid Support Forces on positions in the Al-Qallabat area in Al-Qadarif State in the east of the country, noting that it carried out airstrikes against the attacking forces. For its part, the Rapid Support Forces announced that it shot down a Sudanese army drone in the same area.",
+    "by": "n8n"
+  },
+  "2026-12-27-1fhu7yv-r2rsbl-276": {
+    "sourceHash": "8a2ef1c6b94aceeffe4a103e8c18e2b8b1bae2be9ef211147811e42f535fc24c",
+    "english": "Finnish Defence Forces confirm a Russian Kh-101 cruise missile landed in Pyhajrvi, Finland\n\nBorder guards are investigating the incident as a violation of territorial sovereignty, while the National Bureau of Investigation is probing the event on charges of gross endangering of public safety.",
+    "by": "n8n"
+  },
+  "2026-12-27-1j7s6da-nrptzi-117": {
+    "sourceHash": "f9dc9ad605c9f65799148196c4b1c689de423159784764ebdaa613e432d8b67e",
+    "english": "Palestinian young man martyred in an Israeli drone strike in the northern Gaza Strip\n\nYoung man Ahmed Suhail Muhanna was martyred after being targeted by an Israeli drone strike near the Al-Noor Mosque in the Al-Faluga area of the Jabalia refugee camp in the northern Gaza Strip.",
+    "by": "n8n"
+  },
   "2026-12-27-1jc077k-1cimyxa-130": {
     "sourceHash": "71a2edf7a6529f1162189a7ad33c58585e178b73f52abd054c9f683e702c4864",
     "english": "A meeting held between the medical services of the Moroccan and Israeli armies to discuss enhancing joint cooperation\n\nAn Israeli army spokesperson stated that the meeting aims to discuss ways to enhance joint cooperation between the two sides.",
@@ -312,6 +332,11 @@
   "2026-12-27-12jxxcn-1gs7wpv-229": {
     "sourceHash": "1f152b4b79fe5f63cdb1e07d138706a8dcb639654c43d4953c7a51c8b3ccb6ca",
     "english": "Poland raises the alert level for air defense systems following a Russian aerial attack on Ukraine\n\nPoland's Government Centre for Security announced that the alert level includes parts of the Lublin and Subcarpathian regions.",
+    "by": "n8n"
+  },
+  "w8451": {
+    "sourceHash": "6491db4c7c459ea0ff77e248ace114f772b6d6f00daa3930d65617d4a1247b71",
+    "english": "93% of school buildings in the Gaza Strip require major renovation or rebuilding\n\nAn assessment conducted in October 2025 indicated that the vast majority of schools in the Gaza Strip have been damaged and require extensive reconstruction or repairs, amid the ongoing repercussions of the war and displacement affecting the educational process.",
     "by": "n8n"
   },
   "2026-12-27-1hr8ngs-60mlok-245": {
@@ -982,51 +1007,6 @@
   "2026-12-27-4nq4v2-pimdey-568": {
     "sourceHash": "57f78a8dfdafde38b50f9e4719415c9988fc97c1513cfe22267434519b4cf011",
     "english": "Two oil tankers explode after colliding with sea mines north of Ghanm Island and west of the Strait of Hormuz\n\nThe public relations department of the Islamic Revolutionary Guard Corps navy reported an explosion on two oil tankers that were conducting ship-to-ship crude oil transfer operations in the early hours of this morning. The Iranian navy warned that it will deal firmly with any attempt to cross unauthorized routes in the Strait of Hormuz without coordination with its control center.",
-    "by": "n8n"
-  },
-  "2026-12-27-o11jlj-18dkq9p-217": {
-    "sourceHash": "e9de12a191b1bb2cb23145420c3e817557d4e4163ac0362a97efbe0bf9f9c8de",
-    "english": "The Israeli army announces the assassination of Hezbollah chief of staff Bilal Abu Issa in Lebanon\n\nThe Israeli army announced the assassination of Hezbollah chief of staff Bilal Abu Issa in the Mount Lebanon area, claiming the operation came to eliminate an immediate threat. The Israeli army also issued evacuation warnings to residents of buildings in the village of Al-Nabi Sheet in the Bekaa region of eastern Lebanon prior to carrying out strikes in the area.",
-    "by": "n8n"
-  },
-  "2026-12-27-1dgu6qu-1o3et1e-85": {
-    "sourceHash": "2138ff3ac91b9f62a1c028db26c14455ea31af2792606af75c108e441dffd439",
-    "english": "Iranian armed forces spokesperson claims over 30 countries support the US in its attacks on Iran",
-    "by": "n8n"
-  },
-  "2026-12-27-4b5orx-1spo0vh-76": {
-    "sourceHash": "baa32944bed11c7c01f83a00ce25e1e5a75d4fa5d23d1f73ee70f8b6e6893891",
-    "english": "Head of the Atomic Energy Organization of Iran affirms no reduction in the pace or scope of nuclear activities in Iran\n\nThis came in a statement by the Iranian organization official, stressing that nuclear work will continue without changes to its current levels.",
-    "by": "n8n"
-  },
-  "2026-12-27-mbaiuj-1kd6i2f-155": {
-    "sourceHash": "f8e5c8f86b0b6263d9c42c126acbe5dcc520af0a1a0af507309ce6f3f263af67",
-    "english": "Lebanese authorities announce the resumption of flights at Beirut International Airport\n\nThis came after Hezbollah supporters ended an 18-hour closure of the road leading to the airport.",
-    "by": "n8n"
-  },
-  "w8211": {
-    "sourceHash": "e6c0631997b2218de241232a0e49feeb8c196b704f35e1f04208f3b97afec863",
-    "english": "Tayibe Mayor Yahya Haj refuses in a television interview to classify Hamas as a terrorist organization\n\nReports indicated that the mayor of Tayibe located in Israel, Yahya Haj, stated in an interview with media personality Sharon Gal that he does not have sufficient data to determine whether Hamas is a terrorist organization or not, adding regarding rape allegations that he has no confirmed information about that.",
-    "by": "n8n"
-  },
-  "2026-12-27-tisd38-1ta8be0-41": {
-    "sourceHash": "afacf778cdb524593c66ca19ed307b518e4805418b9b37acfb95deb111c8e5cc",
-    "english": "Yemeni attack targets the western region of Saudi Arabia.\n\nReports say a Yemeni attack hit areas in the western region of the Kingdom of Saudi Arabia.",
-    "by": "n8n"
-  },
-  "w8200": {
-    "sourceHash": "182e2a80bbf26aa79d35ebc346409f2ad37195e17970eb9826b6c7e7e59c0313",
-    "english": "Jordanian Senate begins debating the 2027 general budget draft law\n\nSenate President Faisal Fayez stressed during the session that Jordan will remain resilient against terrorism.",
-    "by": "n8n"
-  },
-  "2026-12-27-1vqk9ug-pss98y-102": {
-    "sourceHash": "9b042ff98f485fa0655d96b1c01ca01979fdcc327452c5310c5613ff0fa07db9",
-    "english": "Three people martyred in an Israeli strike near Beirut in Lebanon\n\nLebanese authorities reported that three people were martyred as a result of a strike launched by the Israeli army in the vicinity of the capital Beirut on Saturday.",
-    "by": "n8n"
-  },
-  "w8193": {
-    "sourceHash": "73df59719a06747f03800f0a7a4e45294651f7be9e22f9f4510a0edd50ffd35d",
-    "english": "Air navigation resumes at Beirut's Rafic Hariri International Airport\n\nLebanese authorities announced on Sunday the resumption of flights at the airport, after Hezbollah supporters suspended a blockade of roads leading to it that had lasted for 18 hours.",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
