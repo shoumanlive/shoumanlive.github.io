@@ -299,9 +299,24 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
+  "2026-12-27-cgt8h2-mk4wx0-78": {
+    "sourceHash": "525940f13e012f44a76a6c2dd073836c1f57788282f33797b7491b1da71b823e",
+    "english": "Several aircraft unable to land at Saudi Arabia's Jeddah International Airport due to Yemeni attacks.\n\nReports said a large number of aircraft were unable to land at Jeddah International Airport following attacks carried out by the Houthi group.",
+    "by": "n8n"
+  },
+  "2026-12-27-4ow4jt-1s3zs49-48": {
+    "sourceHash": "4d2baf5f3ebd84da2128a7ff5c112b7f824eb8f6b1a0ac12f520a7c1b0b63f9d",
+    "english": "Artillery shelling by Israel army targets the town of Haddatha in southern Lebanon.\n\nIsrael army radio reported that the artillery shelling in southern Lebanon is carried out under the pretext of removing potential threats, noting that orders for a state of alert have been issued in the area.",
+    "by": "n8n"
+  },
   "2026-12-27-1wn77z4-1jyqzli-39": {
     "sourceHash": "989d0022f038297e1cbfb0bb94b823f924fcc438e44a061928bedf5a85e3e4e2",
     "english": "Violating vessel targeted near Jubail in Saudi Arabia\n\nReports said a vessel described as violating was targeted in the vicinity of the city of Jubail in the Eastern Province of Saudi Arabia, without providing additional details about the nature of the targeting or the responsible party.",
+    "by": "n8n"
+  },
+  "w8125": {
+    "sourceHash": "35fdad3caee0eb19ce906d654c539836206354ac021060f9c9153c5d1688a1d6",
+    "english": "Head of Iran's parliamentary National Security Committee warns US officials of consequences of any hostile actions.\n\nThe head of the National Security Committee in the Iranian parliament said that threats, assassinations or the commission of any new crimes would bring the United States closer to its end.",
     "by": "n8n"
   },
   "w8130": {
@@ -1027,16 +1042,6 @@
   "w7845": {
     "sourceHash": "01a02bd405c0f9d0af7f62cf03eeb7e0e305dcecd4ed180ea9b0e8c13b640afc",
     "english": "Polish defence minister says a Russian drone that crashed in the Mecki‑Kłonia area south of Hrubieszów, Poland, has been found.\n\nThe minister announced the discovery of the wreckage of the drone, which entered Polish airspace for about 20 kilometres for roughly two and a half minutes before crashing away from residential areas, confirming no injuries. Earlier, the Polish operational command had reported that the drone had entered the country's airspace, suggesting it may have resulted from Ukrainian electronic‑warfare activities.",
-    "by": "n8n"
-  },
-  "w7840": {
-    "sourceHash": "50fe08751cd570e68a96c68fffbfd7f7c249c1f71047704e6ea98e8c57ee7e6e",
-    "english": "Lebanese presidential adviser in talks with Hezbollah to open the airport road.\n\nOfficial Lebanese sources told Gulf media that communications are ongoing between presidential adviser Michel Aoun and Hezbollah, aimed at working to open the airport road.",
-    "by": "n8n"
-  },
-  "w7841": {
-    "sourceHash": "8025bae25a9e9ce0e4145ac1a83cab91878dd7bdd7ff3a60988221fc8425e7d3",
-    "english": "Houthis say they shot down a Saudi‑led coalition reconnaissance aircraft in Yemen's Hajjah governorate.\n\nHouthis' armed forces spokesman Yahya Sariq said his forces downed a Scan Eagle reconnaissance plane with appropriate weapons while it was conducting hostile activities over Hajjah, noting it was the tenth aircraft of this type shot down since the escalation began.",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
