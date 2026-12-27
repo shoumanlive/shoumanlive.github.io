@@ -344,6 +344,11 @@
     "english": "Palestinian youth shot by Israeli army in Al-Bireh, West Bank\n\nReports say a Palestinian youth was critically injured after Israeli army fire struck him in the Satah Marhaba neighborhood of Al-Bireh in the occupied West Bank.",
     "by": "n8n"
   },
+  "w8750": {
+    "sourceHash": "c04d1e73ae6209a9374594598bbc67b1ec9c45cfc982472da2991ee185f0cf6f",
+    "english": "Ukrainian President Volodymyr Zelensky says his country successfully struck a military target inside Russia with fully Ukrainian capabilities",
+    "by": "n8n"
+  },
   "2026-12-27-amvpus-zuli9m-74": {
     "sourceHash": "859732f933f1771f83e9b41d507993dab3a8435b64d9844ac8791d22d3086ed4",
     "english": "Intensive artillery fire from Israeli army tanks in southern Khan Younis, Gaza\n\nIntensive artillery fire was reported from Israeli army tanks in the southern part of Khan Younis, Gaza.",
@@ -379,6 +384,21 @@
     "english": "German politician Sarah Wagenknecht warns that Chancellor Friedrich Merz's policies could lead Germany into war with Russia\n\nWagenknecht said the risk of a direct clash with Russia has become extremely acute, noting that it could occur soon rather than in the distant future.",
     "by": "n8n"
   },
+  "w8823": {
+    "sourceHash": "a1dc32509c2734cd4c4a2120a246c229528d04e9548cb0694a831fab0f0387ba",
+    "english": "German politician Sarah Wagenknecht says peace in Europe is impossible without Russia\n\nWagenknecht said believing that peace can be achieved while confronting the world's second‑largest nuclear power is illogical, noting that history has repeatedly shown that Europe's stability is linked to Russia's presence, not its opposition.",
+    "by": "n8n"
+  },
+  "w8824": {
+    "sourceHash": "54ebdf717ff3d58070e6f433bf8a4754258016b583c1ff5686300f5600cb6ac5",
+    "english": "German politician Sarah Wagenknecht warns of the danger of the current approach to dealing with Russia\n\nWagenknecht said that claiming peace is possible only by confronting Russia ignores Russian security interests, adding that Germany would not survive a nuclear war with Russia, and described the approach as extremely dangerous and completely futile.",
+    "by": "n8n"
+  },
+  "w8819": {
+    "sourceHash": "b7b9f378ee9bcf32a27516069496628f5a4e111d6c3e21f69e6d1a231a596ce6",
+    "english": "Spokesperson for Iraq's armed forces chief of staff says the government is seeking to keep the country away from conflicts and fronts\n\nThe spokesperson said the Iraqi delegation discussed during its visit to Tehran the impact of the strikes on the Iraqi economy, emphasizing that the Iraqi government's decision stems from pure national will.",
+    "by": "n8n"
+  },
   "2026-12-27-djtotn-ukxn1x-85": {
     "sourceHash": "10d1683371a690dd683e39041963a52233b5db15b9dd4f7039df2d00b133b108",
     "english": "US President Donald Trump says he was informed in advance of Israel's targeting of Hezbollah chief of staff\n\nUS President Donald Trump expressed his support for the operation carried out by Israel, noting that he had prior knowledge of it.",
@@ -387,6 +407,16 @@
   "2026-12-27-zlt09m-5op9g0-249": {
     "sourceHash": "3213dc501c7febdcb32ee6a7bf3df396a6cab5c277aa545c0dfd9d03182b9024",
     "english": "Militant leader Hamdi Shukri killed in missile attack in Yemen's Taiz governorate\n\nSources close to the Giant Forces, allied with the Saudi-led coalition, said Hamdi Shukri, one of Yemen's prominent Salafi leaders, was martyred after being hit by a guided missile during a failed operation to break the siege on coalition‑aligned forces in Taiz. No official statement has been issued by those forces regarding the incident.",
+    "by": "n8n"
+  },
+  "w8818": {
+    "sourceHash": "cfae60c15be32b0da4c8ad1451e77ac6a2387ab1bdc2920e2afab321ceafb9ae",
+    "english": "Reports say Israeli authorities are considering using the internal security service \"Shabak\" against protesters inside Israel\n\nReports indicate ongoing discussions about possibly activating Shabak and monitoring social media networks to confront demonstrators in Israeli cities, following protests organized by the \"National Camp\".",
+    "by": "n8n"
+  },
+  "w8815": {
+    "sourceHash": "d848da18c96d70ba74ba5c32304206f59f879e8478472d631bc277c5e130dd54",
+    "english": "Iraqi official denies any Iranian link to the bombing of oil tankers in Basra and calls for evidence\n\nA senior Iraqi official told Al Jazeera that Iran denied any involvement in the attacks on oil tankers in Basra and demanded proof to substantiate the accusations.",
     "by": "n8n"
   },
   "2026-12-27-1w6wnhw-cmctno-332": {
@@ -869,11 +899,6 @@
     "english": "Muslim World League condemns continued Houthi attacks on Saudi Arabia after targeting of Jeddah power plant\n\nThe league reiterated in a statement its condemnation of attacks targeting civilians and civilian facilities, affirming its full solidarity with Saudi Arabia in the measures necessary to preserve its security and the safety of its residents.",
     "by": "n8n"
   },
-  "w8653": {
-    "sourceHash": "5a08e2b03629fab3c4587d7656d54b4f9fec919f459e825d1dce93f36357d5c2",
-    "english": "Iran insists on closing the Strait of Hormuz by order of the Supreme Leader and announces damage to more than 112 ships east of it\n\nAsharq Al-Awsat newspaper reported that Iran insisted on keeping the Strait of Hormuz closed in implementation of an order by the Supreme Leader, announcing that new oil tankers caught fire near it, while Iranian President Masoud Pezeshkian pledged to produce missiles and drones around the clock. Deputy Navy Commander Admiral Faramarz Bamani said that his forces have taken the necessary measures to keep the strait closed, noting that more than 112 ships east of it have been damaged, according to the official IRNA news agency.",
-    "by": "n8n"
-  },
   "2026-12-27-n5npcr-yg0j8f-108": {
     "sourceHash": "63dc74af4b623336d3e0b0183f78f039b7877a60fa5a3a1877d2516cc9205759",
     "english": "Hezbollah in Lebanon mourns military leader Muhammad Ali Sharaf killed in Israeli airstrike\n\nReports said that Hezbollah military leader Muhammad Ali Sharaf was martyred yesterday, Saturday, by the fire of an airstrike carried out by the occupying army in southern Lebanon.",
@@ -967,51 +992,6 @@
   "w8615": {
     "sourceHash": "b853f516a94e8318834bb284b819ff7725289f529736642b12069e073303d50a",
     "english": "The coalition destroys an underground tank in Yemen's Raymah and Dhamar governorates.\nThe coalition reported the destruction of an underground tank in each of Raymah and Dhamar governorates, for supporting the military effort of the Houthi group.",
-    "by": "n8n"
-  },
-  "w8608": {
-    "sourceHash": "c8a162ec3cf4184122cf8df4efccfeb629dc8c348052d8552503a14617a39fee",
-    "english": "Joint regional warning as Saudi Arabia and 5 countries warn of dangerous developments on Sudan's eastern border\n\nStatement | The Kingdom of Saudi Arabia, the Arab Republic of Egypt, the State of Kuwait, the Islamic Republic of Pakistan, the State of Qatar, and the Republic of Turkey express their deep concern over recent developments on the eastern border of the brotherly Republic of Sudan, regarding the crossing of armed elements belonging to the Rapid Support Forces from Ethiopian territory into Sudanese territory, and what that may be linked to in terms of military escalation and serious repercussions for the security and stability of Sudan and the region.",
-    "by": "n8n"
-  },
-  "w8609": {
-    "sourceHash": "0ddcdeb2ebdec3fbbdf3b0257a7e1ed109754d23d070b8e6c8ebe3c6c20c050e",
-    "english": "Winter aid disbursed to families benefiting from the National Aid Fund\n\nJordan",
-    "by": "n8n"
-  },
-  "w8612": {
-    "sourceHash": "945df50847365e673c02d7e01ef1035fad03d9c3b002e7493c75a86424651906",
-    "english": "Amendments to the drivers licensing system approved to facilitate obtaining public driving licenses\n\nJordan",
-    "by": "n8n"
-  },
-  "w8613": {
-    "sourceHash": "1442664a8bbe4a92130b0e0756fb5abf49e17d013bac7d26a4c903b6815d371c",
-    "english": "Cabinet retires government tenders director and water ministry secretary-general and appoints successors\n\nJordan",
-    "by": "n8n"
-  },
-  "w8614": {
-    "sourceHash": "174a90111a4b6190810fbf3852ae1023967a65eb4ddf8daae9694143dc010ce6",
-    "english": "Expansion, paving and lighting as the Silk Road – Al-Jurf road in Tafilah enters service after the completion of its full rehabilitation works\n\nJordan Kingdom Panorama",
-    "by": "n8n"
-  },
-  "w8598": {
-    "sourceHash": "8fc5f2d98b3562b577170a7021adbe5e0f29b04287c96b42f581c26fa8cb90a9",
-    "english": "Reports that former French President Nicolas Sarkozy was barred from visiting Tunisia spark local political debate.\n\nReports stated that Tunisian media outlets and social media pages circulated news that the Tunisian authorities informed their French counterpart of their unwillingness to host Sarkozy's anticipated visit on the eleventh of this month, which sparked a squabble between supporters of President Kais Saied and his opponents, amid the absence of official confirmation or denial of the news.",
-    "by": "n8n"
-  },
-  "w8599": {
-    "sourceHash": "560be17a144e5cf427f5a2592f4f03d1e9ca4728c86c419e3a8efec2ca6c68cc",
-    "english": "Libya's Dbeibeh pledges to leave his post if guarantees to reach elections are provided\n\nHead of the Libyan Government of National Unity, Abdul Hamid Dbeibeh, pledged to leave his post at any time genuine and sufficient guarantees for direct access to elections are provided.",
-    "by": "n8n"
-  },
-  "w8601": {
-    "sourceHash": "c3a7e1fae3a1984d17d87ac7583b1b8a0413a5b3be50be30b98518a12153f734",
-    "english": "Damascus Governor Maher Marwan Idlbi affirms that the final decision on the Capital Gate project rests with the property owners.\n\nThe governor explained that the project will not be pushed through without obtaining the definitive consent of the property owners.",
-    "by": "n8n"
-  },
-  "w8602": {
-    "sourceHash": "3aef6e21069b441866896b745fad3cf024cbe482e2e08ce043ca539cb4786f8f",
-    "english": "Jordanian cabinet approves amended draft laws on associations and natural resources\nDuring its session held on Sunday under the chairmanship of Prime Minister Jafar Hassan, the Jordanian cabinet approved the draft law amending the Associations Law for 2026, and the draft law amending the Natural Resources Law for 2026. The cabinet's decisions included a package of amended regulations and new draft regulations related to the professional and technical work, transport, and scientific research sectors.",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
