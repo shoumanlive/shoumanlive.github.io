@@ -299,6 +299,21 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
+  "2026-12-27-amvpus-zuli9m-74": {
+    "sourceHash": "859732f933f1771f83e9b41d507993dab3a8435b64d9844ac8791d22d3086ed4",
+    "english": "Intensive artillery fire from Israeli army tanks in southern Khan Younis, Gaza\n\nIntensive artillery fire was reported from Israeli army tanks in the southern part of Khan Younis, Gaza.",
+    "by": "n8n"
+  },
+  "2026-12-27-djtotn-ukxn1x-85": {
+    "sourceHash": "10d1683371a690dd683e39041963a52233b5db15b9dd4f7039df2d00b133b108",
+    "english": "US President Donald Trump says he was informed in advance of Israel's targeting of Hezbollah chief of staff\n\nUS President Donald Trump expressed his support for the operation carried out by Israel, noting that he had prior knowledge of it.",
+    "by": "n8n"
+  },
+  "2026-12-27-zlt09m-5op9g0-249": {
+    "sourceHash": "3213dc501c7febdcb32ee6a7bf3df396a6cab5c277aa545c0dfd9d03182b9024",
+    "english": "Militant leader Hamdi Shukri killed in missile attack in Yemen's Taiz governorate\n\nSources close to the Giant Forces, allied with the Saudi-led coalition, said Hamdi Shukri, one of Yemen's prominent Salafi leaders, was martyred after being hit by a guided missile during a failed operation to break the siege on coalition‑aligned forces in Taiz. No official statement has been issued by those forces regarding the incident.",
+    "by": "n8n"
+  },
   "2026-12-27-1w6wnhw-cmctno-332": {
     "sourceHash": "6ffdd2b9d5b103b0662d9d3aa9f9aab814eb09a280251a518054f7ab5a93dba9",
     "english": "Palestinian girl martyred by Israeli army snipers in eastern Deir al-Balah, Gaza Strip\n\nThe Palestinian Ministry of Education reported the martyrdom of 11‑year‑old Lana al‑Najar, who was hit by Israeli army sniper fire while returning from school in eastern Deir al‑Balah. The ministry said the girl had been displaced with her family from northern Gaza to the Abu al‑Qasṭal towers, raising the total number of children killed by Israeli army fire in recent days to seven.",
@@ -347,6 +362,11 @@
   "w8800": {
     "sourceHash": "23db137957fb1dcf2b2c405c6227de80f3b687d090360d49b744fb132ebf987c",
     "english": "Seven Lebanese army soldiers injured in Beirut after sound bomb detonated\n\nReports said gunfire was heard near the Lebanese government headquarters in Beirut after Hezbollah supporters detonated a sound bomb that injured soldiers.",
+    "by": "n8n"
+  },
+  "w8638": {
+    "sourceHash": "3e286dd10e01e062353ca74bce9b1354250b446bc4f6b9ef9f08d5df1eb6a61f",
+    "english": "Two released detainees transferred from Karem Abu Salem crossing to Nasser Medical Complex in Gaza\n\nThe International Committee of the Red Cross said it facilitated the transfer of two detainees who were released from the Karem Abu Salem crossing to the Nasser Medical Complex in Khan Younis, southern Gaza.",
     "by": "n8n"
   },
   "w8809": {
@@ -962,66 +982,6 @@
   "2026-12-27-c24hyf-142f4f1-139": {
     "sourceHash": "eab12eca541ed73d740baa864ae23c35b1bfb20e2fd95639178aa499ff824329",
     "english": "A camp belonging to an opposition Kurdish organization in Iraq was targeted\n\nReports indicated that a camp belonging to an Iranian Kurdish opposition organization in Iraq was targeted, without additional details on the extent of casualties or damage.",
-    "by": "n8n"
-  },
-  "w8595": {
-    "sourceHash": "1c333331d6ae69d42950b382e6a9a00145a069b380f6a46c7aa3294ab5359f6d",
-    "english": "The New York Times reveals US Air Force plans to counter Iran and China\n\nThe New York Times reported that the US Air Force is working to develop new military strategies aimed at enhancing its readiness to deal with potential security challenges related to both Iran and China.",
-    "by": "n8n"
-  },
-  "x-2137206780006453401": {
-    "sourceHash": "8618682f8573506a2005040e359db1b4415be4bfd49ba0c7172f5edbf0b4eb05",
-    "english": "What Abu Hamza Fayyad said about Syria\n\n\"Rejoice, people of Gaza, for your deluge has become an icon for every oppressed person thinking about how to reclaim their right. We in Gaza were a source of inspiration for the free in our nation and around the world, and a beacon for our people in Syria to launch their own deluge, after paying a heavy price in much blood and immense sacrifices, until they relieved the thrones of the oppressors, bringing us glad tidings. No one would have thought that those displaced and homeless people would trample on the heads of the oppressors. So rejoice, for God who decreed that for us is the God who will comfort us by His permission, and in His name we will enter Al-Aqsa Mosque as conquerors, shouting 'Allahu Akbar,' even if the disbelievers hate it.\"\n\nThe Syrian revolution flag in a Hamas tunnel.",
-    "by": "n8n"
-  },
-  "x-2137213819969536493": {
-    "sourceHash": "7b80c9f851b79c88dca6af3fa59649ec9b38c6927c7ac0e8c056deec5362827c",
-    "english": "The Financial Times reported that scam call centers in Ukraine have grown into a huge shadow economy estimated at about $12 billion, employing tens of thousands of people.\n\nAmong those who fell victim to financial exploitation are Russians, Europeans, and Americans.",
-    "by": "n8n"
-  },
-  "x-2137187229634109910": {
-    "sourceHash": "43fa6ec1ac1af893521e77338de48dc34574a846ba0eeafe66f949dd8e130433",
-    "english": "Among the most important points in Dr. Ghazi Hamad's interview with Al Arabiya is his holding of direct negotiations with Ronen Bar, head of the Shin Bet, which is an important precedent, and his affirmation that this fell within the vision and decisions of the Hamas movement's leadership, as Hamas used to criticize anyone who held direct negotiations with Israel because that is considered recognition of its legitimacy.\n\nEven if the negotiations were regarding prisoners and others, they are ultimately direct negotiations.",
-    "by": "n8n"
-  },
-  "2026-12-27-mirurn-qf8mg9-172": {
-    "sourceHash": "77c26dc03d7a858c7b04463d55ca3bf970fb786a5d6c775c8699a05fcd3893ea",
-    "english": "Kuwait mistakenly shoots down three US fighter jets in the United States\nReports indicated that a communications glitch led to Kuwait mistakenly shooting down three US F-15E fighter jets in the first two days of the confrontation with Iran.",
-    "by": "n8n"
-  },
-  "2026-12-27-17j96ii-ukfk30-395": {
-    "sourceHash": "cb7e2f9c02f4182a110fc1126db7918807c86314cb04539b0723a5d2ef6811a3",
-    "english": "11 Palestinians martyred in the Gaza Strip and the Israeli army announces the killing of a Hamas commander\n\nHospitals in the Gaza Strip received 11 martyrs, including a child, and 18 injured within 24 hours as a result of strikes targeting the cities of Gaza and Khan Yunis. The Israeli army announced the killing of Shakil Al-Owewi, whom it claimed was a commander in Hamas's military wing, in a strike on Gaza City. In Syria, the Ministry of Energy said that Israeli artillery shelling damaged a water pumping station in Quneitra and put it out of service.",
-    "by": "n8n"
-  },
-  "w8460": {
-    "sourceHash": "b2fcdf60ea767536a966b86422b66d680b8c96c55736c7f5c706e5944951b73c",
-    "english": "Gaza children hang their New Year wishes on displacement tent walls amid harsh humanitarian conditions\n\nThousands of children in the Gaza Strip are welcoming the New Year inside shelters and primitive tents after Israeli military operations destroyed their homes. In the southern Gaza city of Khan Yunis, children wrote wishes for the end of the war, the cessation of bombing, and a return to their homes and schools, amid ongoing bitter cold and a complete lack of the most basic necessities of life.",
-    "by": "n8n"
-  },
-  "2026-12-27-1jfb9tg-tatmwy-278": {
-    "sourceHash": "52f1c345c4b725b0bcedb055c569043c5f3282636972a0eb5f318a51cf7314f7",
-    "english": "US estimates on rebuilding offensive weapons stockpile\nReports indicate that it may take five to ten years for the United States to rebuild its offensive weapons stockpile to the level required to fight a war with China, according to estimates from a classified report by the RAND Corporation. The report noted that these weapons were used in the first weeks of the bombing campaign targeting Iran.",
-    "by": "n8n"
-  },
-  "2026-12-27-6x41zd-t755x7-268": {
-    "sourceHash": "eaa6e3b0ae4c270f8371bfa39ccbb597e0e416f85e77dc7fa115074c5265311f",
-    "english": "US military secure email and phone systems disrupted in the US in the early days of war\nAccording to a classified report by the RAND Corporation cited by The New York Times, Iran disrupted secure email and phone systems used by US military personnel in the early days of the war, forcing officers to transmit targeting information via the Signal app and a military chat platform during outages that lasted up to 24 hours.",
-    "by": "n8n"
-  },
-  "w8577": {
-    "sourceHash": "a0d496240502fd4126a69df2f9738cc4ea35d1a637072ddb02c3dfe49dc403ed",
-    "english": "Turkey placed Hamas Gaza chief Khalil al-Hayya under heavy guard and cut off his electronic communications, according to a Palestinian official.\n\nThe official stated that the move came in the final weeks of Benjamin Netanyahu's premiership in Israel, out of concern over an Israeli assassination operation, as al-Hayya was moved to a heavily fortified facility in the Turkish city of Istanbul following the detection of covert messages indicating a plot to target Hamas leaders there. It is noteworthy that Israel has carried out assassination operations targeting movement leaders abroad, including a strike on the movement's leadership in the Qatari capital, Doha, in September 2025, which al-Hayya survived, at a time when Turkish authorities have repeatedly announced the dismantling of networks linked to the Israeli intelligence agency (Mossad).",
-    "by": "n8n"
-  },
-  "w8574": {
-    "sourceHash": "72151224c750e504725e428dff2ebac580cfbda96e4865528a04327e716cf3cc",
-    "english": "Gaza children suffer amid mud and camp cold due to lack of income sources\n\nA Palestinian girl stands for long hours waiting for her turn outside a soup kitchen in the Gaza Strip, amid the mud and the cold of the camps, to secure a meal for her family in light of the lack of income sources and the collapse of livelihoods. With displaced families relying entirely on soup kitchens to obtain daily meals, children bear the burden of standing in line for long hours daily under harsh conditions to get a small amount of food.",
-    "by": "n8n"
-  },
-  "w8570": {
-    "sourceHash": "24ccf0626341bb4444b607933cd97d86fda0e7280febedb7c0d0a3773b8413f2",
-    "english": "Activists hold a protest in the Japanese city of Kobe denouncing military operations in Palestine\n\nActivists held a protest in Kobe, Japan, to denounce the ongoing military operations in Palestine, where participants reviewed field updates, including continuous airstrikes, restrictions on the entry of aid, and the repercussions of the bitter cold that have led to the martyrdom of infants in the Gaza Strip.",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
