@@ -299,6 +299,16 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
+  "2026-12-27-1xlzpth-1txdyvn-120": {
+    "sourceHash": "6b487c1c2bca25a1bc3c2f89aa8fdb79db31e6f69b93e0300c277260ad85c9c1",
+    "english": "Ukraine strikes the Smolensk aircraft plant in Russia with cruise missiles\n\nReports say Ukrainian forces targeted the Smolensk aircraft plant located on Russian territory using cruise missiles.",
+    "by": "n8n"
+  },
+  "2026-12-27-16qnegg-103rll8-101": {
+    "sourceHash": "80681cd36878b6f530f692563d106782012b991d7fb6293416a7c40ebfd686d0",
+    "english": "US President Donald Trump warns that restricting chip exports to China could lead to a world war\n\nAxios reported that President Trump sent a message to members of Congress, warning that legislation curbing chip exports to China could make a Chinese attack on Taiwan inevitable and could spark a global war.",
+    "by": "n8n"
+  },
   "2026-12-27-1nmerix-f9u1u3-42": {
     "sourceHash": "602811b095e1222e74123e993b5c36d68790195e6267a2b66d7f17f253225eb0",
     "english": "Drone attack observed heading toward Saudi capital Riyadh",
@@ -309,9 +319,34 @@
     "english": "Sounds of explosions heard in Saudi capital Riyadh\n\nNo additional details have been provided by Saudi authorities about the nature or cause of the explosions so far.",
     "by": "n8n"
   },
+  "w8953": {
+    "sourceHash": "f1e4deec252612c2779826176870013ccf83132815654a6f394ec94617cfaca3",
+    "english": "Saudi-led coalition says it intercepted and destroyed two drones launched by the Houthis toward western Saudi Arabia",
+    "by": "n8n"
+  },
+  "w8949": {
+    "sourceHash": "9e5d6599fd07e9075684acdba7b83ac44573cdb9b7d1c194bd6e29cac06cadfa",
+    "english": "US embassy urges its citizens to avoid demonstrations and large gatherings",
+    "by": "n8n"
+  },
+  "w8929": {
+    "sourceHash": "9a144f723a5f1ddd6e13a46cf07cb076b4a00309db48286a38e738d671bdc8c2",
+    "english": "Informed source denies reports of a security force being besieged at the Najba movement headquarters in the Jarf al-Nadaf area of Iraq\n\nThe source confirmed that the circulating reports about the headquarters being besieged are unfounded.",
+    "by": "n8n"
+  },
+  "w8939": {
+    "sourceHash": "8d91501919a59e1a8cd204c7e30597f8bde9425c7749367d6f72657a5eb3125e",
+    "english": "Source denies clashes or a siege of Popular Mobilization forces in the Jarf al-Nadaf area of Baghdad\n\nA source said the circulating reports about a security force of Popular Mobilization elements being besieged or coming under fire in the Jarf al-Nadaf area of the Iraqi capital Baghdad are inaccurate.\n\nThe source explained that the information points to a reconnaissance unit in the area that did not reach the headquarters of the concerned force, confirming that no clash occurred.",
+    "by": "n8n"
+  },
   "2026-12-27-1bz9vki-12tz5ta-822": {
     "sourceHash": "a3907a87ef19a76d3290b0bb5a2820460356563819082e03562945078decfe4c",
     "english": "Series of Israeli army incursions in the West Bank and settler attacks.\n\nThe Israeli army carried out a series of incursions covering the villages of Al-Mughayir, Barqa, Roujeib, Awrta, Abu Falah and Anza, as well as the Al-Fawar camp and Al-Maskar Street in the city of Al-Bireh, where a wave of arrests was conducted in Bethlehem and a number of homes were raided, and all entrances to the village of Deir Jareer were closed. In a related incident, settlers set fire to an \"Azba\" in Khirbet Umm al‑Khayr in the Yatta area south of Hebron, and attacked a house in the Bir al‑Janab area of the town of Bafrân south of Nablus.",
+    "by": "n8n"
+  },
+  "w8931": {
+    "sourceHash": "d1c926cf6c27a7e223182eb8b5a7ad7c1f7305047d5a1719b9a0266c6e4311f3",
+    "english": "Sudanese defence minister says Ethiopia is an aggressor that attacked Sudan on Dec. 25\n\nDefence Minister Hassan Daoud Kabroon said his country will take necessary measures to protect its sovereignty and interests, following the attack he accused Ethiopia of carrying out.",
     "by": "n8n"
   },
   "2026-12-27-1ylaj8f-u6pfy5-136": {
@@ -332,11 +367,6 @@
   "w8912": {
     "sourceHash": "789b99d257dda628d364008ae431a424f6dbb3f8ad3ba47c9441d9c7984b362e",
     "english": "Israeli army conducts raids and arrests in villages in Qalqilya and Nablus governorates in the West Bank.\n\nThe raids covered several villages in northern West Bank, and video footage showed the arrest of a Palestinian youth during the forces' incursion into the area.",
-    "by": "n8n"
-  },
-  "w8914": {
-    "sourceHash": "79f0820cd8ac39b41da683029ac172e017ac2892263e90753be89c41f01d3ca6",
-    "english": "US President Donald Trump warns chip export restrictions could make a Chinese attack on Taiwan inevitable.\n\nThe warning came in a message the US president sent to members of Congress, according to Axios.",
     "by": "n8n"
   },
   "w8915": {
@@ -982,46 +1012,6 @@
   "w8696": {
     "sourceHash": "1a75fdb59bfd6930439713317a241fcc3f6ec0459254cce662225c20eacc3f2f",
     "english": "Israeli army units open fire with machine guns in eastern Gaza",
-    "by": "n8n"
-  },
-  "2026-12-27-10hxlvt-18vrvgz-66": {
-    "sourceHash": "193abe20daeeb62ceb863568c8ea52e8c1e4f6701fb93f4fcef032d1af473a5e",
-    "english": "Three large explosions heard in Yemen's capital Sana'a\n\nLocal residents reported hearing the blasts in the city, with no further details about their nature or the party responsible so far.",
-    "by": "n8n"
-  },
-  "2026-12-27-1wokt6j-1vythjd-357": {
-    "sourceHash": "26ac95bce0f207950d645c039a990c64ad92693e784462b301221107368d53aa",
-    "english": "Settlers attack Palestinian farmers in Umm al-Khair village south of Hebron\n\nReports said a group of settlers stormed the Palestinian farmers' lands and forced them to leave, assaulting them in front of Israeli army soldiers who were present. The soldiers did not arrest any of the attackers, but escorted them out of the site.",
-    "by": "n8n"
-  },
-  "2026-12-27-zb1fd2-19bru3e-221": {
-    "sourceHash": "fb5237b3aa8ab4a3f407cb1989527b661e6e26f5f4e996456113ac5da150e76d",
-    "english": "Israeli army says Palestinian martyred by its soldiers near Kukhav Ya'qub settlement in the West Bank\n\nThe Israeli army said soldiers from Unit 636 opened fire on a man allegedly throwing a burning bottle toward the settlement in the Benjamin Brigade area, noting that no members of its forces were injured.",
-    "by": "n8n"
-  },
-  "2026-12-27-76722i-5ex4re-76": {
-    "sourceHash": "f4df8904598f02a1eabe484510cd5dafb9eaf20e8864a95ae128d7ff72909876",
-    "english": "Artillery shelling by the Israeli army targets the outskirts of the Lebanese town of Meivdon in the south",
-    "by": "n8n"
-  },
-  "2026-12-27-hup0a9-1rqesqz-188": {
-    "sourceHash": "a586fda09b988af48add895b93c895e93a2ccb9b180d5e28e6de24064a4d06c1",
-    "english": "Rescue teams retrieve body of martyred girl from rubble of house destroyed by Israeli aircraft in Deir al‑Balah\n\nRescuers recovered the body of the martyred child Rukayya Khalid Ibrahim al‑Lahham, who was killed two years ago when Israeli planes bombed her family’s home in the al‑Lahham area south of Deir al‑Balah in Gaza, during rubble‑clearing operations.",
-    "by": "n8n"
-  },
-  "2026-12-27-n4znb-k5rcuh-91": {
-    "sourceHash": "779abdf8c99f0342073592dd87014a201e2fd5d46cd78b9745c0eb13c7e369e8",
-    "english": "Yemeni armed forces say they targeted the eighth electricity station west of Riyadh in Saudi Arabia",
-    "by": "n8n"
-  },
-  "2026-12-27-sczwzx-1qvgi9f-104": {
-    "sourceHash": "49bc41fc664005818c0783ea6185a6e99c7a6b3e16793ce62f3f6283032145bc",
-    "english": "Clashes break out in Beirut\nClashes erupted on Hamra Street in the Lebanese capital Beirut as anti‑riot police attempted to reopen the road.",
-    "by": "n8n"
-  },
-  "w8682": {
-    "sourceHash": "5a46ddb855c18a18eacbaff725efd5edc541801b8e5f4c34cebc40df0f378416",
-    "english": "Hezbollah ends its roadblock on the Beirut International Airport road in Lebanon\nThe group lifted its blockade that had caused the cancellation of 18 Middle East Airlines flights, calling its supporters to leave to take part in the funeral of its senior leader Bilal Abu Isa, who was martyred in an Israeli army strike.",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
