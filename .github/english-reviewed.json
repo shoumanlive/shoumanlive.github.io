@@ -299,6 +299,36 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
+  "2026-12-27-1gb6sxi-1avld74-55": {
+    "sourceHash": "118b5d0481d6a9741d590625272dbd18bec04430c97b9a71369a7b645340b524",
+    "english": "Iranian authorities fire missiles at ships in the Strait of Hormuz\n\nReports say Iranian authorities launched missiles toward vessels, describing the action as a violation of navigation rules in the Strait of Hormuz.",
+    "by": "n8n"
+  },
+  "2026-12-27-19x7pp3-9utzxx-315": {
+    "sourceHash": "7f25fa0e578ef864f6ae62ff557a37a280abc3a659230a52851fbd9b9d4f2cb2",
+    "english": "Houthi military spokesperson says four attacks carried out in Saudi Arabia\n\nThe operations targeted the No. 8 power plant in Riyadh, four targets at Jeddah port, the headquarters of the 18th Brigade in Jizan, and a sensitive target in Riyadh.",
+    "by": "n8n"
+  },
+  "w8740": {
+    "sourceHash": "20579c790bf43286ad9f9de496f98ad68e46f6adbd39245cee74d276ff00b6db",
+    "english": "Yemeni government forces say they hit Houthi sites and personnel in southern Marib",
+    "by": "n8n"
+  },
+  "2026-12-27-xvbq6d-1rrjoc3-67": {
+    "sourceHash": "f6803d8500e9601d35777687b90d5f49fc6a466d54294874eedbcd5eee43dec7",
+    "english": "Houthi spokesperson says shift from prevention to deterrence and mobilisation of capabilities",
+    "by": "n8n"
+  },
+  "2026-12-27-1d2mv3x-6on07n-56": {
+    "sourceHash": "4e1f5ebcc6a568e050e6075b494991e74fad9b8f4712415fea96369acaeddf9a",
+    "english": "Huge explosions heard in Yemen's Dhamar governorate",
+    "by": "n8n"
+  },
+  "w8757": {
+    "sourceHash": "8ade815d91b5ed8136fb758ccdb24c7f0135d5d80efa12708cc039049702c07e",
+    "english": "Sudan labels Ethiopia an aggressor state as border fighting intensifies\n\nThe Sudanese Security and Defence Council announced, after a meeting chaired by army chief General Abdel Fattah al-Burhan, that Ethiopia is classified as an aggressor state. The decision follows the army’s repelling of an attack launched by Rapid Support Forces from Ethiopian territory in the Kassala region. Ongoing battles have forced thousands of residents to flee their towns and villages fearing the spread of fighting, while Addis Ababa denied providing any support to the Rapid Support Forces or taking part in the clashes.",
+    "by": "n8n"
+  },
   "2026-12-27-8hl6ow-1wagx1a-108": {
     "sourceHash": "3ee3c3fe4c2975694d4a8c46e49a74ee683ba5237f1cd3d77a73287c09112032",
     "english": "Young Palestinian man critically injured by occupation forces' gunfire in the West Bank city of Al-Bireh\n\nThe Palestinian Red Crescent reported that the young man was wounded by live bullets in the chest and thigh during an incursion by occupation forces into the city.",
@@ -372,6 +402,21 @@
   "w8706": {
     "sourceHash": "ab4cf9b77dc4513a71a83951378a90ccc63029560577332363fdddb454444268",
     "english": "Israeli army prepares broad target list in Lebanon ahead of possible Hezbollah response\n\nReports say the Israeli army is compiling an extensive list of targets inside Lebanese territory as part of preparations for a potential Hezbollah retaliation following the recent assassination operation.",
+    "by": "n8n"
+  },
+  "w8707": {
+    "sourceHash": "cc459e6cc8e5b428502c3e266b88435f1b3beb844f581560b6fbee8a7dd24c50",
+    "english": "US vice president and treasury secretary propose direct talks with Iran to avoid escalation\n\nReports say US Vice President J.D. Vance and Treasury Secretary Scott Petersen sent a message to Iran proposing direct negotiations to break the diplomatic deadlock and prevent a new war. The message informed Tehran that President Donald Trump had authorized them to represent the United States, stressed that Washington would no longer communicate with Iran through intermediaries, and said the US has a ready plan for dealing with Iran that it is prepared to present directly to Iranian negotiators.",
+    "by": "n8n"
+  },
+  "w8708": {
+    "sourceHash": "b656e73fad72361c6d94dad1f3af2cf9f02cb9555e805ccbcabd5387ba7eb14d",
+    "english": "Opposition leader Netanyahu says protests will continue until new government falls\n\nBenjamin Netanyahu affirmed that protests in Israel will persist until the government headed by Gadi Eisenkot departs.",
+    "by": "n8n"
+  },
+  "w8702": {
+    "sourceHash": "22b78b348935102a352996df300698356e2861b044c177da14d375cdc26b20f3",
+    "english": "US officials send Iran message demanding direct talks to avoid escalation\n\nReports say US Vice President J.D. Vance and National Security Advisor Scott Petersen sent a message to Iran on Dec. 5 requesting the identification of an Iranian entity capable of expressing a unified stance for the regime. The message reiterated the refusal to resume communications through intermediaries and stressed that the US will not lift the blockade or ease sanctions on Iran.",
     "by": "n8n"
   },
   "2026-12-27-81t8z1-uv5u1x-163": {
@@ -952,61 +997,6 @@
   "2026-12-27-3rt09w-p644ou-78": {
     "sourceHash": "c70c8a1568cc9d8009826c02409ca1cc8c51da7c4baa8c2c90e46f5df2fb6ede",
     "english": "Air operations suspended at Dammam airport in eastern Saudi Arabia and the capital's Riyadh airport\n\nReports indicated that the suspension of air traffic at King Fahd International Airport in Dammam and King Khalid International Airport in Riyadh comes following an attack targeting civilian objects in the Saudi capital.",
-    "by": "n8n"
-  },
-  "2026-12-27-sscy49-1yrt1c7-194": {
-    "sourceHash": "2abf6b1a5a2fa5b9e2eea8cc237889925c6698904599d8207e4ff6985f6ef216",
-    "english": "Saraya al-Quds commander Ahmed Suhail Muhanna martyred in an Israeli strike on Jabalia camp\n\nCommander Ahmed Suhail Muhanna was martyred following an assassination operation carried out by an Israeli reconnaissance drone in the Jabalia camp in the northern Gaza Strip. He is the brother of commander Shadi Suhail Muhanna, who was martyred earlier.",
-    "by": "n8n"
-  },
-  "2026-12-27-nlzpz5-1uelycv-54": {
-    "sourceHash": "2a783ec718bbe393dadc904f00656c5365c74fc3ad29603cd6578aa63a70013e",
-    "english": "Air navigation suspended at Riyadh airport in the Kingdom of Saudi Arabia following a Yemeni attack.",
-    "by": "n8n"
-  },
-  "2026-12-27-8dgeqv-ktqs05-205": {
-    "sourceHash": "c5b63663484f90a8495e2bbc93cbd91883f39ff4cce90cbf05c5243a461a003d",
-    "english": "Palestinian child martyred by Israeli army gunfire in the Gaza Strip\n\nA Palestinian child was martyred succumbing to her wounds from Israeli army gunfire in the Qastal Towers area east of Deir al-Balah city in the central Gaza Strip",
-    "by": "n8n"
-  },
-  "w8509": {
-    "sourceHash": "a42d42272069dc5768aa652556a33bb4cc18c980d7041b7d360fb0560e46be5d",
-    "english": "A solidarity vigil held in the Netherlands in support of Gaza and Lebanon\nActivists organized a candlelight vigil in Dam Square in the Dutch capital, Amsterdam, in solidarity with the Gaza Strip and Lebanon, calling for a ceasefire and a halt to the delivery of weapons and military support to Israel.",
-    "by": "n8n"
-  },
-  "w8506": {
-    "sourceHash": "ab2451ced59c5efbdb565ccd4053902c83d976f8c0e95bea12a5af4ab47dd71b",
-    "english": "An old video clip falsely claiming the Sudanese Transitional Sovereignty Council chairman visited the battlefronts is circulated\n\nReports stated that social media accounts circulated a video clip claiming to document the visit of General Abdel Fattah al-Burhan, chairman of Sudan's Transitional Sovereignty Council, to the eastern battlefronts on the border with Ethiopia, following attacks by the Rapid Support Forces.",
-    "by": "n8n"
-  },
-  "w8503": {
-    "sourceHash": "571191768f70c27ada70af0d9b39693ea8de0a255edc5a290d2098706fc9e952",
-    "english": "Israeli government head Gadi Eisenkot outlines his government's policy in the face of Benjamin Netanyahu's opposition\n\nAsharq Al-Awsat newspaper reported that the assassination of Hezbollah chief of staff Bilal Abu Issa in Mount Lebanon south of Beirut and Hamas commander Shakib al-Owewi in Gaza came following precise intelligence information, noting that Israeli government head Gadi Eisenkot exploited the two operations to strengthen his political standing amid widespread protests led by opposition leader Benjamin Netanyahu against his government.",
-    "by": "n8n"
-  },
-  "w8505": {
-    "sourceHash": "6bd118a1fb8c96d3d23ec090f39e16d251ffb7e1517f5e28af59bd44a7c08e94",
-    "english": "King Salman bin Abdulaziz issues a royal decree appointing 5 members to the Saudi Supreme Administrative Court\n\nThe royal decree included the appointment of five judges from the Board of Grievances holding the rank of \"Court of Appeal President\".",
-    "by": "n8n"
-  },
-  "w8494": {
-    "sourceHash": "103d6c052e15c35e983822b20653f3a347b9e667d6f19bf5ceb50666c1674bb7",
-    "english": "Israeli parliament member Ahmad Tibi sets conditions for the Change bloc regarding its support\n\nTibi said in a radio interview that forming any understandings until the budget is approved entails meeting the urgent demands of the Arab community, including combating violence and crime, the economic plan, and halting home demolitions in the Negev.",
-    "by": "n8n"
-  },
-  "w8497": {
-    "sourceHash": "b827bde513cf7a21d6cae2c247c5549a94561e5466a8aca46df4e603d6e11f07",
-    "english": "Demonstrations organized in South Korea in solidarity with the children of Gaza and denouncing the massacres\n\nActivists in South Korea took to the streets in continuous demonstrations to express solidarity with the children of Palestine and condemn the ongoing genocide, despite temperatures dropping to 13 degrees below zero and rain and snow, renewing their commitment to Palestine's freedom.",
-    "by": "n8n"
-  },
-  "w8499": {
-    "sourceHash": "ec4691bbd148122b794e024e0ea5c77b6e4f18e879b292fe12d432a811660400",
-    "english": "US President Donald Trump remains in Florida and has not returned to Washington\n\nReports indicated that US President Donald Trump is still at his golf club and Mar-a-Lago resort in Florida, contrary to claims by online accounts regarding his return to the capital, Washington. Trump has been residing in Florida since December 12, and is expected to return to the White House on January 3, 2027.",
-    "by": "n8n"
-  },
-  "w8492": {
-    "sourceHash": "906af0d1cafb0c71966f19d1385177b0ad2b1e5831b4f46cc78b14fa52922083",
-    "english": "Iraq's Media and Communications Commission decides to ban political analyst Abdul Rahman Al-Jazairi from appearing in media",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
