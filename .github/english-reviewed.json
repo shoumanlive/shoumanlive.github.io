@@ -309,6 +309,26 @@
     "english": "Three Palestinians martyred in raids launched by Israeli army drones on various areas in the Gaza Strip\n\nYoung man Subhi Al-Zaza, 19, was martyred following a raid near Al-Shamaa Mosque in Gaza City after midnight, Majid Sadiq was also martyred in a raid targeting the Jalal Street area in the center of Khan Yunis city in the southern Strip in the morning, and activist Ahmed Suhail Muhanna was martyred in a raid targeting the Al-Faluga area west of Jabalia in the northern Strip before this afternoon.",
     "by": "n8n"
   },
+  "w8483": {
+    "sourceHash": "9b8b8288845792a3703399608c6672a502c29ca569ba12ebae195fd8eea8dc33",
+    "english": "Zelenskyy announces a strike inside Russia with a long-range Ukrainian missile\n\nUkrainian President Volodymyr Zelenskyy announced that Ukraine has targeted a site inside Russian territory using its long-range missile capabilities, in an unprecedented move.",
+    "by": "n8n"
+  },
+  "w8481": {
+    "sourceHash": "ad97d369d8147aae31309bff734a69ac0aea06299eb876f180658fd1e6532f05",
+    "english": "Iran appoints a Revolutionary Guard brigadier general as its new ambassador to Iraq\n\nThe Iranian presidency announced the appointment of Brigadier General Abdolreza Maskarian as Tehran's new ambassador to Baghdad, succeeding Mohammad Kazem Al-Sadeq. The appointment of Maskarian, who previously managed the security file for the Kurdistan Region and was close to the former commander of the Quds Force Qasem Soleimani, continues an Iranian tradition of selecting ambassadors to Baghdad from the ranks of the Revolutionary Guard, amid ongoing disputes between Baghdad and Tehran over the file of armed factions and the centralization of weapons in the hands of the Iraqi state.",
+    "by": "n8n"
+  },
+  "w8474": {
+    "sourceHash": "d62e605c64dbd568055bc7e509652df3d6aa341a86e8ff3e9ad43c62425f9aa7",
+    "english": "Radar target detected in Romania and F-16 fighters scrambled\nMinistry of Defense in Romania issued a public alert for Tulcea County after a radar detected a contact northeast of the Ukrainian city of Vylkove, and two F-16 fighter jets took off to handle the situation.",
+    "by": "n8n"
+  },
+  "w8375": {
+    "sourceHash": "d2f5d55e370250786d6ebdb09b5d548dd655816cc8d10f73da12bc413c6a9994",
+    "english": "The Senate approves the 2027 general budget bill as received from the House of Representatives\n\nJordan",
+    "by": "n8n"
+  },
   "2026-12-27-13rm5gb-14q4klh-201": {
     "sourceHash": "0d80a7804d7ddee17f550cea3e2d660078ed67bf4db4bc0a5d4ec78ad50d3d70",
     "english": "Israeli defense minister affirms continuation of targeting enemies without mercy and the end of the phase of waiting to initiate the attack\n\nThe Israeli defense minister said that the phase of waiting for the enemy to initiate the attack first has ended, affirming the continuation of targeting enemies without mercy.",
@@ -1002,31 +1022,6 @@
   "w8239": {
     "sourceHash": "44fb1e6614d909caedaf2d2d180ab09fc8c222027c796e8db1a60d6ca951fe77",
     "english": "Yemen's city of Aden prepares for the possibility of military clashes as the Houthis approach.\n\nThe New York Times reported that residents of the port city of Aden in Yemen are living in a state of anticipation and caution, as Iran-backed Houthi fighters approach the city, which has long been a strategic center for trade and influence.",
-    "by": "n8n"
-  },
-  "w8240": {
-    "sourceHash": "5ffe87d5d37bcfc5cb08b5929f3092e1f73750b54b1b259d765ab4bd79fded80",
-    "english": "China's industrial profit growth slows in November to its lowest level since August.\n\nEconomic data showed a decline in the pace of profit growth in China's industrial sector, reflecting continued weak demand in specific economic sectors.",
-    "by": "n8n"
-  },
-  "2026-12-27-or3rky-hy0p8u-52": {
-    "sourceHash": "6d0f39a9adbc3bcd8c506adaa73d703fc231f497b4dc465127b2bf99e90f5222",
-    "english": "A building is targeted in the Lebanese Bekaa region\n\nFootage showed the moment the building, which had received evacuation threats, was targeted in the Bekaa region of Lebanon.",
-    "by": "n8n"
-  },
-  "2026-12-27-aqczhr-1qlf45j-214": {
-    "sourceHash": "37b11b7f60d6906b215f704e1b6859191a04d72425d243c1c86be16259465349",
-    "english": "A water pumping station in the Syrian Quneitra governorate damaged by Israeli artillery shelling\n\nThe Syrian Ministry of Energy announced that the shelling caused the station to go out of service and cut off electricity to three neighboring residential areas.",
-    "by": "n8n"
-  },
-  "w8221": {
-    "sourceHash": "2b4e2a313e85b75219e6394a6d3a66c7a3d47e97c11873186685cfd3e0787130",
-    "english": "Employees who participated in a protest against the Islamic Republic in Iraq are granted financial bonuses.\n\nReports stated that Muntadhar al-Zaidi granted every hypermarket employee who participated in the protest against the Islamic Republic the sum of 25,000 Iraqi dinars.",
-    "by": "n8n"
-  },
-  "w8223": {
-    "sourceHash": "9e00cee2bedd152fcaa905467d5ad2714ca5beba9399d02abab120ccf28cc963",
-    "english": "A mass grave is found in the Al-Mahawil district of Iraq's Babylon province.\n\nReports indicated that the remains of nine people were found in an initial toll, including two high school students, a mother, and her infant, with estimates suggesting the grave dates back to 1991.",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
