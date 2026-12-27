@@ -299,6 +299,21 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
+  "2026-12-27-1ewoocs-1qpbsee-30": {
+    "sourceHash": "cd3ccd351e02582fd953585472ca3826b07ebd73b127f4fc3594d122ffde7be3",
+    "english": "Explosions heard in the Strait of Hormuz",
+    "by": "n8n"
+  },
+  "2026-12-27-5jrj1z-12uyse5-52": {
+    "sourceHash": "ab8151cd635b491cf346b031685779aed7fe279e64ba3c557d2e20d1366c6ad4",
+    "english": "Iranian opposition headquarters targeted by booby-trapped drone in Erbil, Iraq\n\nReports indicated that a booby-trapped drone targeted headquarters belonging to the Iranian opposition in the city of Erbil in the Kurdistan Region of Iraq.",
+    "by": "n8n"
+  },
+  "w8533": {
+    "sourceHash": "2a96949e07a151fa598f55ce68cbf053a4d3fbd9e3761366c6096945df257d52",
+    "english": "National Security arrests Mohammed Al-Hasnawi, head of the energy committee in the Najaf Provincial Council.",
+    "by": "n8n"
+  },
   "2026-12-27-1xpvawa-p52ias-159": {
     "sourceHash": "f3b7cbe23a731289f311d30bdd96271e7b6df52882192ce5937c0fe16aeb4968",
     "english": "Launch of missiles and drones in Yemen\nReports indicated that Yemeni government forces announced that the Houthi group launched 14 ballistic missiles and a number of suicide drones towards the Yemeni city of Taiz during the past twenty-four hours.",
@@ -307,6 +322,16 @@
   "2026-12-27-1vfpdhz-1ikfct-229": {
     "sourceHash": "abce2aed3a0f3c4e12ddcf005a266c1dc628607f4426e582667d8c02db927c53",
     "english": "A drone strike near the town of Libnyk in Ukraine close to the Polish border\nPoland's Operational Command stated that a drone targeted an area near the town of Libnyk in Ukraine, about ten kilometers from the Polish border, amid Russian strikes in western Ukraine, confirming that no breach of Polish airspace was detected.",
+    "by": "n8n"
+  },
+  "w8565": {
+    "sourceHash": "8d7e33eeb410906913e71492a28b046d8d5eff935a71282593352879dfd8a4c4",
+    "english": "Joint statement by Egypt, Kuwait, Pakistan, Qatar, Saudi Arabia and Turkey expresses deep concern over developments on Sudan's eastern border.\n\nThe statement issued by the six countries expressed deep concern over elements belonging to the Rapid Support Forces crossing from Ethiopia into Sudan, which heralds military escalation and serious repercussions for regional security. The countries affirmed their full support for Sudan's sovereignty, unity, independence and territorial integrity, rejecting the use of any country's territory or borders as a launchpad for military actions targeting neighboring countries. In their statement, the countries called on Sudan's neighboring countries to cooperate to secure borders, prevent the infiltration of armed elements and stop any cross-border military support, stressing that Sudan's stability constitutes a fundamental pillar of the security of the Horn of Africa.",
+    "by": "n8n"
+  },
+  "w8558": {
+    "sourceHash": "1b7c3a3a5a5456669612a8628826e14d312ec239b74d350f5220f4088f8c46ed",
+    "english": "Beirut International Airport flights resume following efforts led by Lebanese Parliament Speaker Nabih Berri.\n\nAsharq Al-Awsat newspaper reported that Rafic Hariri International Airport in Lebanon resumed its flights following efforts led by Parliament Speaker Nabih Berri with Hezbollah to end the closure of the road leading to it, which continued against the backdrop of the funeral of Hezbollah Chief of Staff Mohammed Ali Sharaf, at a time when ministerial sources indicated the government's adherence to its two decisions to refer the Dahr al-Baydar explosives to the Judicial Council and ban Hezbollah's military and security activities amid a dead end in dialogue with the presidency.",
     "by": "n8n"
   },
   "w8554": {
@@ -372,11 +397,6 @@
   "2026-12-27-1yic5yp-10idg5v-170": {
     "sourceHash": "89fdc7421bd94610416fa2cdebc698a416c5a9f605a51c1057b1457c9f5f49b0",
     "english": "Yemeni forces repel Houthi attack in Yemen's Al-Jawf governorate and destroy vehicles.",
-    "by": "n8n"
-  },
-  "2026-12-27-17j96ii-ukfk30-395": {
-    "sourceHash": "cb7e2f9c02f4182a110fc1126db7918807c86314cb04539b0723a5d2ef6811a3",
-    "english": "11 Palestinians martyred in the Gaza Strip and the Israeli army announces the killing of a Hamas commander\n\nHospitals in the Gaza Strip received 11 martyrs, including a child, and 18 injured within 24 hours as a result of strikes targeting the cities of Gaza and Khan Yunis. The Israeli army announced the killing of Shakil Al-Owewi, whom it claimed was a commander in Hamas's military wing, in a strike on Gaza City. In Syria, the Ministry of Energy said that Israeli artillery shelling damaged a water pumping station in Quneitra and put it out of service.",
     "by": "n8n"
   },
   "w8541": {
@@ -987,41 +1007,6 @@
   "w8327": {
     "sourceHash": "6eef7d3531b78f5c0ac16e3dbab6ae12f040a0e6ecd5be888b285d891f537355",
     "english": "A Le Monde report indicates a decline in Dutch support for Israel due to the war on Gaza\n\nHistorian Jean-Pierre Filiu stated in a report published by Le Monde that \"Israel's brutality\" in its war of destruction waged in the Gaza Strip, coinciding with the Israeli and US campaign against international justice, has led to a shift in The Hague's stance toward the Middle East, undermining its previously described steadfast support.",
-    "by": "n8n"
-  },
-  "w8329": {
-    "sourceHash": "1c2ff2b7cf3a371d9164edc15ad4ba574a691e0e158b2e2de7cff8e6f82a02a3",
-    "english": "The Foreign Affairs Committee in the Jordanian House of Representatives condemns attacks on Kuwait and Saudi Arabia\n\nThe committee condemned in a statement the repeated attacks on the State of Kuwait and the Houthi group's attacks on the Kingdom of Saudi Arabia, reaffirming its rejection of these acts targeting the security and stability of Arab countries.",
-    "by": "n8n"
-  },
-  "2026-12-27-dpath5-11ye3p-213": {
-    "sourceHash": "a5826c91889e038402458a170fb4f7cc0d456999dfc5b50bce2edd7c01cf0cc3",
-    "english": "A Palestinian is martyred as a result of an Israeli army airstrike in central Khan Younis, southern Gaza Strip.",
-    "by": "n8n"
-  },
-  "2026-12-27-1o8vny8-wpnce0-2061": {
-    "sourceHash": "c7231bc2bdb09d3aff473ff8fa6f763e0bc26f15888d131ce94d12cc6db523cf",
-    "english": "Houthis escalate shelling on residential villages in the Sabr Al-Maadin district of Yemen's Taiz governorate\n\n- The Houthi group intensified its heavy shelling on residential gatherings in the Sabr Al-Maadin district south of the city of Taiz, causing a wave of widespread displacement among residents towards neighboring areas. Military and local sources reported that the attacks come amid escalating clashes on the city's eastern front, noting that the shelling targets villages supporting government forces, amid difficult humanitarian conditions experienced by the displaced who are walking long distances on foot.",
-    "by": "n8n"
-  },
-  "2026-12-27-gxaemh-12f7r7p-212": {
-    "sourceHash": "175322c22ad6459b1868ca41e27f6020f756a622065d14455febcf9b4bd59659",
-    "english": "Gaza Health Ministry: The electricity crisis in hospitals has reached an unprecedented level after major generators failed in Al-Aqsa Martyrs, Nasser, and Rantisi hospitals, threatening the collapse of life-saving services, and we appeal to the world to immediately bring in fuel and spare parts.",
-    "by": "n8n"
-  },
-  "2026-12-27-1oowgo9-1j1j0vj-248": {
-    "sourceHash": "511f4d0a793180b4161499fef20b5bd8bb755f066df810f3eff0daf84c1eda4b",
-    "english": "Secretary of Iran's Supreme National Security Council Mohsen Rezaei vows revenge for the killing of Iranians in Iraq's Dhi Qar province\n\nRezaei stressed during his meeting with the head of the Iraqi Al-Fatah Alliance Hadi al-Amiri in Tehran that his country will not allow Washington to harm relations between the Iranian and Iraqi peoples, in reference to an airstrike that targeted Iranians in southern Iraq.",
-    "by": "n8n"
-  },
-  "2026-12-27-1pd1u90-1eg7qq8-65": {
-    "sourceHash": "167ccee5df53126b5e3507e253017aef0a16f73865e78b317b193ce9bec31bbf",
-    "english": "Liberman hints at further military operations after the targeting of Hamas and Hezbollah leaders\n\nIsrael Our Home party leader Avigdor Liberman pointed to the possibility of carrying out more military operations, following the targeting of leaders from the Hamas and Hezbollah movements.",
-    "by": "n8n"
-  },
-  "w8320": {
-    "sourceHash": "79b50d955a37f2328ccc97b38802852e8bdaf502d6bb4a67852f69dbd0e11492",
-    "english": "German authorities deport a Syrian woman and her daughter from Munich airport to Damascus\n\n- The German Interior Ministry announced the deportation of a Syrian female citizen and her 4-year-old daughter to Damascus aboard a Syrian Arab Airlines plane, after they spent about a month and a half in the airport's transit area. Karl Kopp, executive director of the German organization Pro Asyl, stated that the deportation took place during the third attempt to return them, describing the procedure as a violation of international law, while the Munich Administrative Court had previously rejected a lawsuit challenging the decision to ban them from entering Germany for not holding valid travel documents.",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
