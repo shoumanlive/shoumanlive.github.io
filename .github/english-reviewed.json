@@ -299,9 +299,19 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
+  "2026-12-27-1f2b53r-1qs8qfx-48": {
+    "sourceHash": "f730c818b0020aa6590ee85a00f1b22af681b6477eb9512c29d79eb86df2d666",
+    "english": "A ship targeted in the Strait of Hormuz\n\nReports indicate that a violating ship was targeted in the Strait of Hormuz near the Sultanate of Oman.",
+    "by": "n8n"
+  },
   "2026-12-27-12q3a3r-unhabp-147": {
     "sourceHash": "051c831a38340bfdaf021925fc49391e3bebfed59cf8d692312345db75c75f4d",
     "english": "The Iraqi Hezbollah Brigades announce pausing attacks on the US embassy in the Iraqi capital, Baghdad",
+    "by": "n8n"
+  },
+  "w8139": {
+    "sourceHash": "a0f2998d3baa26d9967c07ff3250c0e87e5a1650d67f4acab7a1963a3ba9a3f1",
+    "english": "Democratic lawmakers press the US Department of Justice to disclose Jeffrey Epstein case documents\n\nLawmakers are intensifying their pressure amid accusations that US President Donald Trump's administration is covering up key evidence related to the case involving the late sex offender financier.",
     "by": "n8n"
   },
   "2026-12-27-or3rky-hy0p8u-52": {
@@ -1007,41 +1017,6 @@
   "w7876": {
     "sourceHash": "6fdc731970e28f7474f21d0c6505c68fdd2552275e5a02e2180259f6c839936d",
     "english": "Arab bus driver injured in settler attack near Ramallah in the West Bank\n\nThe newspaper Yedioth Ahronoth reported that an Arab bus driver was injured in a settler attack near Ramallah, noting that Israeli police opened an investigation and detained a suspect, while searches continue for others.\n\nThe Public Transport Drivers Association suspended service on the mentioned bus line until further notice, warning of a possible full shutdown in the settlement.\n\nIsraeli Foreign Minister Yair Lapid described the incident as a racist, violent and dangerous act.",
-    "by": "n8n"
-  },
-  "w7875": {
-    "sourceHash": "f530437b023c2f8066da68d9443fc1f4d2d6d537e95c15e4dd15636657c0f77f",
-    "english": "Five Israeli police officers injured in clashes with protesters in Tel Aviv\n\nReports said supporters of opposition leader Benjamin Netanyahu clashed with police and blocked major roads in Tel Aviv, with masked individuals setting fires and launching fireworks.\n\nPolice announced the arrest of three protesters, while Netanyahu, in a video address, called for no attacks on police officers or Arabs.\n\nIsraeli Internal Security Minister Yair Gallant is scheduled to hold an emergency meeting with Prime Minister Gadi Eisenkot tomorrow Sunday to discuss the escalation of violence.",
-    "by": "n8n"
-  },
-  "w7873": {
-    "sourceHash": "08b630e1fce821e4afc563f2e17de8932fd67e84a0dd6c14651fee7713ec1fa7",
-    "english": "Gaza health ministry: a third of pregnancies in the enclave are high risk\n\nThe ministry said that 74.4% of pregnant women in the Gaza Strip face threats of health complications.",
-    "by": "n8n"
-  },
-  "w7869": {
-    "sourceHash": "8af721b800587a4441768e07eba592090d92df660a4a3c97059644f5fa40e98d",
-    "english": "Economic fallout from the Hormuz Strait crisis extends beyond oil to global gas and fertilizer supplies\n\nAl Quds Al Arabi newspaper reported that the Hormuz Strait crisis is not only the largest oil crisis in history, but also a major conduit linking production centers to markets for liquefied natural gas and fertilizers worldwide, especially in the Far East and South Asia.",
-    "by": "n8n"
-  },
-  "w7858": {
-    "sourceHash": "033fbb8fdb4be5b413538f8a88c56939042b1eef5ff84944740b9d06e75c1e85",
-    "english": "Several protesters in Israel suffer choking after tear‑gas spray\n\nThe injuries occurred during demonstrations in parts of Israel, where police used tear gas to disperse protesters.",
-    "by": "n8n"
-  },
-  "w7859": {
-    "sourceHash": "eef492ed0b9639eea5d9ed3f6773ffd1497627d024cde35072f17e2895f7c8ce",
-    "english": "Talks underway in Lebanon to open road to Beirut airport and withdraw Hezbollah weapons\n\nThe negotiations involve Hezbollah leadership, Lebanese presidential adviser Andre Rahal, and General Shuqair.",
-    "by": "n8n"
-  },
-  "w7861": {
-    "sourceHash": "d9a54b0f8cec9b779cafac40d52f0f2cc2e0558ec4c5db2b72a5f6464854bc41",
-    "english": "Protesters march in Amsterdam streets in solidarity with Palestine\n\nDemonstrators called for an end to the war waged by Israel on the Gaza Strip.",
-    "by": "n8n"
-  },
-  "w7847": {
-    "sourceHash": "5ed3d837cfb2c138c492668cbaa2d730c72a42a68a587953ee0bf41e331a3a61",
-    "english": "Fire breaks out at Houthi central security camp in al‑Huban, east of Taiz, Yemen",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
