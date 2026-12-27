@@ -304,6 +304,26 @@
     "english": "A young Palestinian is shot and injured by the Israeli army during a raid on the Sateh Marhaba neighborhood near Ramallah in the West Bank.\n\nThe Palestine Red Crescent Society reported that its crews dealt with a very critical live ammunition injury to the chest and thigh of a 20-year-old man, who was taken to the hospital following the occupation forces' raid on the area.",
     "by": "n8n"
   },
+  "w8622": {
+    "sourceHash": "69ac91b1b84e229ba81676f7eb4e5da94cabb4e21db032a4692589d24a92a2c3",
+    "english": "Central Bank of Jordan clarifies reasons for restricting banking apps for expatriates and bank liability for fraud\n\nThe Central Bank of Jordan clarified the reasons behind restricting the use of banking apps for Jordanian expatriates abroad, outlining the measures taken to determine the liability of banks for financial fraud operations.",
+    "by": "n8n"
+  },
+  "w8623": {
+    "sourceHash": "2c994c356055669196d2a7c887cf6d94c5969b159f91881139ab9ce1840acecb",
+    "english": "Central Bank of Jordan announces strict cybersecurity standards for accessing banking apps\n\nReports indicated that the central bank in Jordan has imposed strict cybersecurity standards to regulate access to banking applications, whether from inside or outside the country.",
+    "by": "n8n"
+  },
+  "w8607": {
+    "sourceHash": "a46c051b39ba41955d33738939277c6210f5a7ce26f6e68e9a230fca6da79d85",
+    "english": "Ministry of Digital Economy and Entrepreneurship: Resumption of civil status, passport and licensing services in comprehensive government service centers\n\nJordan",
+    "by": "n8n"
+  },
+  "w8496": {
+    "sourceHash": "6bba9a1276678a1d9ce90f786a0583a58d5132e5f6bbe5123cd4d9231d39ac3b",
+    "english": "Settlers block the road connecting the villages of Asira al-Qibliya and Immatin in the West Bank\n\nSettlers, under the protection of Israeli army forces, blocked the road connecting the two villages located in the West Bank, disrupting the movement of Palestinians between population centers.",
+    "by": "n8n"
+  },
   "w8617": {
     "sourceHash": "568aa241a8f1f7542ed5c170c0a7ff0d9ee4d5f4b83dba19a2637f2be91ee099",
     "english": "Reports say Iran has disrupted the US military's secure communications and email systems.\n\nThe reports stated that the disruption included secure communication systems, the depletion of offensive weapon stockpiles, and slowed strike damage assessments, in addition to Kuwait shooting down three US fighter jets by mistake as a result of the communications collapse.",
@@ -1012,21 +1032,6 @@
   "x-2137168503396569120": {
     "sourceHash": "802027c3760ede37dee026874c4739690536d309986f4ae1c9b43946f64232ee",
     "english": "Labor Committee in the Senate approves the Social Security Law draft as received from the Deputies\n\nJordan",
-    "by": "n8n"
-  },
-  "w8390": {
-    "sourceHash": "e4aab515df4462fd8e21a7d0c4b391f5fe411fe47f286192612d0fa7d81f3546",
-    "english": "Iran intends to build 20 small nuclear plants and considers cooperation with Russia a priority\n\nIranian authorities announced plans to build 20 small nuclear plants, confirming that enhancing cooperation with Russia in this field represents a strategic priority for it.",
-    "by": "n8n"
-  },
-  "2026-12-27-f9d9u8-rd2ja4-104": {
-    "sourceHash": "694db14e86b6e43faf2123cc0d1d3ee4d1de0389e83b31136b525222bfc4b0c5",
-    "english": "Saudi authorities announce that a power transformer at a transmission station in Jeddah was damaged as a result of an attack carried out by the Yemeni armed forces",
-    "by": "n8n"
-  },
-  "2026-12-27-crg6y0-199m2w-225": {
-    "sourceHash": "a22962b62fd33e86f44a81dfbe8132cc3af5f932a00b77d4aa72b7b287a1b9c6",
-    "english": "A Moroccan military medical visit to Israel to enhance joint medical cooperation\n\n Surgeon General of the Royal Moroccan Armed Forces Major General Mohammed Abbar visited Israel this week, where he met with Israeli army Surgeon General Brigadier General Dr. Zivan Aviad Peer, aiming to enhance cooperation between the medical corps of both sides' armies.",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
