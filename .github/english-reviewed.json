@@ -299,6 +299,11 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
+  "w8036": {
+    "sourceHash": "2a5cab16ecc6f78819f316850dfdb0bbe9acbffea7ddd45dda6c91d130d462ea",
+    "english": "Yemeni government forces say they targeted Houthi oil transport trains as they moved from the countryside to areas under their control",
+    "by": "n8n"
+  },
   "2026-12-27-1786789-68780t-278": {
     "sourceHash": "90a5a072bfe3188506f95f73a42aeaa090568f040c1d0b54f7bc41d5af72e048",
     "english": "Iraq raises security alert after Hezbollah Brigades threaten US embassy in Baghdad\n\nIraqi authorities placed their security and military forces on the highest alert on Saturday after Hezbollah Brigades asked residents living near the US embassy in Baghdad to stay away from the area, and also issued a warning to business partners of Iraqi Prime Minister Ali Al‑Zaydi.",
@@ -1032,16 +1037,6 @@
   "2026-12-26-alwciz-1hbi9hn-156": {
     "sourceHash": "9ec6ebc5991823ad389bbcb450e73775f8b3a3c784f3e6717e050e5cf75f4e52",
     "english": "Israel confirms attempt to assassinate senior Hezbollah leader, violating ceasefire\n\nIsraeli authorities said an assassination attempt targeted a senior leader of Lebanon's Hezbollah, in breach of the ceasefire agreement that was brokered by the US administration earlier this year.",
-    "by": "n8n"
-  },
-  "2026-12-26-1m4hs3i-12zn7kk-79": {
-    "sourceHash": "438e3d70584f0f62fc7c506c519bf5a37fd455eabc29af6d6ee77e4747b002f2",
-    "english": "Israeli army says it targeted senior Hezbollah military commander in Mount Lebanon\n\nThe Israeli army said it carried out an operation that targeted a commander in Hezbollah's military wing in the Mount Lebanon area.",
-    "by": "n8n"
-  },
-  "2026-12-26-taa20w-1tg4mjm-49": {
-    "sourceHash": "bd1674a3f33493076291903bd3b92bfe57eebe8fa19d549ffe3d5bab59eb4a18",
-    "english": "Israeli media report death of Talal Hummaya, described as Hezbollah chief of staff, in Lebanon mountain region assassination\n\nIsraeli media said Talal Hummaya, whom they described as Hezbollah's chief of staff, was killed in an assassination in the Mount Lebanon area.",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
