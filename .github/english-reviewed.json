@@ -309,6 +309,31 @@
     "english": "Explosions heard in Iran's Isfahan city\n\nReports said explosions were heard in Iran's Isfahan province, with no further details available about the nature of the blasts or their cause so far.",
     "by": "n8n"
   },
+  "w8119": {
+    "sourceHash": "95a427aa0a828ecf538ca8c16ac9bc766dd0b2c884a82751e4524f9d251fdfb3",
+    "english": "Jordanian Royal Airline confirms regular flights to Beirut and a test flight to Kleiat Airport\n\nThe Royal Jordanian Airlines announced that it will continue operating regular flights to the Lebanese capital Beirut, noting a test flight to Kleiat Airport in Lebanon.",
+    "by": "n8n"
+  },
+  "w8118": {
+    "sourceHash": "d9011cd209f3bc9907960ff7ebfc2f16b48dba94ce40dacf1c6c87a983d53d3a",
+    "english": "Algerian Chief of Staff warns of regional attempts to undermine rapprochement with Niger\n\nGeneral Saïd Shenqriha, Algeria's chief of staff, called the country's soldiers stationed in Niger to protect joint oil facilities to heighten vigilance. During his official visit, Shenqriha warned of regional actors trying to exploit armed groups to damage relations between the two countries, stressing the need to respect the host nation's laws.",
+    "by": "n8n"
+  },
+  "w8112": {
+    "sourceHash": "87dba433ff4be9a0c00fecba16be6304887cdaebb6ee53c887472fbec20bb027",
+    "english": "Protesters hold solidarity event for Palestine in Stockholm\n\nStockholm hosted a solidarity event for Palestine that featured staged scenes depicting conditions in Gaza, with an audio recording of the child Hind Rajab playing in the background.",
+    "by": "n8n"
+  },
+  "w8115": {
+    "sourceHash": "f6fad6a29ca3bf3c52b8c82b0c14aa1322cca68cf9f68327e3e50c7216c47afc",
+    "english": "Solidarity event for Palestine organized in Torrelodón, Madrid\n\nParticipants in Torrelodón, a town in the Madrid region of Spain, organized a solidarity event for Palestine, affirming the Palestinian identity of olive trees and rejecting attempts to seize them.",
+    "by": "n8n"
+  },
+  "w8105": {
+    "sourceHash": "f1adc458bcd7f97f975e656c85cd7de5cb89daea26015e0e649b4df3e9d5a76f",
+    "english": "Activists stage sit‑in in Seoul in solidarity with Gaza\n\nActivists gathered in Seoul on Saturday as part of the 83rd \"Urgent Movement\" to express solidarity with the Gaza Strip and to condemn the military operations carried out by Israel in the Palestinian territories.",
+    "by": "n8n"
+  },
   "2026-12-27-ukezdu-vtbzv4-63": {
     "sourceHash": "8869fb0c18d6733d8a5546521e8570f95e2f6cd497389b2af136c3b135a33bf5",
     "english": "Israeli army issues evacuation warning to residents of a building in the village of Nabi Sheet in the Bekaa, eastern Lebanon",
@@ -1017,11 +1042,6 @@
   "w7680": {
     "sourceHash": "c76f71c8feb0d5c9e55158cb2ab73d76b0e7992d68d3dffe644a090708a96430",
     "english": "Protesters in Lebanon block roads to Beirut–Rafic Hariri International Airport in Ramlet al‑Balkh in protest over government decisions.\n\nReports said the closure will remain in effect until further notice, with no date set for reopening the roads leading to the airport in the capital.",
-    "by": "n8n"
-  },
-  "2026-12-26-b7fenx-243p6z-67": {
-    "sourceHash": "a32cb65e3e295e7c8521cd0a16539f2d587a28ae5a9f67d669930eb7ce451e9d",
-    "english": "Heavy gunfire reported near government palace in Beirut\n\nPreliminary reports say loud gunfire was heard in the area surrounding the Lebanese government headquarters in Beirut, with no further details on the nature of the incident or any injuries so far.",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
