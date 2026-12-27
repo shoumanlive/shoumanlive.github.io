@@ -299,6 +299,16 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
+  "2026-12-27-e4slzt-ochcpb-181": {
+    "sourceHash": "2df5427f12a6c896c9cf375622ae12d0334c4c6ec7c9a2faa72b32c28d71f3dd",
+    "english": "Saudi‑led coalition says it intercepted and destroyed three Houthi drones\n\nThe Saudi‑led coalition reported intercepting and destroying a drone launched by the Houthis toward Riyadh, as well as two other drones aimed at western Saudi Arabia.",
+    "by": "n8n"
+  },
+  "2026-12-27-1cppejf-1ij8ks3-76": {
+    "sourceHash": "5e0718a7a6c33999ccf7810b88caffa773c1d7533c689dbc8b1b8c68ab02696b",
+    "english": "Huge explosions heard in Yemen's Saada province\n\nReports say powerful explosions occurred in Saada province, which serves as a stronghold for the Houthi group in Yemen.",
+    "by": "n8n"
+  },
   "2026-12-27-1xlzpth-1txdyvn-120": {
     "sourceHash": "6b487c1c2bca25a1bc3c2f89aa8fdb79db31e6f69b93e0300c277260ad85c9c1",
     "english": "Ukraine strikes the Smolensk aircraft plant in Russia with cruise missiles\n\nReports say Ukrainian forces targeted the Smolensk aircraft plant located on Russian territory using cruise missiles.",
@@ -309,6 +319,36 @@
     "english": "US President Donald Trump warns that restricting chip exports to China could lead to a world war\n\nAxios reported that President Trump sent a message to members of Congress, warning that legislation curbing chip exports to China could make a Chinese attack on Taiwan inevitable and could spark a global war.",
     "by": "n8n"
   },
+  "w8954": {
+    "sourceHash": "a588746fd3fde8f964c02e4f14372a5fc9b2b56929d6abbe03a49481718f9777",
+    "english": "Israeli police officer wounded during Jerusalem protests\n\nReports say an Israeli police officer was subjected to a brutal assault by protest participants while attempting to carry out an arrest, resulting in a broken leg that required surgery.",
+    "by": "n8n"
+  },
+  "w8947": {
+    "sourceHash": "69e8adb602b9ed7ad6cd585269e9a70ceed1ab87499950edb5d65bfea7d77115",
+    "english": "Term \"Jewish terrorism\" raised in Israeli government discussion\n\nIsrael's broadcasting authority reported that labeling violence against Arabs as \"Jewish terrorism\", whether in the Palestinian territories or within Israel, was put up for discussion at a government meeting chaired by Israeli Prime Minister Gadi Eisenkot on Sunday.",
+    "by": "n8n"
+  },
+  "w8950": {
+    "sourceHash": "4d60f3c0b862f2d73d470f79a41374ab98fbacac782eea39cfe11976effa6215",
+    "english": "Russian foreign minister Lavrov says strikes on Ukrainian military‑industrial complex shorten Kyiv's lifespan\n\nLavrov added that Russian retaliatory strikes on facilities of the Ukrainian military‑industrial complex are causing tangible damage to Kyiv's ability to endure for long.",
+    "by": "n8n"
+  },
+  "w8944": {
+    "sourceHash": "962ce1f655eb0022762704d40f272ac18ec85f3006fbf1db89d56884730f3ada",
+    "english": "Senator Bernie Sanders accuses OpenAI CEO of prepping for apocalypse\n\nSenator Bernie Sanders said OpenAI chief executive Sam Altman is stockpiling weapons, gold, antibiotics and gas masks, as well as equipping his home with solar power systems, generators and water tanks, questioning why billionaires are preparing for what he called \"the end of the world.\"",
+    "by": "n8n"
+  },
+  "w8945": {
+    "sourceHash": "fb99019fe927dcfbdc0c5a42a7d5300b5196cbe3f679287770c858d433fbb85d",
+    "english": "Expert says UN Security Council sanctions on Sudan's neighbours would mark major international shift\n\nAfrican affairs expert Ramadan Qarni said that UN Security Council resolutions imposing real sanctions on Sudan's neighboring states would represent a turning point in the international handling of the crisis.",
+    "by": "n8n"
+  },
+  "w8926": {
+    "sourceHash": "6e85ef91b3a347626ab524dcfc4b818b96a18d1e1e1fab03dfa06ce1cbf3a579",
+    "english": "Donald Trump seeks to deport thousands of Somali refugees from US\n\nThe New York Times reported that President Donald Trump's attempt to deport thousands of Somali refugees reflects his approach of isolating entire communities from the United States as part of his plan to tighten immigration policies.",
+    "by": "n8n"
+  },
   "2026-12-27-1nmerix-f9u1u3-42": {
     "sourceHash": "602811b095e1222e74123e993b5c36d68790195e6267a2b66d7f17f253225eb0",
     "english": "Drone attack observed heading toward Saudi capital Riyadh",
@@ -317,11 +357,6 @@
   "2026-12-27-16pwsqp-fj3d0x-31": {
     "sourceHash": "1553f4b8a4a94d71245f348fd415728d084250cb021cff388035e889dec8eeaf",
     "english": "Sounds of explosions heard in Saudi capital Riyadh\n\nNo additional details have been provided by Saudi authorities about the nature or cause of the explosions so far.",
-    "by": "n8n"
-  },
-  "w8953": {
-    "sourceHash": "f1e4deec252612c2779826176870013ccf83132815654a6f394ec94617cfaca3",
-    "english": "Saudi-led coalition says it intercepted and destroyed two drones launched by the Houthis toward western Saudi Arabia",
     "by": "n8n"
   },
   "w8949": {
@@ -997,21 +1032,6 @@
   "w8726": {
     "sourceHash": "28bbbf64b3cd722f0270c6e71cff7f65276a876cb289353c1e54999524650630",
     "english": "Saudi-led coalition launches airstrikes targeting Yemen's capital Sana'a",
-    "by": "n8n"
-  },
-  "2026-12-27-1ujq668-47f1is-137": {
-    "sourceHash": "93708263b329b10de6b2407769829c08d8b3140880657d3c6bec5a5aec1ecc70",
-    "english": "Gas bomb explodes inside Israeli army vehicle in al-Mughayir, Ramallah\n\nReports said a gas bomb detonated inside an Israeli military vehicle while it was being thrown toward Palestinian homes during an incursion into al-Mughayir, located northeast of Ramallah in the West Bank.",
-    "by": "n8n"
-  },
-  "w8700": {
-    "sourceHash": "96052bef76574f7a36142734829b1bb9fd7dee68d0cdc608b93399c523b6e816",
-    "english": "US President Donald Trump questions meaning of Iranian statements on nuclear activity\nTrump referred to Iranian claims that its nuclear activity has become stronger than before, asking what the statements imply.",
-    "by": "n8n"
-  },
-  "w8696": {
-    "sourceHash": "1a75fdb59bfd6930439713317a241fcc3f6ec0459254cce662225c20eacc3f2f",
-    "english": "Israeli army units open fire with machine guns in eastern Gaza",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
