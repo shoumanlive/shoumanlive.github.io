@@ -299,9 +299,29 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
+  "2026-12-27-81t8z1-uv5u1x-163": {
+    "sourceHash": "57af3ff509491f867929ee8f89f0fcc137bead88ff08a42a2eeea9ac206e424f",
+    "english": "Six Palestinians, including a child, martyred in Gaza ceasefire violations",
+    "by": "n8n"
+  },
+  "w8726": {
+    "sourceHash": "28bbbf64b3cd722f0270c6e71cff7f65276a876cb289353c1e54999524650630",
+    "english": "Saudi-led coalition launches airstrikes targeting Yemen's capital Sana'a",
+    "by": "n8n"
+  },
   "2026-12-27-1ujq668-47f1is-137": {
     "sourceHash": "93708263b329b10de6b2407769829c08d8b3140880657d3c6bec5a5aec1ecc70",
     "english": "Gas bomb explodes inside Israeli army vehicle in al-Mughayir, Ramallah\n\nReports said a gas bomb detonated inside an Israeli military vehicle while it was being thrown toward Palestinian homes during an incursion into al-Mughayir, located northeast of Ramallah in the West Bank.",
+    "by": "n8n"
+  },
+  "w8700": {
+    "sourceHash": "96052bef76574f7a36142734829b1bb9fd7dee68d0cdc608b93399c523b6e816",
+    "english": "US President Donald Trump questions meaning of Iranian statements on nuclear activity\nTrump referred to Iranian claims that its nuclear activity has become stronger than before, asking what the statements imply.",
+    "by": "n8n"
+  },
+  "w8696": {
+    "sourceHash": "1a75fdb59bfd6930439713317a241fcc3f6ec0459254cce662225c20eacc3f2f",
+    "english": "Israeli army units open fire with machine guns in eastern Gaza",
     "by": "n8n"
   },
   "2026-12-27-10hxlvt-18vrvgz-66": {
@@ -967,66 +987,6 @@
   "2026-12-27-13rm5gb-14q4klh-201": {
     "sourceHash": "0d80a7804d7ddee17f550cea3e2d660078ed67bf4db4bc0a5d4ec78ad50d3d70",
     "english": "Israeli defense minister affirms continuation of targeting enemies without mercy and the end of the phase of waiting to initiate the attack\n\nThe Israeli defense minister said that the phase of waiting for the enemy to initiate the attack first has ended, affirming the continuation of targeting enemies without mercy.",
-    "by": "n8n"
-  },
-  "w8464": {
-    "sourceHash": "61edbb50ebd85b380899fe540a7a1341237be841e783257e4d660c8b8a71d213",
-    "english": "100 arrested and 31 police officers injured in Tel Aviv during protests against the Israeli government\n\nIsraeli police announced that 31 of its personnel were injured during riots accompanying demonstrations in Tel Aviv on Saturday against the government of Prime Minister Gadi Eisenkot. Security authorities reported the arrest of 100 people, while the ambulance service stated that it transferred 74 people to hospitals, and 49 others received treatment in the field. This is the third consecutive demonstration called for by opposition leader Benjamin Netanyahu since Gadi Eisenkot's government assumed office on December 10.",
-    "by": "n8n"
-  },
-  "w8465": {
-    "sourceHash": "10d9b2713d3c402ce529db21d9c3a75b3e946bfe37238ba79d12ba4139afe22c",
-    "english": "Iraqi politician criticizes federal government's handling of the Kurdistan region and demands unity of the Kurdish stance\n\nFormer Political Bureau member of the Patriotic Union of Kurdistan, Mala Bakhtiar, during a press conference held in the city of Erbil in the Iraqi Kurdistan Region, criticized the federal government in Baghdad for imposing its decisions on the region, stressing the necessity of unifying the Kurdish stance in the capital Baghdad to guarantee the region's rights and organize the constitutional relation between the two sides.",
-    "by": "n8n"
-  },
-  "w8466": {
-    "sourceHash": "2e6dd3c49d50f44a12e61908ef5383414316ab9bc134b7a30418f3e3d9b9c53e",
-    "english": "Hamas agrees with Palestinian factions in Cairo on adopting the roadmap without starting to restrict weapons\n\nA leading source in the Hamas movement confirmed that the Palestinian factions meeting in Cairo agreed to reject dealing with the \"restricting weapons\" clause individually, stressing the need for the integrated implementation of all clauses of the previously agreed roadmap. The source pointed out that there is a consensus rejecting any alternative plans, while stressing the factions' demand for guarantees to implement the commitments of the Israeli government regarding the withdrawal from the Gaza Strip and the humanitarian protocol, amid fears of continued escalation.",
-    "by": "n8n"
-  },
-  "w8467": {
-    "sourceHash": "ecc5689aae76aa0c774d4ee367719157d6bc403abb3d06b38e7b57c012e06e86",
-    "english": "Israeli central bank governor announces his resignation and estimates the cost of the war at 151 billion dollars\n\nIsraeli Central Bank Governor Amir Yaron announced his decision to resign from his position two years before the end of his second term, in a letter addressed to Israeli Prime Minister Gadi Eisenkot. Yaron revealed in his letter that the costs of the war waged by the Israeli army are estimated at about 500 billion shekels, equivalent to 151.1 billion dollars.",
-    "by": "n8n"
-  },
-  "w8462": {
-    "sourceHash": "212fdff61eb506a51e443474902221529e9ceb88eeba3a710faf5130757198da",
-    "english": "Former head of the Israeli General Security Service Ronin Bar accuses former Israeli Prime Minister Benjamin Netanyahu of obstructing the disclosure of facts\n\nThis came in Bar's response to Netanyahu's request to dismiss the lawsuit filed against him, where Bar pointed out that Israeli Prime Minister Gadi Eisenkot has the authority to release additional documents, similar to what Netanyahu did when he selectively disclosed classified materials before the State Comptroller.",
-    "by": "n8n"
-  },
-  "w8453": {
-    "sourceHash": "20f5aa636b623cbd011dd5fa0429c2c71e6a4161d1053598c15a3f98007fb209",
-    "english": "Settler calls for killing Arabs during a far-right demonstration in Tel Aviv in Israel\n\nA settler launched open calls to kill all Arabs and prevent them from entering the occupied Palestinian territories, during a demonstration organized by the far-right in the city of Tel Aviv.",
-    "by": "n8n"
-  },
-  "w8457": {
-    "sourceHash": "2bf8f94faec56eb11aa84a745f196950274a501d68df139242a0fb051d4a94ef",
-    "english": "Estimates in Israel claim that targeting Hezbollah's chief of staff aims to thwart a coup attempt in Lebanon\n\nMaariv newspaper claimed that estimates in Israel indicate that Bilal Abu Issa was behind setting up checkpoints in Beirut, expressing fears of a repetition of the scenario of Hamas taking control of the Gaza Strip in 2007.",
-    "by": "n8n"
-  },
-  "2026-12-27-jnqpaf-17g6jip-237": {
-    "sourceHash": "cb7c5acb2c445cc2187e70512ccd52ec17ea5dc5a0f41e7c5fc9865309cd052f",
-    "english": "Saudi-led coalition announces a Houthi attack on a power distribution station in Jeddah\n\nThe Saudi-led coalition reported that an attack launched by the Houthis resulted in damage to a power transformer at an energy distribution station in the Saudi city of Jeddah, affirming its determination to respond firmly to attacks targeting civilians and civilian objects.",
-    "by": "n8n"
-  },
-  "w8484": {
-    "sourceHash": "5bba1713a46946c1f28ec0ca792bc8dccea6fd9ac45fb18c1d367dbf88c56e57",
-    "english": "Sudanese army repels Rapid Support Forces attack in the border area of Al-Qallabat\n\nThe Sudanese army announced that it repelled an attack launched by the Rapid Support Forces on positions in the Al-Qallabat area in Al-Qadarif State in the east of the country, noting that it carried out airstrikes against the attacking forces. For its part, the Rapid Support Forces announced that it shot down a Sudanese army drone in the same area.",
-    "by": "n8n"
-  },
-  "2026-12-27-1fhu7yv-r2rsbl-276": {
-    "sourceHash": "8a2ef1c6b94aceeffe4a103e8c18e2b8b1bae2be9ef211147811e42f535fc24c",
-    "english": "Finnish Defence Forces confirm a Russian Kh-101 cruise missile landed in Pyhajrvi, Finland\n\nBorder guards are investigating the incident as a violation of territorial sovereignty, while the National Bureau of Investigation is probing the event on charges of gross endangering of public safety.",
-    "by": "n8n"
-  },
-  "2026-12-27-1j7s6da-nrptzi-117": {
-    "sourceHash": "f9dc9ad605c9f65799148196c4b1c689de423159784764ebdaa613e432d8b67e",
-    "english": "Palestinian young man martyred in an Israeli drone strike in the northern Gaza Strip\n\nYoung man Ahmed Suhail Muhanna was martyred after being targeted by an Israeli drone strike near the Al-Noor Mosque in the Al-Faluga area of the Jabalia refugee camp in the northern Gaza Strip.",
-    "by": "n8n"
-  },
-  "2026-12-27-1jc077k-1cimyxa-130": {
-    "sourceHash": "71a2edf7a6529f1162189a7ad33c58585e178b73f52abd054c9f683e702c4864",
-    "english": "A meeting held between the medical services of the Moroccan and Israeli armies to discuss enhancing joint cooperation\n\nAn Israeli army spokesperson stated that the meeting aims to discuss ways to enhance joint cooperation between the two sides.",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
