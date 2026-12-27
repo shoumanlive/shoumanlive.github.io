@@ -299,9 +299,39 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
+  "2026-12-27-aqczhr-1qlf45j-214": {
+    "sourceHash": "37b11b7f60d6906b215f704e1b6859191a04d72425d243c1c86be16259465349",
+    "english": "A water pumping station in the Syrian Quneitra governorate damaged by Israeli artillery shelling\n\nThe Syrian Ministry of Energy announced that the shelling caused the station to go out of service and cut off electricity to three neighboring residential areas.",
+    "by": "n8n"
+  },
+  "2026-12-27-sr1w4r-6jzult-142": {
+    "sourceHash": "42add3c13d2eb82180acefd4c961e12477b5608d728e667e216c66c19a726689",
+    "english": "Satellite images show major damage to the Al-Mudhayah electricity station in the Jazan region of southwestern Saudi Arabia\n\nThe images showed that the station suffered severe damage as a result of being targeted by Yemeni forces.",
+    "by": "n8n"
+  },
+  "2026-12-27-1whtnzb-18p9tlv-207": {
+    "sourceHash": "4ff2e0c7ac2a2af787719ef98541ba289d7efc25f13b7ecac42e7af21c2b9568",
+    "english": "Russian Defense Ministry announces losses among Ukrainian forces and destruction of drones\n\nThe Russian Defense Ministry reported that units of the \"Center\" force group inflicted more than 390 casualties among Ukrainian troops, dead and wounded, while units of the \"East\" force group advanced deep into the defenses of Ukrainian forces, resulting in losses among them exceeding 180 soldiers. The ministry also announced that Russian air defense systems shot down 479 Ukrainian drones.",
+    "by": "n8n"
+  },
   "2026-12-27-1y45b0b-jsbrij-58": {
     "sourceHash": "153bea22e6e8b802ae085317fa321fd7947f7ab758e35c5908e5564fb782aae7",
     "english": "A Palestinian is martyred as a result of an Israeli bombing in the center of Khan Younis city in the Gaza Strip\n\nMajed Abu Sadiq was martyred following a bombing that targeted the center of the city.",
+    "by": "n8n"
+  },
+  "w8218": {
+    "sourceHash": "3a296657bc06060683a9d2310bcf5467602b332596dff407a3071264b0e4bb2c",
+    "english": "Iranian Foreign Ministry in Iraq demands self-restraint over recent events\n\n-The Iranian Ministry of Foreign Affairs called on all parties in Iraq to exercise maximum self-restraint, in response to recent events witnessed in the country between the government and armed factions.",
+    "by": "n8n"
+  },
+  "w8220": {
+    "sourceHash": "79cd0b76d5877f5a0b329826c432c8ba70fab71ba75bd7073e363ae099165a7f",
+    "english": "Jordanian Finance Minister announces allocating 260 million dinars for salary increases within the 2027 budget\n\nJordanian Finance Minister Abdul Hakim Al-Shibli revealed the government's financial and economic directions for the next phase, aiming to reduce the public debt ratio to 80% of GDP by 2028, in parallel with increasing capital spending and maintaining social support and protection programs without imposing new taxes.",
+    "by": "n8n"
+  },
+  "w8215": {
+    "sourceHash": "dacf131851b6f049e9906874c238092c0f4fe73ee4e9d85404ba7c1f75d4d4db",
+    "english": "A rally of Hezbollah supporters and parties starts on Hamra Street in Beirut\n\nHezbollah supporters and a number of parties organized a rally on Hamra Street in the Lebanese capital, Beirut, near the Ministry of Tourism.",
     "by": "n8n"
   },
   "2026-12-27-4nq4v2-pimdey-568": {
@@ -1007,21 +1037,6 @@
   "2026-12-26-u3d9i1-1jdzoiv-254": {
     "sourceHash": "0c0f920d12be7a7929e0c679f7e9ac3d243ff80e30e9cdefad3c7789659e5b36",
     "english": "LSE graduate raises Palestinian flag at graduation ceremony\n\nThe graduate raised the Palestinian flag and wore a keffiyeh during the ceremony in which she received her degree, dedicating her graduation to Palestine. She responded with the phrase \"Free Palestine\" after being verbally attacked by an attendee.",
-    "by": "n8n"
-  },
-  "w7955": {
-    "sourceHash": "109e98df89a65c81d05ae3a23961d6fb002f5c62cb5a3d0b7de491560f0866e6",
-    "english": "Protesters hold solidarity march with Palestine in Auckland, New Zealand\n\nDemonstrators organized a sit‑in at Te Komiti Tanga Square in Auckland, followed by a march on Queen Street, marking the 168th consecutive week, demanding an end to what they described as the genocide being carried out by Israel in the Gaza Strip.",
-    "by": "n8n"
-  },
-  "w7953": {
-    "sourceHash": "08c9e66930e838e347b175f8cdd02f84d8abe641bed6d2d8fdd90e155b88b5ce",
-    "english": "Clashes erupt between Lebanese security forces and Hezbollah supporters near the government palace in Beirut\n\nThe skirmishes took place in the Lebanese capital Beirut between elements of the security forces and Hezbollah supporters in the area surrounding the government palace.",
-    "by": "n8n"
-  },
-  "w7958": {
-    "sourceHash": "82a061f1ecc0f332ce113b8b2ed8adf6e62887db9742b24d7bc20f7921fa62ec",
-    "english": "Reports say a Hezbollah military leader was martyred in an airstrike in Lebanon",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
