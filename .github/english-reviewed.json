@@ -299,9 +299,19 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
+  "2026-12-27-wpe0hn-1ds93tj-42": {
+    "sourceHash": "4d43dbd65dfa0350cc8765bd2472bc1a9ddc5d00d6dcdbbc75c0548492890956",
+    "english": "Families displaced from targeted area in Beirut's southern suburb",
+    "by": "n8n"
+  },
   "2026-12-27-jpemkh-fyslxv-142": {
     "sourceHash": "d7e20a8beca64914f68b76d54894e2544f1d5c9eb4be60d90d3b1bf68c45ddc2",
     "english": "Car park under several buildings in Lebanon hit with bunker‑busting bombs\n\nLebanese media reports said a car park located beneath several buildings was struck by air raids using bunker‑busting bombs.",
+    "by": "n8n"
+  },
+  "w9030": {
+    "sourceHash": "7c21ed90e2e8fdebe2ca5fd93e5cf719d64395042143c9b146e78ae690628d23",
+    "english": "Israeli army announces assassination operation in Beirut's southern suburb\n\nThe Israeli army said it carried out an assassination it described as \"very large\" in the southern suburb of Lebanon's capital Beirut.",
     "by": "n8n"
   },
   "2026-12-27-34ktut-1o47g9f-176": {
@@ -309,9 +319,39 @@
     "english": "Israeli army raids target area around Al‑Nasr buildings in the Madi district of south Beirut\n\nPreliminary reports indicate the raids may have been an assassination operation.",
     "by": "n8n"
   },
+  "w9048": {
+    "sourceHash": "d0a6560a28634392bd6fce74abebd3467ec9da7ffe854d930bf2b8449ea28fde",
+    "english": "Israeli military official denies Israeli army airstrike in Beirut",
+    "by": "n8n"
+  },
+  "w9039": {
+    "sourceHash": "6d34536f96c929cf17d2dd583b8473660947e2ac19b8f48b8d3db230f0927101",
+    "english": "Israeli warplane flies low over Beirut and its southern suburb",
+    "by": "n8n"
+  },
   "2026-12-27-1ngr58-eri6ug-53": {
     "sourceHash": "730dd09fa3a51641892ddc2051b7294ac490b0383076d15798967957a0351f6e",
     "english": "Yemeni government forces sites in Taiz province hit\n\nField reports said headquarters belonging to Yemeni government forces in Taiz province were struck by a missile strike.",
+    "by": "n8n"
+  },
+  "w9022": {
+    "sourceHash": "db51cd9d1b549c4072f6d77fc99360b946670b7dc33236e7640c44762d14a7af",
+    "english": "Several Palestinians martyred, others injured in initial toll from bombing in Iraq",
+    "by": "n8n"
+  },
+  "w9019": {
+    "sourceHash": "75fb1f6c97c5cf5cb4169cdb8b2afc519740cc0fd1e1c53dd9811d3e4617f2ec",
+    "english": "Jordan condemns attack on military patrol in Chad",
+    "by": "n8n"
+  },
+  "w9012": {
+    "sourceHash": "2e542b500a5a4436921676cccb73cacaad55e1cfb2a9a5e17a979c976eecf4e2",
+    "english": "Air traffic halted at Beirut International Airport\n\nReports said aviation operations at the airport stopped without explanation.",
+    "by": "n8n"
+  },
+  "w9014": {
+    "sourceHash": "a02c2305a66c6027028f832596f0ab22b6a202d41d185aeaf1c9e302a5d85607",
+    "english": "Ethiopian Airlines plane circles off Lebanese coast\n\nReports said Ethiopian Airlines flight ET406 was being tracked as the aircraft performed circular maneuvers over the sea off Lebanon's coast.",
     "by": "n8n"
   },
   "2026-12-27-w6l3yu-1mln8ee-94": {
@@ -972,16 +1012,6 @@
   "w8777": {
     "sourceHash": "f064af6843fda79b495e626b5baa5ead1b469be7def16ed7b67ff7b5076bd8d2",
     "english": "Low pressure system to affect Palestine from Monday morning\n\nMeteorologist Lyth Al-Alami reported that the low will affect the territory in two phases, with the first phase beginning Monday morning bringing heavy thunderstorm rain to northern Palestine and the north and central West Bank. The rain area is expected to expand on Monday night to include the southern West Bank and Gaza Strip, before the system gradually weakens by Wednesday night.",
-    "by": "n8n"
-  },
-  "w8778": {
-    "sourceHash": "a663b088d8e50b4034f94915828321b4f5072def6010ffd55ab51da013415443",
-    "english": "Sudanese defence minister denies any ground or drone attacks on Ethiopia\n\nThe Sudanese defence minister affirmed his country's right to defend its territory while denying that any offensive operations, ground or drone, have been carried out against Ethiopia.",
-    "by": "n8n"
-  },
-  "2026-12-27-1jq7n1q-1ein7fu-57": {
-    "sourceHash": "dc44d46fa6700ab71e1266b83b5283abfd7f074beb5ae20bde2dcae8a1131cfd",
-    "english": "Gunfire erupts near the government palace in Beirut, Lebanon",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
