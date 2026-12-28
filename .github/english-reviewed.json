@@ -339,6 +339,46 @@
     "english": "U.S. military air activity increases over Florida and around Cuba\n\nThe area is seeing intensive air movements involving more than 10 aircraft refueling, two P‑8A surveillance planes, and an MQ‑4C drone.",
     "by": "n8n"
   },
+  "2026-12-28-iohm3t-1gjzo11-419": {
+    "sourceHash": "5a30d1da045522197159dc2b306c6937a8faa9bcef88386562665935cb2e23d2",
+    "english": "Murder of the commander of Yemen's Fourth Military Region as fighting expands\n\nReports said the commander of Yemen's Fourth Military Region was killed, amid escalating ground clashes around the city of Taiz and spreading to Lahj Governorate. The area is seeing an increase in reciprocal attacks between the Houthi group and the Saudi-led coalition, amid rising waves of displacement and worsening humanitarian pressure on residents in the combat zones.",
+    "by": "n8n"
+  },
+  "w10071": {
+    "sourceHash": "763ab67a884d5da3ee23ffbd52ea0968c9ae2aea0cb1c770aa75cd0eb2daf13b",
+    "english": "Russian president tells Finnish counterpart Russian missile breach was accidental\n\nPresident Vladimir Putin informed Finnish President Alexander Stubb that the penetration of an X-101 missile into Finnish airspace on Dec. 23 was unintentional and the result of a technical malfunction, confirming that Russia will conduct an investigation into the incident to prevent a recurrence.",
+    "by": "n8n"
+  },
+  "w10068": {
+    "sourceHash": "18204ee87a6de8f23e04303bc1ee220907585cd99a2d8ec031ec6684eb876163",
+    "english": "Algerian president says plot to target Sonatrach in Niger foiled\n\nPresident Abdelmadjid Tebboune announced the foiling of a scheme that targeted Algerian investments in Niger, specifically the kidnapping of Sonatrach staff working at the Kafra field. In a speech delivered before the two chambers of the Algerian parliament, Tebboune directly accused the United Arab Emirates of financing the parties and bringing mercenaries to the Sahel region, warning of intelligence activity in the area.",
+    "by": "n8n"
+  },
+  "w10063": {
+    "sourceHash": "f828310ffccbadbfefb69e36c2d720ea1df22c191f75cf700e25b69df915c667",
+    "english": "Palestinian presidency accuses Gadi Eisenkot government of continuing Netanyahu's escalation and settlement policy\n\nThe Palestinian presidency charged Israeli Prime Minister Gadi Eisenkot's government with persisting in the approach of his predecessor Benjamin Netanyahu, saying it is further entrenching settlement, escalation and attack policies. The presidency noted that the accusations come amid ongoing violations of the Gaza ceasefire agreement and an intensification of arrest campaigns in the West Bank.",
+    "by": "n8n"
+  },
+  "w10064": {
+    "sourceHash": "d40b56f7f2a55086911ea19e70c044e4d150f28f55e212d3e34e1f6ca6212dbc",
+    "english": "US carries out air strikes on military facilities in Havana\n\nReports said the United States conducted air strikes on Monday targeting military facilities in Havana, with President Donald Trump claiming the strike was successful and destroyed a military installation and a shipyard that had been used to manufacture and test armed drones. Cuba responded by cutting diplomatic ties with Washington and calling for emergency sessions of the UN Security Council and General Assembly, while political circles in the United States see congressional moves to curb the president’s military authority.",
+    "by": "n8n"
+  },
+  "w10055": {
+    "sourceHash": "809f60cc11ac030aac3d94adad1dd3624a88f71cee1dbea3c159d37676ea3391",
+    "english": "Trump says US army carried out a precise strike against Cuba\n\nReports said the strike hit a military facility in Havana, coming amid rising tensions between Washington and Havana after a year‑long pressure campaign by the Trump administration, and was described as the most dramatic escalation between the two sides in decades.",
+    "by": "n8n"
+  },
+  "w10017": {
+    "sourceHash": "09357618d41b421b8c4c7f7cf32dc0e4a2dd6c347998d0183427d24d30c6977d",
+    "english": "Trump says attack on Cuba was very popular in the United States, especially among the Latino community",
+    "by": "n8n"
+  },
+  "w10020": {
+    "sourceHash": "85e92523c1c5f1c909a4f76c62e44a4bc1ad89cd29a912a668b747cb9c4eb08c",
+    "english": "Debate revives over Trump’s military authority after US strikes on Cuba\n\nThe US strikes on Cuba sparked broad political debate about President Donald Trump’s military powers and the role of Congress in overseeing them, while discussions resurfaced about previous proposals for Cuban leaders to seek refuge in Turkey.",
+    "by": "n8n"
+  },
   "2026-12-28-1qdhvs6-1n0z7zc-191": {
     "sourceHash": "498a3c9598fa02a905d5387e9a57c668e923eae99a2386ab4662f88543ff88d7",
     "english": "Syria sends message to Israel expressing readiness for formal talks\n\nReports say Syria told Israel it is ready to hold formal talks, noting that an immediate peace cannot be achieved but a security agreement may be possible.",
@@ -932,21 +972,6 @@
   "2026-12-28-yi5x7k-15sat8c-146": {
     "sourceHash": "2959e7db89f295431a99326bb1a2b951ff6d571f509d56f3d9ad60f4cd6c4051",
     "english": "Trump threatens Iran with a swift and decisive response\nUS President Donald Trump said his country is merely staying in Iran, warning that if it is not clean, the matter will be ended very quickly.",
-    "by": "n8n"
-  },
-  "2026-12-28-d2xlqr-8pym2t-321": {
-    "sourceHash": "a6ee494ba66986c0fe308ddf13c7fa2e9ce62e98656dfa29746ad1900ffd45a9",
-    "english": "Main electrical generator at Al-Aqsa Martyrs Hospital in the Gaza Strip goes out of service\n\nThe Director General of the Palestinian Ministry of Health in the Gaza Strip reported that the main electrical generator at Al-Aqsa Martyrs Hospital has gone out of service, noting that Israeli forces are closing the lifelines and choking supplies to the hospital.",
-    "by": "n8n"
-  },
-  "2026-12-28-qrpi5v-n7la5j-289": {
-    "sourceHash": "1a5b3891915b1586f46c4f0cc2185df63484ca9b077022809939d66d42453817",
-    "english": "Putin expresses regret over Russian missile violating Finnish airspace\n\nRussian President Vladimir Putin, in a phone call with Finnish President Alexander Stubb, expressed regret over a Russian missile violating Finnish airspace, describing the incident as unintentional and caused by a technical malfunction, the Kremlin announced. Putin acknowledged Russia's responsibility for the incident and its gravity.",
-    "by": "n8n"
-  },
-  "2026-12-28-1oko0dy-sj79c0-270": {
-    "sourceHash": "12453e1e768a0fa35e185758988e5ce7f0d3e56baf49493fcf7e3523b2e9d536",
-    "english": "Finnish President Alexander Stubb and Russian President Vladimir Putin hold phone talks on cruise missile\n\nThe Finnish President's office reported that President Alexander Stubb discussed by phone with Russian President Vladimir Putin on Monday the incident involving a Russian cruise missile breaching Finnish airspace and being shot down by the Finnish air force on December 23.",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
