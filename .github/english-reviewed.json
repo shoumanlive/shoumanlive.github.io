@@ -364,11 +364,6 @@
     "english": "U.S. Representative Rashida Tlaib calls American attack on Cuba a war crime\n\nRepresentative Rashida Tlaib urged an immediate halt to the military strike, stating in a post that Cuba does not pose a threat to the United States and describing the attack as an unjustified act of war. The remarks came as reports indicated that the UN Security Council will hold an emergency meeting on Tuesday to discuss the U.S. strikes on Cuba.",
     "by": "n8n"
   },
-  "w10211": {
-    "sourceHash": "f51251d1c4e19e5ba34b541de70ffb437f4519f9a43735ca09a0c35019524db4",
-    "english": "U.S. official demands evidence of Cuba’s alleged advanced drone production\n\nThe official said any claims that Cuba can mass‑produce sophisticated unmanned aerial vehicles capable of reaching the United States must be backed by evidence presented to the relevant members of Congress.",
-    "by": "n8n"
-  },
   "w10212": {
     "sourceHash": "4403cdb390bd4687a0127f7cb6c6f11f57e6291a9ccc11b81211712e9c22a523",
     "english": "Senator Bill Cassidy urges Congress to block funding for any military action against Cuba\n\nRepublican Senator Bill Cassidy said there is no reliable evidence that Cuba is planning an imminent attack on U.S. interests, emphasizing the need to prevent funding of any additional military operations unless the administration provides new justification.",
@@ -377,6 +372,16 @@
   "w10213": {
     "sourceHash": "0978a7c92a33433152b0f03a4c328fbeca3d3bfd6a3799ca76bdf4cc9cbbe289",
     "english": "Caribbean airline suspends flights between Havana and Trinidad and Tobago after U.S. strikes on Cuba",
+    "by": "n8n"
+  },
+  "w10208": {
+    "sourceHash": "25fdfbc450879cae115fcde5dc362f8d266e862695bd62d7a91af74db4fbf034",
+    "english": "Rescue of Egyptian vulture in the Negev desert after its health deteriorated\n\nYedioth Ahronoth reported that wildlife protection teams in Israel transferred an Egyptian vulture (karkal) to a specialized hospital at the Ramot Gan Safari Park, after it was found in the town of Midrashit Ben Gurion in the Negev desert suffering from severe weight loss, dehydration and anemia. The Nature and Parks Authority of Israel said the decision to intervene came after repeated sightings of the bird and its unusual behavior, raising concerns about its health.",
+    "by": "n8n"
+  },
+  "w10203": {
+    "sourceHash": "a7a849ed8d042ab89920218ad4f39f3e03866498bf30174df17625f3a7ffb5df",
+    "english": "UN: Violence by settlers in the occupied West Bank reaches its highest level in two decades\n\nThe United Nations Office for the Coordination of Humanitarian Affairs (OCHA) documented more than 2,650 settler attacks during 2026, leading to the displacement of about 3,000 Palestinians, an increase of 79% compared with 2025. The office said Israeli authorities demolished or forced the demolition of more than 1,600 Palestinian structures, displacing 2,200 people, and that 15 Palestinian communities were completely displaced this year.",
     "by": "n8n"
   },
   "2026-12-28-dzhoiz-luo0n9-181": {
@@ -972,41 +977,6 @@
   "w10003": {
     "sourceHash": "1da899b6c444b15419bd4216fb17af790f3e65a1eb67841a19086e7e736dc40b",
     "english": "Chinese EBS raises gas output at Iraq's East Baghdad field to 50 million cubic feet after second expansion",
-    "by": "n8n"
-  },
-  "2026-12-28-1f0t06g-17it2rk-59": {
-    "sourceHash": "98cd815bf637c1bfee10dd4fc1bc6700b5f60fef03cdc0f379dbd562152ac0da",
-    "english": "British navy says ship targeted off Omani coast\n\nThe British Maritime Trade Operations Authority said it received a report of a ship being targeted in the area off the coast of the Sultanate of Oman.",
-    "by": "n8n"
-  },
-  "2026-12-28-tnq1jk-1362rwc-230": {
-    "sourceHash": "04e1a3092e3308c59f327585c6594e0e4a80638ed82b0cf6a1a27f5188aa16cc",
-    "english": "Democratic senators plan war powers hearings\n\nSenator Tim Kaine, a Democrat from Virginia, said his party will hold hearings on the cost of U.S. military operations in Cuba, Venezuela, Iran and the Caribbean, and will call for votes on war‑powers measures aimed at halting them.",
-    "by": "n8n"
-  },
-  "2026-12-28-beo6ag-1dmkv1w-260": {
-    "sourceHash": "8196523c607bf874e9c82479264ee29a1037934b5a381b8539aee6f56e048ff3",
-    "english": "US chargé d'affaires in Cuba stays in Mariel with Trump\n\nReports say Mike Hammer, the US chargé d'affaires in Cuba, has been staying in Mariel with President Donald Trump for several days, while all US embassy staff in Havana are safe in secure locations, and American citizens remain under orders to stay in shelters.",
-    "by": "n8n"
-  },
-  "2026-12-28-79ctz4-1nea5zw-245": {
-    "sourceHash": "446ba7bbf004df89ffb933c8e9eb558854597fa5403f2335cceac993ab511945",
-    "english": "Senator Chris Coons doubts Cuban drone threat claim\n\nThe Democratic senator said the images released so far show very primitive systems with no clear capability to strike U.S. territory.",
-    "by": "n8n"
-  },
-  "w9995": {
-    "sourceHash": "ba360bcf2898368b4205a6986f86685ac04b670ff1e4b277cfaea5b2e275716c",
-    "english": "KC-46 Pegasus tanker arrives at Al‑Dahn Air Base in Qatar",
-    "by": "n8n"
-  },
-  "w9990": {
-    "sourceHash": "f1640b89ccf6a762031bd584bac70d46555d655dcc9de6d62c93adbe822b1f51",
-    "english": "Israeli army investigates tunnel under West Bank home\n\nThe Israeli army said it is investigating underground digging beneath a Palestinian house in a village in the Manasseh area of the occupied West Bank, noting that it believes the site has existed for decades and there is no information indicating plans to continue digging or use it for an immediate security threat. It added that suspected technological equipment and ammunition found at the site will be transferred to security forces for examination.",
-    "by": "n8n"
-  },
-  "w9984": {
-    "sourceHash": "7ba39dd4c4e21ee7a5cf5cd1882383ecbaf2088301cc96d11200b7869bb31636",
-    "english": "Iraqi government denies directive to remove martyr photos\n\nSpokesperson Haider al‑Aboudi for the Iraqi government and the Popular Mobilisation Forces said on Monday that reports of a directive from Prime Minister Ali Fadel al‑Zaydi to take down martyr photos displayed in streets and public squares are unfounded, adding that spreading such rumors aims to disrupt government reform efforts.",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
