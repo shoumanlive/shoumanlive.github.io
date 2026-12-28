@@ -339,6 +339,11 @@
     "english": "Israeli foreign minister Yair Lapid issues diplomatic guidelines limiting public contact with extremist parties abroad\n\nReports say the new directives for Israel's diplomatic missions nullify relationships established by former ministers with far‑right parties in Europe such as France's National Rally and Spain's Vox, and impose strict rules restricting official communication to governments, official bodies and opposition leaders.",
     "by": "n8n"
   },
+  "w9929": {
+    "sourceHash": "f4bada5f384dc9cee73042daed11f2e7a4b2bede960ab684eea8015bec424c2b",
+    "english": "International positions split over US strikes in Cuba\n\nColombia and Argentina announced their support for the US strikes in Cuba, while Cuba, Russia, China, Iran, France, Brazil, Mexico, South Africa, Turkey, Spain, Vietnam and Belgium opposed them. Britain, Canada, Poland, Italy, Germany, Switzerland and Ukraine took a stance ranging from neutral to concerned, and the Israeli government issued no official position on the strikes.",
+    "by": "n8n"
+  },
   "2026-12-28-1455kbd-1j596s1-214": {
     "sourceHash": "93877a814cb6fffaf76d9e2264e4d2d5ad50de8d1562d7734748aa3266d828a5",
     "english": "Security warning in Poland over Russian air strike\n\nPoland's Security Council issued a warning to residents in parts of Lublin province following a Russian air strike on Ukraine, as the Polish air‑defence system was placed on heightened readiness.",
@@ -449,6 +454,16 @@
     "english": "Turkey closely follows developments in the situation and calls for resolving conflicts through dialogue and international law.\n\nTurkey's Foreign Ministry announced in a statement that it is following developments closely, stressing the need to settle existing conflicts through peaceful means, dialogue, and within the framework of the rules of international law.",
     "by": "n8n"
   },
+  "w9924": {
+    "sourceHash": "47fa60bd10202cc4d5e9c82e09ea981f0274ea50cf863d6648b9352836eefbbf",
+    "english": "Iraq begins to ease alert status for armed forces\nMajor General Saad Ma'n, head of Iraq's security media cell, announced the start of easing the alert status for the armed forces across all provinces.",
+    "by": "n8n"
+  },
+  "w9922": {
+    "sourceHash": "9b37c3cb7e16a45f3121355eaaa08b5e74ba13c2d7576e897d43c2bad41e01ef",
+    "english": "Putin denies Polish claims of Russian drone airspace violation\n\nThe Russian president said on Monday that the Polish authorities' allegations that a Russian drone aircraft violated Polish airspace do not match reality at all.",
+    "by": "n8n"
+  },
   "w9912": {
     "sourceHash": "a91ce4d1f04d20b19614abcaef248762cfddb06fbfaf1e8dd66d9b4ab0e92e48",
     "english": "US Federal Aviation Administration extends flight ban to Cuban airspace until Tuesday morning\n\nReports stated that the ban was extended until 9:00 AM on Tuesday.",
@@ -522,6 +537,16 @@
   "w9895": {
     "sourceHash": "f37966159ce0cca18c0b94410e98bc3449b147ec55e8893f075e16b1163f4af6",
     "english": "Putin says Russia will do its utmost to prevent the recurrence of incidents involving missiles falling in Finland",
+    "by": "n8n"
+  },
+  "x-2137541497763373162": {
+    "sourceHash": "aa47eb939f494511d7ca2e945d40280d898c6a2cd77374d86f7b001a64d0cd34",
+    "english": "Macron says US military action against Cuba violates international law\n\nFrench President Emmanuel Macron expressed his support for Cuba:\n\n\"The military action carried out by the United States against Cuba was carried out in violation of international law.\n\nWe regret this because experience shows that military intervention never brings the change that peoples alone cannot achieve.\n\nWe hope the United States will exercise restraint.\"",
+    "by": "n8n"
+  },
+  "w9886": {
+    "sourceHash": "b4bac5b6603b959cc2fa96ccb45f05375a04335254934773c10d4a16f9ceefc5",
+    "english": "US conducts limited air strikes on Cuban naval shipyard and drone program\n\nReports said US President Donald Trump described the strikes as limited, noting they targeted a maritime facility in the capital Havana, while Cuban President Miguel Díaz-Canel accused Washington of launching an unjustified attack, affirming that Havana will do everything in its power to prevent escalation.",
     "by": "n8n"
   },
   "x-2137545695443734574": {
@@ -927,26 +952,6 @@
   "w9647": {
     "sourceHash": "dead1efbbcffdfc9cf9aef5f55e87251971ba932a57d08fb90c39da582dc7a60",
     "english": "Southern Giants Forces take control of Al-Ithnain market in the Al-Rahida area, southeast of Yemen's Taiz governorate",
-    "by": "n8n"
-  },
-  "w9643": {
-    "sourceHash": "6342e8246d0d20b70b56866f05facc625db9c2824613f835410e5dee34dc9a38",
-    "english": "Settlers intercept a Palestinian farmer to prevent him from ploughing his land in the Al-Farsh area south of Yatta in Hebron Governorate.\n\nSettlers intercepted an agricultural tractor in the Al-Farsh area south of the city of Yatta in Hebron Governorate in the West Bank, in an attempt to prevent a Palestinian farmer from ploughing his land.",
-    "by": "n8n"
-  },
-  "w9645": {
-    "sourceHash": "a0aac6e318db02f7dbcee0e56c74c85eeb29e4cabbc0a145821381e9e1cd9c0e",
-    "english": "Israeli authorities demolish 30 Palestinian buildings and displace 60 people in the West Bank.\n\nThe Office for the Coordination of Humanitarian Affairs reported that the demolition and displacement operations took place in the West Bank between the 8th and 14th of this December.",
-    "by": "n8n"
-  },
-  "2026-12-28-1yxs7hq-1lm0w3s-92": {
-    "sourceHash": "e8cc714dffab8d2f29958624d0a96c239b9c50281bf835d85ae684b171a61d58",
-    "english": "US Federal Aviation Administration bans US airlines from flying over Cuba\n\nThis decision followed US airstrikes in Havana, which disrupted air travel on the island, which is suffering from a jet fuel shortage, while international airlines, including Lufthansa and American Airlines, announced the cancellation of their flights or avoidance of Cuban airspace.",
-    "by": "n8n"
-  },
-  "w9630": {
-    "sourceHash": "5d0982c9189b61746c7a497eedb73f2a1879a2a7b8ef6225026f718d6d9d1363",
-    "english": "Former US Representative Nancy Mace criticizes strikes on Cuba\n\nOutgoing Republican Representative Nancy Mace of South Carolina called on US President Donald Trump's administration to clarify the military strikes targeting Cuba, demanding that the operation be subjected to congressional oversight and that clear answers be provided regarding it.",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
