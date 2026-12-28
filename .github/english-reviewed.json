@@ -309,6 +309,46 @@
     "english": "US President Donald Trump warns Cuba of stronger response if it launches offensive maneuvers against the United States",
     "by": "n8n"
   },
+  "w9237": {
+    "sourceHash": "6fe58b853a99a53190cba07225a662fe3d8929476078d5938660594a297da99d",
+    "english": "Arrest of 70 minors during protests by supporters of opposition leader Benjamin Netanyahu\n\nThe Israeli police announced the detention of these minors amid the latest wave of protests against Prime Minister Gadi Eisenkot's government, prompting authorities to broaden their response to unrest to include educational institutions as well as security forces.",
+    "by": "n8n"
+  },
+  "w9238": {
+    "sourceHash": "18a54187bf8a9fd20add2331574911868e8ce3372bfd9cecbccffd6893e6044a",
+    "english": "Jordanian court sentences dentist to prison for indecency offenses\n\nThe West Amman Criminal Court of First Instance issued a prison sentence for a dentist after convicting him of three indecency offenses. The case began when a child, accompanied by his mother, visited the dentist for treatment, before the relationship evolved into communication via social media apps and meetings outside the medical center.",
+    "by": "n8n"
+  },
+  "w9239": {
+    "sourceHash": "91baf957f8105d4e8e1f95db13e41797b3f950c9447bcd3aef6344cfd8ddc25c",
+    "english": "Israel continues preemptive strike policy in Gaza and Lebanon\n\nReports indicated that Israel's military movements in Gaza and Lebanon during the first days of Prime Minister Gadi Eisenkot's administration showed no signs of a shift in security doctrine, but rather reflected a continued approach based on preemptive strikes and preventing opponents from regaining their military capabilities.",
+    "by": "n8n"
+  },
+  "w9230": {
+    "sourceHash": "85f1caa90a1c6c2b8e8abd6017e76829f1e11c08cb0cc01d2e0bc91a37d654c5",
+    "english": "Security tensions rise in Bangladesh as former prime minister Sheikh Hasina nears return\n\nAnti-Hasina protesters moved toward the Petrapur land border crossing with India, amid the deployment of paramilitary forces in anticipation of possible unrest accompanying her expected return to the country. The movements occur against a backdrop of ongoing political divisions and volatile security conditions since her ouster from power.",
+    "by": "n8n"
+  },
+  "w9231": {
+    "sourceHash": "556dd07eb3f488daa1779b22deb771a6bc5950108b59d4f2582be8b26f42889d",
+    "english": "Gaza hospitals face risk of generator shutdown due to new weather low\n\nThe risk comes as the enclave endures harsh weather conditions, exacerbating the humanitarian and service crises affecting medical facilities in Gaza.",
+    "by": "n8n"
+  },
+  "w9233": {
+    "sourceHash": "8fb0cc492c782e20b49f32f374f81aa8d1581e2751e0ff445c861f31fbf516b9",
+    "english": "Three oil tankers catch fire east of the Strait of Hormuz as US message to Iran is revealed\n\nReports said fires broke out on three oil tankers east of the Strait of Hormuz, coinciding with the disclosure of a US message urging Iranian authorities to engage in direct talks.",
+    "by": "n8n"
+  },
+  "w9234": {
+    "sourceHash": "861bc575ffb6e689f98d6f9482e4bc48c0021df83cb0ed3337e6ea6fe51ead6e",
+    "english": "Former Israeli communications minister Shlomo Karai accuses Minister Golan of ordering police to suppress protesters\n\nFormer Israeli communications minister Shlomo Karai said Minister Golan instructed police units to move into protesting crowds and use water cannons and sound bombs against them.",
+    "by": "n8n"
+  },
+  "w9235": {
+    "sourceHash": "f4c0bd4be20e2490594fbde5e11e8dab39ff0b5461eda04700a6b506ef5468ca",
+    "english": "Border Authority announces departure of 36 travelers via Karameh Abu Salem crossing\n\nThe Border Authority announced that 36 travelers left today, Monday 28 December 2026, including 18 patients and 18 companions.",
+    "by": "n8n"
+  },
   "2026-12-28-zdu8mg-lwjuv2-1328": {
     "sourceHash": "0795208097bb53dc02fd888f26c3951bd66d2ef418ecdbdc04d704b21709cbb5",
     "english": "Israeli army denies airstrikes on Beirut’s southern suburb\n\nThe Israeli army denied carrying out any attacks in the Beirut area during the night, after a large fire broke out in the southern suburb. Lebanese parliamentarian from Hezbollah, Ibrahim al-Mousawi, said the fire resulted from a friction that caused explosions in a facility storing highly flammable materials, confirming that no injuries occurred.",
@@ -414,11 +454,6 @@
     "english": "Crossing movement status in Gaza Strip on Monday 28 December 2026\n\nThe Rafah land crossing and the Zikim and Kisevim crossings remain closed, while the Karameh Abu Salem crossing remains open.",
     "by": "n8n"
   },
-  "w9201": {
-    "sourceHash": "1157451287b7d36c21b04177bf96320909ced95296860158693aa6a007a7f20f",
-    "english": "US military movements off Cuba as President Donald Trump weighs attack options\n\nThe moves come amid reports that the US administration is studying possible military options in the region.",
-    "by": "n8n"
-  },
   "w9195": {
     "sourceHash": "44a31ca2343d7f0e288afad65eb71025c71cee8b4fd2caf76f94ea3ce91814ae",
     "english": "Low pressure system hits Jordan on Monday\n\nOccasional heavy rain in northern areas",
@@ -459,16 +494,6 @@
     "english": "Fuel tanker explodes on South African highway\n\nA fuel‑laden tanker turned into a massive fireball after exploding on a major highway in Deirban, South Africa, prompting the road to be closed in both directions. Authorities urged drivers to stay away from the scene while emergency crews worked to contain the blaze and secure the area.",
     "by": "n8n"
   },
-  "w9183": {
-    "sourceHash": "3b317742ac300f2cb4ec92bdb8be1462e944dcdb8e8d879188dd2630eab7939b",
-    "english": "US lawmakers warn President Donald Trump against military intervention in Cuba\n\nDemocratic and Republican legislators in the US Congress warned that the United States could become involved in a new war as US military activity escalates near the island. The Caribbean group CARICOM offered to mediate between Washington and Havana to avoid confrontation.",
-    "by": "n8n"
-  },
-  "w9119": {
-    "sourceHash": "67ced564f90d9027b710c84c32572874526eaa1509b218bcc50a4298d57ee377",
-    "english": "President Donald Trump again threatens military action against Cuba\n\nThe threats come amid mediation efforts between the two countries and warnings from the US Congress about the repercussions of this stance.",
-    "by": "n8n"
-  },
   "w9186": {
     "sourceHash": "f6451d0382eecdcb85b0f9e76e17d7b18e4f9dcf4f76eca7e3dcae4428ebe7f8",
     "english": "US President Donald Trump refuses to sign bill regulating semiconductor exports\n\nLe Monde reported that US President Donald Trump decided not to sign the bill, a move known as a “veto‑by‑absence”, but he will allow it to become law on 2 January, as legislators in Congress plan to hold short sessions through the end of 2026.",
@@ -482,11 +507,6 @@
   "2026-12-28-e1w7l2-7quhzm-99": {
     "sourceHash": "23bcafabcd559a1ace15caa75a5bcc42f2b20732efc8a2158d961b2d7879f07e",
     "english": "Russian foreign minister Sergei Lavrov rejects agreement to a permanent ceasefire in Ukraine\n\nLavrov said Russia would not accept a permanent ceasefire of the type demanded by Ukrainian President Volodymyr Zelensky and his supporters, arguing that its purpose is to reorganise Ukrainian forces.",
-    "by": "n8n"
-  },
-  "w9139": {
-    "sourceHash": "2ca3840fd571cad31213d9dd56003a2baf0127607e4f2a2b9e5fdbf4de45df48",
-    "english": "US President Donald Trump comments on increased production of missiles and drones in Cuba",
     "by": "n8n"
   },
   "2026-12-28-223uar-1w93yyt-141": {
@@ -867,11 +887,6 @@
   "2026-12-27-dd3nbz-350mzf-35": {
     "sourceHash": "e34dc31d28caf74bbb061336d2189691c658f588e28d1c223a621c2c17c8c4d2",
     "english": "Israeli aircraft launch an air raid on the southern suburb of Beirut",
-    "by": "n8n"
-  },
-  "w8948": {
-    "sourceHash": "b57930b4ff28c93224e4a0e3becf2955e294c4cca574eb162b278a0ed5e901ff",
-    "english": "US President Donald Trump says he will ban financial transfers from migrants in the United States to Somalia\n\nThe announcement follows a decision earlier this month by the Trump administration ordering Somali refugees to leave U.S. territory by 15 February, under threat of arrest and deportation.",
     "by": "n8n"
   },
   "w8867": {
