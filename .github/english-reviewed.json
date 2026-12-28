@@ -299,9 +299,29 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
+  "2026-12-28-1j0qul6-426nle-206": {
+    "sourceHash": "dabd5fe331fc5223c6fa96e37aeaeae89186d5746abd6c1a35d835819aeeb1ee",
+    "english": "US Air Force refuelling aircraft fly in the United States\n\nReports indicated that US Air Force refuelling aircraft flew in the air, and they are likely supporting fighter jets in missions to counter drones, as part of precautionary measures in anticipation of a retaliatory strike from Cuba.",
+    "by": "n8n"
+  },
   "2026-12-28-1vx8tzx-1199lc7-213": {
     "sourceHash": "a825cbd4212e530fedd30f7608e8b0567dcaf6257e8183073022034f0d42550e",
     "english": "The United States warned Cuban officials before carrying out strikes against missile and drone facilities\n\n_A US official stated that Washington informed senior Cuban officials that the operation would be limited, though it remains unclear precisely who received the warning.",
+    "by": "n8n"
+  },
+  "w9466": {
+    "sourceHash": "d099090403049750da5bd36378514247febe03e5b1bd453fb113c94271c7c0c3",
+    "english": "Egypt launches its first hydraulic fracturing operation to restart shut-in oil wells in the Western Desert\n\nEgyptian Petroleum Minister Karim Badawi witnessed the launch of the operation at the \"GPO-1X\" well in the Abu Sennan area, in a step aimed at revitalizing wells whose production has stopped.",
+    "by": "n8n"
+  },
+  "w9465": {
+    "sourceHash": "f63769de36651bef6ad4fe579ffede28b1d736bc1ef2bb875e4fed5919b33723",
+    "english": "Political officials in Europe condemn US strikes in Cuba\n\nA number of European politicians condemned the US strikes in Cuba, as the leader of La France Insoumise in France Jean-Luc Mélenchon described them as unjustified military aggression, calling for international action to isolate US President Donald Trump. Spanish Podemos Member of the European Parliament Irene Montero also considered that the bombing represents a continuation of the policy of the US blockade, while the leader of Spain's United Left, Antonio Maíllo, described the strikes as a \"war crime\".\n\nFor his part, French Social Democratic Party Member of the European Parliament Raphaël Glucksmann criticized what he called Trump's \"gunboat diplomacy\", considering it a violation of international law, a position also adopted by Social Democratic Party spokesman in the German Parliament, Adis Ahmetović, who considered that the strikes constitute a breach of international law and a violation of sovereignty.",
+    "by": "n8n"
+  },
+  "w9449": {
+    "sourceHash": "a90796cf476ff6568766174e7f0b46ec193068b1c5b9124c3c4dda3ac3821fb1",
+    "english": "Thousands of Palestinians in the Gaza Strip continue to pay their loan installments despite the destruction of their homes and the loss of their shelter due to the war",
     "by": "n8n"
   },
   "w9470": {
@@ -364,11 +384,6 @@
     "english": "Families flee from the vicinity of a Cuban military base that was subjected to US strikes\n\nReports stated that a number of families have fled from the areas surrounding the military base in Cuba following strikes by the US army.",
     "by": "n8n"
   },
-  "2026-12-28-3v9k1d-1ee091-207": {
-    "sourceHash": "6899b7972972af79ff83f3e55f31acd81244e0a5557f30358ccce6ba85614415",
-    "english": "Two women were martyred and 24 people were injured as Yemeni armed forces targeted a power station in Hattin neighbourhood\n\nThe Yemeni armed forces announced that they targeted the fifth power station located near the sports promenade, Boulevard City and Dominad Park in Hattin neighbourhood, resulting in the martyrdom of two women and the injury of 24 other people, in addition to fires breaking out at the targeted station.",
-    "by": "n8n"
-  },
   "2026-12-28-2v2g4e-run7pi-102": {
     "sourceHash": "d27deaca384fd9455088bcefdb292f976f0552ffe69218fc4d62fcc2c82cfa45",
     "english": "Warplanes of the Saudi-led coalition launched 4 airstrikes targeting the communications network in Mount Darwa and the village of Maqwala in Sanhan district, south of Sanaa governorate in Yemen.",
@@ -387,11 +402,6 @@
   "2026-12-28-qwdl0k-1d3warq-204": {
     "sourceHash": "5d6fa01a1477da3adb6fe263b4e004e884e8f5c07d16767d5299c9dd281bb921",
     "english": "Ambulance and firefighting crews enter a military base in Cuba targeted by US strikes\n\nReports indicated that ambulances and firefighting teams rushed to the military base targeted by US strikes at dawn on Monday, as residents watched from the dark streets of Havana.",
-    "by": "n8n"
-  },
-  "2026-12-28-1gpc30f-10i8ywb-77": {
-    "sourceHash": "f058165945e460ef1c394823192ac89db7155a9237e71d109597f94ffa5d6137",
-    "english": "Two oil tankers suffer large explosions as a result of colliding with naval mines",
     "by": "n8n"
   },
   "2026-12-28-kstztr-oceizn-97": {
@@ -1012,16 +1022,6 @@
   "2026-12-28-1kczljf-d60vqr-155": {
     "sourceHash": "0905b6288af1e08af79719b73ecfa15c44a2483cb310053b7e6d4eaa80053ac0",
     "english": "Lebanese government source denies assassinations or injuries in Madi, Beirut\n\nThe source said the incident in Madi, the southern suburb of Beirut, was caused by a fire in a local factory that led to explosions, assuring there is nothing to worry about.",
-    "by": "n8n"
-  },
-  "w9131": {
-    "sourceHash": "a77953d39225212a1893ca7aa8372cf4189ad91afbd29d2021182b6f00af01b8",
-    "english": "Warplane flies over Baghdad",
-    "by": "n8n"
-  },
-  "w9123": {
-    "sourceHash": "385b2181e07136e95a59bef8710eb56d6e8ba212e1ed4dc8a3f5ddd758580853",
-    "english": "Israeli army: We are not aware of the attack",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
