@@ -334,6 +334,41 @@
     "english": "U.S. Energy Secretary says Trump takes decisive step on Cuba, Iran condemns threats\n\nThe U.S. Energy Secretary announced a decisive move by President Donald Trump toward Cuba, saying the step sends a clear message of zero tolerance for threats to U.S. security. Iranian Deputy Foreign Minister Kazem Gharibabadi called any military attack on Cuba a serious threat to international security, describing the U.S. actions as \"a law of the jungle.\"",
     "by": "n8n"
   },
+  "w10058": {
+    "sourceHash": "1a9cdd912c569f342d03e33aeb648822bcb4b4790e29ea24b88b2c28f0d5c88f",
+    "english": "Government report forecasts improvement in Egypt's economic indicators and lower inflation by 2027\n\nThe estimates are based on forecasts from international institutions that point to a recovery in the tourism sector and shipping in the Suez Canal, alongside a gradual improvement in overall economic performance.",
+    "by": "n8n"
+  },
+  "w10051": {
+    "sourceHash": "df227ca89a034426a61dd16b4e07204eb84992dd438ae668819c14b61caa65ac",
+    "english": "Over 100 Palestinians cross separation barrier west of Tarqumiyah crossing\n\nLocal reports in Israel said more than one hundred Palestinians crossed the separation barrier this morning in an area west of the Tarqumiyah crossing, noting that the crossing was made through gaps in the fence with assistance from locals. The reports added that a number of residents were able to detain some of the crossers before they reached gathering points, amid warnings that such incidents could recur in the area.",
+    "by": "n8n"
+  },
+  "w10046": {
+    "sourceHash": "92715ef9424d992f80d4c9443f2376c602fc21bf4d457211758a5204dfc2a288",
+    "english": "Cuban President Miguel Díaz-Canel says Cuba wants to maintain cooperative relations with the American people\n\nThe Cuban president affirmed that his country bears no hostility toward the American people, noting that American intellectuals who recently visited Cuba said they were treated with respect and friendliness, reflecting Cuba's sentiments toward the United States populace.",
+    "by": "n8n"
+  },
+  "w10047": {
+    "sourceHash": "5aadd8c3bca5483b3d7f9339e4d6b4734578d0527bc1af0bd87ff717cc751b50",
+    "english": "Cuban President Miguel Díaz-Canel says Cuba ready for constructive dialogue with US government\n\nPresident Miguel Díaz-Canel said his country is prepared to hold a constructive dialogue with the US government on the basis of equality and mutual respect for sovereignty, despite the difficult circumstances the country is facing.",
+    "by": "n8n"
+  },
+  "w10048": {
+    "sourceHash": "62302f52bedc59ced9ddc872f1a61a60b440427dc134cd1903fdf5c6d03f4009",
+    "english": "Heavy rain forecast for Gaza from dawn through Wednesday morning\n\nWeather observer Laith al-Alami reported that Gaza will experience the best chances of rainfall from dawn and Wednesday morning until the early afternoon, warning that water levels could rise in the most flood‑prone areas. The warning comes as the country is affected by a fast‑moving weather front that is expanding the rain‑fall area to include parts of the West Bank, southern Gaza and northern Negev.",
+    "by": "n8n"
+  },
+  "w10049": {
+    "sourceHash": "7c79eb1e7cec211879958857ff8ffd5975e55acc4788ff464a0b6a000d7e4a3b",
+    "english": "International reaction mixed to US strikes ordered by President Donald Trump against Cuba\n\nReports indicate a lack of consensus internationally in condemning the strikes, with Washington’s allies taking varied positions on the US actions against Cuba.",
+    "by": "n8n"
+  },
+  "w10050": {
+    "sourceHash": "5c6cee5f6854b420165213a2bc90b72a2c032a08a17ff534dd395ec2bfcbbab5",
+    "english": "Israeli forces demolish sole water tank in Arab Abu Farda village south of Qalqilya\n\nIsraeli forces entered the Palestinian village this morning with a bulldozer and demolished the water tank that serves residents, as part of measures targeting the infrastructure of Palestinian Bedouin communities, including the seizure of solar panels and destruction of water wells, aimed at forcing residents to leave and expanding settlements.",
+    "by": "n8n"
+  },
   "2026-12-28-1ikseg1-mw0gxh-169": {
     "sourceHash": "e9637461afd157416c19075fb7aa1870c0efeef7c9e4d2023d6489006cbf21e7",
     "english": "Falah Al-Fayyad says Iraq's oil cooperation with US firms is purely economic\nIn an interview with Iranian media, the head of the Popular Mobilization Forces said Iraq's cooperation with American oil companies is conducted in a purely economic framework and that the issue is not handled from a political perspective.",
@@ -912,26 +947,6 @@
   "w9816": {
     "sourceHash": "583ddb8c9077a2acd21a7bb5ac2808cde6ad269e8a6c6233760ecbe0a95d8079",
     "english": "A repost by former Moroccan Prime Minister Saadeddine Othmani stirs political controversy in Morocco over the normalization of relations\n\nA post published by the former secretary-general of the Justice and Development Party sparked widespread political and media attention in Morocco, coinciding with renewed criticism of normalization agreements by the party's current secretary-general, Abdelilah Benkirane.",
-    "by": "n8n"
-  },
-  "w9817": {
-    "sourceHash": "5ef769bc766824cc5599ad0c1c15fc2dc9a423056c75a12d6b673111504cf39a",
-    "english": "Widespread anger in the US Congress following the Trump administration's military strikes on Cuba\n\nUS President Donald Trump's decision to launch military strikes on Cuba has angered Democratic leaders and some Republicans in the United States, amid warnings against being dragged into a new war without congressional approval, and accusations that the administration is attempting to change the regime in Havana. Democratic lawmakers described the escalation as dangerous and illegal, while Republican members questioned the reasons that necessitated carrying out the strikes and the absence of a prior request for military authorization.",
-    "by": "n8n"
-  },
-  "w9819": {
-    "sourceHash": "dcce595735991fae95235859d1612967fad3239f5d987a6f0878efc87c9e39d5",
-    "english": "Lebanese President Joseph Aoun affirms that the state will not allow the capital Beirut to be turned into an arena for settling political scores\n\nLebanese President Joseph Aoun announced that he has given strict directives to the military and security agencies to protect citizens and ensure freedom of movement in the country, amid ongoing protest movements.",
-    "by": "n8n"
-  },
-  "w9814": {
-    "sourceHash": "26a59448f290574a0859c11a95444811d34c026665946b4f96b4c5718c680fd4",
-    "english": "A depression hits the Gaza Strip amid fears of displaced people's tents flooding\n\nA new weather depression is hitting the Gaza Strip, amid growing fears of displaced people's tents flooding and the exacerbation of their humanitarian suffering due to the cold and rain.",
-    "by": "n8n"
-  },
-  "2026-12-28-1kho5ay-i6zbba-58": {
-    "sourceHash": "03826a03747c365c9f67eb67f2cd1806edd3402a1b5872bbfefdf5e72560b050",
-    "english": "Trump says US is studying Iran's Kuh-e Sangi facility and potential strike\n\nUS President Donald Trump said the United States is looking into the Kuh-e Sangi facility in Iran, indicating the possibility of moving to strike it.",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
