@@ -309,6 +309,11 @@
     "english": "Sudanese army intensifies air raids on Rapid Support Forces in eastern Sudan\n\nThe Sudanese army stepped up its air strikes, targeting fortifications and positions of the Rapid Support Forces along the Qalabat border corridor in Al‑Qadarif state, while deploying additional troops to the border strip in anticipation of possible ground attacks. The army command appointed Lieutenant General Faisal Mukhtar Al‑Saer as commander of operations in the state.",
     "by": "n8n"
   },
+  "2026-12-28-1sr8hgl-cht0yh-79": {
+    "sourceHash": "7654f3744973d6fd7ac1f297cb757833a315d16aeba7c88d26654bf9e8d78293",
+    "english": "Three workers were martyred and eleven others were wounded in airstrikes in the city of Mocha in Yemen's Taiz Governorate\n\nThe bombardment resulted in the martyrdom of the three people and the injury of 11 others with varying wounds as a result of being targeted by airstrikes.",
+    "by": "n8n"
+  },
   "2026-12-28-1nxsazv-14ohsjp-315": {
     "sourceHash": "fbb5c438bce3ab8f3b99fc70380f942fe6675e9a0ca660c18c8120a52db44248",
     "english": "Palestinian woman martyred by Israeli army fire in Khan Younis\n\nIman Muhammad Al‑Ghandour was martyred after being shot by Israeli army forces in the city of Khan Younis in southern Gaza.",
@@ -332,6 +337,41 @@
   "w9943": {
     "sourceHash": "5ffcf6c3a6d9d5367c10db5c968857538b0648e786c8c04efce712f4986b4c59",
     "english": "Berlin justifies deportation of Syrian child and mother despite UN intervention, sparks calls for interior minister's resignation\n\nReports indicate that German authorities deported a four‑year‑old Syrian girl and her mother to Damascus, placing them on a flight to the Syrian capital, ignoring a request made by their lawyer to the UN Committee on the Rights of the Child to halt the action. The move triggered a wave of demands for the German interior minister to resign.",
+    "by": "n8n"
+  },
+  "w9946": {
+    "sourceHash": "d17304767d11a9d0a726b3e334274d2c1a38ebc07df4f5b35b7547f57a4dc932",
+    "english": "Trump justifies US strikes on Cuba as a place of killing and torture\n\nUS President Donald Trump said that the Cuban weapons program targeted by the US military's precision strikes poses a direct threat to the homeland, stressing that the danger was neither distant nor theoretical.",
+    "by": "n8n"
+  },
+  "w9932": {
+    "sourceHash": "e2e3d601f1d878b61c065063353b674f1c83aa5bb0c1789b795dd19c00285c30",
+    "english": "Russia and China request an urgent UN Security Council meeting regarding the US strikes on Cuba\n\nRussia and China requested an emergency meeting of the United Nations Security Council over the recent US strikes targeting Cuba, according to an announcement by Russia's UN mission.",
+    "by": "n8n"
+  },
+  "w9935": {
+    "sourceHash": "446ba7bbf004df89ffb933c8e9eb558854597fa5403f2335cceac993ab511945",
+    "english": "US Senator Chris Coons questioned the claims of US President Donald Trump's administration regarding a threat from Cuban drones\n\nThe Democratic senator said that the images published so far show very primitive systems without a clear capability to strike US territory.",
+    "by": "n8n"
+  },
+  "w9936": {
+    "sourceHash": "7f55aaa98712762931f923ad874dbd7c87ac16122b40f1cb37956a7784090f5c",
+    "english": "Cuba denies holding any talks with the United States regarding the strikes\n\nCuba's Ambassador to the United Nations Ernesto Soberón Guzmán affirmed that Havana did not hold any talks with the US government before, during, or after the strikes.",
+    "by": "n8n"
+  },
+  "w9937": {
+    "sourceHash": "544cece241a58ec150abcfcd822de9e8b95bd47f096c346322a48917ce4493d6",
+    "english": "Suspension of public services at the Spanish embassy and consulate in Havana following the US strikes\n\n_The Spanish embassy in Cuba announced the temporary suspension of all public services and the cancellation of scheduled appointments until further notice, without specifying a date for resuming work.",
+    "by": "n8n"
+  },
+  "w9938": {
+    "sourceHash": "e20d0a9a826eb89edf0b25f779c9aff6e00f0b96af0e409b3b71be437f14580c",
+    "english": "The African Union Commission condemned the US military strikes targeting Cuba",
+    "by": "n8n"
+  },
+  "w9939": {
+    "sourceHash": "50805defafaa7194ba6ce4b34de5bf6b52fc58a567c1e8e07f7ceaf5210eae2b",
+    "english": "The United States urges Iraq to dismantle Iran-linked factions within the Popular Mobilization Forces\n\nA US State Department spokesperson said in statements reported by Kurdistan 24 network that Washington is demanding Baghdad disarm and dismantle those factions.",
     "by": "n8n"
   },
   "w9931": {
@@ -942,21 +982,6 @@
   "w9594": {
     "sourceHash": "39c64a38ef08b54f4091d395400cc2d5822130ad2e164e670133d87b29aa4d7f",
     "english": "Surge in West Bank arrests by 330% and scabies outbreak among prisoners in Israeli jails\n\nThe Palestine Center for Prisoners Studies confirmed that the Israeli government headed by Gadi Eisenkot has escalated the rate of arrests this current month by over 330% compared to last month, while the Prisoners Media Office reported a dangerous spread of scabies among Palestinian detainees.",
-    "by": "n8n"
-  },
-  "2026-12-28-11mn09u-1dsmzoi-284": {
-    "sourceHash": "0a1842e1eafffbd5d5a3728abf7e2f91ab821f3561b6d482dfce9c5d60fc998a",
-    "english": "Hundreds of protesters arrested in Israel amid demonstrations against the Eisenkot government\nPolice data submitted to the Knesset showed that 255 people were arrested and only one indictment was filed during three weeks of violent protests against the government of Israeli Prime Minister Gadi Eisenkot, which resulted in 149 police officers and 193 civilians being injured.",
-    "by": "n8n"
-  },
-  "w9579": {
-    "sourceHash": "45f7280c560298a2f837a46e18c821d7b84db959f949156b45cb5a9d21f8c986",
-    "english": "The US State Department warns US citizens in Cuba to shelter in place and avoid public appearances due to escalating tensions and an unstable security environment, and calls on those in need of emergency assistance to contact the US embassy in Havana.",
-    "by": "n8n"
-  },
-  "w9592": {
-    "sourceHash": "2a471ebe5bb2b9e2db1dad355e1e8c3178cfe64b2772215e1798ca2b9d29432d",
-    "english": "Press conference by the Cuban foreign minister shortly",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
