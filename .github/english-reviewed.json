@@ -299,9 +299,49 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
+  "2026-12-28-1517c2y-q2sa4g-164": {
+    "sourceHash": "a8bb65d8bba77688544b38aab4d93dd78e366df79ed57a8467e48ded6541538b",
+    "english": "Cuban President Miguel Diaz-Canel joins protest outside US embassy in Havana\n\nThe participation was a condemnation of the US strikes that targeted the Cuban capital.",
+    "by": "n8n"
+  },
+  "x-2137603741691805913": {
+    "sourceHash": "b8c10b7cd52645d66fd871262dbb61d9bd4202f8ed9ba776099a93c5f7f16a1b",
+    "english": "Knesset appoints Ben-Gvir as chair of child rights committee\n\nBen-Gvir, a member of the Knesset for Israel, was appointed chair of the Child Rights Committee.\n\nIn the previous government, he was minister of national security.\n\nBen-Gvir commented on the appointment, saying: \"In my chairmanship of the committee, I will work to achieve justice, give voice to children, and fight for the rights of every boy and girl in the State of Israel\".\n\nBen-Gvir had previously distributed medals shaped like pistols and gallows pins in Israeli schools, and participated in the war that led to the martyrdom of 21,000 Palestinian children in the Gaza Strip.",
+    "by": "n8n"
+  },
+  "x-2137620358253486491": {
+    "sourceHash": "fb3c3e9e687936c827f8ed2ae696343aea48882194619885dead4b1efe0c3d89",
+    "english": "Israeli chief of staff Iyal Zamer announces new army arm called 'Robotics, Autonomy and Depth'\n\nIsraeli chief of staff Iyal Zamer announced the creation of a new army branch called the 'Robotics, Autonomy and Depth' arm, which will operate alongside land, air and sea branches and will integrate self‑operating systems based on artificial intelligence on the battlefield.\n\nAccording to the army, the goal by the end of 2028 is to acquire one million unmanned aircraft, about 10,000 ground robots, and about 1,000 autonomous maritime units.\n\nThe Israeli army plans to establish an independent robotic unit in each military division, capable of carrying out occupation and retention of territory, operating deep in enemy territory, with the aim of reducing risks to Israeli soldiers' lives.",
+    "by": "n8n"
+  },
+  "x-2137654450630406644": {
+    "sourceHash": "a830d7b65a8112e3615abc9d998d4895c77824adcb364553ebaaf4599f61590f",
+    "english": "Cuba severs diplomatic ties with US after American attack on Havana\n\nIn response to the US attack on the Cuban capital Havana, Cuba cut its diplomatic relations with America and organized protest demonstrations led by the president in military uniform.\n\nTrump threatens Mexico.",
+    "by": "n8n"
+  },
+  "w10164": {
+    "sourceHash": "afeb7f4df222c49ffe5a57901c6efc5fd860f1c37a61ab6ff8c828d65c05d164",
+    "english": "Coordinating framework discusses priorities for the next phase and challenges facing the country politically, security-wise and economically",
+    "by": "n8n"
+  },
+  "w10165": {
+    "sourceHash": "375d80db6bcdff95bbc4eb57573fac0fe0dd2bb6956b1df4db501f5459043551",
+    "english": "Democratic lawmakers in Congress threaten to limit President Trump's war powers after the strikes on Cuba\n\nDemocratic legislators condemned the US air strikes that targeted weapons stockpiles in Cuba, warning they would withhold funding for military operations and pass resolutions to halt them once they assume control of Congress next week. While President Donald Trump said he had notified Congress before the raids, Democratic leaders accused him of not consulting them, whereas the US State Department said Secretary of State Marco Rubio had contacted Congress before the operation. Trump acknowledged in a press conference that there were no indications of an imminent Cuban attack, noting that the targeted weapons had been completely destroyed.",
+    "by": "n8n"
+  },
   "w9905": {
     "sourceHash": "0f50fed1efd1697dd3a7871d8575503d2d01e75efebc92808f9a707f7e3470bd",
     "english": "Iraqi representative to the Arab Parliament condemns Houthi attacks against Saudi Arabia\n\nToday in Iraq, from the standpoint of national and Arab responsibility, we declare our explicit and clear position, condemning in the strongest terms the repeated Houthi attacks against the Kingdom of Saudi Arabia\n\nTargeting safe Saudi cities is a cowardly and aggressive act\n\nThe Kingdom of Saudi Arabia has never been a belligerent state; it has been and remains a state of peace\n\nWe wonder what the Houthis have offered to Yemen. They overthrew legitimacy, destroyed the state, displaced millions, starved the Yemeni people, and turned Yemen into a platform to threaten its Arab neighbors in service of a foreign project that wishes neither good nor stability for Yemen or the region.\n\nWe declare our full and absolute solidarity with Saudi Arabia's leadership, government, and people\n\nIraq, Baghdad",
+    "by": "n8n"
+  },
+  "w10154": {
+    "sourceHash": "9aa3023da97b55ec99c272b3a528272644797e3087bc9d588587f5fa2e06baf3",
+    "english": "Protests in Paris denounce US military strikes on Cuba\n\nThe French capital Paris saw protests organized by the French Communist Party in Place de la République, denouncing the US air strikes that targeted weapons stockpiles in Cuba. US President Donald Trump told a press conference that the US administration was shocked by the size of the Cuban weapons stockpile, confirming that the targeted weapons had been completely destroyed, and stating there were no indications of an imminent Cuban attack.",
+    "by": "n8n"
+  },
+  "w10159": {
+    "sourceHash": "c71c61fcf5071f2bd2ca687e483ac39dd56ad7ce7c7e13e78df4e7c3ef58ddc8",
+    "english": "Russian President Vladimir Putin says Slovak Prime Minister Robert Fico's visit to Moscow could pave way for restoring relations with Europe",
     "by": "n8n"
   },
   "2026-12-28-sxex92-bap088-267": {
@@ -927,41 +967,6 @@
   "w9927": {
     "sourceHash": "665f56fbf6830e1dda7881d1a95c2b0a61a6dce164c0341a18f500a7f23c17c9",
     "english": "US Senator John Curtis asks the Trump administration for clarifications regarding the justifications for launching strikes on Cuba.\n\nReportedly, the Republican senator stated that the US administration is obligated to clarify the reasons that called for striking Cuba without authorization from Congress.",
-    "by": "n8n"
-  },
-  "w9928": {
-    "sourceHash": "25b85bdff4c592dcbad942e3557cfcb80a1b421eed6a91c11807ca8640211ca3",
-    "english": "Russian President Vladimir Putin confirms a Russian missile crossed into Finland.\n\nRussian President Vladimir Putin reported that Russian missiles crossed into Finnish territory last week in an incident he described as unintentional.",
-    "by": "n8n"
-  },
-  "w9925": {
-    "sourceHash": "a7c0ef019231feada4dc54f39e48e7d411d612283b289fa13c03943220d99110",
-    "english": "French MP Sophia Chikirou criticizes the disparity in solidarity with the children of Gaza and Ukraine.\n\nMember of the French Parliament Sophia Chikirou criticized the disparity in international sympathy with the children of Gaza compared to the children of Ukraine, questioning the reasons for the absence of solidarity despite the similarity of their suffering from hunger and fear, and called for providing exceptional aid to the Gaza Strip during the winter season.",
-    "by": "n8n"
-  },
-  "2026-12-28-1erk82f-zisjf7-28": {
-    "sourceHash": "ae5492f141c60c824af746100751ccb01f78c7f09a76b866f5eb103aadb469c5",
-    "english": "The sound of an explosion is heard off the coast of Tel Aviv in Israel.",
-    "by": "n8n"
-  },
-  "2026-12-28-14kx11v-1vzuml5-210": {
-    "sourceHash": "02004ef428d33d32aa6185b36422a7f0d9a5b9f073878c3097fd17b7a264a9c6",
-    "english": "Two Palestinians are martyred and continuous shelling targets the remaining buildings of the Zeitoun neighborhood in Gaza City.\n\nA cartography analyst published images showing parts of the Zeitoun neighborhood in Gaza City before and after its destruction, while the Palestinian Civil Defense had previously estimated last March that destruction affected about 90% of the neighborhood's buildings, at a time when the Israeli army continues to shell what remains of it.",
-    "by": "n8n"
-  },
-  "2026-12-28-irmdha-1nsdz7a-475": {
-    "sourceHash": "fcc8ca7abc6eee8b02685c2e4322b3fa6d126ab0f4f211d34139e5001b538fee",
-    "english": "Iraq seeks to calm tensions with Iran amid official affirmations of rejecting any targeting of Tehran.\n\nReports indicated that the Iraqi ambassador to Iran, Yasser Abdel-Zahra Al-Hajaj, conveyed a message to the Iranian leadership during his meeting with the adviser to the Iranian Supreme Leader, Ali Akbar Velayati, affirming Iraqi Prime Minister Ali Al-Zaidi's adherence to Shiism and Baghdad's rejection of any Israeli or American aggression against Iran, while considering the principle of good neighborliness a fundamental priority for Iraq.",
-    "by": "n8n"
-  },
-  "w9923": {
-    "sourceHash": "0307db247fad59da1732d8ca3215b61454868fddc637adafd612d4a36c81ee10",
-    "english": "Turkey closely follows developments in the situation and calls for resolving conflicts through dialogue and international law.\n\nTurkey's Foreign Ministry announced in a statement that it is following developments closely, stressing the need to settle existing conflicts through peaceful means, dialogue, and within the framework of the rules of international law.",
-    "by": "n8n"
-  },
-  "w9924": {
-    "sourceHash": "47fa60bd10202cc4d5e9c82e09ea981f0274ea50cf863d6648b9352836eefbbf",
-    "english": "Iraq begins to ease alert status for armed forces\nMajor General Saad Ma'n, head of Iraq's security media cell, announced the start of easing the alert status for the armed forces across all provinces.",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
