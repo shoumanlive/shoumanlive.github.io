@@ -299,6 +299,16 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
+  "2026-12-28-sh5mef-nswmk5-670": {
+    "sourceHash": "d3e2f6e3fb56ddefbec1e1d932d4f3059c4b97ce7ceee0c693a24b7d3eb809a0",
+    "english": "Escalation of fighting in Yemen's Taiz governorate as Houthis seize additional areas\n\nThe Houthis intensified their military pressure in an attempt to take control of the city of Taiz, amid counter‑attacks launched by government forces backed by the Saudi‑led coalition.\n\nAnalysts say that the outcome of the battle for Taiz could shift the balance of power in Yemen and increase threats to the city of Aden, Red Sea shipping lanes and the Bab al‑Mandab Strait.",
+    "by": "n8n"
+  },
+  "2026-12-28-o2qfeu-1oc9kfe-128": {
+    "sourceHash": "f1f9769db0b2658547392d9daedae182ebc611001ee21b9883c7e8d58eba0cfa",
+    "english": "Crossing movement status in Gaza Strip on Monday 28 December 2026\n\nThe Rafah land crossing and the Zikim and Kisevim crossings remain closed, while the Karameh Abu Salem crossing remains open.",
+    "by": "n8n"
+  },
   "w9195": {
     "sourceHash": "44a31ca2343d7f0e288afad65eb71025c71cee8b4fd2caf76f94ea3ce91814ae",
     "english": "Low pressure system hits Jordan on Monday\n\nOccasional heavy rain in northern areas",
@@ -342,11 +352,6 @@
   "w9187": {
     "sourceHash": "9c38842ac94d413fc19a88fb8ce26d5fcff9d07c9698a632a970911b2b787a76",
     "english": "Fuel tanker explodes on South African highway\n\nA fuel‑laden tanker turned into a massive fireball after exploding on a major highway in Deirban, South Africa, prompting the road to be closed in both directions. Authorities urged drivers to stay away from the scene while emergency crews worked to contain the blaze and secure the area.",
-    "by": "n8n"
-  },
-  "w9182": {
-    "sourceHash": "f1f9769db0b2658547392d9daedae182ebc611001ee21b9883c7e8d58eba0cfa",
-    "english": "Gaza crossing movement status for Monday 28 December 2026\n\nRafah land crossing and the Zikim and Kuseife crossings remain closed, while the Karameh Abu Salem crossing stays open.",
     "by": "n8n"
   },
   "w9183": {
@@ -1032,16 +1037,6 @@
   "w8886": {
     "sourceHash": "7d3e3d09a4c7efc35195d68f110c963fd221fdf736ad7145f7e829ac791b8fab",
     "english": "Reports say Israeli government plans to close military fronts in Gaza, Lebanon and Syria\n\nThe Arab News reported that Prime Minister Gadi Eisenkot's government is discussing a plan to close the military fronts in Gaza, Lebanon and Syria in succession. The newspaper noted that the announcement coincided with a field military escalation, coming days after Eisenkot's first meeting with US President Donald Trump, and said the timing raises questions about Israel's concept of “closing the fronts” and whether it means stripping opponents of their capabilities.",
-    "by": "n8n"
-  },
-  "w8887": {
-    "sourceHash": "a1a8b14f07bca53f9ed5135a1655575eea0843f1cf3fb086aacf58c34937ca5d",
-    "english": "Moroccan army medical chief completes first visit to Israel\n\nThe Israeli army announced on Sunday that Brigadier General Mohamed Abbar, head of the medical corps of the Moroccan army, concluded his first visit to Israel, during which the two sides discussed enhancing cooperation in military medicine. Israeli army spokesperson Ela Waweia said in a statement that the visit was part of efforts to strengthen international cooperation for the Technology and Logistics Authority.",
-    "by": "n8n"
-  },
-  "w8881": {
-    "sourceHash": "ad8cdc0110bb031001fd09ab12c2814dd4ba32d82f6f5d2de36762c3bb78f76a",
-    "english": "Pregnant women in Gaza face worsening hardship\n\nPregnant women in the Gaza Strip are enduring extremely difficult humanitarian and health conditions, with a lack of necessary medical care and shortages of basic supplies as the war continues and the displacement crisis inside the tents deepens.",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
