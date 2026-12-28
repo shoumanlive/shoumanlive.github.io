@@ -339,6 +339,41 @@
     "english": "The Cabinet approves a revised regulation for the licensing and accreditation of financial services in the Jordan Securities Commission for 2026",
     "by": "n8n"
   },
+  "w9586": {
+    "sourceHash": "af0caddb2f2a76f0de8a94c2d3d3d1146eef43fad1853dbc5b5a8df92b5e807e",
+    "english": "Extremist Ben-Gvir expelled from a session of the Knesset's National Security Committee",
+    "by": "n8n"
+  },
+  "w9565": {
+    "sourceHash": "a698fae568f870f4f9619d129c769841b3261cd722d8255a03c73f386fe980eb",
+    "english": "Elias Abu Safiya recounts his family's suffering on the second anniversary of the arrest of his father, doctor Hossam.\n\nElias Abu Safiya appealed to the international community to take action to secure the release of his father, doctor Hossam Abu Safiya, expressing the family's grave concern for his life amid his continued detention.",
+    "by": "n8n"
+  },
+  "w9570": {
+    "sourceHash": "40a9e311b6b0364f71ff9f5be8d3d4dde31436a09d287919ab21ba50183a0808",
+    "english": "Settlers unleash their livestock in Palestinian agricultural lands in the town of Beit Ur al-Tahta, west of Ramallah.\n\nSettlers released their herds of livestock inside Palestinian-owned agricultural lands in the town of Beit Ur al-Tahta in the West Bank, causing damage to crops.",
+    "by": "n8n"
+  },
+  "w9571": {
+    "sourceHash": "a9a08de3e79a2064ee6d34eb513cd32bc615a48cb77ba63bae23d82ab10a9206",
+    "english": "The Israeli army demolishes residential buildings in the town of Asira al-Shamaliya in Nablus governorate.\n\nLocal sources reported that Israeli army machinery began demolition operations targeting residential buildings in the town of Asira al-Shamaliya, northwest of Nablus in the West Bank.",
+    "by": "n8n"
+  },
+  "w9572": {
+    "sourceHash": "6ed0109fcc153ff8d2e913961a72751d5a5ef1f1eff8776a85e392ec1e5a0b59",
+    "english": "The Palestinian presidency accuses the Israeli government of continuing escalation and seizing Palestinian land.\n\nFlhe Palestinian presidency affirmed that the current Israeli government continues to impose facts on the ground and acts contrary to what it announced to the international community regarding changing the policies of the previous government. The presidency pointed out that this escalation has resulted in the martyrdom of 110 Palestinians in the West Bank and the Gaza Strip, accusing the Eisenkot government of delaying the entry of humanitarian aid into the Strip and approving the establishment of about 10,483 settlement units in the West Bank.",
+    "by": "n8n"
+  },
+  "w9573": {
+    "sourceHash": "98e644c9b4ea01ec7ed326271bf12cbe8ce58b34235a8106b01d9832ac3b007b",
+    "english": "Security estimates in Israel indicate plans to wrap up operations in Gaza before expanding them in Lebanon.\n\nIsraeli estimates include the necessity of closing the Gaza Strip file first, in preparation for carrying out broader operations against Hezbollah in Lebanon, with the possibility of proceeding with a settlement with the regime in Syria afterwards.",
+    "by": "n8n"
+  },
+  "w9559": {
+    "sourceHash": "bd1bc2727113284b6bbb84bbd22e15131d13d64a53443e2294bb18447e9d4fb4",
+    "english": "Medical warning in the Gaza Strip over hospitals halting operations due to the generator crisis\nDirector of Medical Relief in the Gaza Strip Bassam Zaqout reported that hospitals in the Strip are facing severe difficulties in maintaining operations as a result of the electrical generator crisis.",
+    "by": "n8n"
+  },
   "2026-12-28-1rryjjr-1yot4h-142": {
     "sourceHash": "73fd310d5e1beb572e3c11c18164879e6df8f7a21e068b0259d1befd9405c4c6",
     "english": "Britain warned its nationals in Cuba to stay away from military bases and large gatherings.\n\nThis warning came following the US attack targeting the capital, Havana.",
@@ -759,11 +794,6 @@
     "english": "US Republican lawmakers praise Trump administration strikes on Cuba\n\nRepublican Representatives Mario Diaz-Balart and Carlos Gimenez praised in posts on the X platform the strikes carried out by US President Donald Trump's administration against Cuba. Gimenez said the action made the United States and the region safer from what he described as an evil and dictatorial regime.",
     "by": "n8n"
   },
-  "w9352": {
-    "sourceHash": "7f963bd6d3af07e5d307288d2af70997f36c9c80dcec9659e8d68a1cde94865d",
-    "english": "US Federal Aviation Administration bans US airlines and US-registered aircraft from flying over Cuba\n\n静岡 The administration issued the decision until 2:00 PM Eastern Time on Monday, attributing it to risks associated with ongoing military activities, just ahead of the strikes on Havana.",
-    "by": "n8n"
-  },
   "w9349": {
     "sourceHash": "b3a81597b2a2ed97d96410a28e64b2f23c6b8e508a1cffd1a62900a70be9f089",
     "english": "Death toll from Saudi-led coalition airstrikes in Taiz rises to 52 martyrs and wounded\n\n Yemen's Ministry of Public Health and Population confirmed that the death toll from the Saudi-led coalition's targeting of Mafraq Sharab market in Yemen's Taiz Governorate has risen to 52 martyrs and wounded.",
@@ -932,51 +962,6 @@
   "w9235": {
     "sourceHash": "f4c0bd4be20e2490594fbde5e11e8dab39ff0b5461eda04700a6b506ef5468ca",
     "english": "Border Authority announces departure of 36 travelers via Karameh Abu Salem crossing\n\nThe Border Authority announced that 36 travelers left today, Monday 28 December 2026, including 18 patients and 18 companions.",
-    "by": "n8n"
-  },
-  "2026-12-28-zdu8mg-lwjuv2-1328": {
-    "sourceHash": "0795208097bb53dc02fd888f26c3951bd66d2ef418ecdbdc04d704b21709cbb5",
-    "english": "Israeli army denies airstrikes on Beirut’s southern suburb\n\nThe Israeli army denied carrying out any attacks in the Beirut area during the night, after a large fire broke out in the southern suburb. Lebanese parliamentarian from Hezbollah, Ibrahim al-Mousawi, said the fire resulted from a friction that caused explosions in a facility storing highly flammable materials, confirming that no injuries occurred.",
-    "by": "n8n"
-  },
-  "2026-12-28-11015g5-dvj2wn-52": {
-    "sourceHash": "bcc12a1d561e1aea185258657c4c0cf0c1e81fe668489e5fae6576ef3f88f367",
-    "english": "Intense gunfire from Israeli army vehicles west of Rafah in southern Gaza",
-    "by": "n8n"
-  },
-  "2026-12-28-1bbfvz0-1q0zcqq-53": {
-    "sourceHash": "1282bcce8eb83c1ba57b07b45cd6ebf8cb4b44cfc24a6f4fbc006d60f5b2a258",
-    "english": "Ship targeted in Iran's Strait of Hormuz after violating passage rules",
-    "by": "n8n"
-  },
-  "2026-12-28-4cmsvn-gyprqp-100": {
-    "sourceHash": "3775827a2ca30b398b07aa75cdec8729a4026ffd34a14da67be39ba006a965d7",
-    "english": "Ship crew records drone attack near Basra port in Iraq\n\nVideo footage shows the crew documenting the moment they were hit by a drone in Gulf waters, along with damage to the vessel's hull.",
-    "by": "n8n"
-  },
-  "w9225": {
-    "sourceHash": "2eabe516d8e296649537bdd18fef73bd83e52c9dc9cb9110e0bf1bd5b98cdc7b",
-    "english": "Iraqi Hezbollah militias pull back from escalation, reflecting government's push to assert state authority\n\nPolitical and strategic affairs researcher Ziyad al-Arar said the pullback goes beyond a temporary de‑escalation and constitutes a test of the relationship between Baghdad, armed factions and Iranian influence.",
-    "by": "n8n"
-  },
-  "2026-12-28-1xnqlib-1si2bet-207": {
-    "sourceHash": "b269ded981b85f9aaeee2ef7d49308c5e73c41a1da31035570f6398c78939058",
-    "english": "Iran allocates 13% of budget to military spending and ramps up missile and drone production\n\nReports say Iranian authorities have raised military spending allocations to 13% of the total state budget, while missile and unmanned aircraft production continues around the clock.",
-    "by": "n8n"
-  },
-  "w9240": {
-    "sourceHash": "c602a38667dbf806dc0dc9f1731f54649011a7fc8e6951ab5b09ca63a499119a",
-    "english": "Trump's first comment on Hezbollah leader assassination: \"I liked the strike and approved it\" – Saraya News Agency\n\nTrump's first comment on Hezbollah leader assassination: \"I liked the strike and approved it\"  Saraya News Agency - Freedom whose ceiling is the sky",
-    "by": "n8n"
-  },
-  "2026-12-28-80ygv9-ymt6ij-72": {
-    "sourceHash": "bf95e9175990ff13c1017997c852559384347ce6089e3d6724e1c01946a820f5",
-    "english": "Palestinian martyr dies of wounds in Jabalia camp, northern Gaza\nAhmed Suhail Mahna was martyred from injuries he sustained after an Israeli army strike hit the Faluga area of Jabalia camp.",
-    "by": "n8n"
-  },
-  "w9221": {
-    "sourceHash": "1362b7493efdf9a5e5b9b610e7f52f736eb8617e9625508fc2ed47886b73b6ee",
-    "english": "Iraqi MP Muqaddam al‑Khafaji denies responsibility for the remarks\nHe says his office is not responsible for the statements and asks the parliament speaker to clarify whether they reflect the official position of the council.",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
