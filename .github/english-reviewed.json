@@ -299,6 +299,11 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
+  "2026-12-28-1sjzvua-g4713o-116": {
+    "sourceHash": "2a0a4412d4aa208fde1c2f277b25e0dbee08d41e6ff24d14965cfcfd4f95ae3d",
+    "english": "Global oil prices fall as Middle East tensions ease\n\nReuters reported that the price drop resulted from U.S. pressure to hold direct talks with Iran.",
+    "by": "n8n"
+  },
   "2026-12-28-sh5mef-nswmk5-670": {
     "sourceHash": "d3e2f6e3fb56ddefbec1e1d932d4f3059c4b97ce7ceee0c693a24b7d3eb809a0",
     "english": "Escalation of fighting in Yemen's Taiz governorate as Houthis seize additional areas\n\nThe Houthis intensified their military pressure in an attempt to take control of the city of Taiz, amid counter‑attacks launched by government forces backed by the Saudi‑led coalition.\n\nAnalysts say that the outcome of the battle for Taiz could shift the balance of power in Yemen and increase threats to the city of Aden, Red Sea shipping lanes and the Bab al‑Mandab Strait.",
@@ -322,11 +327,6 @@
   "w9198": {
     "sourceHash": "e044aad9bf88895ea8638cf0543b6a543bc49ec6eadd2247d71486755660d81f",
     "english": "Eisenkot forms ministerial team to combat violence\n\nEisenkot has formed a ministerial team to confront violence",
-    "by": "n8n"
-  },
-  "w9193": {
-    "sourceHash": "61ef37cec507c869c279322b63ceb1c4e54cffd8896099355bd43ce2228f242c",
-    "english": "Global oil prices fall as Middle East tensions ease\n\nOil prices dropped on Monday morning, with Brent futures falling 0.61% to $90.25 a barrel, and U.S. West Texas Intermediate futures also declining. The pullback comes amid hopes of regional de‑escalation, supported by U.S. efforts to open direct talks with Iran.",
     "by": "n8n"
   },
   "w9192": {
