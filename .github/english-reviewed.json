@@ -299,6 +299,11 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
+  "2026-12-28-ss1qz5-w655l9-204": {
+    "sourceHash": "1d441bde33e02abf9a9b39931faa6b8152fc1979c583d36926dcf62bc995134b",
+    "english": "US President Donald Trump announces launching air strikes against weapons manufacturing facilities in Cuba.\n\nUS President Donald Trump reported that 32 precision-guided projectiles hit weapons manufacturing facilities in Cuba, confirming that US warplanes faced no resistance from the Cuban army. For his part, US Secretary of State Marco Rubio stated that the strikes targeted a drone program developed by the Cuban authorities, considering it a threat to US national security, and pointed out that there are ongoing talks with Cuban officials.",
+    "by": "n8n"
+  },
   "2026-12-28-15w81zv-wxmsjd-125": {
     "sourceHash": "ccde5ba885440d149f0a1d4f4d8bfb31e327d70c61ee03288f353af55dbed488",
     "english": "Ibrahim Azizi, chairman of the National Security and Foreign Policy Committee in the Shura Council:\n\nOne of the main reasons for the American attack on Cuba is its defeat before Iran",
@@ -322,11 +327,6 @@
   "w9327": {
     "sourceHash": "09d9229d93feea122753ad032b60a898bfb87bf5a4d61b6c29d8869f25e2f11f",
     "english": "Six explosions rattle the Cuban capital Havana and US President Donald Trump claims responsibility for the attack\n\nPress reports indicated that six explosions were heard in Havana, Cuba, while US President Donald Trump announced his responsibility for the attack carried out by the United States.",
-    "by": "n8n"
-  },
-  "w9328": {
-    "sourceHash": "68a6652545c1823ac239d1b1474aadddf1af319c2119801dc01becb94020e1eb",
-    "english": "Taiwan rejects remarks by US President Donald Trump considering the island part of China\n\nThis came in a New York Times report, where authorities in Taiwan stressed their rejection of this proposal.",
     "by": "n8n"
   },
   "w9331": {
@@ -1002,21 +1002,6 @@
   "2026-12-27-1o9jiea-tbi8cc-52": {
     "sourceHash": "f636d013deef9e9f83079fd4960c911352d474407a2a7950be784950dca6b708",
     "english": "Tire explosion at site previously hit in southern Beirut suburb, Lebanon",
-    "by": "n8n"
-  },
-  "w8983": {
-    "sourceHash": "e21c5d00f9b9db4cd06614f29338b037f2bda490f3ad79763a29e02824a4a31a",
-    "english": "Intensive security deployment in Al‑Azamiyah district of Baghdad\n\nReports said there is a state of alert and a security force presence in the area, with no reasons given.",
-    "by": "n8n"
-  },
-  "2026-12-27-16h98n6-tqgt3a-131": {
-    "sourceHash": "eb420d72078bb8b124b90025fa665b0e1e7100c39c1cc3779dfa4915da75f02f",
-    "english": "Airstrike targets area around Al-Nasr buildings in Al-Madi district, southern suburb of Beirut, Lebanon",
-    "by": "n8n"
-  },
-  "2026-12-27-140vr51-13n7o5l-42": {
-    "sourceHash": "881c85826c5ec4b53dcd51710f003a4a7dbc5f1ffbc000fa31f744de8a784bc3",
-    "english": "Three Israeli air raids target the southern suburb of Beirut in Lebanon",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
