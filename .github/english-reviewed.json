@@ -299,6 +299,11 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
+  "2026-12-28-1cjqnro-1m60jpy-50": {
+    "sourceHash": "a41b4bcbd21a5df0a604b602fc53a70c3626f49063b4177b5638150a523a287d",
+    "english": "Air traffic halted at Jeddah airport in western Saudi Arabia",
+    "by": "n8n"
+  },
   "w9155": {
     "sourceHash": "ef4ec6018eb94874e8222b373973d6221cf9bdcae915a03862c4f7ca9925d800",
     "english": "Netanyahu-led unrest poses early test for Israel's new government\n\nThe New York Times reported that Israeli Prime Minister Gadi Eisenkot faces internal challenges two weeks after taking office, as opposition leader Benjamin Netanyahu pledged to confront the government at every turn.",
@@ -322,11 +327,6 @@
   "w9152": {
     "sourceHash": "f1e92d3516804110a319d6f49f6d5f1e87b6e91af6c1418cee0364e285cda7b0",
     "english": "Ukrainian special forces took part in operations that toppled Bashar al‑Assad in Syria\n\nThe New York Times, citing a source with Ukrainian intelligence and a Western military trainer, reported that two Ukrainian special‑forces units fought alongside Syrian opposition factions led by Ahmad al‑Sharʿa during the campaign that ended with Bashar al‑Assad’s ouster in December 2024. According to the sources, the units were part of the force that seized the city of Aleppo in northern Syria and carried out covert attacks on several Russian sites and bases.",
-    "by": "n8n"
-  },
-  "w9154": {
-    "sourceHash": "aba82f9a82cd4e1ea6146fd41e79d19cc80c7c4f31489460631f36a611085887",
-    "english": "Activists hold solidarity rally for Palestine in Los Angeles\n\nActivists staged a protest today on the 4th Street Bridge over Highway 110 in Los Angeles, California, as part of a series of regular events showing solidarity with Palestine.",
     "by": "n8n"
   },
   "w9149": {
@@ -1017,31 +1017,6 @@
   "w8750": {
     "sourceHash": "c04d1e73ae6209a9374594598bbc67b1ec9c45cfc982472da2991ee185f0cf6f",
     "english": "Ukrainian President Volodymyr Zelensky says his country successfully struck a military target inside Russia with fully Ukrainian capabilities",
-    "by": "n8n"
-  },
-  "2026-12-27-amvpus-zuli9m-74": {
-    "sourceHash": "859732f933f1771f83e9b41d507993dab3a8435b64d9844ac8791d22d3086ed4",
-    "english": "Intensive artillery fire from Israeli army tanks in southern Khan Younis, Gaza\n\nIntensive artillery fire was reported from Israeli army tanks in the southern part of Khan Younis, Gaza.",
-    "by": "n8n"
-  },
-  "w8826": {
-    "sourceHash": "aca205816d97954a7685803f26c2d854892c7238cb89ac387387d3e976debad5",
-    "english": "Israeli army blocks residents of Deir Bazi'a in western Ramallah from reaching Ain Bubin\n\nIsraeli army forces prevented residents of Deir Bazi'a in the West Bank from carrying out a popular initiative aimed at going to the Ain Bubin area to pick lemons, in a peaceful event intended to affirm attachment to the land and reject settler control of the area.",
-    "by": "n8n"
-  },
-  "w8827": {
-    "sourceHash": "3f22a1a666c37f8fb80b067fb3b5c3d7f2dbdb3b89d24308276e26d5784e0642",
-    "english": "Sudan summons its ambassador to Ethiopia and questions the suitability of the African Union headquarters remaining in Addis Ababa\n\nSudanese Foreign Minister Mohy al-Din Salem announced the recall of Khartoum's ambassador to Ethiopia for consultations, amid rising tensions between the two countries over developments in border areas.",
-    "by": "n8n"
-  },
-  "w8829": {
-    "sourceHash": "06e503e8b444b189413b152957057603fa0b7da8145d6ae7c25d3ae93206cf8f",
-    "english": "Calls intensify in Mauritania to amend constitution to allow President Mohamed Ould Cheikh El Ghazouani to run again\n\nMauritania is seeing a growing wave of appeals to amend the current constitution to enable President Mohamed Ould Cheikh El Ghazouani to stand in the presidential election scheduled for 2029.",
-    "by": "n8n"
-  },
-  "w8830": {
-    "sourceHash": "bdc3a3e9ea5de6412b77eac48b1921f7395bd55926a17d94b098cb1928dc26f8",
-    "english": "Cuban president says any US attack on his country would be unjustified\n\nCuban President Miguel Díaz-Canel said his country does not pose a threat to the United States, amid growing speculation that the administration of President Donald Trump might launch a military operation against Cuba. The Caribbean Community (CARICOM) has offered to mediate talks between the Cuban and US governments as tensions persist.",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
