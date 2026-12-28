@@ -339,9 +339,44 @@
     "english": "One person dead and another injured after inhaling gases from a \"Shamoussa\" heater in Irbid\n\nOne person dead and another injured after inhaling gases from a \"Shamoussa\" heater in Irbid",
     "by": "n8n"
   },
-  "x-2137549472762864119": {
-    "sourceHash": "94ac5120273a896e4cd0a6974c40a0270dca7dcc4bfa4193c9325a8bd50ecf26",
-    "english": "Hezbollah elements impose a security cordon around the site of the explosion that occurred at dawn in Madi neighborhood in the southern suburbs\n\nLebanon",
+  "w9905": {
+    "sourceHash": "0f50fed1efd1697dd3a7871d8575503d2d01e75efebc92808f9a707f7e3470bd",
+    "english": "Iraqi representative to the Arab Parliament condemns Houthi attacks against Saudi Arabia\n\nToday in Iraq, from the standpoint of national and Arab responsibility, we declare our explicit and clear position, condemning in the strongest terms the repeated Houthi attacks against the Kingdom of Saudi Arabia\n\nTargeting safe Saudi cities is a cowardly and aggressive act\n\nThe Kingdom of Saudi Arabia has never been a belligerent state; it has been and remains a state of peace\n\nWe wonder what the Houthis have offered to Yemen. They overthrew legitimacy, destroyed the state, displaced millions, starved the Yemeni people, and turned Yemen into a platform to threaten its Arab neighbors in service of a foreign project that wishes neither good nor stability for Yemen or the region.\n\nWe declare our full and absolute solidarity with Saudi Arabia's leadership, government, and people\n\nIraq, Baghdad",
+    "by": "n8n"
+  },
+  "w9888": {
+    "sourceHash": "53949125c31068c51a6c3217e57e33707412ac27868f7b944eccf79d99261a23",
+    "english": "Intensive flight activity of US refueling aircraft around Cuba following US strikes\n\nUS military refueling aircraft continue to fly intensively in the airspace surrounding Cuba, hours after the execution of US strikes in the region.",
+    "by": "n8n"
+  },
+  "w9890": {
+    "sourceHash": "4aae5082748b098a5c2d3839074f976735ea3052fc161cc301a88ce3aedeafe0",
+    "english": "Cancellation of the Coordination Framework meeting at the Iraqi Prime Minister's office in Baghdad and its relocation to the office of former Prime Minister Haider al-Abadi",
+    "by": "n8n"
+  },
+  "w9891": {
+    "sourceHash": "fb9d2290962884478a3a02b5bafec851e4b4a0b2d875afe2694de83d6d08ea38",
+    "english": "Arrest of Iraqi Kataib commanders in Iraq under US intelligence supervision and direct investigation of them\n\nInformed sources reported that the arrest operation of a number of Kataib commanders in Iraq took place under US supervision and intelligence information, pointing out that prominent figures are being held by the US side, which is directly conducting the investigations with them. The same sources mentioned that these developments lie behind the escalating threat issued by the Kataib to target the US embassy in Baghdad.",
+    "by": "n8n"
+  },
+  "w9892": {
+    "sourceHash": "9b7deddb2458d04777a1a5abdbe3cf9abfce5e8db1c490027fd6689f614f00b4",
+    "english": "Putin says Russian military personnel tried to shoot down the missile that veered toward Finland\n\nRussian President Vladimir Putin announced that Russian military personnel attempted to shoot down the missile that veered off course toward Finnish territory.",
+    "by": "n8n"
+  },
+  "w9893": {
+    "sourceHash": "9406b4bc8926fd50ab33a853c7dbcf817fd60bdb0946d0472efaf098620f7aac",
+    "english": "Cuba expands its drone military capabilities to deter any potential US attack\nUS intelligence reports indicated that Cuba was expanding its capabilities in the field of drones to deter any potential US military attack, affirming that it did not pose any known imminent threat. In this context, US President Donald Trump acknowledged that there was no evidence of a planned Cuban attack, but claimed that something would have happened at some point.",
+    "by": "n8n"
+  },
+  "w9894": {
+    "sourceHash": "0c9b86e84ee2d3f46e71aab1ad5357cc7f51eefa3ecc7a7d89a0280674c70811",
+    "english": "Putin says orders were issued to shoot down a missile that veered off course and entered Finnish airspace\n\nRussian President Vladimir Putin reported that orders were issued to shoot down the missile as soon as it veered off course, noting that it had already entered Finnish airspace before being dealt with.",
+    "by": "n8n"
+  },
+  "w9895": {
+    "sourceHash": "f37966159ce0cca18c0b94410e98bc3449b147ec55e8893f075e16b1163f4af6",
+    "english": "Putin says Russia will do its utmost to prevent the recurrence of incidents involving missiles falling in Finland",
     "by": "n8n"
   },
   "x-2137545695443734574": {
@@ -352,11 +387,6 @@
   "w9870": {
     "sourceHash": "8fe76f169ed0eefb07a08ac10a776b69870b814ded8bdb696ccc884e0cde5fc7",
     "english": "The United States launches military strikes on Cuba and President Donald Trump affirms the continuation of pressures\nReports indicated that US President Donald Trump praised what he described as flawless performance following the American strikes on Cuba, warning that Washington is not done yet and may direct additional strikes if the island's leadership does not surrender to American demands, concurrently with hundreds of Cuban Americans taking to the streets in Miami to celebrate the attack.",
-    "by": "n8n"
-  },
-  "2026-12-28-1f0t06g-17it2rk-59": {
-    "sourceHash": "98cd815bf637c1bfee10dd4fc1bc6700b5f60fef03cdc0f379dbd562152ac0da",
-    "english": "British navy announces a ship has been targeted off the coast of Oman\n\nThe United Kingdom Maritime Trade Operations reported that it received a report of a ship being targeted in the area off the coast of the Sultanate of Oman.",
     "by": "n8n"
   },
   "2026-12-28-1v7d9gg-11z8ai0-245": {
@@ -957,16 +987,6 @@
   "w9553": {
     "sourceHash": "d86a8fbc68eefe0de7939e1caafc1c8d53201543e1574b004f61c297dc31dbc4",
     "english": "The US military launches a precise strike on a military facility and a shipyard in the Cuban capital, Havana.\n\nUS President Donald Trump announced that the strike was completely successful and led to the destruction of all offensive weapons, including a facility used to manufacture, assemble, and test attack drones. Trump stressed that he informed Congress of the military operation prior to its execution, noting that the Cuban government expressed readiness to negotiate following the attack, while Cuba announced that its armed forces are in a state of full readiness while affirming its \"love for peace\".",
-    "by": "n8n"
-  },
-  "w9552": {
-    "sourceHash": "9bf954d69271b948116f2ec2616bc6323a854a8ceb30e32322578f8f0bfedab1",
-    "english": "Syrian Foreign Minister Asaad Al-Shaibani confirms the monitoring of more than 5,000 violations by Israel since December 8, 2024.\n\nThe Syrian Foreign Minister explained that the monitored violations included airstrikes, land burning operations, and the kidnapping of citizens.",
-    "by": "n8n"
-  },
-  "w9549": {
-    "sourceHash": "7e197f858219ee896f0eb899361010eb2a5f6859a21e89d6a02ddc8885de8e71",
-    "english": "Report indicates internal pressures facing Hezbollah in Lebanon alongside Israeli strikes\n\nAl-Quds Al-Arabi newspaper reported that the assassination of Bilal Abu Issa, whom it described as Hezbollah's chief of staff, represents a blow to the party's command chain, noting that the party faces challenges on two fronts, one of which is the domestic front in Lebanon that may pose a danger to it exceeding the Israeli front, amid Israel's continued undermining of the party's attempts to rebuild its military capabilities.",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
