@@ -299,14 +299,24 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
+  "2026-12-28-xjvq76-13szvg6-218": {
+    "sourceHash": "b8909d6e302dcbafa65001915aa934ce0ddeb31fe4f9890c980a290e817187da",
+    "english": "Donald Trump Jr. acknowledges the difficulty of the 2026 election campaign because of the war in Iran\nThe New York Times reported that the son of U.S. President Donald Trump said on \"The Charlie Kirk Show\" that the war in Iran has made the Republican campaign more difficult, while also affirming his defense of his father's overall agenda",
+    "by": "n8n"
+  },
+  "2026-12-28-7qmsda-1pw8wjs-89": {
+    "sourceHash": "f162d55b2250de8eaba3da3c2fbbe499f9a039cff4b476ccf996ebdc1e434ccc",
+    "english": "Israeli forces launch raid and arrests that include released prisoners during storming of Hebron",
+    "by": "n8n"
+  },
+  "2026-12-28-14rht9x-g1zsoz-63": {
+    "sourceHash": "330f2c72d8a48d58286ecc86d2d5fac247f4e2f4f9c7cf63aa8a5edef5b3ec8c",
+    "english": "Israeli army storms Kafr Aqab north of occupied Jerusalem",
+    "by": "n8n"
+  },
   "2026-12-28-1wly6g4-qx4eu6-85": {
     "sourceHash": "0d36d76cee934d4a5ee93984b11d539ac155636c47f9c5816c0cc337f8069f37",
     "english": "Saudi-led coalition air force targets Al-Salu district in Taiz governorate\n\nThe air force launched a strike on the Network Tower in Al-Salu district, and another strike on Al-Mansoura Castle in the same district.",
-    "by": "n8n"
-  },
-  "w9138": {
-    "sourceHash": "b8909d6e302dcbafa65001915aa934ce0ddeb31fe4f9890c980a290e817187da",
-    "english": "Donald Trump Jr. says 2026 campaign will be harder because of war in Iran\n\nThe New York Times reported that Donald Trump's son said on \"The Charlie Kirk Show\" that the war in Iran has made the Republican Party's election campaign more difficult, while at the same time confirming his defence of his father's overall agenda.",
     "by": "n8n"
   },
   "w9135": {
@@ -924,11 +934,6 @@
     "english": "Protesters march in Istanbul on 18th anniversary of Israel's 'Cast Iron' operation in Gaza\n\nThe march in Istanbul commemorated the attack that began on Dec. 27, 2008, which reports say resulted in the martyrdom of about 1,500 Palestinians, including 926 civilians, 412 children and 111 women.",
     "by": "n8n"
   },
-  "w8847": {
-    "sourceHash": "c9c57409e49bb0c097ce81794652223c4fb39db375ff8fd380ba581a42ba8dbf",
-    "english": "US President Donald Trump warns Iran of dangerous path and accuses it of overstepping\n\nThe president said he has observed a rise in Iranian military activities in the Gulf region in recent weeks.",
-    "by": "n8n"
-  },
   "w8844": {
     "sourceHash": "66dc381a3f1ab4d2f3f7d35495fd032bfe61e6549c01d5df6d46eb9018c0bd5d",
     "english": "US President Donald Trump asks Israeli Prime Minister Gadi Eisenkot to work on normalizing relations with Syria\n\nPresident Donald Trump asked Israeli Prime Minister Gadi Eisenkot to work on normalizing relations with Syria.",
@@ -1027,16 +1032,6 @@
   "2026-12-27-1w6wnhw-cmctno-332": {
     "sourceHash": "6ffdd2b9d5b103b0662d9d3aa9f9aab814eb09a280251a518054f7ab5a93dba9",
     "english": "Palestinian girl martyred by Israeli army snipers in eastern Deir al-Balah, Gaza Strip\n\nThe Palestinian Ministry of Education reported the martyrdom of 11‑year‑old Lana al‑Najar, who was hit by Israeli army sniper fire while returning from school in eastern Deir al‑Balah. The ministry said the girl had been displaced with her family from northern Gaza to the Abu al‑Qasṭal towers, raising the total number of children killed by Israeli army fire in recent days to seven.",
-    "by": "n8n"
-  },
-  "2026-12-27-1vacdoc-mqlzb4-263": {
-    "sourceHash": "1407958679a771441db751b79714593f0a6bef317e873495f9cf8050d6c6c23f",
-    "english": "Iraqi official says Najaf Shiite authority intervened to calm tensions between government and Hezbollah brigades\n\nThe intervention came after tensions erupted following a counter‑terrorism operation on Saturday in Baghdad that resulted in the arrest of 14 members of Hezbollah brigades. In a separate development, Iran denied any involvement in the bombing of oil tankers in Iraq’s Basra province and called for evidence to substantiate the accusations.",
-    "by": "n8n"
-  },
-  "w8719": {
-    "sourceHash": "ccd9d1b60092014159c8597d1aeb7c9ba2d963c4319db2765991748f38589665",
-    "english": "US offers Tehran direct talks to avoid escalation\n\nReports say US Vice President JD Vance and Treasury Secretary Scott Bissent sent a written message to Iran in early December proposing direct talks within days to avoid escalation and move beyond the current situation. According to the site, the message told Tehran that US President Donald Trump had allowed officials to represent a unified US government stance, confirming that Washington will no longer communicate through intermediaries and has a plan ready to present directly without an immediate pre‑emptive easing of sanctions or the blockade.",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
