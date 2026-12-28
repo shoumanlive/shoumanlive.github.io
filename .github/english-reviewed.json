@@ -299,6 +299,16 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
+  "2026-12-28-x95bh9-1fj7bv3-103": {
+    "sourceHash": "d0f55924704c793e49a97aec0490185d205e045f2633a942ec6543a2b7e23534",
+    "english": "Cuban Foreign Minister Bruno Rodriguez denies his country is developing offensive weapons",
+    "by": "n8n"
+  },
+  "w9722": {
+    "sourceHash": "2c7e88ccdc28ddbced1b6b0065eef25f1e1224ef3e1910a11c261b93687b1c01",
+    "english": "Yemeni presidency mourns Major General Hamdi Shukri while leading the battle to break the siege of Taiz\n\nThe Yemeni presidency mourned Major General Hamdi Shukri, who was martyred while leading military operations aimed at breaking the siege imposed on the city of Taiz.",
+    "by": "n8n"
+  },
   "2026-12-28-lkdsj5-1t2dhwt-33": {
     "sourceHash": "8f27339fbd99d48a4b77efa28869240e38ac4be395b2b3894f4b0209102f1633",
     "english": "The Yemeni city of Taiz has been subjected to airstrikes by the Saudi-led coalition.",
@@ -337,6 +347,21 @@
   "w9673": {
     "sourceHash": "1aee74336389b5133e11d073de69c9c2787a5a274b3a3b5d576cae59c423f5a5",
     "english": "Israeli Prime Minister Gadi Eisenkot chooses Daniel Hagari as national spokesperson and head of the propaganda apparatus.\n\nThis appointment, which awaits the approval of the Israeli government, comes in an effort to improve Israel's image internationally, in light of the decline in its global popularity according to international opinion polls. It is worth noting that Hagari served as the spokesperson for the Israeli army during the war on the Gaza Strip, where he faced widespread criticism due to previous claims that were proven inaccurate, including allegations about the presence of resistance fighters inside Rantisi Hospital, and justifications for bombing schools sheltering displaced persons in Nuseirat.",
+    "by": "n8n"
+  },
+  "w9674": {
+    "sourceHash": "2ee5f49347930e14eb3d43c1087ebb8fe424a9e3d48e2752f7edf06003f782f7",
+    "english": "Family of the director of Gaza field hospitals, Dr. Marwan Al-Hams, demands his release\n\nThe family of Dr. Marwan Al-Hams, director of field hospitals in the Gaza Strip, has demanded to know his fate and for his release following his arrest by a special unit of the Israeli army on July 21, 2025. Prisoner affairs groups reported that Al-Hams is being beaten and denied necessary medication during his detention.",
+    "by": "n8n"
+  },
+  "w9675": {
+    "sourceHash": "215c4ce710de6aa4a5b14d1c7766dd675c9e0b1b63a5cf0fa07cf1fb06475fa8",
+    "english": "More than 70 detainees in the security agency prisons of the Palestinian Authority in the West Bank remain in custody despite court decisions ordering their release\n\nThe Jenin governorate tops the list of detainees who have not been released despite court decisions issued in their favor.",
+    "by": "n8n"
+  },
+  "w9635": {
+    "sourceHash": "0f27ee127478adbbef6c5479c679313a2072bff52c6b06f9498b7b8618c220ab",
+    "english": "US Senator Abdul Rahman El-Sayed accuses President Donald Trump of military escalation to divert attention from Jeffrey Epstein files\n\nEl-Sayed noted in statements to TRT World that every return of these files to the forefront of the news coincides with a new military escalation, starting from Venezuela, then Iran, and reaching Cuba.",
     "by": "n8n"
   },
   "2026-12-28-1e307on-1ua26ft-62": {
@@ -962,66 +987,6 @@
   "2026-12-28-1wf42uc-1yuuc6e-85": {
     "sourceHash": "68a6652545c1823ac239d1b1474aadddf1af319c2119801dc01becb94020e1eb",
     "english": "Taiwan rejects US President Donald Trump's remarks considering the island part of China\n\nThis came in a New York Times report, as authorities in Taiwan affirmed their rejection of this proposal.",
-    "by": "n8n"
-  },
-  "w9344": {
-    "sourceHash": "f786adb5bfed8ae155c6004298455c466d2811d380a2cfbd0b743f41e237a5c6",
-    "english": "US strike on Cuba as Trump threatens Havana with a harsher attack\n\nDestruction of a military facility and offensive weapons in Cuba, with Trump threatening a harsher attack in the event of a response.\nTrump announces the \"destruction\" of a military facility in the port of Havana, and threatens Cuba with a \"much harsher\" attack if it responds to the strike.\nFlagrant US aggression against Cuba and Trump threatens Havana with a harsher strike if it responds.",
-    "by": "n8n"
-  },
-  "w9300": {
-    "sourceHash": "82811965317cf9d9321db7ddea60303ce89962f66d281bec7d62d7568afedff7",
-    "english": "US Secretary of War: Our precise strikes on a shipyard in Havana destroyed offensive weapons that were threatening our country",
-    "by": "n8n"
-  },
-  "w9361": {
-    "sourceHash": "69be98c1215bfd1ce1e01238131ad61ecbcf6d94d085d387dd9e24ab20758f91",
-    "english": "Settlers set fire to Palestinian homes and sheep pens in Masafer Yatta south of Hebron\n\nGroups of settlers on Sunday evening set fire to tin dwellings and sheep pens in the village of Umm al-Khair in Masafer Yatta in the West Bank, preventing residents from reaching the site to put out the fires as a result of repeated settler attacks that forced them to leave the area.",
-    "by": "n8n"
-  },
-  "2026-12-28-ss1qz5-w655l9-204": {
-    "sourceHash": "1d441bde33e02abf9a9b39931faa6b8152fc1979c583d36926dcf62bc995134b",
-    "english": "US President Donald Trump announces launching air strikes against weapons manufacturing facilities in Cuba.\n\nUS President Donald Trump reported that 32 precision-guided projectiles hit weapons manufacturing facilities in Cuba, confirming that US warplanes faced no resistance from the Cuban army. For his part, US Secretary of State Marco Rubio stated that the strikes targeted a drone program developed by the Cuban authorities, considering it a threat to US national security, and pointed out that there are ongoing talks with Cuban officials.",
-    "by": "n8n"
-  },
-  "w9311": {
-    "sourceHash": "05eeac6b3b85a54070d397d9f704aaf5159f80718926ca63955946af6da647c2",
-    "english": "Billions of dollars: Where did the money of arrested the corrupt disappear?\n\nControversy is escalating regarding the fate of funds seized during arrest campaigns of individuals accused of corruption cases in Iraq, estimated at billions of dollars, amid questions about the entities that received these funds, where they were deposited, and whether they were actually returned to the state treasury.\n\nWhile no clear details regarding the fate of these funds have been disclosed so far, informed sources spoke of political settlements involving arrested MPs and officials, which ended with the release of some of them in exchange for relinquishing parts of the funds attributed to them.\n\nThis information raises widespread questions about the transparency of government procedures, the reality of the recovered funds, and whether corruption files were closed through political settlements away from legal accountability.",
-    "by": "n8n"
-  },
-  "w9351": {
-    "sourceHash": "74d11ac53623347ed309a94273ebe4830811f0269f8517877c06791cd20a5426",
-    "english": "US Republican lawmakers praise Trump administration strikes on Cuba\n\nRepublican Representatives Mario Diaz-Balart and Carlos Gimenez praised in posts on the X platform the strikes carried out by US President Donald Trump's administration against Cuba. Gimenez said the action made the United States and the region safer from what he described as an evil and dictatorial regime.",
-    "by": "n8n"
-  },
-  "w9349": {
-    "sourceHash": "b3a81597b2a2ed97d96410a28e64b2f23c6b8e508a1cffd1a62900a70be9f089",
-    "english": "Death toll from Saudi-led coalition airstrikes in Taiz rises to 52 martyrs and wounded\n\n Yemen's Ministry of Public Health and Population confirmed that the death toll from the Saudi-led coalition's targeting of Mafraq Sharab market in Yemen's Taiz Governorate has risen to 52 martyrs and wounded.",
-    "by": "n8n"
-  },
-  "w9340": {
-    "sourceHash": "d4f7abad800166bd612ec165488ca625b92fa18eeba0ac8844d2da0e65204216",
-    "english": "Precision-guided bombs dropped in Cuba\nUS President Donald Trump announced the dropping of 32 precision-guided bombs from US fighter jets in the skies over Cuba. He added that the jets managed to fly over the island without facing any gunfire from the Cuban army.",
-    "by": "n8n"
-  },
-  "w9341": {
-    "sourceHash": "00e308072b3a47cca803e5f3e71c0ca2c667fb4be502b58e938f8823e2dc7fa7",
-    "english": "US airstrikes target the naval base in the Cuban capital, Havana",
-    "by": "n8n"
-  },
-  "w9327": {
-    "sourceHash": "09d9229d93feea122753ad032b60a898bfb87bf5a4d61b6c29d8869f25e2f11f",
-    "english": "Six explosions rattle the Cuban capital Havana and US President Donald Trump claims responsibility for the attack\n\nPress reports indicated that six explosions were heard in Havana, Cuba, while US President Donald Trump announced his responsibility for the attack carried out by the United States.",
-    "by": "n8n"
-  },
-  "w9332": {
-    "sourceHash": "1f88a7ca1bdf5261573fb6fdf3bb7f524af393dd6606f276c391484ce411c7f5",
-    "english": "Iranian official announces Tehran's readiness to open the Strait of Hormuz and start negotiations with Washington under conditions\n\nAn Iranian security official stated in remarks to the official Iranian news agency that Tehran had informed Qatar, the UAE, and Iraq of its readiness to reopen the Strait of Hormuz and begin negotiations with the United States, provided that Washington agrees to seven conditions set by Iran.",
-    "by": "n8n"
-  },
-  "w9318": {
-    "sourceHash": "db406da478c3b7ec3dc09c4bf2c64d45cb8f00cab67b2b3ddfd53ea45fda3b1c",
-    "english": "US official: We are talking with officials from Cuba\n\nAn American official reported that talks are ongoing with officials from Cuba.",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
