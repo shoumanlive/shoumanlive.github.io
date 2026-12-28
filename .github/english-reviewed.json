@@ -299,9 +299,39 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
+  "2026-12-28-i7tq35-18iplz1-199": {
+    "sourceHash": "eeef2c59551a452e707d90945265127f2d86a07d20e60d96107a97de0c35566e",
+    "english": "Outbreak of a fire in a building in the Al-Madi neighborhood in the southern suburb of Beirut, Lebanon\n\nThe Lebanese army reported that the fire caused several explosions, noting that it is conducting its investigations to find out the causes of the incident.",
+    "by": "n8n"
+  },
+  "2026-12-28-16oysp6-1aamo7g-63": {
+    "sourceHash": "d3b34c849081a35d6594964335fef28e8af64059ed31564bf0ca89e5cb1b1e35",
+    "english": "Suspension of air operations at Dammam Airport in Saudi Arabia following a Yemeni attack\n\nReports indicated the cessation of air traffic at King Fahd International Airport in the city of Dammam in eastern Saudi Arabia, as a result of the area being subjected to an attack launched by the Houthi group.",
+    "by": "n8n"
+  },
+  "2026-12-28-yg5mcf-13ava4h-76": {
+    "sourceHash": "491075b777d5444a4ae7dcd289029434b3d91f18bb010405b3e803994f5fa296",
+    "english": "Intensive flights of about 9 US aerial refueling aircraft around the island of Cuba",
+    "by": "n8n"
+  },
+  "2026-12-28-h6wboi-1e6jie6-179": {
+    "sourceHash": "614b857d91ab63ca6ebd6aa219d1f3c36df7525a704b444c1f6696a89424d5b5",
+    "english": "Arrest of more than 50 Palestinians in the West Bank city of Hebron\n\nIsraeli police reported that border guard forces and the Israeli army carried out an arrest campaign targeting more than 50 people whom they described as affiliates of the Hamas movement during a nighttime operation in the city of Hebron. The police added that during the operation, the forces found ammunition and weapon parts.",
+    "by": "n8n"
+  },
+  "w9520": {
+    "sourceHash": "7d1304d5864e8fc286ebf64001755107c773b76b32201478415af6be29ff0e3b",
+    "english": "The Cuban president announces one injury and damage to a military facility as a result of a limited US attack\n\nThe Cuban president reported that the limited US attack resulted in one injury and damage to a military facility in the country.",
+    "by": "n8n"
+  },
   "2026-12-28-1vm1mig-fz50ao-75": {
     "sourceHash": "d0afc881e33a727218e5f93e61612629d855e7fb773c838b8c202e27c30aa9d8",
     "english": "A drone attack targets the city of Dammam in Saudi Arabia's Eastern Province",
+    "by": "n8n"
+  },
+  "w9490": {
+    "sourceHash": "629eb5a441d8a684f2431a39ba680e9353e51ed5fa6c216dc82d326b489a340f",
+    "english": "Russia instructs its citizens in Cuba to stay away from military sites and government buildings following the US strikes\n\nThese Russian directives come amid assessments of the possibility that Cuba will be exposed to further US strikes.",
     "by": "n8n"
   },
   "w9492": {
@@ -997,31 +1027,6 @@
   "w9147": {
     "sourceHash": "de5dbbca0cc2c929391a9857028e229662e5c56991db08023dd0e5293ca013a7",
     "english": "US Vice President and Treasury Secretary send message to Iranian leaders seeking direct talks\nThe New York Times reported that US Vice President J.D. Vance and US Treasury Secretary Scott Pace sent a joint message in early December to Iranian leaders, aiming to bypass intermediaries and change the status quo, which the message described as \"no peace nor war\"",
-    "by": "n8n"
-  },
-  "2026-12-28-epreo2-1bh1uw6-215": {
-    "sourceHash": "e485ecaf4f822d62b18f79048e776711f8b505e8ec4a4eee1f3559f0ef2021d7",
-    "english": "US President Donald Trump warns Iran of the consequences of continuing its nuclear activities\n\nPresident Donald Trump said Iran is on a “highly dangerous” path, warning it not to overestimate its stance, in response to remarks by the head of Iran’s Atomic Energy Organization about continuing nuclear activities “with greater force than before.”",
-    "by": "n8n"
-  },
-  "2026-12-28-xjvq76-13szvg6-218": {
-    "sourceHash": "b8909d6e302dcbafa65001915aa934ce0ddeb31fe4f9890c980a290e817187da",
-    "english": "Donald Trump Jr. acknowledges the difficulty of the 2026 election campaign because of the war in Iran\nThe New York Times reported that the son of U.S. President Donald Trump said on \"The Charlie Kirk Show\" that the war in Iran has made the Republican campaign more difficult, while also affirming his defense of his father's overall agenda",
-    "by": "n8n"
-  },
-  "w9107": {
-    "sourceHash": "e887785c9f9085c93703c47d36bbbd68c25cfd89dae5226ee073dab74da2bef2",
-    "english": "Trump says he will not sign 2026 export controls update bill\nHe reversed his announcement three days earlier, calling the legislation unnecessary and harmful to U.S.-China relations, but said he will allow it to proceed without using his veto power.\n\nDetails:",
-    "by": "n8n"
-  },
-  "w9143": {
-    "sourceHash": "8f401c1af1f830635f27693ab24f15f7d40bc7d0078457255df26af114dfdce8",
-    "english": "Finland says downed object was Russian cruise missile\nFinnish authorities said the unmanned object shot down by a Finnish fighter in central Finland after it crossed the eastern border with Russia was a Russian cruise missile carrying explosives. The incident sparked diplomatic displeasure amid condemnations from NATO.",
-    "by": "n8n"
-  },
-  "2026-12-28-7qmsda-1pw8wjs-89": {
-    "sourceHash": "f162d55b2250de8eaba3da3c2fbbe499f9a039cff4b476ccf996ebdc1e434ccc",
-    "english": "Israeli forces launch raid and arrests that include released prisoners during storming of Hebron",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
