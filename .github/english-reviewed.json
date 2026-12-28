@@ -374,11 +374,6 @@
     "english": "US President Donald Trump threatens new legal action against Venezuelan President Nicolás Maduro\n\nTrump signaled the opening of a new lawsuit against President Nicolás Maduro in Miami, accusing his government of releasing criminal prisoners and sending them to the United States.\nIn a separate statement, Trump boasted about a US military operation against Cuba, calling it a precise strike that targeted an arms program, while Cuba denied possessing offensive weapons intended to attack the United States.",
     "by": "n8n"
   },
-  "w10243": {
-    "sourceHash": "0ae02e4d13857af1e280fd295799386a3c150d71c0556b8f997695921810f2ce",
-    "english": "Cuban President Miguel Díaz-Canel takes to the streets of Havana after US military operation\n\nPresident Miguel Díaz-Canel went onto the streets of the capital Havana following the execution of a US military operation.",
-    "by": "n8n"
-  },
   "w10246": {
     "sourceHash": "624a4706e8555a2d41556f1afc4b620982919edb3e6dbffc5af6b62cc9c3422b",
     "english": "Australian Prime Minister says he opposes any potential US strikes on Cuba",
@@ -1022,21 +1017,6 @@
   "w10021": {
     "sourceHash": "953f67756b8f1f10e80b4f1a9b7f1001ba25bd89bbbc7eb44a4ebfad93265a04",
     "english": "Lebanese President General Joseph Aoun says he will not turn Beirut into a chaos arena\n\nAoun stressed that the capital Beirut does not belong to any sect, party or political group, confirming that the state will not let the city's residents and business owners pay the price of political infighting.",
-    "by": "n8n"
-  },
-  "w10022": {
-    "sourceHash": "1f1de0b416f47fab2f7aa0186b6d6b6740dc0dfa601b73e0b4ca8ba9480b4624",
-    "english": "Israel issues military orders to seize 79 dunams in Tubas, West Bank\n\nIsrael issued three military orders to take control of lands covering 79 dunams in Tubas Governorate in the occupied northern West Bank. Settlement official for Tubas, Moataz Basharat, said the orders included lands in Tubas, the town of Tammun south of Tubas, and the villages of Tiassir and Bardala in the northern Jordan Valley, under the pretext of opening military roads.",
-    "by": "n8n"
-  },
-  "w10024": {
-    "sourceHash": "a7dc87dedbc0c70c519d9492049cc30a00f899e16f0b574bedbb4d1d6a0662b4",
-    "english": "Conflicting reports on field control in Yemen's Taiz governorate between Houthis and government\n\nA senior military leader of the Houthi group told the newspaper \"Al-Quds Al-Arabi\" that the group’s forces fully control Taiz governorate and its capital, noting ongoing scattered clashes against what it described as isolated pockets. In contrast, the internationally recognised Yemeni government said its forces are engaged in fierce battles along the front lines in the governorate and around the city, while announcing that its warplanes have targeted Houthi gatherings and sites east and west of Taiz.",
-    "by": "n8n"
-  },
-  "w10015": {
-    "sourceHash": "402ff41f6d1073a1761a9a87e947bd8cecbd6f18fdc345b10b0b3e7a199e0bbf",
-    "english": "Morocco deepens military cooperation with Israel to include medical field\nReports say Morocco is expanding its military cooperation with Israel to cover the medical corps and to draw on battlefield experience gained during the war in Gaza.\nThe steps are proceeding despite popular opposition to them.",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
