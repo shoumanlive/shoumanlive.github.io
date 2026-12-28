@@ -299,6 +299,11 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
+  "2026-12-28-zbncd7-nb10yp-51": {
+    "sourceHash": "58b1d7aea2648133c1019912c0b1e3303a443a84c61f7a2e20ede5c258b88c9e",
+    "english": "Saudi-led coalition conducts airstrike on power plant in Yemen's Amran governorate",
+    "by": "n8n"
+  },
   "2026-12-28-g5v7nq-1t3lhbu-194": {
     "sourceHash": "fc7272117c8a325b7e7b4d5c533a3dba25bd8c05f2882a1aca7e49173029fb57",
     "english": "Opposition leader Benjamin Netanyahu postpones publishing agreement on memoir royalties\n\nIsrael's broadcasting authority said the postponement concerns the financial returns from Netanyahu's memoirs published in 2022.",
@@ -374,6 +379,21 @@
     "english": "Australian Prime Minister Anthony Albanese asks Washington for clarification on Cuba strikes",
     "by": "n8n"
   },
+  "w10237": {
+    "sourceHash": "1e356d31dfbdc93aa9fe32fd5db50aa7c73d212b4a55d2fa785eb1cae5a3116f",
+    "english": "US stock indices fall on Wall Street after military strikes on Cuba\n\nThe Nasdaq and S&P 500 closed lower amid geopolitical uncertainty in the markets after US forces carried out air raids on military facilities in Havana, Cuba's capital. President Donald Trump ordered the strikes early Monday, saying Cuba posed a \"direct threat\" to the United States, a move that heightened American threats toward the island's leadership.",
+    "by": "n8n"
+  },
+  "w10238": {
+    "sourceHash": "aff09308f4008744826476b6b05fd0706d93127fa53a20640f9a97a5c2e6e4f7",
+    "english": "US President Donald Trump launches military strikes on Cuba amid warnings of political risks\n\nThe Washington Post reported that the strikes ordered by President Donald Trump's administration against targets in Cuba could carry political risks and put Vice President JD Vance in a difficult position as the president's support base erodes. In a related development, The Guardian said Australian cities are planning pro‑Cuba protests denouncing the attack, amid political calls in Australia to end the AUKUS defence pact in response.",
+    "by": "n8n"
+  },
+  "w10087": {
+    "sourceHash": "be6d9aa617c017e989766c022f94abcb9c553805729dda1f579f1ce9d3891550",
+    "english": "Gaza health ministry says Palestinian death toll rises to 75,000 since Oct. 7\n\nThe Palestinian Ministry of Health in the Gaza Strip announced that the number of martyrs killed in the ongoing attacks since Oct. 7 has reached 75,000, noting that the figures are considered reliable by the United Nations.",
+    "by": "n8n"
+  },
   "2026-12-28-7qhpw6-18b4fgg-83": {
     "sourceHash": "099bd61244bfa55d05d91b40447742602e79960dcc94f35e9ad00bdf727b5844",
     "english": "Three Palestinians, including a child and a woman, martyred by Israeli army fire in Gaza Strip\n\nMedical sources said the three Palestinians were martyred since Monday morning as a result of gunfire carried out by the Israeli army in the Strip.",
@@ -387,11 +407,6 @@
   "2026-12-28-1ya8wiu-65o8h4-541": {
     "sourceHash": "9902b9deee96c6b8e473f71c071e729206c5f88ddd8004009ecf1acf2f873597",
     "english": "Oil tanker attacked by unknown projectile in the Strait of Hormuz off Oman's coast\n\nThe British Maritime Trade Operations Authority said it received a report that an oil tanker was attacked by an unknown projectile while sailing 7 nautical miles north of the Omani city of Khasab. The authority confirmed the crew were unharmed and no environmental impact was recorded, while the relevant authorities have opened an investigation.",
-    "by": "n8n"
-  },
-  "w10234": {
-    "sourceHash": "27c54bf2fe37e731b6462b1f9387297e35df424ec8391ead4b8b455218b194b2",
-    "english": "Iraqi Al-Fath coalition chief Hadi Al-Amri leads mediation to ease tensions between Iraqi government and Hezbollah brigades\n\nThe mediation comes in an effort to contain the existing tensions between the two sides.",
     "by": "n8n"
   },
   "w10232": {
@@ -1002,21 +1017,6 @@
   "x-2137549472762864119": {
     "sourceHash": "94ac5120273a896e4cd0a6974c40a0270dca7dcc4bfa4193c9325a8bd50ecf26",
     "english": "Hezbollah forces set up security perimeter around South Lebanon blast site\nHezbollah elements have established a security cordon around the explosion site that occurred early Thursday in the Madi neighborhood of the southern suburb.\nLebanon",
-    "by": "n8n"
-  },
-  "w10033": {
-    "sourceHash": "3da9288eeb8eca5d54f1def0834b4ffd6d2d8768fad7b5381712e3058b258df0",
-    "english": "Supreme religious authority in Iraq expresses displeasure over attacks on martyrs' photos\n\nSources said the supreme religious authority in Najaf al‑Ashraf sent a strongly worded message through clerics expressing its outrage at the repeated attacks on martyrs' photos and at those who carried out the fatwa, coinciding with a warning from the Abbasid shrine in Karbala against tampering with the martyrs' issue. Sources also noted that the Popular Mobilization Forces this year refrained from organizing a motorcade titled \"Martyrs of the Qaim\" and instead commemorated the anniversary inside one of its institutions, fearing government restrictions.",
-    "by": "n8n"
-  },
-  "2026-12-28-5x8fss-1gs3vhq-44": {
-    "sourceHash": "d2a08a6c598d95e9a3fa298132f76e89c8aa35dd961598f62bc1c1679fbeb622",
-    "english": "Three explosions heard in Yemen's capital Sana'a",
-    "by": "n8n"
-  },
-  "w10030": {
-    "sourceHash": "7beb80bfa9c6a588d59de1260fb6b92a60d960447aa4037bd95adbacdfda84b2",
-    "english": "Saudi‑led coalition launches airstrikes on Yemen's capital Sana'a",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
