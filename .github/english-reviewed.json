@@ -299,6 +299,11 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
+  "2026-12-28-y1xm3y-1le2x8s-46": {
+    "sourceHash": "f4999c153bffd1296943a9a8c8fb1a39a098dc765b3facf69286512f64e870b6",
+    "english": "Second airstrike targets southern suburb of Beirut in Lebanon\n\nVideo footage showed the moment the second airstrike hit the southern suburb of Beirut.",
+    "by": "n8n"
+  },
   "2026-12-27-wpe0hn-1ds93tj-42": {
     "sourceHash": "4d43dbd65dfa0350cc8765bd2472bc1a9ddc5d00d6dcdbbc75c0548492890956",
     "english": "Families displaced from targeted area in Beirut's southern suburb",
@@ -352,6 +357,31 @@
   "w9014": {
     "sourceHash": "a02c2305a66c6027028f832596f0ab22b6a202d41d185aeaf1c9e302a5d85607",
     "english": "Ethiopian Airlines plane circles off Lebanese coast\n\nReports said Ethiopian Airlines flight ET406 was being tracked as the aircraft performed circular maneuvers over the sea off Lebanon's coast.",
+    "by": "n8n"
+  },
+  "w9018": {
+    "sourceHash": "7f50274a8d4293f91737f34a3d4b1ce08f72f879724ec33775e07f2550b8b90e",
+    "english": "Several residential apartments in Lebanon targeted in airstrike\n\nThe strike carried out by the Israeli army hit a number of residential apartments in Lebanon.",
+    "by": "n8n"
+  },
+  "w9008": {
+    "sourceHash": "2311b1a7a6d49f1396172e242ece45ce301b7a2d2b79f1d400bcad396c20e0f5",
+    "english": "Political pressure in the United States rises over continued military aid to Israel\n\nThe newspaper \"Al-Quds Al-Arabi\" reported that the military alliance between Washington and Israel is facing growing criticism inside the United States, amid calls to end guaranteed funding contracts. Questions are mounting about the wisdom of continuing to pour billions of dollars into Israel's military and settlement policies given the resulting humanitarian fallout.",
+    "by": "n8n"
+  },
+  "w8999": {
+    "sourceHash": "26cf2cb391d0727c5c34dcccf5e3a216dbcec64eb49b461ab37a5f442eb50528",
+    "english": "Israeli army shells areas in Lebanon",
+    "by": "n8n"
+  },
+  "w8992": {
+    "sourceHash": "226e71d95073b9fb13dc99793d962de3446b2a84bf56550892e623234adae464",
+    "english": "U.S. military moves about 22 fuel aircraft to Florida near Cuba within 24 hours",
+    "by": "n8n"
+  },
+  "w8917": {
+    "sourceHash": "c78e9c42418209bc5171b422d6116139f2e3ec5802efac8cacc56a3a366edc81",
+    "english": "Syrian government again proposes sending Syrian forces to Lebanon to confront Hezbollah",
     "by": "n8n"
   },
   "2026-12-27-w6l3yu-1mln8ee-94": {
@@ -972,46 +1002,6 @@
   "w8784": {
     "sourceHash": "4cddbb5c194b2cf1d7acbe10f55582c203f92d2f02a4b27e33e93edbbc08c1f4",
     "english": "Sudanese defence minister says closing the airspace with Ethiopia depends on the presence of an aerial threat",
-    "by": "n8n"
-  },
-  "2026-12-27-c5994p-1rjwn11-138": {
-    "sourceHash": "102693f8c7602419f7a9b922eb1c266d348877bfa2c93aec1ace5f3939cc0977",
-    "english": "Israeli judge Dafna Barak‑Erez claims the arrest of Hebrew University student Mahdi al‑Tunisi was due to his planning of a military activity that threatens regional security",
-    "by": "n8n"
-  },
-  "2026-12-27-pvis54-ncv30-160": {
-    "sourceHash": "63d819e8730525fb0b85525bf58b407b1b505de93f6ec2b30769b25db7772753",
-    "english": "Closing of Baghdad International Airport runway for four hours tomorrow, Saturday, due to military drills\nSources said take‑off and landing operations at the airport will be suspended on 28 December between 8 a.m. and 1 p.m. local Baghdad time.",
-    "by": "n8n"
-  },
-  "w8785": {
-    "sourceHash": "ab95282a279cc1400b022fcc07106cda0d58e53982da442657c16a26a0245c82",
-    "english": "Sudanese defence minister says Ethiopian air force is responsible for the attack on our border",
-    "by": "n8n"
-  },
-  "w8773": {
-    "sourceHash": "1893ae68b793aebba1f9da44e574b3d90e6dff011d828abf4a9746a958004a19",
-    "english": "Polling stations close in Serbia's presidential election.\n\nReports indicate a student candidate is considered the most likely to win.",
-    "by": "n8n"
-  },
-  "w8774": {
-    "sourceHash": "7f6f860876fd32da901fc8362d53464d8f9613c255c449219ba675758a78b7b8",
-    "english": "International appeals for the release of Palestinian doctor Hossam Abu Safieh, detained by the Israeli army.\n\nElias Abu Safieh, the doctor's son, urges the international community and human‑rights organisations to act to save his father's life on the second anniversary of his arrest from Kamal Adwan Hospital in northern Gaza.",
-    "by": "n8n"
-  },
-  "w8775": {
-    "sourceHash": "17ac3484f8b81c77cf563d48bef6940ad260a9d378e6b0a48beeb36f44c985cd",
-    "english": "Hamas battalion commander says Al Jazeera coverage boosts fighters' morale\n\nHussein Fayad, commander of the Beit Hanoun battalion in Hamas' military wing, wrote in his book \"Beit Hanoun\" that following Al Jazeera's military analyses on television helped increase the determination of the movement's fighters to intensify their operations against the Israeli army. Fayad also noted that the videos the movement broadcasts of its military actions have raised the morale of Palestinians in shelters and hospitals, which in turn has boosted the battalion's combat motivation.",
-    "by": "n8n"
-  },
-  "w8776": {
-    "sourceHash": "1a382f72b94275fb8d4afd8efe1336b61c50b65c447d43d55df6021bf162d1c6",
-    "english": "Israeli Knesset member Itamar Ben-Gvir claims budget for anti-smuggling to Gaza cancelled\n\nBen-Gvir, citing Forum for the Cover of Israel representative Yossi Spaz, said the current government cancelled a budget that had been allocated to the General Security Service (Shabak) and police for combating smuggling operations into the Gaza Strip, noting that more than 400 million shekels were transferred to Bedouin authorities in the Negev in response to demands from the United Arab List.",
-    "by": "n8n"
-  },
-  "w8777": {
-    "sourceHash": "f064af6843fda79b495e626b5baa5ead1b469be7def16ed7b67ff7b5076bd8d2",
-    "english": "Low pressure system to affect Palestine from Monday morning\n\nMeteorologist Lyth Al-Alami reported that the low will affect the territory in two phases, with the first phase beginning Monday morning bringing heavy thunderstorm rain to northern Palestine and the north and central West Bank. The rain area is expected to expand on Monday night to include the southern West Bank and Gaza Strip, before the system gradually weakens by Wednesday night.",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
