@@ -299,9 +299,39 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
+  "2026-12-28-1xik7ph-1wl3e6r-82": {
+    "sourceHash": "712552570722fd5b35eccfb8e5b4bb48301e14ee0ebc7c8599062a59ca1e31f7",
+    "english": "Israeli government denies any involvement in attack that targeted Lebanon",
+    "by": "n8n"
+  },
+  "2026-12-27-1d570c3-hq1r4n-222": {
+    "sourceHash": "ff78ac819c0f64bb1999d5d9f271d27385435890b1d7515625da37e22c27dcbd",
+    "english": "Several Palestinians and Lebanese martyred, others injured in Israeli army raids on southern Beirut suburb\n\nReports said that martyrs and wounded, including children, fell as a result of three raids carried out by the Israeli army on the southern suburb of Beirut in Lebanon.",
+    "by": "n8n"
+  },
+  "2026-12-27-1ylbpzz-1nwyrzf-72": {
+    "sourceHash": "b8af4c0a2a313ba1f449e53f42692bbef93a85c4f689d2850a833708802ec9f7",
+    "english": "Three air raids hit south Beirut\n\nField reports said three explosions were heard in south Beirut as a result of air raids carried out by the Israeli army.",
+    "by": "n8n"
+  },
+  "2026-12-28-hq79p7-vu7ell-45": {
+    "sourceHash": "57edfcef043a18355efe0a35ce7ea56fa171924f48d64759a405b9ff229cecd7",
+    "english": "Channel 12 Hebrew reports sources say the assassination was carried out by partners",
+    "by": "n8n"
+  },
   "2026-12-28-b71929-mdgymp-164": {
     "sourceHash": "ace55c743123218dda692d11bb2c38925265f2d46b88b44ba8bd9c0864429e27",
     "english": "Lebanese security source rules out assassination motive for southern Beirut explosion\n\nReports said that the initial assessment of the explosion site in the southern suburb of Beirut excluded the assassination hypothesis.",
+    "by": "n8n"
+  },
+  "w9092": {
+    "sourceHash": "ccc993936ab32f49978fe92b36915688f4936009bc9367bc9b874617cbd451a4",
+    "english": "Protesters rally outside German Foreign Ministry in Berlin denouncing German government support for Israel\n\nProtesters raised the Palestinian flag in front of the ministry building in Berlin, criticizing the continued military, financial and diplomatic support that Germany provides to Israel. Participants also condemned the German government's permission to export weapons to Israel worth about €903 million during the first nine months of 2026, in addition to Berlin's import of weapons, drones and surveillance systems from Israel.",
+    "by": "n8n"
+  },
+  "w9093": {
+    "sourceHash": "e19448812993f3c11373b1893846c90f35d68123cc6eb1a9f96776ae44a6293e",
+    "english": "Fire breaks out in residential building with industrial workshop in southern Lebanon\n\nPreliminary reports said a series of explosions occurred inside the building, noting that a shoe‑manufacturing workshop in the basement contained highly flammable materials.",
     "by": "n8n"
   },
   "2026-12-27-st3ova-14c2fzm-64": {
@@ -317,11 +347,6 @@
   "w9073": {
     "sourceHash": "0d46fe7c7c1fae52c0b883f86dda39dd21bb32543696d61b48f228ef22fdde13",
     "english": "Hospitals in southern Beirut call for blood donations from all groups\n\nReports say the three hospitals in the southern suburb of Beirut, Lebanon, issued an urgent appeal for citizens to go to their centers to donate blood from all groups.",
-    "by": "n8n"
-  },
-  "w9070": {
-    "sourceHash": "712552570722fd5b35eccfb8e5b4bb48301e14ee0ebc7c8599062a59ca1e31f7",
-    "english": "Israeli government denies any link to attack on Lebanon",
     "by": "n8n"
   },
   "w9068": {
@@ -997,41 +1022,6 @@
   "w8795": {
     "sourceHash": "5b758d8d0726c7ad39cbe1958a2cfe83cb929049c21fbdab957ad13f1e46b384",
     "english": "Iranian official says Tehran received US message to start direct talks\n\nAn Iranian official told Reuters that Tehran received a message from the United States at the beginning of December that included an invitation to hold direct talks.",
-    "by": "n8n"
-  },
-  "w8796": {
-    "sourceHash": "487c0e5a1737454d03299be89020183fb53c5081f1799b256568627854a08ac5",
-    "english": "Turkish-backed field school opens in Gaza for 2,100 Palestinian students\n\nThe Turkish humanitarian relief organization İHH announced the opening of the \"Haj Fadel\" school in Gaza City in cooperation with the Palestinian Ministry of Education. The school was built from stone and wood to provide a learning environment for children whose education was halted by Israeli army attacks. İHH representative in Gaza, Ashraf Jarada, said the school represents a first step toward rebuilding the Strip.",
-    "by": "n8n"
-  },
-  "2026-12-27-1jfumz0-sumx6g-82": {
-    "sourceHash": "bfeb034acb49791b29a54c9586c4e2f832a3b3a58b5988ef6e1c6d5a47c70498",
-    "english": "Iranian army says it shot down an American MQM-170 drone over the southern Iranian island of Qeshm",
-    "by": "n8n"
-  },
-  "2026-12-27-w1hk5x-1xjk3yr-112": {
-    "sourceHash": "dfc8f67c2fcc53894b6d55ab2a6e555c198e9b73ce492437b40babe34564828e",
-    "english": "Airstrikes target Houthi sites east of Yemen's city of Taiz.\n\nField reports say Houthi positions in the eastern districts of Taiz governorate were hit by intensive bombing.",
-    "by": "n8n"
-  },
-  "2026-12-27-bm2siz-1el9b9h-130": {
-    "sourceHash": "955d9991194737adbc6c6b47dca5cae828498b5e244cf9aaffc32c3f4f75081a",
-    "english": "Israeli Prime Minister Gadi Eisenkot announces assassinations in Lebanon and Gaza\n\nEisenkot said the killings were carried out over the weekend to eliminate what he described as immediate and serious threats to Israel's security.",
-    "by": "n8n"
-  },
-  "w8797": {
-    "sourceHash": "4944b13b8983d72e077907f7089813d2eb41e53ab8fc978be00f0e4610839962",
-    "english": "Hezbollah faces a strategic dilemma after the killing of commander “Abu Isa”.\n\nReports say the death of the Hezbollah leader known as “Abu Isa” has placed the group under complex challenges and strategic repercussions, amid broad regional reactions to the operation.",
-    "by": "n8n"
-  },
-  "w8783": {
-    "sourceHash": "94efd30b268a1fea3f06d920e391de959a29b53c24e7c95782878cb64178af4c",
-    "english": "Iraqi Ministry of Education revokes recognition of 84 Iranian universities",
-    "by": "n8n"
-  },
-  "2026-12-27-1jh3t8l-1dkec3-70": {
-    "sourceHash": "d515a594c9945aa937e014326605314964fe705741ec6f9a6c773856046b4f5e",
-    "english": "Explosions hit Houthi sites east of Yemen's city of Taiz",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
