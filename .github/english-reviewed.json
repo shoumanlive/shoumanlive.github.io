@@ -299,6 +299,26 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
+  "2026-12-28-1qahbl1-139221z-91": {
+    "sourceHash": "5b0e276d7efebe5797e7791d3342f6b32900c0f9bf2557cbd883c2e08ada585b",
+    "english": "Hamas leader Musa Dudin says assassinations of leaders strengthen movement’s resolve\n\nThe comment came as Hamas leader Musa Dudin participated in the funeral ceremony for martyr Al‑Ayoubi, emphasizing that the Israeli army’s assassination strategy will not weaken the resistance or diminish its determination.",
+    "by": "n8n"
+  },
+  "2026-12-28-1mq3pta-16j7d6w-80": {
+    "sourceHash": "3791689fa8676d6660df59b8890eb1e4010931a7d73a027c7c590cdcf69df17e",
+    "english": "US President Donald Trump warns Cuba of stronger response if it launches offensive maneuvers against the United States",
+    "by": "n8n"
+  },
+  "2026-12-28-zdu8mg-lwjuv2-1328": {
+    "sourceHash": "0795208097bb53dc02fd888f26c3951bd66d2ef418ecdbdc04d704b21709cbb5",
+    "english": "Israeli army denies airstrikes on Beirut’s southern suburb\n\nThe Israeli army denied carrying out any attacks in the Beirut area during the night, after a large fire broke out in the southern suburb. Lebanese parliamentarian from Hezbollah, Ibrahim al-Mousawi, said the fire resulted from a friction that caused explosions in a facility storing highly flammable materials, confirming that no injuries occurred.",
+    "by": "n8n"
+  },
+  "2026-12-28-11015g5-dvj2wn-52": {
+    "sourceHash": "bcc12a1d561e1aea185258657c4c0cf0c1e81fe668489e5fae6576ef3f88f367",
+    "english": "Intense gunfire from Israeli army vehicles west of Rafah in southern Gaza",
+    "by": "n8n"
+  },
   "2026-12-28-1bbfvz0-1q0zcqq-53": {
     "sourceHash": "1282bcce8eb83c1ba57b07b45cd6ebf8cb4b44cfc24a6f4fbc006d60f5b2a258",
     "english": "Ship targeted in Iran's Strait of Hormuz after violating passage rules",
@@ -309,9 +329,19 @@
     "english": "Ship crew records drone attack near Basra port in Iraq\n\nVideo footage shows the crew documenting the moment they were hit by a drone in Gulf waters, along with damage to the vessel's hull.",
     "by": "n8n"
   },
+  "w9225": {
+    "sourceHash": "2eabe516d8e296649537bdd18fef73bd83e52c9dc9cb9110e0bf1bd5b98cdc7b",
+    "english": "Iraqi Hezbollah militias pull back from escalation, reflecting government's push to assert state authority\n\nPolitical and strategic affairs researcher Ziyad al-Arar said the pullback goes beyond a temporary de‑escalation and constitutes a test of the relationship between Baghdad, armed factions and Iranian influence.",
+    "by": "n8n"
+  },
   "2026-12-28-1xnqlib-1si2bet-207": {
     "sourceHash": "b269ded981b85f9aaeee2ef7d49308c5e73c41a1da31035570f6398c78939058",
     "english": "Iran allocates 13% of budget to military spending and ramps up missile and drone production\n\nReports say Iranian authorities have raised military spending allocations to 13% of the total state budget, while missile and unmanned aircraft production continues around the clock.",
+    "by": "n8n"
+  },
+  "w9240": {
+    "sourceHash": "c602a38667dbf806dc0dc9f1731f54649011a7fc8e6951ab5b09ca63a499119a",
+    "english": "Trump's first comment on Hezbollah leader assassination: \"I liked the strike and approved it\" – Saraya News Agency\n\nTrump's first comment on Hezbollah leader assassination: \"I liked the strike and approved it\"  Saraya News Agency - Freedom whose ceiling is the sky",
     "by": "n8n"
   },
   "2026-12-28-80ygv9-ymt6ij-72": {
@@ -972,56 +1002,6 @@
   "2026-12-27-1nmerix-f9u1u3-42": {
     "sourceHash": "602811b095e1222e74123e993b5c36d68790195e6267a2b66d7f17f253225eb0",
     "english": "Drone attack observed heading toward Saudi capital Riyadh",
-    "by": "n8n"
-  },
-  "2026-12-27-16pwsqp-fj3d0x-31": {
-    "sourceHash": "1553f4b8a4a94d71245f348fd415728d084250cb021cff388035e889dec8eeaf",
-    "english": "Sounds of explosions heard in Saudi capital Riyadh\n\nNo additional details have been provided by Saudi authorities about the nature or cause of the explosions so far.",
-    "by": "n8n"
-  },
-  "w8949": {
-    "sourceHash": "9e5d6599fd07e9075684acdba7b83ac44573cdb9b7d1c194bd6e29cac06cadfa",
-    "english": "US embassy urges its citizens to avoid demonstrations and large gatherings",
-    "by": "n8n"
-  },
-  "w8929": {
-    "sourceHash": "9a144f723a5f1ddd6e13a46cf07cb076b4a00309db48286a38e738d671bdc8c2",
-    "english": "Informed source denies reports of a security force being besieged at the Najba movement headquarters in the Jarf al-Nadaf area of Iraq\n\nThe source confirmed that the circulating reports about the headquarters being besieged are unfounded.",
-    "by": "n8n"
-  },
-  "w8939": {
-    "sourceHash": "8d91501919a59e1a8cd204c7e30597f8bde9425c7749367d6f72657a5eb3125e",
-    "english": "Source denies clashes or a siege of Popular Mobilization forces in the Jarf al-Nadaf area of Baghdad\n\nA source said the circulating reports about a security force of Popular Mobilization elements being besieged or coming under fire in the Jarf al-Nadaf area of the Iraqi capital Baghdad are inaccurate.\n\nThe source explained that the information points to a reconnaissance unit in the area that did not reach the headquarters of the concerned force, confirming that no clash occurred.",
-    "by": "n8n"
-  },
-  "2026-12-27-1bz9vki-12tz5ta-822": {
-    "sourceHash": "a3907a87ef19a76d3290b0bb5a2820460356563819082e03562945078decfe4c",
-    "english": "Series of Israeli army incursions in the West Bank and settler attacks.\n\nThe Israeli army carried out a series of incursions covering the villages of Al-Mughayir, Barqa, Roujeib, Awrta, Abu Falah and Anza, as well as the Al-Fawar camp and Al-Maskar Street in the city of Al-Bireh, where a wave of arrests was conducted in Bethlehem and a number of homes were raided, and all entrances to the village of Deir Jareer were closed. In a related incident, settlers set fire to an \"Azba\" in Khirbet Umm al‑Khayr in the Yatta area south of Hebron, and attacked a house in the Bir al‑Janab area of the town of Bafrân south of Nablus.",
-    "by": "n8n"
-  },
-  "w8931": {
-    "sourceHash": "d1c926cf6c27a7e223182eb8b5a7ad7c1f7305047d5a1719b9a0266c6e4311f3",
-    "english": "Sudanese defence minister says Ethiopia is an aggressor that attacked Sudan on Dec. 25\n\nDefence Minister Hassan Daoud Kabroon said his country will take necessary measures to protect its sovereignty and interests, following the attack he accused Ethiopia of carrying out.",
-    "by": "n8n"
-  },
-  "2026-12-27-1ylaj8f-u6pfy5-136": {
-    "sourceHash": "6ea5841265ceaf7b00fc4d26f469531eeadadfad7977eb3b12387ae9a800da32",
-    "english": "Explosion in Beirut caused by sonic bomb in Shatila tunnel\n\nReports said the blast heard in Lebanon's capital Beirut resulted from a sonic bomb being thrown into the Shatila tunnel, confirming that the incident is unrelated to any Israeli military activity.",
-    "by": "n8n"
-  },
-  "w8923": {
-    "sourceHash": "3b3c3d9c85fed5a74b82a88ffbc6d785c36795ba296c8e96edd25990542a478e",
-    "english": "Russian foreign minister confirms ground military operations will continue until settlements are reached.\n\nRussian foreign minister Sergei Lavrov said the Russian armed forces will continue their \"on the ground\" operations regardless of negotiations, until settlement agreements are reached.",
-    "by": "n8n"
-  },
-  "w8925": {
-    "sourceHash": "02bad261630b683c24ac4529010834756f2c4d3bf63cc2cb018ba7541095dda6",
-    "english": "Israeli authorities decide to hand over bodies of five Palestinian children held in custody.\n\nThe National Campaign to Retrieve Martyrs' Bodies and the Jerusalem Center for Legal Assistance and Human Rights announced that Israeli authorities decided to hand over the bodies of five Palestinian children martyred by Israeli army fire during 2025 and 2026. The child martyrs are: Yusuf Faqaha, Ahmed Salah, Muhammad Isa, Muhammad Abu Ayash, and Muhammad Ryan.",
-    "by": "n8n"
-  },
-  "w8912": {
-    "sourceHash": "789b99d257dda628d364008ae431a424f6dbb3f8ad3ba47c9441d9c7984b362e",
-    "english": "Israeli army conducts raids and arrests in villages in Qalqilya and Nablus governorates in the West Bank.\n\nThe raids covered several villages in northern West Bank, and video footage showed the arrest of a Palestinian youth during the forces' incursion into the area.",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
