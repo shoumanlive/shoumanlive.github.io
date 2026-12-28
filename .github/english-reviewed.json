@@ -299,6 +299,11 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
+  "2026-12-28-183ouc4-1nz9wxy-76": {
+    "sourceHash": "c1eb5e2635bbba682369b93eff75a09e36c317058e9306701338c4b3bd67f073",
+    "english": "Saudi-led coalition air force launches strike on communications network in Sanhan district of Yemen's capital Sana'a",
+    "by": "n8n"
+  },
   "2026-12-28-1sjzvua-g4713o-116": {
     "sourceHash": "2a0a4412d4aa208fde1c2f277b25e0dbee08d41e6ff24d14965cfcfd4f95ae3d",
     "english": "Global oil prices fall as Middle East tensions ease\n\nReuters reported that the price drop resulted from U.S. pressure to hold direct talks with Iran.",
@@ -312,6 +317,11 @@
   "2026-12-28-o2qfeu-1oc9kfe-128": {
     "sourceHash": "f1f9769db0b2658547392d9daedae182ebc611001ee21b9883c7e8d58eba0cfa",
     "english": "Crossing movement status in Gaza Strip on Monday 28 December 2026\n\nThe Rafah land crossing and the Zikim and Kisevim crossings remain closed, while the Karameh Abu Salem crossing remains open.",
+    "by": "n8n"
+  },
+  "w9201": {
+    "sourceHash": "1157451287b7d36c21b04177bf96320909ced95296860158693aa6a007a7f20f",
+    "english": "US military movements off Cuba as President Donald Trump weighs attack options\n\nThe moves come amid reports that the US administration is studying possible military options in the region.",
     "by": "n8n"
   },
   "w9195": {
@@ -1022,21 +1032,6 @@
   "2026-12-27-512ds9-xqub6v-102": {
     "sourceHash": "7d2bca138040f3fd4c4e79a6da0bd775056df8fb320c6698fd2fefc28d2b88bc",
     "english": "Belarusian defence minister warns of tough next year\n\nDefence Minister Viktor Khrenin said the coming year will be difficult because of what he described as aggressive statements made by politicians in Western countries.",
-    "by": "n8n"
-  },
-  "w8902": {
-    "sourceHash": "fe27760d936925d5f571aedfddfe4b2d309eb361dba57444176fd533d63a4cc5",
-    "english": "Caribbean states offer to mediate between Cuba and United States to avoid military clash\n\nThe Guardian reported that US President Donald Trump claimed during a phone call that Cuba is developing drones and missiles that pose a direct threat to the United States, expressing his displeasure. In response, the Caribbean Community (CARICOM) said it is ready to mediate between the sides to reduce tensions and avoid military confrontation, as US military movements in the region—including reinforcements in Florida and at Guantanamo Bay—were described by a Southern Command official as naval and amphibious exercises.",
-    "by": "n8n"
-  },
-  "w8839": {
-    "sourceHash": "e4599e8b285580c37b6ae9aabdafab99f1a7bc205df9cfc11036ec667d4934ec",
-    "english": "Trump says Iranians must be careful\nThey are exaggerating in their actions, I have noticed an increase in military activity from the Iranians",
-    "by": "n8n"
-  },
-  "w8886": {
-    "sourceHash": "7d3e3d09a4c7efc35195d68f110c963fd221fdf736ad7145f7e829ac791b8fab",
-    "english": "Reports say Israeli government plans to close military fronts in Gaza, Lebanon and Syria\n\nThe Arab News reported that Prime Minister Gadi Eisenkot's government is discussing a plan to close the military fronts in Gaza, Lebanon and Syria in succession. The newspaper noted that the announcement coincided with a field military escalation, coming days after Eisenkot's first meeting with US President Donald Trump, and said the timing raises questions about Israel's concept of “closing the fronts” and whether it means stripping opponents of their capabilities.",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
