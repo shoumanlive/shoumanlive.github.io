@@ -344,6 +344,46 @@
     "english": "Russian President Vladimir Putin says Slovak Prime Minister Robert Fico's visit to Moscow could pave way for restoring relations with Europe",
     "by": "n8n"
   },
+  "w10160": {
+    "sourceHash": "ba4b8599741975b4bd271cab204c4ee5c7344a9aa1a2520ff1d9e82b19355c8a",
+    "english": "UN Security Council holds emergency meeting on Cuba after US strikes\n\nThe UN Security Council holds an emergency meeting Tuesday to discuss the situation in Cuba following US military strikes, according to the Russian mission to the United Nations.",
+    "by": "n8n"
+  },
+  "w10161": {
+    "sourceHash": "632421eb6526a6135db4e32744f318c407c51ab27bf6b129adf166fe85fd16d8",
+    "english": "Hezbollah supporters block key roads in Beirut and the Bekaa in protest over government decisions\n\nHezbollah supporters in Lebanon on Monday evening began blocking major roads in the capital Beirut, including the Ring Bridge and Bashara Al‑Khoury, Al‑Saifi and Al‑Maliya roads, as well as the Shatura‑Jalala road in the Bekaa, using burning tires. The moves come amid ongoing protests since early December demanding a reversal of government decisions to ban the party’s military and security activities and limit its work to the political arena, and to refer the Dahar al‑Bidar explosives case to the Judicial Council, as security forces tighten measures around the government palace.",
+    "by": "n8n"
+  },
+  "w10147": {
+    "sourceHash": "f38dfccc97c45072af3a7bdaad3fe4f45dfcfc364cadc0846f2ad9cb90de80b3",
+    "english": "Severe humanitarian hardship for displaced Palestinian families in the Beach area of Gaza Strip\n\nDisplaced families face difficult living conditions due to deteriorating tents and harsh cold and rain, amid worsening humanitarian conditions.",
+    "by": "n8n"
+  },
+  "w10148": {
+    "sourceHash": "8c5f0e9ea681524c431e889b5a520492a894ca5870deb8071d925da8c882ba80",
+    "english": "Israeli forces arrest a young man from al‑Rajabi neighborhood in Hebron",
+    "by": "n8n"
+  },
+  "w10149": {
+    "sourceHash": "af61ef9bbf45495ca09aad7121823821d5fadd8c5f4ec7d5925b5dda61e0bab8",
+    "english": "Palestinian girl waits her turn for water in Gaza Strip\n\nFootage shows a girl standing waiting for her turn at a water distribution truck as the suffocating humanitarian crisis continues for displaced people in the Strip.",
+    "by": "n8n"
+  },
+  "w10150": {
+    "sourceHash": "e11cd66dea11c45d55d83391270ab525d27de6f163c60eaac7b8771b98b05de8",
+    "english": "Israeli army places security forces on alert in the settlement of Na'ah Shameron in northern West Bank\n\nThe Israeli army deployed reinforcements to the settlement after suspecting an infiltration attempt and spotting two suspected individuals nearby, while troops continue searches and sweeps without finding any signs of infiltration so far.",
+    "by": "n8n"
+  },
+  "w10152": {
+    "sourceHash": "417a7fda15c5380bbddaa85388c84cbef5b002a3b97b0399f214971b1b169331",
+    "english": "State declares before Israel's Supreme Court that settler crimes in the West Bank fall under the definition of terrorism\n\nThe state representative, during a discussion session at Israel's Supreme Court on settler violence in the village of Birqa, emphasized the need to adopt the \"correct definition\" for the situation in the West Bank and to activate legal tools available under the anti‑terrorism law. Security sources called for enhanced cooperation among all relevant bodies, including the judiciary, education and social welfare sectors.",
+    "by": "n8n"
+  },
+  "w10144": {
+    "sourceHash": "a85d854d721ecf03b65087c8328d9c284e793ae261b78018fba8d21e167b034a",
+    "english": "Turkish Foreign Minister Hakan Fidan holds a phone call with Saudi Foreign Minister Prince Faisal bin Farhan",
+    "by": "n8n"
+  },
   "2026-12-28-sxex92-bap088-267": {
     "sourceHash": "928bea3bd281bc26cf0cfe689d950508d08c98ebd9312699caf67b0a7dd8d72e",
     "english": "Former HTS leader and Syrian Republican Guard officer martyred in Saudi Arabia\n\nReports say Muhammad Ahmad al-Darwish, known as \"Abu Ahmad Matla\", a former leader of Hay’at Tahrir al-Sham and a colonel in the Syrian Republican Guard, was martyred after the Houthi group targeted the 18th Brigade camp in the Jizan region of Saudi Arabia on 26 December. Darwish had arrived at the camp on 16 December, ten days before the attack.",
@@ -922,51 +962,6 @@
   "w9942": {
     "sourceHash": "8d7e3525414f2f1d08f7042ee6852d4859f8bbe9b468b5de8d5cfb3f436f086e",
     "english": "Iran dismisses US diplomatic message on possible talks as unworthy of attention\n\nIranian authorities in Tehran said they had received a written message from the United States via intermediaries about possible diplomatic talks, but deemed the step unworthy of attention. Foreign Ministry spokesperson Ismail Baghaei told a press conference that Washington does not want to negotiate either an end to the maritime blockade or the lifting of sanctions.",
-    "by": "n8n"
-  },
-  "w9943": {
-    "sourceHash": "5ffcf6c3a6d9d5367c10db5c968857538b0648e786c8c04efce712f4986b4c59",
-    "english": "Berlin justifies deportation of Syrian child and mother despite UN intervention, sparks calls for interior minister's resignation\n\nReports indicate that German authorities deported a four‑year‑old Syrian girl and her mother to Damascus, placing them on a flight to the Syrian capital, ignoring a request made by their lawyer to the UN Committee on the Rights of the Child to halt the action. The move triggered a wave of demands for the German interior minister to resign.",
-    "by": "n8n"
-  },
-  "w9946": {
-    "sourceHash": "d17304767d11a9d0a726b3e334274d2c1a38ebc07df4f5b35b7547f57a4dc932",
-    "english": "Trump justifies US strikes on Cuba as a place of killing and torture\n\nUS President Donald Trump said that the Cuban weapons program targeted by the US military's precision strikes poses a direct threat to the homeland, stressing that the danger was neither distant nor theoretical.",
-    "by": "n8n"
-  },
-  "w9932": {
-    "sourceHash": "e2e3d601f1d878b61c065063353b674f1c83aa5bb0c1789b795dd19c00285c30",
-    "english": "Russia and China request an urgent UN Security Council meeting regarding the US strikes on Cuba\n\nRussia and China requested an emergency meeting of the United Nations Security Council over the recent US strikes targeting Cuba, according to an announcement by Russia's UN mission.",
-    "by": "n8n"
-  },
-  "w9936": {
-    "sourceHash": "7f55aaa98712762931f923ad874dbd7c87ac16122b40f1cb37956a7784090f5c",
-    "english": "Cuba denies holding any talks with the United States regarding the strikes\n\nCuba's Ambassador to the United Nations Ernesto Soberón Guzmán affirmed that Havana did not hold any talks with the US government before, during, or after the strikes.",
-    "by": "n8n"
-  },
-  "w9937": {
-    "sourceHash": "544cece241a58ec150abcfcd822de9e8b95bd47f096c346322a48917ce4493d6",
-    "english": "Suspension of public services at the Spanish embassy and consulate in Havana following the US strikes\n\n_The Spanish embassy in Cuba announced the temporary suspension of all public services and the cancellation of scheduled appointments until further notice, without specifying a date for resuming work.",
-    "by": "n8n"
-  },
-  "w9938": {
-    "sourceHash": "e20d0a9a826eb89edf0b25f779c9aff6e00f0b96af0e409b3b71be437f14580c",
-    "english": "The African Union Commission condemned the US military strikes targeting Cuba",
-    "by": "n8n"
-  },
-  "w9939": {
-    "sourceHash": "50805defafaa7194ba6ce4b34de5bf6b52fc58a567c1e8e07f7ceaf5210eae2b",
-    "english": "The United States urges Iraq to dismantle Iran-linked factions within the Popular Mobilization Forces\n\nA US State Department spokesperson said in statements reported by Kurdistan 24 network that Washington is demanding Baghdad disarm and dismantle those factions.",
-    "by": "n8n"
-  },
-  "w9931": {
-    "sourceHash": "d17ba3c0626324e93e3332c081d8d3d36771e6b14bfa6b0da23f50dd643a7944",
-    "english": "Knesset member Tally Gotliv attacks the legal adviser to the Israeli government.\n\nKnesset member Tally Gotliv said she will not give up her parliamentary immunity, threatening the legal adviser to the Israeli government, Gali Baharav-Miara, to expose what she described as crimes she committed to clarify the deal between Shin Bet chief Ronen Bar and the head of the Military Prosecution.",
-    "by": "n8n"
-  },
-  "w9927": {
-    "sourceHash": "665f56fbf6830e1dda7881d1a95c2b0a61a6dce164c0341a18f500a7f23c17c9",
-    "english": "US Senator John Curtis asks the Trump administration for clarifications regarding the justifications for launching strikes on Cuba.\n\nReportedly, the Republican senator stated that the US administration is obligated to clarify the reasons that called for striking Cuba without authorization from Congress.",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
