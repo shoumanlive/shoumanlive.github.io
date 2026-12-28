@@ -339,6 +339,11 @@
     "english": "Chinese EBS raises gas output at Iraq's East Baghdad field to 50 million cubic feet after second expansion",
     "by": "n8n"
   },
+  "2026-12-28-1f0t06g-17it2rk-59": {
+    "sourceHash": "98cd815bf637c1bfee10dd4fc1bc6700b5f60fef03cdc0f379dbd562152ac0da",
+    "english": "British navy says ship targeted off Omani coast\n\nThe British Maritime Trade Operations Authority said it received a report of a ship being targeted in the area off the coast of the Sultanate of Oman.",
+    "by": "n8n"
+  },
   "2026-12-28-tnq1jk-1362rwc-230": {
     "sourceHash": "04e1a3092e3308c59f327585c6594e0e4a80638ed82b0cf6a1a27f5188aa16cc",
     "english": "Democratic senators plan war powers hearings\n\nSenator Tim Kaine, a Democrat from Virginia, said his party will hold hearings on the cost of U.S. military operations in Cuba, Venezuela, Iran and the Caribbean, and will call for votes on war‑powers measures aimed at halting them.",
@@ -377,6 +382,41 @@
   "w9986": {
     "sourceHash": "cd8460201400881c116ea6351956e3fde00a20f085f32a8e5cdf02a0d93ed66f",
     "english": "US plans to move 12 F‑16 fighters to Middle East, possibly Jordan\n\nAn Italian report disclosed US movements to transfer 12 F‑16 fighter jets to the US Central Command area of responsibility in the Middle East as part of Operation \"Coronet East 11\", suggesting that air bases in Jordan could host one of the fighter groups.",
+    "by": "n8n"
+  },
+  "w9987": {
+    "sourceHash": "be05889f9f1a13074252bb8e813c959bc97659fe93914b734cc9ec4c8ba68afc",
+    "english": "Trump administration asks Supreme Court to allow changes to homeless shelter program\n\nThe administration of U.S. President Donald Trump filed a petition with the United States Supreme Court seeking permission to implement changes to a homeless program that would shift financial assistance away from housing rent support toward funding for mental‑health and drug‑addiction treatment programs, after a federal judge in Rhode Island blocked the administration’s efforts.",
+    "by": "n8n"
+  },
+  "w9988": {
+    "sourceHash": "6dee5281f95825344f0bf05821e25907fdc7fc21ac13a4bbe5802f6627d1a38c",
+    "english": "Russian embassy in Algeria rejects French report on politicising soldiers' memory\n\nThe Russian embassy in Algeria said in a statement that it rejects the claims made by the French magazine Le Point that Moscow is using the memory of its soldiers and officers buried in Algeria for political purposes.",
+    "by": "n8n"
+  },
+  "w9989": {
+    "sourceHash": "fbbf1da61354da2b369e5bc6c02603196b1c041e5f655c7e488444f480ffb3b7",
+    "english": "Iranian Tasnim agency accuses reformist party chief of secret meeting with US envoy\n\nThe Tasnim news agency, linked to the Revolutionary Guard, said on Monday that Hussein Marashi, secretary‑general of the reformist Karkazaran Sazandegi party, held a secret and suspicious meeting with U.S. envoy Steve Witekoff in Turkey. In an exclusive report, the agency claimed the two discussed a plan to trade one million barrels of oil as part of Marashi’s economic activities, but provided no evidence, and no official comment was issued by Marashi, his party, or the United States regarding the allegations.",
+    "by": "n8n"
+  },
+  "w9978": {
+    "sourceHash": "a1645a90fa031d1dbd805eedd9aaeaacad2ce5103923a86fa57dcbe9ef8e6c9c",
+    "english": "Cuban opposition leader arrested in Havana\n\nReports say a Cuban opposition leader was detained in the capital Havana hours after U.S. strikes targeted the city’s port.",
+    "by": "n8n"
+  },
+  "w9982": {
+    "sourceHash": "23f2ec28ecb4967768eb6ea0106c39081ebe10333a97dfd20fb62bd2f1caec62",
+    "english": "Settlers continue 85‑day siege of West Bank home\n\nSettlers, under the protection of Israeli army forces, have continued the siege of Palestinian Adi Ibrahim Shenaran’s house in the Wadi al‑Rakhim area west of the village of Susiya, south of Yatta, south of Hebron in the West Bank, for the 85th consecutive day. The house has been attacked with stones, its windows smashed and the family of twelve members blocked from entering or leaving or receiving basic supplies except by prior coordination.",
+    "by": "n8n"
+  },
+  "w9983": {
+    "sourceHash": "10ce66339c8772e65e1e24e28b67c4c26cf3c0ec3de66155aa6217b02227eb0e",
+    "english": "Gaza under full alert as low‑pressure system approaches\n\nEgypt’s committee in the Gaza Strip announced a full‑alert status for staff and personnel, raising readiness to operate around the clock to cope with the expected low‑pressure system and to respond urgently to citizens’ needs within available capacities to protect their safety.",
+    "by": "n8n"
+  },
+  "w9976": {
+    "sourceHash": "98eb15918f4c594cce4ea5daae2a078717d13cd6ecf25dc86104386feccf5ef9",
+    "english": "Iraq security adviser says state dignity and sanctity of blood are non‑negotiable\n\nThe security adviser to the Iraqi prime minister said in Baghdad that the government bears responsibility for extending state authority, emphasizing that the dignity of the state requires prioritising dialogue and avoiding escalation.",
     "by": "n8n"
   },
   "2026-12-28-av7w1k-78vu9i-111": {
@@ -947,16 +987,6 @@
   "w9673": {
     "sourceHash": "1aee74336389b5133e11d073de69c9c2787a5a274b3a3b5d576cae59c423f5a5",
     "english": "Israeli Prime Minister Gadi Eisenkot chooses Daniel Hagari as national spokesperson and head of the propaganda apparatus.\n\nThis appointment, which awaits the approval of the Israeli government, comes in an effort to improve Israel's image internationally, in light of the decline in its global popularity according to international opinion polls. It is worth noting that Hagari served as the spokesperson for the Israeli army during the war on the Gaza Strip, where he faced widespread criticism due to previous claims that were proven inaccurate, including allegations about the presence of resistance fighters inside Rantisi Hospital, and justifications for bombing schools sheltering displaced persons in Nuseirat.",
-    "by": "n8n"
-  },
-  "w9674": {
-    "sourceHash": "2ee5f49347930e14eb3d43c1087ebb8fe424a9e3d48e2752f7edf06003f782f7",
-    "english": "Family of the director of Gaza field hospitals, Dr. Marwan Al-Hams, demands his release\n\nThe family of Dr. Marwan Al-Hams, director of field hospitals in the Gaza Strip, has demanded to know his fate and for his release following his arrest by a special unit of the Israeli army on July 21, 2025. Prisoner affairs groups reported that Al-Hams is being beaten and denied necessary medication during his detention.",
-    "by": "n8n"
-  },
-  "w9675": {
-    "sourceHash": "215c4ce710de6aa4a5b14d1c7766dd675c9e0b1b63a5cf0fa07cf1fb06475fa8",
-    "english": "More than 70 detainees in the security agency prisons of the Palestinian Authority in the West Bank remain in custody despite court decisions ordering their release\n\nThe Jenin governorate tops the list of detainees who have not been released despite court decisions issued in their favor.",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
