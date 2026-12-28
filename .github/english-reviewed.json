@@ -299,6 +299,26 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
+  "2026-12-28-1e04nb5-1no1eh9-216": {
+    "sourceHash": "c1219737b307d79d14d5ea65c0a96ab171253775d0a47e6d266c069609f13d8f",
+    "english": "The Israeli Minister of War approved the appointment of Maj. Gen. Dan Newman as head of the army's Manpower Directorate.\n\nThis decision came based on a recommendation submitted by Israeli army Chief of Staff Lt. Gen. Eyal Zamir.",
+    "by": "n8n"
+  },
+  "2026-12-28-1n2e68a-m3s41g-299": {
+    "sourceHash": "85a31533244cd436fa9d4b773918a79c25ad17a416b00019cf1dc9bb44f61b5d",
+    "english": "Israeli Foreign Minister Yair Lapid issued new directives barring Israeli officials abroad from taking sides in local politics or participating in foreign electoral campaigns.\n\nThe directives also obligated Israeli diplomatic missions to consult with local Jewish communities before dealing with any groups described as far-right or far-left.",
+    "by": "n8n"
+  },
+  "2026-12-28-4mkzcq-ucj72g-382": {
+    "sourceHash": "2944f89a212cf216b82ac65507654504022d254e54136cc7242c7c433a5d524b",
+    "english": "One Palestinian was martyred and two others were injured in Israeli army attacks on the Gaza Strip.\n\nAl-Quds Al-Arabi newspaper reported that the Palestinian Anwar Nahed Abu Riyala, 42, was martyred and two others were injured on Monday as a result of attacks launched by the Israeli army on various areas in the Gaza Strip. A medical source at Al-Shifa Hospital stated that the martyr's body arrived at the hospital after he was shot by Israeli forces in the Al-Sudaniya area, northwest of Gaza City.",
+    "by": "n8n"
+  },
+  "2026-12-28-lkiowc-e7balg-78": {
+    "sourceHash": "c6768688a18867eb20d8750e515ca6591f71cfb269d9623eb0e6026348f1f0c5",
+    "english": "The main road in the town of Sinjil in the West Bank city of Ramallah was closed.\n\nReports indicated that the main road in the town of Sinjil, north of Ramallah, was closed due to attacks carried out by settlers against Palestinian citizens' cars, coinciding with their deployment in the lands located between the towns of Sinjil and Al-Mughayyir following a series of assaults witnessed in the area.",
+    "by": "n8n"
+  },
   "2026-12-28-uos767-oo251h-263": {
     "sourceHash": "2e91f6d9285a028d82548adafc47288a5f86eb3ef8b8695fb5d8e798788ef7c9",
     "english": "Palestinian nurse martyred by Israeli army gunfire northwest of Gaza City\n\nPalestinians carried the body of nurse Anwar Abu Riyala, who was martyred after being shot by the Israeli army in the Al-Sudaniya area northwest of Gaza City.",
@@ -352,11 +372,6 @@
   "w9349": {
     "sourceHash": "b3a81597b2a2ed97d96410a28e64b2f23c6b8e508a1cffd1a62900a70be9f089",
     "english": "Death toll from Saudi-led coalition airstrikes in Taiz rises to 52 martyrs and wounded\n\n Yemen's Ministry of Public Health and Population confirmed that the death toll from the Saudi-led coalition's targeting of Mafraq Sharab market in Yemen's Taiz Governorate has risen to 52 martyrs and wounded.",
-    "by": "n8n"
-  },
-  "w9339": {
-    "sourceHash": "c1219737b307d79d14d5ea65c0a96ab171253775d0a47e6d266c069609f13d8f",
-    "english": "Israeli war minister approves the appointment of Major General Dan Newman as head of the army's manpower directorate\n\nThis decision came based on a recommendation submitted by Israeli army chief of staff Lieutenant General Eyal Zamir.",
     "by": "n8n"
   },
   "w9340": {
@@ -992,41 +1007,6 @@
   "w9022": {
     "sourceHash": "db51cd9d1b549c4072f6d77fc99360b946670b7dc33236e7640c44762d14a7af",
     "english": "Several Palestinians martyred, others injured in initial toll from bombing in Iraq",
-    "by": "n8n"
-  },
-  "w9019": {
-    "sourceHash": "75fb1f6c97c5cf5cb4169cdb8b2afc519740cc0fd1e1c53dd9811d3e4617f2ec",
-    "english": "Jordan condemns attack on military patrol in Chad",
-    "by": "n8n"
-  },
-  "w9012": {
-    "sourceHash": "2e542b500a5a4436921676cccb73cacaad55e1cfb2a9a5e17a979c976eecf4e2",
-    "english": "Air traffic halted at Beirut International Airport\n\nReports said aviation operations at the airport stopped without explanation.",
-    "by": "n8n"
-  },
-  "w9014": {
-    "sourceHash": "a02c2305a66c6027028f832596f0ab22b6a202d41d185aeaf1c9e302a5d85607",
-    "english": "Ethiopian Airlines plane circles off Lebanese coast\n\nReports said Ethiopian Airlines flight ET406 was being tracked as the aircraft performed circular maneuvers over the sea off Lebanon's coast.",
-    "by": "n8n"
-  },
-  "w9018": {
-    "sourceHash": "7f50274a8d4293f91737f34a3d4b1ce08f72f879724ec33775e07f2550b8b90e",
-    "english": "Several residential apartments in Lebanon targeted in airstrike\n\nThe strike carried out by the Israeli army hit a number of residential apartments in Lebanon.",
-    "by": "n8n"
-  },
-  "w9008": {
-    "sourceHash": "2311b1a7a6d49f1396172e242ece45ce301b7a2d2b79f1d400bcad396c20e0f5",
-    "english": "Political pressure in the United States rises over continued military aid to Israel\n\nThe newspaper \"Al-Quds Al-Arabi\" reported that the military alliance between Washington and Israel is facing growing criticism inside the United States, amid calls to end guaranteed funding contracts. Questions are mounting about the wisdom of continuing to pour billions of dollars into Israel's military and settlement policies given the resulting humanitarian fallout.",
-    "by": "n8n"
-  },
-  "w8992": {
-    "sourceHash": "226e71d95073b9fb13dc99793d962de3446b2a84bf56550892e623234adae464",
-    "english": "U.S. military moves about 22 fuel aircraft to Florida near Cuba within 24 hours",
-    "by": "n8n"
-  },
-  "w8917": {
-    "sourceHash": "c78e9c42418209bc5171b422d6116139f2e3ec5802efac8cacc56a3a366edc81",
-    "english": "Syrian government again proposes sending Syrian forces to Lebanon to confront Hezbollah",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
