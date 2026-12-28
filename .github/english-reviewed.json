@@ -339,6 +339,46 @@
     "english": "The Gang of Eight in the US Congress was not notified in advance of the strikes against Cuba\n\nReports stated that the US administration did not brief the bipartisan leaders of the House and Senate, who are legally authorized to be briefed on covert intelligence operations, before carrying out the strikes targeting military storage sites in Havana. Sources mentioned that a staff member of the group received a call after the strikes began, and after US President Donald Trump posted about them on the Truth Social platform, while Senate Minority Leader Chuck Schumer confirmed that Congress was not notified in advance.",
     "by": "n8n"
   },
+  "w9625": {
+    "sourceHash": "70a43c8af7e74bcd55afb57dae57b9d14a47a71d918540d74d1b8c3dd9714f1f",
+    "english": "Israeli army tanks open fire towards the east of Al-Bureij camp in the central Gaza Strip",
+    "by": "n8n"
+  },
+  "w9626": {
+    "sourceHash": "d62a053b86f9b68bd2c5bf10288da82549d9c40a9e5d5e2d8710807403a55dad",
+    "english": "Hamas accuses the peace council in Gaza of providing political cover for the continuation of Israel's crimes\n\nThe movement called on the countries participating in the council to assume their responsibilities, accusing it of covering up ongoing violations.",
+    "by": "n8n"
+  },
+  "w9631": {
+    "sourceHash": "61811f3344cbe5960279eb4b3f1f0f0f9c97ab4432ac6f5f06956159e22f6b1c",
+    "english": "US Senate Democratic Leader accuses Trump of bypassing Congress in Cuba\n\nUS Senate Democratic Leader Chuck Schumer condemned the strikes on Cuba, accusing US President Donald Trump of bypassing Congress and launching an attack without evidence or explanation.",
+    "by": "n8n"
+  },
+  "2026-12-28-1hg079u-i17xrk-79": {
+    "sourceHash": "8f9c11a460c46f13c625034bc598241ab1dd7bfadb21512818aa5e4c6c981ffb",
+    "english": "Damage reported at the port of Havana in Cuba following US strikes\n\nReports indicated material damage at the port of Havana in Cuba as a result of US strikes this morning.",
+    "by": "n8n"
+  },
+  "w9600": {
+    "sourceHash": "64e02306855b3ed302da1d86ed90bccfaa8402fbd459ca80bf15ebdc6a7ca0dd",
+    "english": "US officials say the strike on Cuba came in response to the assembly and testing of attack drones\n\nThe officials stated that the strike targeted facilities associated with attack drone development and testing activities in Cuba.",
+    "by": "n8n"
+  },
+  "w9601": {
+    "sourceHash": "2c628c2391cc52ce4f35b6f44674e30f9e5c628052ab32b2b804f3ceb8e49812",
+    "english": "The death toll of Palestinian martyrs in Gaza approaches 75,000 as a result of Israeli army attacks\n\nIsraeli army attacks continue across various areas of the Gaza Strip, leading to an increase in the death toll of Palestinian martyrs to approach 75,000 martyrs since the beginning of the war.",
+    "by": "n8n"
+  },
+  "w9599": {
+    "sourceHash": "997c2a9c09404ae81fb595367fe0ccdba988445c315ea6b0699cc9049ea0125d",
+    "english": "Explosions heard around the Cuban capital, Havana, following US strikes\n\nReports indicated that explosions were heard on the outskirts of Havana, coinciding with the implementation of US military strikes targeting the island. For his part, French President Emmanuel Macron condemned the US military action, describing it as a violation of international law.",
+    "by": "n8n"
+  },
+  "w9593": {
+    "sourceHash": "1d81ef5ff4623d4d1bd528985d5f9c8ff69b7d954f9224df9b62a6a615835d8d",
+    "english": "The Palestinian presidency criticizes the Israeli government headed by Gadi Eisenkot and accuses it of escalating attacks\n\nThe Palestinian presidency denounced the escalating attacks in Palestinian areas since the new Israeli government assumed office, stressing that these policies threaten security and stability and undermine peace prospects. In a statement, the presidency pointed out that the ongoing escalation has resulted in the martyrdom of 110 Palestinians in the Gaza Strip and the West Bank, accusing the current government of continuing to impose facts on the ground contrary to what it previously announced to the international community.",
+    "by": "n8n"
+  },
   "2026-12-28-11mn09u-1dsmzoi-284": {
     "sourceHash": "0a1842e1eafffbd5d5a3728abf7e2f91ab821f3561b6d482dfce9c5d60fc998a",
     "english": "Hundreds of protesters arrested in Israel amid demonstrations against the Eisenkot government\nPolice data submitted to the Knesset showed that 255 people were arrested and only one indictment was filed during three weeks of violent protests against the government of Israeli Prime Minister Gadi Eisenkot, which resulted in 149 police officers and 193 civilians being injured.",
@@ -952,21 +992,6 @@
   "2026-12-28-vxw2zu-110f2bu-84": {
     "sourceHash": "f253cc47bf372204bd40eb40f23fd0b85763126bd46e3392140c89aa68502d55",
     "english": "Air raid sirens sound in Cuba's capital Havana\n\nMedia platforms circulated footage showing the activation of sirens in Havana, amid reports that the country could be subjected to US strikes.",
-    "by": "n8n"
-  },
-  "2026-12-28-1qahbl1-139221z-91": {
-    "sourceHash": "5b0e276d7efebe5797e7791d3342f6b32900c0f9bf2557cbd883c2e08ada585b",
-    "english": "Hamas leader Musa Dudin says assassinations of leaders strengthen movement’s resolve\n\nThe comment came as Hamas leader Musa Dudin participated in the funeral ceremony for martyr Al‑Ayoubi, emphasizing that the Israeli army’s assassination strategy will not weaken the resistance or diminish its determination.",
-    "by": "n8n"
-  },
-  "2026-12-28-1mq3pta-16j7d6w-80": {
-    "sourceHash": "3791689fa8676d6660df59b8890eb1e4010931a7d73a027c7c590cdcf69df17e",
-    "english": "US President Donald Trump warns Cuba of stronger response if it launches offensive maneuvers against the United States",
-    "by": "n8n"
-  },
-  "w9237": {
-    "sourceHash": "6fe58b853a99a53190cba07225a662fe3d8929476078d5938660594a297da99d",
-    "english": "Arrest of 70 minors during protests by supporters of opposition leader Benjamin Netanyahu\n\nThe Israeli police announced the detention of these minors amid the latest wave of protests against Prime Minister Gadi Eisenkot's government, prompting authorities to broaden their response to unrest to include educational institutions as well as security forces.",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
