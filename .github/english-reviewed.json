@@ -374,6 +374,46 @@
     "english": "Public Security: 101 wanted individuals arrested in a joint security campaign in the capital",
     "by": "n8n"
   },
+  "w11092": {
+    "sourceHash": "1a887eed711c8de9f69cddb03389b3ed89d0aebf93f1bee706b1241fba15ae36",
+    "english": "Head of parliament's legal committee: We support amending communications law to allow telecommunications regulatory commission to tighten penalties on violating companies",
+    "by": "n8n"
+  },
+  "w11093": {
+    "sourceHash": "0a2e8845ae58d2c582ba3c465d940eed487ee60c182aaf8d25e9c099d14e1814",
+    "english": "Southern Giants Forces take control of a market in rural Mawiyah in Taiz\n\nResidents of Mawiyah welcome them with chants: \"No Houthis after today\"",
+    "by": "n8n"
+  },
+  "w11094": {
+    "sourceHash": "4552c3de81d0fd2d9910e168f582b4159ea7d16c3e797514ab412863f4375001",
+    "english": "Disengaging the Baghdad belt and the 12th Brigade of Harakat al-Nujaba as part of the state's strategy to monopolize weapons\n\nIraq",
+    "by": "n8n"
+  },
+  "w11096": {
+    "sourceHash": "fa1ef3ef8689e5869722cc33bef18aa4347556a26ad2c1eec452fe51ad2dea33",
+    "english": "Tkiyet Um Ali dispatches convoys of 2026 Eid al-Adha meat from Jordan to the West Bank after a three-year hiatus\n\nJordan",
+    "by": "n8n"
+  },
+  "w11083": {
+    "sourceHash": "c18defcb822ced4814c9420d2d6b6758ccbb2efd283ba86156ff36ffdf8a80a9",
+    "english": "Russia's permanent representative to the United Nations Vasily Nebenzya warned that attempts to push Cuba toward economic and social collapse threaten to spark a large-scale migration crisis whose repercussions could affect the United States itself.",
+    "by": "n8n"
+  },
+  "w11086": {
+    "sourceHash": "20d55f1c791fcb2c69a920021a197c82850b2158fb3e5352cc6df0d5efd28c16",
+    "english": "Russia's permanent representative to the United Nations Vasily Nebenzya affirms support for the government and people of Cuba in defending their sovereignty.\n\nThe Russian representative expressed confidence, during a UN session, that the fraternal Cuban people will triumph once again, stressing Moscow's commitment to continuing to provide the necessary aid to the republic.",
+    "by": "n8n"
+  },
+  "w11126": {
+    "sourceHash": "d6ce383695397970f824355c58f3d4927934a7840d7c0427a3c4e55b2c5259b8",
+    "english": "A settler wounded in a stabbing operation in the Barak area in Tel Aviv.\n\nReports indicated that a stabbing operation took place in the Barak area in the city of Tel Aviv in Israel, resulting in one person being injured.",
+    "by": "n8n"
+  },
+  "w11078": {
+    "sourceHash": "225996595ba11c1641b308ab423abad8979f003442ae6e19ab8d8140206ba909",
+    "english": "Algeria.. Algerian President Abdelmadjid Tebboune accuses the UAE of funding mercenaries in the Sahel region\n\nAlgerian President Abdelmadjid Tebboune revealed, during his address to the nation before both chambers of parliament, the thwarting of a plot targeting Algerian investments in Niger and the kidnapping of workers at the Kafra field belonging to the national oil company Sonatrach. Tebboune leveled direct accusations against the UAE of funding parties and bringing mercenaries to the region.",
+    "by": "n8n"
+  },
   "w11089": {
     "sourceHash": "aae62514c5ed9fb728e45718c22b7dabee0d5159d32e969fe83941dfa6dbadce",
     "english": "US embassy in Brazil warns citizens during New Year celebrations in Rio de Janeiro\n\nThe US Embassy in Brazil warns US citizens to exercise caution in large groups or gathered crowds during New Year celebrations in Rio de Janeiro, and recommends seeking immediate safety and staying away from areas of unrest in the event of any incident.",
@@ -957,36 +997,6 @@
   "x-2137880238742807018": {
     "sourceHash": "3df21464539c716a2c6bf936967d6bd6dfa6f96710b67d408bbc0274cb88d2ac",
     "english": "George Anton, director of operations for the Latin Patriarchate in Gaza, reveals that Israel has killed 62 Christians in the Gaza Strip, which equals 5.5% of their numbers, a percentage higher than the overall percentage for the Gaza Strip, which is estimated at 3.5%.\n\nAlso, 45% of them were forcibly displaced outside the Gaza Strip.\n\nThe total number of Christians in the Gaza Strip before the war was 1,070 Christians.\n\nIn the video below, George Anton explains why he did not leave Gaza and emigrate:\n\nMedia attachment",
-    "by": "n8n"
-  },
-  "w10806": {
-    "sourceHash": "d11934f732d824c8fd1d3e3f4d696318a09ef54a8c030c239a4f7ef3c438d263",
-    "english": "Israeli army airstrikes target the towns of Rachaf and Houla in southern Lebanon\n\nField reports stated that the outskirts of the town of Rachaf in the Bint Jbeil district and the surroundings of the town of Mays al-Jabal in the Marjayoun district were subjected to airstrikes carried out by the Israeli army.",
-    "by": "n8n"
-  },
-  "w10802": {
-    "sourceHash": "1561168e2ef6bcdf506f2f2ccf83ad2afb8ce878cb51445ebce6d572593b1d16",
-    "english": "Britain extends cooperation licenses with Russian oil companies\n\nThe British government announced the extension of licenses allowing continued cooperation with Russian oil companies, as part of measures related to the energy sector.",
-    "by": "n8n"
-  },
-  "2026-12-29-osf3iy-l9u6f0-572": {
-    "sourceHash": "03a94a251e9833c4bf221c2e77ea063d7e9d9dd7bad0821893d30250b71d156c",
-    "english": "Demonstrations break out in several countries worldwide protesting US military operations in Cuba.\n\nCities in the United States, Spain, Italy, Canada, France, and Sweden witnessed demonstrations organized by activists in protest against US President Donald Trump's administration's military moves in Cuba, where demonstrators raised slogans against US policy and Palestinian flags alongside Cuban flags.",
-    "by": "n8n"
-  },
-  "w10787": {
-    "sourceHash": "beecd0fb261520ff6d277bb11b64a1b9d5e1bcc280bc87275b46cf2996634247",
-    "english": "The National Democratic Assembly (Balad) party claims that former lawmaker Azmi Bishara was forced into exile\n\nThis claim comes at a time when Bishara faces accusations dating back some twenty years, relating to providing strategic information to Hezbollah about targets inside Israel, providing consultations on expanding the scope of rocket fire, and supplying the party with information on changes in Israeli military arrangements, in addition to receiving sums of money in exchange for this information. It is noted that Bishara was a member of the Knesset for the Balad party during the period in which these actions were attributed to him, and he remains wanted to stand trial in Israel.",
-    "by": "n8n"
-  },
-  "w10781": {
-    "sourceHash": "ee8ab81220c32bc77e22f5e4d141a8705ad464fa753ac149d436aea180eac1fa",
-    "english": "Experts and officials question the next US targets after the airstrikes on Cuba\n\nUS President Donald Trump announced the success of airstrikes carried out by the United States against a naval shipyard in the Cuban capital, Havana, claiming that Cuba possesses drones capable of reaching US territory in minutes, without providing evidence for this. While Trump stated that US Secretary of State Marco Rubio presented a vision for Cuba's future, the US administration has not clarified its upcoming goals or who will plan the next phase, amid reports of the absence of State Department Cuba specialists from the strike decision. On the other hand, Russia and China requested an emergency UN Security Council session to discuss the US attacks.",
-    "by": "n8n"
-  },
-  "w10782": {
-    "sourceHash": "34b84026cac49ac1eb85282ef06eef91bf007d8bc26266c85a5cdf9e50430c79",
-    "english": "US President Donald Trump announces launching airstrikes on Cuba to target its military programs\n\nUS President Donald Trump announced at dawn on Monday the launch of airstrikes against Cuba, claiming the goal is to eliminate what he described as Cuba's \"large\" program for missiles and attack drones, warning of the possibility of expanding operations to overthrow the Cuban government. For his part, Cuban President Miguel Diaz-Canel described the strikes as \"completely unjustified\" and \"built on false pretexts,\" stressing his country's pursuit to prevent military escalation. In a related context, reports warned of the widespread dissemination of AI-fabricated videos and misleading old clips on social media platforms claiming celebrations inside Cuba over the strikes or exaggerating their scale, as \"The Guardian\" newspaper confirmed that some circulating footage dates back to an explosion at a Serbian factory that occurred on December 12 of this year.",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
