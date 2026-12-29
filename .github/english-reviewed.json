@@ -299,6 +299,46 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
+  "2026-12-29-1woars9-uzcj47-97": {
+    "sourceHash": "a3b5e4ac8efe1514fbd0bda7efe05dc4781a6316ba3463301433d840bbfedf96",
+    "english": "Ship targeted near the Strait of Hormuz as US warplanes provide air cover\n\nFootage captured by an Iraqi sailor shows a ship being targeted in the area near the Strait of Hormuz, coinciding with the presence of an air cover of US Army warplanes in the skies.",
+    "by": "n8n"
+  },
+  "w11254": {
+    "sourceHash": "13b560ba533058b4c21d226196e47be69fedefcdbccc5b897d4a1e912f2701f3",
+    "english": "Hebrew media: Trump studies resuming war on Iran",
+    "by": "n8n"
+  },
+  "w11257": {
+    "sourceHash": "6214eae59f343f58e77780ae2447add8de68fddb3de4f04c0ef3fe7806dbfaf1",
+    "english": "Ship targeted off the coast of Basra, Iraq\n\nFootage circulating shows a ship being targeted today in waters opposite Basra province in southern Iraq.",
+    "by": "n8n"
+  },
+  "w11248": {
+    "sourceHash": "d1f29c57cdd3f00b19b9641adc402aa0f1d8526fb75856820f9aa9dc32987921",
+    "english": "Trucks carrying 250 Mauritanian sheep cross the \"Al‑Karkarat\" checkpoint toward Morocco\n\nThe commercial operation comes as livestock trade between Morocco and Mauritania resumes after years of a halt in sheep imports, amid questions about using them to meet Morocco's Eid al‑Adha sacrificial needs.",
+    "by": "n8n"
+  },
+  "w11247": {
+    "sourceHash": "7a8731769560083948b7e66a32b8c70fbf5555734ebdab3d7d2d7be5b9c6a86f",
+    "english": "Displaced persons in Gaza face worsening hardship amid warnings of severe cold\n\nPalestinian civil defense warned of the dangers faced by children and the elderly in Gaza displacement camps due to extreme cold waves.",
+    "by": "n8n"
+  },
+  "w11245": {
+    "sourceHash": "8b0ad328dac0aa75e80266a04b2bd4c63da56405ad4e8a0584856923a42858a3",
+    "english": "Major roads reopened in Beirut\n\nReports said the Lebanese army and internal security forces reopened five main roads in the capital, including the Ring, Salim Salam and Bishara Al‑Khoury, after they had been closed for about an hour.",
+    "by": "n8n"
+  },
+  "w11246": {
+    "sourceHash": "da797f2cad2381a41918f3bf632bfcf9e521a380c6f2b09a288f6d6feb61e58f",
+    "english": "Israeli army promotes a devout female officer to brigadier general for the first time in its history",
+    "by": "n8n"
+  },
+  "w11253": {
+    "sourceHash": "6d0ee5429fa9ba9de6aa3b26f64a8e6650ba8b160f9e5010732ddf64c61cf165",
+    "english": "Political source to Al‑Naya\n\nThe three‑hour meeting held at Haj Al‑Amari’s office saw Al‑Amari play a strategic and important role in the crisis, while Al‑Zaydi spoke in a highly diplomatic tone that surprised everyone. A source present at the meeting confirmed it was the first time the session was marked by calm and satisfaction among all parties.",
+    "by": "n8n"
+  },
   "2026-12-29-1r78ygx-1bnuqdv-29": {
     "sourceHash": "45affedf96a50219a78cdcab2f72fe4be1700e1583478e2cc550f48159d34e0e",
     "english": "Air raid sirens sound in Saudi Arabia's Jazan region",
@@ -992,26 +1032,6 @@
   "w10947": {
     "sourceHash": "0ee6eb5f8bd56d484496b0a9cb90c54ea3f53564ca653220c96ef9ec9e0e21c1",
     "english": "Gaza Petroleum Authority announces the entry of a cooking gas shipment and its distribution to beneficiaries\n\n-The Petroleum Authority in the Gaza Strip announced on Tuesday the entry of a shipment of 4.5 trucks of cooking gas, pointing out that the quantity will be distributed to 11,351 beneficiaries whose names are listed on yesterday Monday's lists, for the 8 kg and 6 kg filling categories in all governorates of the Strip.",
-    "by": "n8n"
-  },
-  "w10799": {
-    "sourceHash": "5c518e615ac0f1e9cb4072f9917ba685c2732181e5f2c7931082910a2e4df06a",
-    "english": "The fall of the first Houthi point into the hands of Yemeni government forces on the Al-Dhalean front (Al-Azariq)",
-    "by": "n8n"
-  },
-  "2026-12-29-pmdtzu-5arylc-587": {
-    "sourceHash": "5827ca82368ff8bec0bf965efb048c26ab772bff64b52d336ac01c5f6f1c32e9",
-    "english": "Majdal Salm municipal council in southern Lebanon announces legal pursuit of those who mocked a female martyr from the town\n\n-The municipal council of Majdal Salm in southern Lebanon announced its intention to take legal action against anyone who posted abusive comments across social media platforms against the martyr Nidal Najib Al-Din, who was recently martyred. The council confirmed that it has documented all abusive accounts and posts, and will work in coordination with the competent authorities and the cybercrime unit to legally pursue publishers, inciters, and funders.",
-    "by": "n8n"
-  },
-  "2026-12-29-u00vg2-1baicaq-63": {
-    "sourceHash": "d40393fd8a1b806df04a29f9a64995f0752cd0802673833482a01aff6d91d2bd",
-    "english": "Gunfire from Israeli army helicopters south of the city of Khan Younis in the Gaza Strip\n\nField reports stated that military helicopters belonging to the Israeli army opened fire towards the southern areas of the city of Khan Younis, located in the southern Gaza Strip.",
-    "by": "n8n"
-  },
-  "2026-12-29-ww7wj2-vdp65q-66": {
-    "sourceHash": "d69f9bb6437be39a7717924bda613a365b8958ecbf618aee5a4e3ff3c07b6583",
-    "english": "Columns of smoke rise from a ship in the Strait of Hormuz off the coast of Oman",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
