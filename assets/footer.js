@@ -91,6 +91,10 @@
     d.appendChild(links); box.appendChild(d);
   });
   var top = el('a', 'sl-f-top', L.top); top.href = en ? '#watch' : '#top'; box.appendChild(top);
+  // Dec 29, 2026 (owner): short legal line in small print.
+  box.appendChild(el('p', 'sl-f-note', en
+    ? 'Shouman Live is a digital media platform for news, live broadcasts and commentary. Views expressed by broadcasters, guests and users are their own. Threats, incitement to violence, harassment and unlawful content are not allowed and may be removed.'
+    : 'شومان لايف منصة إعلامية رقمية للأخبار والبث المباشر والتعليق. آراء المذيعين والضيوف والمستخدمين تعبّر عن أصحابها. يُمنع التهديد والتحريض على العنف والمضايقة وأي محتوى مخالف للقانون، ويجوز حذفه.'));
   if (note) { var n = el('p', 'sl-f-note'); n.innerHTML = note; box.appendChild(n); }
 
   foot.className = (foot.className ? foot.className + ' ' : '') + 'sl-foot';
