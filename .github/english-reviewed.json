@@ -299,6 +299,16 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
+  "2026-12-29-197l6yc-3kc62s-423": {
+    "sourceHash": "03645314d387451e67afc003b6a2b6a85ecf22b50478d963f281a5873c674ebf",
+    "english": "Air traffic suspended at Khrabrovo Airport in the Russian city of Kaliningrad following a technical malfunction\n\nA Boeing 737-800 aircraft belonging to Pobeda Airlines suffered damage to its landing gear upon arrival at the airport coming from St. Petersburg. Reports confirmed the evacuation of all 188 passengers and the six-member crew safely, with no injuries or fuel leaks recorded, while investigations are still underway to determine the causes of the incident.",
+    "by": "n8n"
+  },
+  "2026-12-29-1lrvc62-1vyfwc6-104": {
+    "sourceHash": "35dd82d7567753bdf185029864cefd2cbf30be8846360925b072254720b39228",
+    "english": "A car targeted in the Wadi Gaza bridge area northeast of the Central Governorate in the Gaza Strip\n\nReports indicated no injuries resulted from the bombing that targeted a car that had previously been shelled in the mentioned area.",
+    "by": "n8n"
+  },
   "2026-12-29-wl4ii2-1b14gdm-192": {
     "sourceHash": "9c3e7f4b6c670b4e363b390b93dd6250c9f17db6fac88b220cea1c5f45f9db5b",
     "english": "US President Donald Trump announces a prisoner swap deal between Russia and Ukraine in Belarus.\n\nUS President Donald Trump said that Russia and Ukraine will exchange 1,400 prisoners of war, with 700 prisoners from each side, in Belarus on December 30 and 31, describing it as the largest prisoner exchange since the start of the war.",
@@ -342,6 +352,16 @@
   "w10835": {
     "sourceHash": "fb58bb984c1d268115cd1bfcbaf16feba410ab2deaf63addeea2031b528e6793",
     "english": "Former Cuban President Raul Castro instructs his family to kill him if US forces invade Cuba.\n\nCastro gave instructions to members of his family to kill him if Cuba is subjected to an invasion by US forces, in order to avoid being captured alive.",
+    "by": "n8n"
+  },
+  "w10829": {
+    "sourceHash": "88089700c6f420a70a2606c8c70e9ff3499fd020f96a6e1d8e400e90c423b4b4",
+    "english": "Israeli bulldozers demolish commercial warehouses in the village of Anza south of Jenin in the West Bank\n\nFootage documented the aftermath of demolition operations carried out by the Israeli army bulldozers against commercial warehouses located on the main street in the village of Anza, south of the city of Jenin.",
+    "by": "n8n"
+  },
+  "w10705": {
+    "sourceHash": "13876e7035dcefd89611d5f19403655290d9cb4eee864347befb66c68ebfaeb7",
+    "english": "Rainwater floods displaced people's tents in Gaza City with the onset of a new depression\n\nHeavy rains caused the flooding of displaced people's tents and water accumulation in walkways in Gaza City, amid the absence of drainage networks.",
     "by": "n8n"
   },
   "2026-12-29-1quok68-i17u42-141": {
@@ -997,26 +1017,6 @@
   "w10616": {
     "sourceHash": "08c00e2af0f9c99f48ee2c1b45ced5414b26b1086055a40cb988054bed3cea6e",
     "english": "Widespread protests in the United States and political division in Washington following American strikes on Cuba\n\nSeveral US cities are witnessing demonstrations denouncing US President Donald Trump's decision to launch military strikes on Cuba, amid objections from Democratic and Republican lawmakers who warned of the repercussions of the escalation. In a related context, China urged Washington to halt its military operations against Cuba, warning that the situation could become more dangerous.",
-    "by": "n8n"
-  },
-  "w10624": {
-    "sourceHash": "200fd8c7700a4d0757d764cb22ae609e3bccf6abfca19db35736c2476e08f1b2",
-    "english": "The Kremlin denies that US President Donald Trump informed Russian President Vladimir Putin of plans to attack Cuba",
-    "by": "n8n"
-  },
-  "2026-12-29-11vg623-1cndo0f-59": {
-    "sourceHash": "e63727fa2fc1961f6ba8913e8dfd2549c75b2a1c3c7c1571eaaa6db6c6286335",
-    "english": "Russia accuses European countries of undermining the chances of reaching a negotiated solution to the Ukrainian crisis",
-    "by": "n8n"
-  },
-  "2026-12-29-1ysec7d-1n1fh3z-149": {
-    "sourceHash": "10df90d6c06e42d1313702865306a76a8e1ebccf78ce8f21d4dc6bcc46a1c404",
-    "english": "Two Palestinians injured in a strike by an Israeli army drone in the Maghazi camp in the central Gaza Strip\n\nReports indicated that two Palestinians, one of them in critical condition, were injured as an Israeli army drone dropped a bomb on a group of civilians in the Maghazi camp in the central Gaza Strip.",
-    "by": "n8n"
-  },
-  "2026-12-29-1xfgai5-liqjzz-414": {
-    "sourceHash": "96259ed464bb0e55ac8dee6efc30c1bb86826287e40b0e45a3b4251c051bfd5b",
-    "english": "An Indian sailor martyred in a drone attack targeting a ship in the Strait of Hormuz\n\nIndian Ministry of External Affairs announced the martyrdom of an Indian sailor as a result of a drone attack on Monday targeting the Antigua and Barbuda-flagged ship Ocean Freedom. The ministry explained that the ship, which had 17 Indian sailors on board, was diverted to the UAE, confirming the safety of the other 16 crew members, and called for an end to attacks on commercial shipping without specifying the party responsible for the attack.",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
