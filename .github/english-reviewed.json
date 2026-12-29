@@ -299,6 +299,11 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
+  "w10534": {
+    "sourceHash": "b24b0289e36d68f568e59a75451ce9af835843df58b4adac879767923715fa8b",
+    "english": "Iraq Integrity Commission sentences North Oil Company official to five years in prison\n\nThe commission convicted the official on charges related to the crime of inflated funds and illicit enrichment.",
+    "by": "n8n"
+  },
   "w10530": {
     "sourceHash": "e77fa5c4522b40d3a9b854a12cd582814e0cc85372db0c4946ba549e05641d62",
     "english": "Rasafa Criminal Court in Iraq sentences two defendants to seven years in prison\nThe court sentenced the defendants on charges of recruiting young people to join the forces of a foreign state and fight alongside it for monetary payments.",
@@ -337,6 +342,21 @@
   "w10517": {
     "sourceHash": "86da6baa275f2ba4022b4e2d22a70a79f81c12de40f0d5a412326ef13f3b6cb1",
     "english": "Jordan faces security challenges and military leadership changes in 2026\nAl‑Quds Al‑Arabi reported that Jordan confronted security challenges linked to the regional war and attacks inside the kingdom in 2026, coinciding with the launch of major strategic projects. The newspaper noted that the kingdom reshuffled its military and security leadership and resumed the national service program, while King Abdullah II intensified diplomatic efforts to strengthen international partnerships and contain regional repercussions.",
+    "by": "n8n"
+  },
+  "w10512": {
+    "sourceHash": "aea993b6319ac972cde27c2abf4f3e98ab0cbe806f8dcac8104151d4d87665ba",
+    "english": "Nazareth police administratively close luxury apartment belonging to the Bakri criminal organization\n\nPolice closed the apartment, located on the ninth and tenth floors, after suspicions of its use to manage criminal activities, as they welded the armored door of the apartment which was equipped with bulletproof windows and recreational facilities.",
+    "by": "n8n"
+  },
+  "w10513": {
+    "sourceHash": "5572b4ce7b01121b4a2d0854f36386310c9be2965e5bb098765457d001788607",
+    "english": "Death toll from Saudi-led coalition bombardment on Mocha city in Yemen rises to 26 martyrs",
+    "by": "n8n"
+  },
+  "w10514": {
+    "sourceHash": "7ab3a2e9750c74be2d8ef7053561af54df361cd0ca4c1ac8a7fdc280944e9c89",
+    "english": "Australia, China, and the United Nations condemn US strikes on Cuba\n\nReports stated that international parties expressed condemnation of the US strikes targeting Cuba, warning that the world cannot bear the outbreak of a new war at the present time.",
     "by": "n8n"
   },
   "w10506": {
@@ -1002,21 +1022,6 @@
   "w10259": {
     "sourceHash": "d4ffedf2170b34584c045a5fb7193c9bd61cad6f5bda74bc4af8861ccf818db3",
     "english": "US President Donald Trump threatens new legal action against Venezuelan President Nicolás Maduro\n\nTrump signaled the opening of a new lawsuit against President Nicolás Maduro in Miami, accusing his government of releasing criminal prisoners and sending them to the United States.\nIn a separate statement, Trump boasted about a US military operation against Cuba, calling it a precise strike that targeted an arms program, while Cuba denied possessing offensive weapons intended to attack the United States.",
-    "by": "n8n"
-  },
-  "w10246": {
-    "sourceHash": "624a4706e8555a2d41556f1afc4b620982919edb3e6dbffc5af6b62cc9c3422b",
-    "english": "Australian Prime Minister says he opposes any potential US strikes on Cuba",
-    "by": "n8n"
-  },
-  "w10251": {
-    "sourceHash": "f61b88c884d00da64ba3175d044d1ba4e8c5d05d816289e4936a97e035a905f1",
-    "english": "US official says intelligence shows no signs of imminent Cuban government collapse\n\nA senior official at the US administration of the Washington Post confirmed that intelligence assessments do not support President Donald Trump's claims of an approaching collapse of Cuba's government, noting there is no intelligence evidence exceeding that related to the Iranian regime.",
-    "by": "n8n"
-  },
-  "2026-12-28-1o1wc8k-1h0l5rg-112": {
-    "sourceHash": "9a8f78aadbd648b6f80b0f291bdc9503302197c8eb8546865d4bdd5206aabed8",
-    "english": "Canadian government advises citizens to avoid travel to Cuba\n\nThe warning follows US strikes that targeted Al Jazeera.",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
