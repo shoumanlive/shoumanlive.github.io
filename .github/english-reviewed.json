@@ -299,6 +299,16 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
+  "2026-12-29-1pdmp8-1gr524s-48": {
+    "sourceHash": "afa5f7d36ff8ad7e242c551a18dd6472596dc0e2ddbd403d7f46a82d98b14d63",
+    "english": "Two missiles launched from Iran's coast toward the Strait of Hormuz",
+    "by": "n8n"
+  },
+  "2026-12-29-yik8n9-1k6ewqf-112": {
+    "sourceHash": "ba824f878bc8e99aff4384a2ccab659d1c92d4c9e2a169c7d9c366ab154d7bea",
+    "english": "Houthi group says it targeted energy facilities and an airport in Saudi Arabia\n\nThe Houthi military spokesperson announced four operations that hit energy storage stations in Najran and Jazan, Abha Airport, and an Aramco pumping station in Yanbu, Saudi Arabia, noting that the attacks were a response to the targeting of oil facilities in Yemen.",
+    "by": "n8n"
+  },
   "2026-12-29-8ge72i-1wg843i-73": {
     "sourceHash": "904a69a03c9cdd43d3dfbeb9dfe5eb33849bc1efa599141b80facdd375aadc26",
     "english": "Exclusive\n\nYemeni attack targeted a power plant near King Khalid Airport in Riyadh.",
@@ -1012,31 +1022,6 @@
   "2026-12-29-8b57ns-11jvje6-118": {
     "sourceHash": "c646d460ce237f68ac030482319a918b951ea410b5f356737cd54a27f7429fcc",
     "english": "High-level US-Israeli meeting\nThe US Vice President is meeting in Washington with Israeli National Security Adviser Nitzan Alon to discuss the Iranian file and regional issues.",
-    "by": "n8n"
-  },
-  "2026-12-29-14twzwq-1wrr4x4-275": {
-    "sourceHash": "009aefc4135ec4d032d53a1376793bc840e23aa8dfb73ec2ffbc189482d393ff",
-    "english": "US embassy in Kuwait issues security warning over increasing risk of armed attacks in the region\n\nThe US embassy in Kuwait reported that the warning comes in light of the increasing risk of armed attacks launched by the Iran-backed Houthis, and Iran's efforts to target US officials and government facilities in the region, calling on its nationals to pay attention to any potential alerts, and warning of the possibility of flight cancellations, airspace closures, or travel disruptions.",
-    "by": "n8n"
-  },
-  "w10950": {
-    "sourceHash": "843a6dfb0786a890cf825f660027ba67ec7804770d59c6d1be2084e916150c07",
-    "english": "Israeli government legal adviser says \"Death to Arabs\" chant is serious and prohibited incitement\n\nIsraeli government legal adviser Gali Baharav-Miara said that the \"Death to Arabs\" chant and similar slogans constitute serious and prohibited incitement, stressing that they do not fall under legitimate freedom of speech. Her remarks came during a speech at a Bar Association conference in Tel Aviv, amid the repetition of these chants by supporters of Israeli opposition leader Benjamin Netanyahu during their protests against the government.",
-    "by": "n8n"
-  },
-  "w10951": {
-    "sourceHash": "e059dbdada3d7e25603e3a2a378ac0eaac5f31409945bc40ce18f63a78655707",
-    "english": "Reports indicate overlapping commercial and political interests in the Venezuelan energy sector\n\nReports indicate that the downfall of Venezuelan President Nicolás Maduro did not lead to a radical change in the country's reality, but rather opened the door to a new network of interests where oil investments intersect with the influence of figures close to the administration of US President Donald Trump, amid questions about the beneficiaries of financial flows in the energy sector.",
-    "by": "n8n"
-  },
-  "w10943": {
-    "sourceHash": "d3d0a5800138aa773b3029559c49ce6f2c774ee779db6e7c74e12a0ec5f68dd7",
-    "english": "Settlers prevent medical crew from reaching the \"Shaab al-Batm\" area in Masafer Yatta in the West Bank\n\nReports stated that settlers blocked the path of medical personnel belonging to the Palestinian Medical Relief Society, preventing them from reaching the \"Shaab al-Batm\" area in Masafer Yatta, south of the occupied West Bank.",
-    "by": "n8n"
-  },
-  "w10944": {
-    "sourceHash": "e37bf85c1289d4da007a9cca68cfb5464b60b5ea106b601add6a53723f7b0574",
-    "english": "Settler impedes the movement of Palestinian vehicles near the town of Duma, south of Nablus in the West Bank",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
