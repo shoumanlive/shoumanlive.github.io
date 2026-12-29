@@ -299,6 +299,26 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
+  "2026-12-29-mgzm0t-1ffmuxp-241": {
+    "sourceHash": "47f4faba7000045119e6201a130d1dd46496a0a367343b5e0e3c3c683bf88d5e",
+    "english": "Hezbollah denies intelligence claims regarding events in the Lebanese neighbourhood of Madi\n\nThe media relations office of Lebanon's Hezbollah stated that reports promoted and circulated by intelligence entities on certain TV channels regarding the truth of what happened in the Madi neighbourhood are baseless, confirming that no human casualties occurred, contrary to what those channels claimed.",
+    "by": "n8n"
+  },
+  "2026-12-29-xeesnl-1wzgzo9-38": {
+    "sourceHash": "eea437b055e9ace55cf04ac07b50dfb9d99af70313395167353e266b3fb5cc22",
+    "english": "King Khalid International Airport in Riyadh targeted",
+    "by": "n8n"
+  },
+  "w11151": {
+    "sourceHash": "5e383fa8d9eb1ff389d658416540f27b9fff3d5fccfdd878bb6d1d0b45ee6d64",
+    "english": "Reformist leaders Mehdi Karroubi and Mohammad Khatami call in Iran for national harmony to overcome crises\n\nFormer parliament speaker Mehdi Karroubi and former president Mohammad Khatami discussed, during a meeting in Tehran, the necessity of preserving national harmony to overcome difficult circumstances, amid escalating attacks by conservatives on Khatami's previous calls to amend the constitution and reform the mechanisms of the Guardianship of the Islamic Jurist. For his part, judiciary chief Gholam-Hossein Mohseni-Eje'i warned that any faction's pursuit of running the country with its own vision paves the way for dispersion and division, stressing that the country's interests may require prioritizing the orders of the Supreme Leader above the law.",
+    "by": "n8n"
+  },
+  "w11052": {
+    "sourceHash": "04e7ff55dd9f25e29aee7dd3031cdb7b64cb620be733bc6199b198fc61974164",
+    "english": "US UN representative Mike Waltz says President Donald Trump did his duty to protect his country from a growing Cuban threat\n\nThe US representative added during a UN Security Council session that the United States carried out a precise strike on Cuba overnight to avoid numerous casualties, noting that Cuban military capabilities posed a direct threat to 20 million Americans in Florida and US oil exports.",
+    "by": "n8n"
+  },
   "w11144": {
     "sourceHash": "9dc70009f119beb688f0184abb51379420e89ecbfec43d943d170ac412fe4a1d",
     "english": "Gaza winter emergency committee warns of limited capabilities to face the weather depression\n\nThe committee stressed that the scarcity of resources and operational capacities hinders efforts to deal with the potential repercussions of the prevailing weather conditions in the Gaza Strip.",
@@ -307,11 +327,6 @@
   "w11142": {
     "sourceHash": "206ad7fe71a9d1c35726d52f8bba10269adaa0329f71cffe6783d9875ea0197d",
     "english": "Iran acknowledges a misunderstanding with Iraq and the prime minister integrates the Al-Nujaba movement into the Popular Mobilization Forces\n\nReports in the Iraqi capital Baghdad indicated that Iran acknowledged the existence of a \"misunderstanding\" with Iraq, at a time when Baghdad and all Iraqi cities are witnessing a security and military state of alert in anticipation of a potential escalation between armed factions and state institutions. Prime Minister and Commander-in-Chief of the Armed Forces Ali Al-Zaidi decided to integrate the Al-Nujaba movement, led by Akram al-Kaabi, into the Popular Mobilization Forces authority and cancel its affiliation with the operations command.",
-    "by": "n8n"
-  },
-  "w11137": {
-    "sourceHash": "d04e6dc091788b12d86bce879f83ec43ecd98d3a1066c8d8832ad5e99affbcce",
-    "english": "Heavy rains flood displaced persons camps in the Gaza Strip and submerge tents\n\nHeavy rains continue to pour down on displaced persons camps across the Gaza Strip, leading to flooded tents and leaving thousands of Palestinian families exposed to the harsh weather conditions of this year's winter.",
     "by": "n8n"
   },
   "w11138": {
@@ -337,6 +352,11 @@
   "w11131": {
     "sourceHash": "46fc10a4a79e53cb0c8a2d1f8455008c8dbe6f52e5489005d9295deae4ffaf29",
     "english": "Russia and China condemned the US strikes on Cuba before the UN Security Council\n\nThe representatives of the two countries called during a session of the council for an end to military action and the economic blockade imposed on the island, while the session witnessed a diplomatic confrontation between the United States on the one hand and Russia and China on the other regarding the strikes that targeted the Cuban capital Havana.",
+    "by": "n8n"
+  },
+  "w11127": {
+    "sourceHash": "2f73f7e676bea9ed8af2ec4e769f5b7469e842275d1f1d52bebd706252537085",
+    "english": "230,000 displaced families in Gaza face a depression amid demands to open crossings\n\nThousands of displaced families in the Gaza Strip are facing a new weather depression, amid demands to open the crossings and bring in shelter supplies to cope with the harsh conditions of displacement.",
     "by": "n8n"
   },
   "2026-12-29-1ltgs7x-12e7gan-57": {
@@ -457,6 +477,11 @@
   "w11089": {
     "sourceHash": "aae62514c5ed9fb728e45718c22b7dabee0d5159d32e969fe83941dfa6dbadce",
     "english": "US embassy in Brazil warns citizens during New Year celebrations in Rio de Janeiro\n\nThe US Embassy in Brazil warns US citizens to exercise caution in large groups or gathered crowds during New Year celebrations in Rio de Janeiro, and recommends seeking immediate safety and staying away from areas of unrest in the event of any incident.",
+    "by": "n8n"
+  },
+  "2026-12-29-1e0uc8-s97dw8-58": {
+    "sourceHash": "f085bd5a097ba6b60a2475cd0f06dd9379ca67ff66b966a7fb40742244adb785",
+    "english": "Artillery shelling targets the towns of Tallouseh and Al-Qantara in southern Lebanon\n\nReports indicated that artillery shelling targeted the towns of Tallouseh and Al-Qantara in southern Lebanon.",
     "by": "n8n"
   },
   "2026-12-29-113880p-3amfev-102": {
@@ -1007,16 +1032,6 @@
   "2026-12-29-sabocf-1vrocqt-283": {
     "sourceHash": "bf24daeaca1d9d619d2aba9ba745fbc1dbd6a254a8473489d22fd204a8232399",
     "english": "One Palestinian is martyred and others are wounded in Israeli drone strikes in the central Gaza Strip\n\nA Palestinian was martyred and others were wounded in a bombardment carried out by Israeli army drones in the central Gaza Strip, while residents of Beit Lahia in the northern Strip held the funeral of a little girl, as Israeli forces blew up residential buildings in Jabalia at dawn today.",
-    "by": "n8n"
-  },
-  "w10816": {
-    "sourceHash": "35b2f12f0c3f0a4ee824f6450e79ba6cd162e57e3cd15b7b061a7eb67cd9bcdd",
-    "english": "Iraqi National Security dismantles an electronic hacking and financial fraud network\n\nThe Iraqi National Security Service announced the dismantling of a network specialized in electronic hacking and financial fraud, pointing out that the network seized financial sums exceeding 3 billion Iraqi dinars.",
-    "by": "n8n"
-  },
-  "w10808": {
-    "sourceHash": "9061c9b12d28a2a48e7f76f1932d981c9444c2527eb06921c541e456eae0dba3",
-    "english": "660 Houthi group members killed on the battlefronts of Yemen's Taiz province within 24 hours",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
