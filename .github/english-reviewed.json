@@ -309,6 +309,46 @@
     "english": "US embassy in Kuwait issues security warning over increasing risk of armed attacks in the region\n\nThe US embassy in Kuwait reported that the warning comes in light of the increasing risk of armed attacks launched by the Iran-backed Houthis, and Iran's efforts to target US officials and government facilities in the region, calling on its nationals to pay attention to any potential alerts, and warning of the possibility of flight cancellations, airspace closures, or travel disruptions.",
     "by": "n8n"
   },
+  "w10950": {
+    "sourceHash": "843a6dfb0786a890cf825f660027ba67ec7804770d59c6d1be2084e916150c07",
+    "english": "Israeli government legal adviser says \"Death to Arabs\" chant is serious and prohibited incitement\n\nIsraeli government legal adviser Gali Baharav-Miara said that the \"Death to Arabs\" chant and similar slogans constitute serious and prohibited incitement, stressing that they do not fall under legitimate freedom of speech. Her remarks came during a speech at a Bar Association conference in Tel Aviv, amid the repetition of these chants by supporters of Israeli opposition leader Benjamin Netanyahu during their protests against the government.",
+    "by": "n8n"
+  },
+  "w10951": {
+    "sourceHash": "e059dbdada3d7e25603e3a2a378ac0eaac5f31409945bc40ce18f63a78655707",
+    "english": "Reports indicate overlapping commercial and political interests in the Venezuelan energy sector\n\nReports indicate that the downfall of Venezuelan President Nicolás Maduro did not lead to a radical change in the country's reality, but rather opened the door to a new network of interests where oil investments intersect with the influence of figures close to the administration of US President Donald Trump, amid questions about the beneficiaries of financial flows in the energy sector.",
+    "by": "n8n"
+  },
+  "w10943": {
+    "sourceHash": "d3d0a5800138aa773b3029559c49ce6f2c774ee779db6e7c74e12a0ec5f68dd7",
+    "english": "Settlers prevent medical crew from reaching the \"Shaab al-Batm\" area in Masafer Yatta in the West Bank\n\nReports stated that settlers blocked the path of medical personnel belonging to the Palestinian Medical Relief Society, preventing them from reaching the \"Shaab al-Batm\" area in Masafer Yatta, south of the occupied West Bank.",
+    "by": "n8n"
+  },
+  "w10944": {
+    "sourceHash": "e37bf85c1289d4da007a9cca68cfb5464b60b5ea106b601add6a53723f7b0574",
+    "english": "Settler impedes the movement of Palestinian vehicles near the town of Duma, south of Nablus in the West Bank",
+    "by": "n8n"
+  },
+  "w10946": {
+    "sourceHash": "0d7084af12257aefa517fb05433179099521ffe6ba0cd88735a1c55d2783d455",
+    "english": "Russian President Vladimir Putin discusses enhancing bilateral cooperation with Cuban President Miguel Diaz-Canel\n\n-The Kremlin confirmed that President Putin held a phone call with the Cuban president, during which he condemned US military movements, describing them as a violation of international law, and expressed solidarity with Cuba.",
+    "by": "n8n"
+  },
+  "w10947": {
+    "sourceHash": "0ee6eb5f8bd56d484496b0a9cb90c54ea3f53564ca653220c96ef9ec9e0e21c1",
+    "english": "Gaza Petroleum Authority announces the entry of a cooking gas shipment and its distribution to beneficiaries\n\n-The Petroleum Authority in the Gaza Strip announced on Tuesday the entry of a shipment of 4.5 trucks of cooking gas, pointing out that the quantity will be distributed to 11,351 beneficiaries whose names are listed on yesterday Monday's lists, for the 8 kg and 6 kg filling categories in all governorates of the Strip.",
+    "by": "n8n"
+  },
+  "w10799": {
+    "sourceHash": "5c518e615ac0f1e9cb4072f9917ba685c2732181e5f2c7931082910a2e4df06a",
+    "english": "The fall of the first Houthi point into the hands of Yemeni government forces on the Al-Dhalean front (Al-Azariq)",
+    "by": "n8n"
+  },
+  "2026-12-29-pmdtzu-5arylc-587": {
+    "sourceHash": "5827ca82368ff8bec0bf965efb048c26ab772bff64b52d336ac01c5f6f1c32e9",
+    "english": "Majdal Salm municipal council in southern Lebanon announces legal pursuit of those who mocked a female martyr from the town\n\n-The municipal council of Majdal Salm in southern Lebanon announced its intention to take legal action against anyone who posted abusive comments across social media platforms against the martyr Nidal Najib Al-Din, who was recently martyred. The council confirmed that it has documented all abusive accounts and posts, and will work in coordination with the competent authorities and the cybercrime unit to legally pursue publishers, inciters, and funders.",
+    "by": "n8n"
+  },
   "w10948": {
     "sourceHash": "507b963d80d292a667130468d9bc288ecb897fcb8b9cbcd9cb81d11b4dc2424c",
     "english": "High-ranking government source announces new understandings to restrict arms to the state before the end of next June\n\nA high-ranking government source reported the existence of new understandings aimed at settling the file of restricting arms to the state, within a timeline ending by the end of next June.",
@@ -972,16 +1012,6 @@
   "w10684": {
     "sourceHash": "1bd3f16f7bfd0c6064deb0dabaf92c7c2ea6bbf06205ba81e4102e2e7cfe025a",
     "english": "Iraqi Cabinet decides to postpone voting on the 2027 budget in today's session\n\nReports indicated that the decision came as a result of pressure from Kurdish parties.",
-    "by": "n8n"
-  },
-  "2026-12-29-l3g1g6-7p1id4-147": {
-    "sourceHash": "d23730eaea1165fa1ea91253f33866ce40cb485eb6d317e80d89aff3fd378b6c",
-    "english": "At least 28 people martyred in an airstrike in Yemen\n\nThe Ministry of Health in the Houthi group's government in Yemen announced that at least 28 people were martyred as a result of an airstrike, accusing the Saudi-led coalition of standing behind the attack.",
-    "by": "n8n"
-  },
-  "2026-12-29-x0cwh9-khbnaj-82": {
-    "sourceHash": "67a83308996c2e79e378b86f2080b9f23366683584d3d71f427fc772a81bb360",
-    "english": "Warplanes belonging to the Saudi-led coalition launch three airstrikes targeting the communications network on Jebel Qaryat Sanaa in Jahran district, Dhamar governorate, central Yemen.",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
