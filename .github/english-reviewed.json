@@ -299,6 +299,26 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
+  "w10902": {
+    "sourceHash": "3b2160722a3807c6a5c68fbdfc9ddfacd7deb92957283bfce7053a40967134ec",
+    "english": "British Prime Minister Andy Burnham announces his country does not support US military strikes in Cuba\n\nBritish Prime Minister Andy Burnham affirmed that the United Kingdom cannot support the military strikes launched by US President Donald Trump in Cuba, pointing to the absence of evidence justifying this action under international law. British Foreign Secretary Ed Miliband explained that the British government is currently focusing on de-escalation and diplomacy, stressing that Cuba's problems cannot be solved militarily, following US forces carrying out strikes targeting a military facility and a shipyard in Havana.",
+    "by": "n8n"
+  },
+  "w10903": {
+    "sourceHash": "ff72d371ab7c0fec906f7b757f29be28205425ab7fc937217f004875fce0d9b6",
+    "english": "Ghazi Al-Habashna, known as Abu Yazan, suffers a health setback requiring hospitalization in Jordan\n\nActivists circulated prayers for the recovery of Al-Habashna, who became famous for the saying \"We do not trust police stations with our daughters,\" which he uttered following a run-over incident that led to his son's death, at which time he refused to bury him before the release of the girl responsible for the accident.",
+    "by": "n8n"
+  },
+  "w10899": {
+    "sourceHash": "339b615c6b7f6b10865613b5783fc027940beab799567cb20a4bb1ad351320b0",
+    "english": "US raid targeting a naval facility in Cuba raises fears of wide escalation\n\nReports stated that China and Canada urged US President Donald Trump to refrain from taking further military action against Cuba, following the execution of an airstrike targeting a shipyard in Cuba.",
+    "by": "n8n"
+  },
+  "w10900": {
+    "sourceHash": "94770ddeed384c97c8c8ac244412126b267705530fcc5e0d17764af0771bfdfd",
+    "english": "Iraqi Prime Minister Ali Al-Zaidi decides to disengage military formations from the Iran-backed Al-Nujaba faction\n\nAccording to an official document published by the Iraqi News Agency, the Prime Minister directed the disengagement of the \"Baghdad Belt Operations Command\" and the \"Twelfth Brigade\" from the movement, and their integration into the Popular Mobilization Forces, within a government plan to dismantle armed factions and end the file of weapons outside the framework of the state by the end of June 2027.",
+    "by": "n8n"
+  },
   "2026-12-29-1rucyr2-bpwbsw-106": {
     "sourceHash": "18cfb3b290f93b5ada016bded70ab297c9f63738d3eb3cec72902f953b687d8e",
     "english": "Iran equips state agencies with domestic tools to counter cyberattacks\n\nThe head of Iran's Cyber Security Operations Center announced that government institutions have been supplied with domestically made tools to handle threats and cyberattacks.",
@@ -982,51 +1002,6 @@
   "w10656": {
     "sourceHash": "db43650231a4e6de95adb2f57ef1932fbf95650ef9398e9d32334fdba12186fa",
     "english": "The fall of the first Houthi militia checkpoint into the hands of Yemeni government forces on the Al-Dhale front in Al-Azariq\n\nThe fall of the first Houthi militia checkpoint into the hands of Yemeni government forces on the Al-Dhale front in Al-Azariq",
-    "by": "n8n"
-  },
-  "2026-12-29-2cuc2k-1ee5ohs-123": {
-    "sourceHash": "67e8112a6a3aef1c0207afce4cbbe7bcab673e6f91a4ed622e82d786fff90eb3",
-    "english": "US airstrikes target military facilities in the Cuban capital, Havana\n\nReports indicated building collapses and damage to the Granma military industrial complex in the Regla area of Havana, following US airstrikes targeting what US President Donald Trump described as Cuba's offensive drone and missile program, while the US Air Force continues to carry out intensive sorties around the country.",
-    "by": "n8n"
-  },
-  "2026-12-29-ivy1n-1ws4ow9-79": {
-    "sourceHash": "46b871705724e4a66c85ab527aa665dc88b8b1f9a29a84ae9394174651f1a48a",
-    "english": "Russian embassy in London warns Britain that confiscating Russian assets will not go without a response",
-    "by": "n8n"
-  },
-  "w10654": {
-    "sourceHash": "81d73b8cacd04911fd2c4785b0cccd53fbeed5dfa97b4c7736bbc7da6ceb0acf",
-    "english": "Al-Anbar governorate in Iraq warns of potential flood waves threatening areas in Al-Saqlawiyah\n\nThe governorate issued a warning to residents in the mentioned areas to take necessary precautions due to the possibility of floods.",
-    "by": "n8n"
-  },
-  "2026-12-29-c94p85-4pkj0n-128": {
-    "sourceHash": "fe1e4e4a1c151d4322bc9bceaa96d80660f6ed19c7cf0b6612c722de952bffef",
-    "english": "Russian presidential aide Vladimir Medinsky: A new prisoner exchange between Russia and Ukraine under the formula \"700 for 700\" will take place on December 30 and 31",
-    "by": "n8n"
-  },
-  "w10647": {
-    "sourceHash": "001cdcce20fa39e9f25b61cf2f621eaa74d89066f3f4ff06678db7078ad0399e",
-    "english": "20 Palestinian children martyred by Israeli forces' gunfire in Gaza and the West Bank since Gadi Eisenkot assumed the premiership of Israel\n\nUNICEF reported that Israeli forces killed an average of nearly one child per day in the Gaza Strip during the ceasefire period, with the total number of martyred children reaching 387 between October 2025 and December 2026.",
-    "by": "n8n"
-  },
-  "w10641": {
-    "sourceHash": "955e93a390ac6563b075b19f8b90b4c7202b380b68df440e34184898d31e9087",
-    "english": "Gaza Civil Defense spokesperson: Residents of buildings on the verge of collapse refuse to leave due to a lack of alternatives\n\nThe Gaza Civil Defense spokesperson reported that many citizens living in damaged buildings on the verge of collapse refuse to evacuate due to the absence of safe housing alternatives.",
-    "by": "n8n"
-  },
-  "w10642": {
-    "sourceHash": "25180a6dd7fe0710270ccec55439488bc0a4c82affbcfc3f1d679d538584aa2e",
-    "english": "A new depression threatens displaced persons' tents and exacerbates the humanitarian catastrophe in the Gaza Strip\n\nThe depression is leading to a deterioration of living conditions for displaced Palestinians amid a lack of adequate shelter and damaged tents, deepening the ongoing humanitarian crisis in the Strip.",
-    "by": "n8n"
-  },
-  "2026-12-29-r178nx-1eqj0gz-58": {
-    "sourceHash": "259f3c784af3651c667101e89ac96069e3c970d0d1e496575294688e3681ecf9",
-    "english": "A drone is found fallen in the waters of Qeshm Island in Iran",
-    "by": "n8n"
-  },
-  "w10638": {
-    "sourceHash": "ed5062f2bc14bb819807aea5502fa3f971dfed2300bc0c8729c80bcfef1546da",
-    "english": "Reserve soldiers in the Israeli army disrupt a session of the Knesset Labor and Welfare Committee.\n\nReserve soldiers in the Israeli army prevented a session of the Labor and Welfare Committee from taking place, setting the condition that Arab Knesset members condemn the Hamas movement for the committee's work to resume.",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
