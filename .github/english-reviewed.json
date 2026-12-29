@@ -299,6 +299,41 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
+  "2026-12-29-ivy1n-1ws4ow9-79": {
+    "sourceHash": "46b871705724e4a66c85ab527aa665dc88b8b1f9a29a84ae9394174651f1a48a",
+    "english": "Russian embassy in London warns Britain that confiscating Russian assets will not go without a response",
+    "by": "n8n"
+  },
+  "w10654": {
+    "sourceHash": "81d73b8cacd04911fd2c4785b0cccd53fbeed5dfa97b4c7736bbc7da6ceb0acf",
+    "english": "Al-Anbar governorate in Iraq warns of potential flood waves threatening areas in Al-Saqlawiyah\n\nThe governorate issued a warning to residents in the mentioned areas to take necessary precautions due to the possibility of floods.",
+    "by": "n8n"
+  },
+  "2026-12-29-c94p85-4pkj0n-128": {
+    "sourceHash": "fe1e4e4a1c151d4322bc9bceaa96d80660f6ed19c7cf0b6612c722de952bffef",
+    "english": "Russian presidential aide Vladimir Medinsky: A new prisoner exchange between Russia and Ukraine under the formula \"700 for 700\" will take place on December 30 and 31",
+    "by": "n8n"
+  },
+  "w10646": {
+    "sourceHash": "d3bbccfc28c30d49ac07663b1ed0310f8885e830de45153c6dc34c0bfe523fc5",
+    "english": "The Israeli army decides to significantly reduce grants for fighters and combat support workers\n\nThe Israeli army announced a reduction in fighters' grants by 2,000 shekels per month, and a cut in combat support workers' grants by half, as part of a change to the compensation model. The army explained that this decision comes based on a new operational situation assessment and in coordination with the Israeli Ministry of Finance.",
+    "by": "n8n"
+  },
+  "w10647": {
+    "sourceHash": "001cdcce20fa39e9f25b61cf2f621eaa74d89066f3f4ff06678db7078ad0399e",
+    "english": "20 Palestinian children martyred by Israeli forces' gunfire in Gaza and the West Bank since Gadi Eisenkot assumed the premiership of Israel\n\nUNICEF reported that Israeli forces killed an average of nearly one child per day in the Gaza Strip during the ceasefire period, with the total number of martyred children reaching 387 between October 2025 and December 2026.",
+    "by": "n8n"
+  },
+  "w10641": {
+    "sourceHash": "955e93a390ac6563b075b19f8b90b4c7202b380b68df440e34184898d31e9087",
+    "english": "Gaza Civil Defense spokesperson: Residents of buildings on the verge of collapse refuse to leave due to a lack of alternatives\n\nThe Gaza Civil Defense spokesperson reported that many citizens living in damaged buildings on the verge of collapse refuse to evacuate due to the absence of safe housing alternatives.",
+    "by": "n8n"
+  },
+  "w10642": {
+    "sourceHash": "25180a6dd7fe0710270ccec55439488bc0a4c82affbcfc3f1d679d538584aa2e",
+    "english": "A new depression threatens displaced persons' tents and exacerbates the humanitarian catastrophe in the Gaza Strip\n\nThe depression is leading to a deterioration of living conditions for displaced Palestinians amid a lack of adequate shelter and damaged tents, deepening the ongoing humanitarian crisis in the Strip.",
+    "by": "n8n"
+  },
   "2026-12-29-r178nx-1eqj0gz-58": {
     "sourceHash": "259f3c784af3651c667101e89ac96069e3c970d0d1e496575294688e3681ecf9",
     "english": "A drone is found fallen in the waters of Qeshm Island in Iran",
@@ -794,11 +829,6 @@
     "english": "Winter Emergency Committee in Gaza warns of low pressure system's impact on 230,000 displaced families\n\nThe Winter Emergency Committee in the Gaza Strip said that 230,000 families in displacement and shelter camps are threatened by the effects of the low pressure system that has been hitting the sector since early today.",
     "by": "n8n"
   },
-  "w10479": {
-    "sourceHash": "51571ee89080cc3b9c5a99294c7a2460b1c4e17f58571a2b699179ca082c29f3",
-    "english": "United States launches military strikes in Havana\n\nResidents in Havana reported hearing the sound of several strong explosions in the early hours of Monday, in an attack the US president Donald Trump described as a precise strike against Cuba.",
-    "by": "n8n"
-  },
   "2026-12-29-1kjjok6-33q0iw-204": {
     "sourceHash": "9ca20815029ecfb54cdbf83d7577ff75d5864465ba122d8e91740872bb095a72",
     "english": "Jordanian Senate debates amended social security law today\n\nThe discussion follows the bill’s approval by the Senate’s Labor Committee, in the version submitted by the House of Representatives.",
@@ -987,21 +1017,6 @@
   "w10406": {
     "sourceHash": "a23c406ab3f0b1e6076a822b538f2636517cd46cc7fef10f83e4e11ac32dc199",
     "english": "White House spokesperson says Havana ignored repeated warnings about its drone program\n\nThe White House spokesperson said that authorities in Cuba ignored repeated American warnings concerning its drone program.",
-    "by": "n8n"
-  },
-  "2026-12-29-10jar3a-5kfjkw-208": {
-    "sourceHash": "0454302099212e087ddc4552c887ed4ecdd2d8409b5489d5172009812f998908",
-    "english": "Satellite images show extensive destruction in Gaza's Zaytoun neighborhood\n\nSatellite photos posted by an Israeli page revealed the extent of damage to parts of the Zaytoun neighborhood in Gaza, with before‑and‑after comparisons showing sections of the area leveled.",
-    "by": "n8n"
-  },
-  "w10409": {
-    "sourceHash": "4c164d940d370afd18ddb1a22a8117bfd7cc901dfb85c2bc462607b9fcd2477b",
-    "english": "Cuba calls for two emergency UN meetings after US strikes\n\nCuba condemned the US strikes on its territory, calling them violations of international law and the UN Charter, and Permanent Representative to the UN Ernesto Superón Guzmán said the country has the right to defend its sovereignty. Meanwhile, the Brazilian president warned the Security Council in a message that the US strikes on Cuba threaten peace in Latin America.",
-    "by": "n8n"
-  },
-  "w10398": {
-    "sourceHash": "af58cb3f010f4b27f018992d264ee810d384f6c1d18fa16465dc4d26ca7779fb",
-    "english": "Unknown projectile hits cargo ship near Omani coast\n\nThe British Marine Trade Authority said it received a report that a vessel was struck by an unknown projectile in waters near the Omani coast.",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
