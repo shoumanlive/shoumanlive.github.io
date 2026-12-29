@@ -299,6 +299,16 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
+  "2026-12-29-8b57ns-11jvje6-118": {
+    "sourceHash": "c646d460ce237f68ac030482319a918b951ea410b5f356737cd54a27f7429fcc",
+    "english": "High-level US-Israeli meeting\nThe US Vice President is meeting in Washington with Israeli National Security Adviser Nitzan Alon to discuss the Iranian file and regional issues.",
+    "by": "n8n"
+  },
+  "2026-12-29-14twzwq-1wrr4x4-275": {
+    "sourceHash": "009aefc4135ec4d032d53a1376793bc840e23aa8dfb73ec2ffbc189482d393ff",
+    "english": "US embassy in Kuwait issues security warning over increasing risk of armed attacks in the region\n\nThe US embassy in Kuwait reported that the warning comes in light of the increasing risk of armed attacks launched by the Iran-backed Houthis, and Iran's efforts to target US officials and government facilities in the region, calling on its nationals to pay attention to any potential alerts, and warning of the possibility of flight cancellations, airspace closures, or travel disruptions.",
+    "by": "n8n"
+  },
   "w10948": {
     "sourceHash": "507b963d80d292a667130468d9bc288ecb897fcb8b9cbcd9cb81d11b4dc2424c",
     "english": "High-ranking government source announces new understandings to restrict arms to the state before the end of next June\n\nA high-ranking government source reported the existence of new understandings aimed at settling the file of restricting arms to the state, within a timeline ending by the end of next June.",
@@ -342,6 +352,21 @@
   "w10904": {
     "sourceHash": "f6bf06b20a8dce650805bcaac5e95a7f0570d7f90b78ca59ffcb78f0753e9874",
     "english": "Sanitation workers continue their work in the streets of Gaza City despite heavy rain\n\nSanitation workers continue to perform their duties amid difficult field conditions in light of the continuous rainfall in the Gaza Strip.",
+    "by": "n8n"
+  },
+  "w10905": {
+    "sourceHash": "c7dc32a2cd3575625d9984035636ef046cb4602dcab1f3e4d87d2d2541b5879c",
+    "english": "German court gives suspended prison sentence to police officer who assaulted activist in Berlin\n\nA court in the German capital Berlin has sentenced police officer Niels Koluss to six months in prison with a suspended sentence, after he was convicted of assaulting Irish activist Katie O'Brien during a pro-Palestine demonstration in August 2025, with the judge describing the assault as unjustified.",
+    "by": "n8n"
+  },
+  "w10909": {
+    "sourceHash": "cafdfb2d1f6cf0cf337d2e79ffb299fee4cc51e77c3109966c71649b528fea56",
+    "english": "Marrakech airport management in Morocco approves establishment of a Jewish synagogue inside the airport\n\nMoroccan newspaper Hespress reported that airport director Sumaya Tabik held a meeting with a representative of the Jewish community in Morocco to discuss allocating space inside the airport for performing prayers, following the resumption of flights between Morocco and Israel. Reports indicated that the airport director expressed readiness to move forward with the implementation procedures of the initiative.",
+    "by": "n8n"
+  },
+  "w10910": {
+    "sourceHash": "4b2f999f02ed3eac2b1d2e8e80b1eeb550d4afd3c21539d23833124b8756ef82",
+    "english": "Funeral of the martyr child Muhammad Masaeed held in the West Bank city of Tubas\n\nResidents of the West Bank city of Tubas held the funeral of the martyr Muhammad Masaeed (16 years old), who was martyred by Israeli forces' gunfire during a raid on the city yesterday evening.",
     "by": "n8n"
   },
   "w10902": {
@@ -957,51 +982,6 @@
   "2026-12-29-x0cwh9-khbnaj-82": {
     "sourceHash": "67a83308996c2e79e378b86f2080b9f23366683584d3d71f427fc772a81bb360",
     "english": "Warplanes belonging to the Saudi-led coalition launch three airstrikes targeting the communications network on Jebel Qaryat Sanaa in Jahran district, Dhamar governorate, central Yemen.",
-    "by": "n8n"
-  },
-  "w10682": {
-    "sourceHash": "60d8df438d3aedd3788c27839099e52b4fc3ccf46d318daa7f54d6962726479d",
-    "english": "Polish Prime Minister Donald Tusk announces that a Russian-made drone crashed in Poland\n\nPolish Prime Minister Donald Tusk confirmed that investigations showed that the drone that fell inside Polish territory belongs to Russia.",
-    "by": "n8n"
-  },
-  "w10677": {
-    "sourceHash": "ba6b71eb19e5e7b0a2e930bfb83e3c953aedfdb7e640b32b3980cd410ee6dbe5",
-    "english": "A Jordanian relief initiative distributes food parcels to Christian families in the Gaza Strip\n\nThis initiative comes within the framework of Jordanian relief efforts aimed at supporting families in the Strip on the occasion of the holy holidays.",
-    "by": "n8n"
-  },
-  "w10668": {
-    "sourceHash": "0f96c876fc38009a0a8e23aaa98db55a3d3d78065983ec6b00714e3bd81dce1f",
-    "english": "Report: Hezbollah exploited the chaos of the fall of the Assad regime to rebuild its military capabilities\n\nThe New York Times revealed that the chaos following the fall of Bashar al-Assad's regime in Syria in 2024 allowed Hezbollah and Iran to access heavy weapons arsenals and recruit former military personnel. Citing interviews with arms smugglers and former members of the Syrian army, the newspaper explained that the group has worked to rebuild weapons smuggling networks, while former military personnel, including elements from the 4th Division, seek to organize a rebellion to overthrow the new Syrian government with the support of the group.",
-    "by": "n8n"
-  },
-  "w10670": {
-    "sourceHash": "ee038eb8b9ba8bf8783a9af57709adfd7b1e573cdbb7e65aa0c018ae83b9adad",
-    "english": "Max Boot: US President Donald Trump's attack on Cuba is an attempt to justify regime change\n\nCommentator Max Boot noted in an article published by The Washington Post that US President Donald Trump's desire to bring about regime change in Havana appears clear, considering that his current criticisms of Cuba come in the context of seeking justifications for this approach.",
-    "by": "n8n"
-  },
-  "w10671": {
-    "sourceHash": "24d950d629858653cc6e1dbd242881e9d28f08c8175b3fd0e33ebbae0946b1c3",
-    "english": "China extends loan interest support programs to boost investment and ease financing costs\n\nChina has extended four loan interest support programs until the end of 2027, with the aim of easing the cost of financing for consumers and small businesses and encouraging investment.",
-    "by": "n8n"
-  },
-  "w10674": {
-    "sourceHash": "b08a13dc3b3e305a5275874c435abd9f8e3fdd8ea0b8941fa093ca3dc1079964",
-    "english": "US Air Force officer leaves military service in protest against strikes on Iran\n\nThe Washington Post reported that 26-year-old officer Alejandro Muniz announced his resignation from military service weeks after the start of US strikes against Iran, expressing shock at the US administration's decision to carry out those military operations.",
-    "by": "n8n"
-  },
-  "w10675": {
-    "sourceHash": "d5b08aef4f00f5a5b7a3a05146f6b69edb03b9428e71e1a3efeb1a4c83b1225b",
-    "english": "The National Electric Power Company accounts for 86% of government companies' losses in Jordan\n\nThe 74th annual report of the Audit Bureau for 2025 revealed that 13 government companies recorded net losses exceeding 409.7 million dinars, compared to net profits for 24 companies amounting to 116.4 million dinars by the end of December 2025.",
-    "by": "n8n"
-  },
-  "w10665": {
-    "sourceHash": "34d7a04028a5cc3a5cb4f4bb94bf8f4485ac3649b984f72e54e73b0734c23704",
-    "english": "Israeli forces demolish a house belonging to the Hamadna family in the town of Asira al-Shimaliya in the Nablus governorate",
-    "by": "n8n"
-  },
-  "w10666": {
-    "sourceHash": "47ba2ebd17975e7abab6387e96cdcc86ceb645d5ae29fe3343f4a159b87828bb",
-    "english": "Settlers obstruct the passage of a medical relief vehicle in the Shaab al-Batm area of Masafer Yatta, south of Hebron\n\nThe settlers' prevention of the vehicle from crossing hindered the delivery of medical and relief services to residents in the area.",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
