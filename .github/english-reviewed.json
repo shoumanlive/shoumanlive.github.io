@@ -299,6 +299,26 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
+  "w11309": {
+    "sourceHash": "35c1439bda7d015a634fef2d7629a52325b1d6515b535cfced6d9e2c0af2abec",
+    "english": "Two pilots survive after F-16 collision in United States\n\nThe incident occurred at Tucson International Airport in Arizona, where the collision caused both aircraft to catch fire. No further details on the cause of the incident or the pilots' health were provided.",
+    "by": "n8n"
+  },
+  "w11297": {
+    "sourceHash": "ea100ac7e247fb8b74974196483ca2234654aa71be5625908f802ebb95789c6b",
+    "english": "Coalition destroys missile component assembly workshops and chemical factories used by Houthis\n\nCoalition:\n\nDestruction of workshops that assemble components for ballistic missiles and drones, and factories producing chemicals used by the Houthis to support the military effort.",
+    "by": "n8n"
+  },
+  "w11281": {
+    "sourceHash": "3cfebe2fe2ddd3d40e017680745b965f1d750876b27fc9a8c58821c7d4579bbb",
+    "english": "Israel's prosecutor deems 'death to Arabs' chant a serious incitement beyond free speech\n\nThe head of the investigations division of the Israel Police issued directives to officers to be ready to investigate anyone who repeats the chant, with the possibility of arrests and online content monitoring.\n\nIn contrast, Israel's Channel 13 reported that police sources said the decision would be difficult to enforce during demonstrations and would be limited to the online sphere only.",
+    "by": "n8n"
+  },
+  "w11307": {
+    "sourceHash": "1cae9d04917cc5c023b20a565676cd622599a6f889896c7833f76117cc85d958",
+    "english": "67 military aircraft detected in the region in the past 24 hours\n\nThe air traffic included six transport aircraft arriving from outside the region, among them three American, one Italian and two unidentified, as well as five regional military transport aircraft, 22 refueling aircraft, nine reconnaissance aircraft, 22 military transport aircraft operating within the region, and three military helicopters.",
+    "by": "n8n"
+  },
   "x-2137958550081249336": {
     "sourceHash": "d97684a85a093431cbcf69501981838fc6aa9ecad56fa3147488989c7ba46c92",
     "english": "US State Department warns Bahrain citizens of rising Houthi threats\nThe US State Department cautions Bahrain residents about increasing threats of armed attacks by Iran‑backed Houthi militants and Iran’s efforts to target US officials and facilities. Travelers are advised to be prepared for possible flight cancellations, airspace closures and travel disruptions.",
@@ -309,9 +329,19 @@
     "english": "US ambassador to Israel attacks Palestinian Authority over Cuba solidarity\nThe US ambassador to Israel, Mike Hakabi, on Tuesday, criticized the Palestinian Authority after Palestine announced solidarity with Cuba and its people following the US military strike on Al Jazeera. Hakabi wrote on X that he was surprised by the Palestinian stance, claiming the Authority was siding with Cuba.",
     "by": "n8n"
   },
+  "w11285": {
+    "sourceHash": "5464ae7f4c4a3831191a26602bddce4319419b6351ec40d7f1ffa999230364ce",
+    "english": "Frontier Airlines flight to New York reports possible bombs on board\n\nReports said the crew of the Frontier Airlines flight reported a possible presence of five or six bombs on the aircraft while en route to New York City in the United States.",
+    "by": "n8n"
+  },
   "2026-12-29-r9dz5a-1y9qvt0-108": {
     "sourceHash": "4c17bea5d12ef2aa2e55118f38ba301559319ae7469a9cc52a853f385143701a",
     "english": "Israeli army says Palestinian who crossed the ceasefire line in northern Gaza was martyred\n\nThe Israeli army reported that its forces opened fire on a person who crossed the line in the northern Gaza area, resulting in his martyrdom.",
+    "by": "n8n"
+  },
+  "w11278": {
+    "sourceHash": "3de725b639e4ad01d2e86a13351c13abcc8ee23e6a52620c966f0289aa263418",
+    "english": "US President Donald Trump orders first American missile strike on Cuba\n\nInformed sources with knowledge of the US administration's decision‑making, cited by Axis, said President Donald Trump ordered the strike driven by several considerations, foremost his desire to replicate the military operation that ousted Venezuelan President Nicolás Maduro in early 2026.",
     "by": "n8n"
   },
   "2026-12-29-1pdmp8-1gr524s-48": {
@@ -952,66 +982,6 @@
   "w11053": {
     "sourceHash": "acb399a997d730b95ecc3fb1782fd6b984503beb9b0ce3c23b79c57f86f6bd89",
     "english": "Hamas condemns granting Israel membership in the UNICEF Executive Board\n\nHamas said that Israel assuming membership in the UNICEF Executive Board, despite its army being listed on the UN list of violators of children's rights and killing more than 20,000 Palestinian children in the Gaza Strip, represents a flagrant contradiction with the organization's mission and principles and undermines the credibility of the international system, demanding the international community act to expel Israel from all UN organizations and hold its leaders accountable for their crimes against children.",
-    "by": "n8n"
-  },
-  "w11054": {
-    "sourceHash": "cdc66c71c66954afd6b206e804ddd07cc4ee7573401c4ae0bde9582dcd1a3c0e",
-    "english": "Former Israeli Prime Minister Benjamin Netanyahu refuses to vacate the prime minister's official residence in occupied Jerusalem\n\nReports indicated that Israeli opposition leader Benjamin Netanyahu is refusing to vacate the prime minister's official residence in occupied Jerusalem for his successor Gadi Eisenkot, until security work at his private home is completed.",
-    "by": "n8n"
-  },
-  "2026-12-29-1clzkv9-1jwpx17-414": {
-    "sourceHash": "5902feab609ffb29ef179af5b530f8277030f034c71fba95d6d8ce4d856110c1",
-    "english": "Warning over an escalation in the arrest of citizens returning to the Gaza Strip through the Rafah crossing.\n\nThe Palestinian Center for the Defense of Prisoners reported recording three cases of arrest of people returning to the Gaza Strip via the Rafah crossing within eight days, warning against turning the crossing into a point to target citizens, and demanding the fate of the detainees be revealed and international guarantees provided to protect travelers.",
-    "by": "n8n"
-  },
-  "w11044": {
-    "sourceHash": "002599ac413837afc106c7951655c644ce32a4a66b4f1f5ebfa2dbea983eb4d0",
-    "english": "Concerns in Ukraine over a decline in international support following the strikes in Cuba\n\nReports indicated that the Ukrainian capital Kyiv is expressing concern over the possibility of a decline in the volume of international support directed to it following the recent strikes witnessed in Cuba.",
-    "by": "n8n"
-  },
-  "w11008": {
-    "sourceHash": "dcb8f425fca3e2cd20181f0c64d663ec88a18bff55703d56b11e78327d75801a",
-    "english": "Hezbollah exploited the collapse of the Assad regime in Syria to rebuild its military capabilities\n\nThe New York Times reported that the party obtained heavy weapons from the stockpiles of the ousted regime's army and recruited hundreds of former members of its forces and security agencies, pointing to the role of former Brigadier General Ghiyath Dalla in organizing this. The newspaper added that the party supported regime-loyal groups on the Syrian coast to secure its supply lines, while the Hezbollah media office denied this information.",
-    "by": "n8n"
-  },
-  "w11002": {
-    "sourceHash": "84845d10995c44061a1a4507e70d9a3f415b14746bb79b7f4512cb4bb5926fb3",
-    "english": "The Russian embassy in Algeria rejected accusations by the French magazine Le Point regarding the commemoration of the Tsar's soldiers\n\nThe Russian embassy said in a statement issued in Algeria on Monday, December 28, that what the French magazine published is considered \"anti-Russian slander,\" denying that the commemoration of the Russian soldiers buried in Algeria is a political employment to embarrass France or invoke its colonial past.",
-    "by": "n8n"
-  },
-  "w11006": {
-    "sourceHash": "66220e3264222d473dcd6e24c8c608e919314536b6f5d91a4044abdff4ed67f3",
-    "english": "The Yemeni National Defense Council stresses the priority of breaking the siege of Taiz city\n\nThe Yemeni National Defense Council set breaking the siege of Taiz city as a priority for military operations, while the armed forces announced the execution of 1,237 targeting operations and the neutralization of 863 Houthis across various fronts.",
-    "by": "n8n"
-  },
-  "w10991": {
-    "sourceHash": "dffc7ee0b82e6ae7ba5943da3cb821fa72fa229d83cda4a546c9b992dfca38d6",
-    "english": "Secretary-General of the PLO Executive Committee Hussein al-Sheikh warns of the repercussions of depriving Palestinian workers of access to their jobs\n\nHussein al-Sheikh affirmed that the loss of livelihoods has exacerbated poverty and unemployment rates and negatively affected the living conditions of Palestinian families and the economic movement.",
-    "by": "n8n"
-  },
-  "w10992": {
-    "sourceHash": "a71552cfc4bc05ce96bbfbe6cc06355ab9fc276d1c12157d47cc645e65e04a9c",
-    "english": "Two religious seminary students arrested on charges of assaulting an Arab bus driver in Modi'in Illit\nAuthorities arrested two religious seminary students on charges of assaulting an Arab bus driver in the Modi'in Illit settlement in Israel on Saturday evening.",
-    "by": "n8n"
-  },
-  "w10994": {
-    "sourceHash": "5ffffede864400182bfc8d6146e1e7309a8ae50aebaa13a05fcf8850b431ed3a",
-    "english": "Hamas said that the Israeli army remains on the blacklist of violators of children's rights\n\nThe movement added that granting the Israeli army a position in UNICEF instead of holding it accountable is a mockery of the victims' suffering.",
-    "by": "n8n"
-  },
-  "w10995": {
-    "sourceHash": "e890580f12fe9b8a6e8baf6ec012334446bc70841189ee88ea18896039c3b209",
-    "english": "Amnesty International accuses Israel of restricting the entry of humanitarian aid into the Gaza Strip\n\nAmnesty International Secretary-General Agnès Callamard affirmed that Israel has been imposing restrictions on humanitarian aid destined for the Gaza Strip for months, pointing out that the shipments entering the Strip remain far below agreed-upon levels. Callamard added that the Israeli authorities classify essential items, including tents, blankets, medical equipment, and sanitation supplies, as \"dual-use\" goods and prevent their entry.",
-    "by": "n8n"
-  },
-  "w10996": {
-    "sourceHash": "b516bb77b47904aab50a262975407ff3c550448e11e8dedfa6889fd18709ca7d",
-    "english": "The Chinese delegate to the Security Council condemns the US attack on Cuba\n\nDuring a Security Council session, the Chinese delegate affirmed his country's support for Cuba in defending its sovereignty and independence, demanding that Washington return to dialogue and stressing Beijing's rejection of any foreign interference in Cuba's internal affairs.",
-    "by": "n8n"
-  },
-  "w10998": {
-    "sourceHash": "b5a794c7255267a0747da3ad694f98a45a305d7640bcbec0d54917c039804be5",
-    "english": "A Jerusalemite café owner harassed by extremist youths in the city of Jerusalem\n\nMichel George Abdullah, a café owner in the center of the city, reported that Haredi youths came on Saturday to the entrance of his shop and chanted slogans demanding that he close, claiming that the area is Jewish. Abdullah explained in a press interview that during the café's working hours he respects the prayer times at the Western Wall, affirming his desire for peace and his rejection of war.",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
