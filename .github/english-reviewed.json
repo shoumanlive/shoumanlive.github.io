@@ -299,6 +299,11 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
+  "2026-12-29-5rbzcc-1fksv3w-190": {
+    "sourceHash": "a4309a87eba6a2303e5e0838ac1f87be43e9cf3618735f1ba654dc52be9be27f",
+    "english": "Iranian and Iraqi foreign ministers hold phone call on Iraq's internal developments\n\nThe two sides exchanged views on the latest internal developments in Iraq. Iraqi Foreign Minister Iraqji emphasized the need to preserve calm, stability and national cohesion in Iraq.",
+    "by": "n8n"
+  },
   "2026-12-29-3vnzfa-cs9nhq-250": {
     "sourceHash": "db462f77bd5f54a75f225643230e0cd6516371dddbdf7f28bcf494a48ae3a24f",
     "english": "F-16 fighter jets collide on U.S. airport runway\n\nA spokesperson for the U.S. Air Force said an F-16 fighter jet collision occurred on the runway of Tucson International Airport in Arizona on Tuesday, confirming that the pilots survived without injuries. Emergency crews worked to extinguish the fire that broke out after the incident.",
@@ -309,9 +314,44 @@
     "english": "U.S. intelligence agencies do not confirm Israel's assessment that Iran delivered drones to Cuba\n\nTwo informed sources said U.S. intelligence agencies found no evidence to confirm Israel's assessment that Iran handed over offensive drones to Cuba or planned to use them against the United States. American reports indicate that Havana sought Iranian technology, but do not confirm any drone deliveries.",
     "by": "n8n"
   },
+  "w11334": {
+    "sourceHash": "79f546ef475d8c6e54cdce29b97649a2831d1a2d743a9f72f5566cdd8697d80b",
+    "english": "US faces diplomatic isolation at UN Security Council after attack on Cuba\n\nReports said members of the UN Security Council condemned the attack launched by the United States on Cuba, calling it a breach of international law, during an emergency meeting on Tuesday. The administration of President Donald Trump faces widespread international criticism, amid fears that the escalation could lead to security and political repercussions, including its impact on the Taiwan issue.",
+    "by": "n8n"
+  },
   "2026-12-29-lsa9gb-n9jle5-101": {
     "sourceHash": "5eede694f04e2e6f262ce7b5d81c592324258c16d9fe4bbb99b13a43a57460f7",
     "english": "Settler hurls stones at Palestinian bus driver in occupied Jerusalem\n\nA Palestinian bus driver was attacked with stones by a settler in occupied Jerusalem, according to video footage of the incident.",
+    "by": "n8n"
+  },
+  "w11325": {
+    "sourceHash": "6e63571589c5d2f6f8e218ce39ca9cd525f57a7ee37ce98824fb3e87701f91c4",
+    "english": "Questions arise over absence of Jordanian negotiators from current political scene\n\nAl-Quds Al-Arabi reported that members of the Jordanian delegation who took part in the Wadi Araba agreement negotiations 33 years ago have left the political arena, noting that the first cohort has died, while recent political developments raise questions about leveraging their negotiation expertise amid current challenges.",
+    "by": "n8n"
+  },
+  "w11326": {
+    "sourceHash": "4c1dea5b2fbf13573ab3225f5ea5f5b9a8276b7f20726927590c7d448b7d4f22",
+    "english": "Jordan launches relief initiative for Christian families in Gaza\n\nThe initiative comes as part of Jordan's ongoing humanitarian efforts to support residents of the enclave amid difficult conditions.",
+    "by": "n8n"
+  },
+  "w11327": {
+    "sourceHash": "b4f71dd74f7c44b018e7ea068ef1e6d837262bf1be203180140e3dac633cd67c",
+    "english": "Anxiety grips Havana after US military strikes\n\nThe Washington Post reported that Havana residents fear a broader military escalation, as the Cuban president pledged to resist any concessions to US President Donald Trump. In a related development, The Guardian noted that British Prime Minister Andy Bournemouth said the United Kingdom cannot support the strikes carried out by US President Donald Trump on Cuba, amid calls from British ministers to de‑escalate.",
+    "by": "n8n"
+  },
+  "w11328": {
+    "sourceHash": "0783def3a468bced257cbcb97bd2c8e988cf556a59845fc26b05ef1e6ec78243",
+    "english": "Egypt and Syria move to expand economic cooperation and involve Egyptian firms in reconstruction projects\n\nThe Egyptian–Syrian steps aim to boost trade and economic collaboration, focusing on construction, infrastructure and energy sectors.",
+    "by": "n8n"
+  },
+  "w11324": {
+    "sourceHash": "c54bd64bd50410088316a44ab04977a6e2632bb860e0032ce3679071365bf5cb",
+    "english": "Strong winds flood and uproot tens of thousands of displaced persons' tents in Gaza\n\nMohamed Salah, director of the network of NGOs in Gaza, said the current low‑pressure system caused the flooding and uprooting of tens of thousands of tents belonging to displaced people due to the high wind speeds.",
+    "by": "n8n"
+  },
+  "w11319": {
+    "sourceHash": "0cd2c3dfd0b888c3540c4a61292f9268db7461bcdf0693daf914fadc7ec52d23",
+    "english": "Gaza children welcome the new year amid humanitarian hardship and harsh health conditions\n\nGaza children are facing difficult humanitarian conditions at the start of the new year, as the war continues and its effects impact their lives and educational prospects. Many have sustained severe injuries from shelling, including a boy named Muhammad who lost a leg when a strike hit the street he was walking on and now needs to travel abroad for a prosthetic so he can walk again.",
     "by": "n8n"
   },
   "2026-12-29-6zdgfr-xyu08x-144": {
@@ -992,21 +1032,6 @@
   "2026-12-29-3zkq4z-phfqa3-164": {
     "sourceHash": "9f24e8fc59a999062dde6313a49a0bd572f5eb8f9f2bcf1832850c5279090cb2",
     "english": "Sudanese army drone destroys Chinese radar for the Rapid Support Forces in Sudan\n\nReports indicated that an Akinci drone belonging to the Sudanese army destroyed a Chinese-made JY-11 3D radar supplied by the UAE for the Rapid Support Forces from a distance of 43 kilometers in a strike targeting the Gallabat area in eastern Sudan.",
-    "by": "n8n"
-  },
-  "w11073": {
-    "sourceHash": "1e0fe55b9635900bd0d75429eedccb4e5c37f3a4e7169125d47a41f6849cd091",
-    "english": "74% of the road network and 90% of energy infrastructure destroyed in the Gaza Strip\n\nOfficial data reported the destruction of 74% of the road network and 90% of the energy infrastructure in the Gaza Strip, in addition to the flow of about 40,000 cubic meters of untreated sewage into the sea daily, which continues to threaten various aspects of Palestinian life in the Strip.",
-    "by": "n8n"
-  },
-  "w10942": {
-    "sourceHash": "53ec0c40b507b5f4bd53876502e3e1d3d8d9c1cba9c4a6d77b0a7f870dfd3148",
-    "english": "Displaced Palestinians try to save their tents from flooding due to heavy rains in the Gaza Strip\n\nThis comes in light of the weather depression hitting the region, exacerbating the suffering of displaced Palestinians in shelters and open camps.",
-    "by": "n8n"
-  },
-  "2026-12-29-iagb2r-et9ub5-266": {
-    "sourceHash": "3ee2c788e1dce416d0833f936cc06b7b36d2a83006a31eef0370ba6b537aa3c5",
-    "english": "Israeli army announces arrest of 5 civilians during law enforcement operations in West Bank settlement outposts\n\nThe Israeli army, Shin Bet, and the Coordinator of Government Activities in the Territories reported that forces arrested five civilians during law enforcement operations this week in illegal settlement outposts in the areas of the Benjamin and Samaria brigades. The Israeli army noted that dozens of protesters set fires and threw stones during those operations.",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
