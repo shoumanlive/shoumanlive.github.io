@@ -299,6 +299,31 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
+  "x-2137658389941653639": {
+    "sourceHash": "2d7af4c5f684cfa0f6d693d18f7a3a3e1e66365eaacb2119b031db251648a610",
+    "english": "US State Department warns of scheduled protests in several French cities on Dec. 29, citing risk of violence or property damage",
+    "by": "n8n"
+  },
+  "w10371": {
+    "sourceHash": "6b12ff8569e110c0109f369389583c80d6e0c643250afc714a7b4c47258d2878",
+    "english": "US Embassy in Santiago, Chile advises American citizens to avoid areas affected by protests, warning that demonstrations could turn violent and disrupt transportation",
+    "by": "n8n"
+  },
+  "x-2137658865844158505": {
+    "sourceHash": "0606bbe4d50767cdee75623ab5696f926347e2fe8bc1d600357061c43b7af15f",
+    "english": "US State Department warns of possible additional protests near the US embassy in Reykjavik, Iceland, noting they could close roads and disrupt traffic without warning",
+    "by": "n8n"
+  },
+  "w10375": {
+    "sourceHash": "9728057249572270769000f96c6c927232bbcfc8a8060ad93a7ebf6b35d1ed5a",
+    "english": "Palestinian martyr shot by Israeli forces in Tubas, northern West Bank\n\nPalestinian martyr shot by Israeli forces in Tubas, northern West Bank",
+    "by": "n8n"
+  },
+  "2026-12-29-vdcbtq-mtrb2q-60": {
+    "sourceHash": "c9077cc7bee1d1e041c410243c1e719a398651a7fe22ee9ff23574cdb484a63c",
+    "english": "Israeli forces storm the village of Beit Furik east of Nablus in the West Bank",
+    "by": "n8n"
+  },
   "w10364": {
     "sourceHash": "c484435615702a53c6ee5c1943d13c8a6a6458e919b2345805153556fce8bb4f",
     "english": "At least eight buildings damaged after US strikes hit Havana port\n\nWashington Post reported that photos and video showed the extent of damage to at least eight buildings in Havana port after the United States carried out the strikes. President Donald Trump said the strikes destroyed Cuba's offensive missile and drone program, while the nature of what was inside the damaged buildings remains unclear.",
@@ -992,36 +1017,6 @@
   "w9979": {
     "sourceHash": "9443364a56020f71040f2d1972dba2d82fe92b76b870a0f12c54b69b59a700d0",
     "english": "Israeli Prime Minister Gadi Eisenkot discusses protests with opposition leader Benjamin Netanyahu\n\nReports say Israeli Prime Minister Gadi Eisenkot held an extensive discussion with opposition leader Benjamin Netanyahu on the protests in their latest meeting, urging him to tone down rhetoric and stop making incendiary statements.",
-    "by": "n8n"
-  },
-  "2026-12-28-eakdh4-8ydk1s-229": {
-    "sourceHash": "cc6c9a1c0fd0d6d96c862082a0b9997a8d69a6406220e5f08c2aee3d220c1cfb",
-    "english": "Pentagon says it is ready for evacuation operations from Havana ahead of airstrikes targeting drone facilities\n\nThe U.S. Army reported that the Department of Defense has taken steps in preparation for a possible Cuban retaliation and a risky evacuation of American diplomats from Havana, ahead of the airstrikes Washington carried out last Monday against facilities it described as dedicated to unmanned aircraft.",
-    "by": "n8n"
-  },
-  "2026-12-28-1wiy6y3-rlfmax-278": {
-    "sourceHash": "a78c0ccd4335b08d62c331904af1b3465e32645de5474f04de33853143d40dcb",
-    "english": "100‑metre tunnel discovered in Sila al-Harthiya village near Jenin in the West Bank\n\nThe Israeli army said it received intelligence through security coordination channels about the discovery of a tunnel about 100 metres long in the Palestinian village of Sila al-Harthiya, noting that the tunnel is not located near any Israeli settlement.",
-    "by": "n8n"
-  },
-  "2026-12-28-vjgux0-ztoxng-200": {
-    "sourceHash": "18813a53a94d8719722f4117f261873bc9b8ba21cbd0485dc8e1a4b3fe4080d9",
-    "english": "Reports spot drone activity over Iraq on Sunday, 27 December 2026\n\nReports said 11 MQ‑9 drones and one MQ‑1 drone were observed in Iraqi airspace, indicating they launched from bases in Jordan.",
-    "by": "n8n"
-  },
-  "2026-12-28-1ow8pe1-1oaru3p-137": {
-    "sourceHash": "78224feff7a06c5476c33c1dd5450b5b5feab0be0f1e57be0b56d1f317504edf",
-    "english": "U.S. military air activity increases over Florida and around Cuba\n\nThe area is seeing intensive air movements involving more than 10 aircraft refueling, two P‑8A surveillance planes, and an MQ‑4C drone.",
-    "by": "n8n"
-  },
-  "2026-12-28-iohm3t-1gjzo11-419": {
-    "sourceHash": "5a30d1da045522197159dc2b306c6937a8faa9bcef88386562665935cb2e23d2",
-    "english": "Murder of the commander of Yemen's Fourth Military Region as fighting expands\n\nReports said the commander of Yemen's Fourth Military Region was killed, amid escalating ground clashes around the city of Taiz and spreading to Lahj Governorate. The area is seeing an increase in reciprocal attacks between the Houthi group and the Saudi-led coalition, amid rising waves of displacement and worsening humanitarian pressure on residents in the combat zones.",
-    "by": "n8n"
-  },
-  "w10071": {
-    "sourceHash": "763ab67a884d5da3ee23ffbd52ea0968c9ae2aea0cb1c770aa75cd0eb2daf13b",
-    "english": "Russian president tells Finnish counterpart Russian missile breach was accidental\n\nPresident Vladimir Putin informed Finnish President Alexander Stubb that the penetration of an X-101 missile into Finnish airspace on Dec. 23 was unintentional and the result of a technical malfunction, confirming that Russia will conduct an investigation into the incident to prevent a recurrence.",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
