@@ -399,9 +399,19 @@
     "english": "Hamas condemns granting Israel membership in the UNICEF Executive Board\n\nHamas said that Israel assuming membership in the UNICEF Executive Board, despite its army being listed on the UN list of violators of children's rights and killing more than 20,000 Palestinian children in the Gaza Strip, represents a flagrant contradiction with the organization's mission and principles and undermines the credibility of the international system, demanding the international community act to expel Israel from all UN organizations and hold its leaders accountable for their crimes against children.",
     "by": "n8n"
   },
+  "w11054": {
+    "sourceHash": "cdc66c71c66954afd6b206e804ddd07cc4ee7573401c4ae0bde9582dcd1a3c0e",
+    "english": "Former Israeli Prime Minister Benjamin Netanyahu refuses to vacate the prime minister's official residence in occupied Jerusalem\n\nReports indicated that Israeli opposition leader Benjamin Netanyahu is refusing to vacate the prime minister's official residence in occupied Jerusalem for his successor Gadi Eisenkot, until security work at his private home is completed.",
+    "by": "n8n"
+  },
   "2026-12-29-1clzkv9-1jwpx17-414": {
     "sourceHash": "5902feab609ffb29ef179af5b530f8277030f034c71fba95d6d8ce4d856110c1",
     "english": "Warning over an escalation in the arrest of citizens returning to the Gaza Strip through the Rafah crossing.\n\nThe Palestinian Center for the Defense of Prisoners reported recording three cases of arrest of people returning to the Gaza Strip via the Rafah crossing within eight days, warning against turning the crossing into a point to target citizens, and demanding the fate of the detainees be revealed and international guarantees provided to protect travelers.",
+    "by": "n8n"
+  },
+  "w11044": {
+    "sourceHash": "002599ac413837afc106c7951655c644ce32a4a66b4f1f5ebfa2dbea983eb4d0",
+    "english": "Concerns in Ukraine over a decline in international support following the strikes in Cuba\n\nReports indicated that the Ukrainian capital Kyiv is expressing concern over the possibility of a decline in the volume of international support directed to it following the recent strikes witnessed in Cuba.",
     "by": "n8n"
   },
   "w11008": {
@@ -932,96 +942,6 @@
   "w10777": {
     "sourceHash": "5006827fbfc120905f0fb3eed150f0ea59946602c103b9d4ff7ea0fb8d45156e",
     "english": "Palestinian arrested after being stabbed by an Israeli soldier in Qalqilya in the West Bank\n\nPalestinian detainee Sajid al-Far stated in his testimony before the Israeli military court of \"Shomron\" that a soldier stabbed him in the back while his hands were cuffed behind his back during his previous detention, after he asked to loosen his restraints to use the bathroom. Al-Far added that the soldier did not provide him with first aid, as he was transferred the following day to an Israeli hospital and underwent two surgeries on his back, amid allegations of being deprived of essential medications during his treatment. It was also announced that al-Far was abducted again on December 21, 2026, during a raid carried out by an Israeli army special unit in the city of Qalqilya.",
-    "by": "n8n"
-  },
-  "w10771": {
-    "sourceHash": "b6242ef5dd80fd4aa7fa8e2f52eeeaf9a1616e570931c695338b6f5563a77fb6",
-    "english": "Saudi cabinet praises role of military and security sectors in countering threats\n\nDuring its session chaired by the Crown Prince, the Saudi cabinet emphasized the importance of the military and security sectors' role in confronting all forms of threats, stressing the necessity of continuous readiness to ensure the security, stability, and prosperity of the Kingdom.",
-    "by": "n8n"
-  },
-  "w10767": {
-    "sourceHash": "1ef53d6b1a4a15598e3a5c0c412074a9692314ad321a42cfcaa9d0edee5f9ca0",
-    "english": "New York Times reveals fall of Bashar al-Assad's regime turned into a lifeline for Hezbollah\n\nAn investigation published by The New York Times reported that the collapse of Bashar al-Assad's regime on December 8, 2024, provided an opportunity for Lebanon's Hezbollah, as the group exploited the chaos following the collapse to seize weapons, recruit former Syrian security personnel, and train others.",
-    "by": "n8n"
-  },
-  "w10769": {
-    "sourceHash": "11aba6dd07c1879fc3c2ec45889b0fe9d017f21f8462bff2b17fe385833561da",
-    "english": "UN Interim Force in Lebanon UNIFIL affirms continuation of its security and humanitarian operations in southern villages\n\nCommander of the UN Interim Force in Lebanon, General Diodato Abagnara, confirmed that UNIFIL continues to carry out its missions, both security and humanitarian, in the villages of southern Lebanon.",
-    "by": "n8n"
-  },
-  "w10754": {
-    "sourceHash": "b97a5e3370380174e9516ab4a02753d659d2c4667e7ce83b404bdfb14116186e",
-    "english": "Prisoners' Media Office reveals harsh living and health conditions for Gaza Strip prisoners in Naqab prison.\n\nPrisoners are suffering from the spread of skin and chronic diseases amid a lack of medical care, in addition to having their blankets and mattresses confiscated daily despite the severe cold.",
-    "by": "n8n"
-  },
-  "w10755": {
-    "sourceHash": "de04878cb248ed8bd344f3ee52e76fe8ff62bd41cda4f8f4e2b73a84b6884d7c",
-    "english": "Polish Prime Minister announces his country's readiness to host a US military base at any time.",
-    "by": "n8n"
-  },
-  "w10760": {
-    "sourceHash": "5a33e390503699a9afde7b36dc29dfaeba4c2814de001428babd7891b5589d56",
-    "english": "Israeli forces storm the main street in Shuafat camp in Jerusalem.",
-    "by": "n8n"
-  },
-  "w10750": {
-    "sourceHash": "d5b1e27c42105c61c660a255cb031a0e6c7e5ef92adb25937662b8fd7844de34",
-    "english": "Rains and winds exacerbate the suffering of displaced people in the Gaza Strip.\n\nHeavy rains and winds have caused a deterioration in the living conditions of displaced Palestinians in the Gaza Strip, amid an acute shortage of heating means and proper shelter.",
-    "by": "n8n"
-  },
-  "w10751": {
-    "sourceHash": "0ab15283e5720aba0d06571d2e0f4bec4c60804dba11d49a77c64b81cb5b293b",
-    "english": "Gaza children face conditions of displacement and destruction as the New Year arrives.\n\nChildren in the Gaza Strip are experiencing difficult humanitarian conditions inside displacement camps, amid their aspirations for the return of safety and stability in the New Year.",
-    "by": "n8n"
-  },
-  "w10752": {
-    "sourceHash": "5d842220334808ffa54d01ab031396d5631d34a0482217b203831d23cbbfe99c",
-    "english": "Details of the harsh displacement of Gaza's little ones between waiting gallons and bitter cold.\n\nThe humanitarian suffering of displaced Palestinians in the Gaza Strip continues, amid extremely cold weather conditions and a scarcity of heating and water supplies.",
-    "by": "n8n"
-  },
-  "w10749": {
-    "sourceHash": "47fd923a425a1b1cdae44586dfb483ba5c6b4d24b76fc7ac715aae3e3e6698dc",
-    "english": "Division within US President Donald Trump's administration and Congress regarding launching a military strike against Cuba.\n\nThe Wall Street Journal reported doubts within US President Donald Trump's administration over the ability of any military attack on Cuba to extract political concessions from the regime there. In a related context, ABC News stated that the Trump administration acknowledged to Congress that there is no evidence proving Cuba's readiness to attack the United States.",
-    "by": "n8n"
-  },
-  "2026-12-29-hfureg-1wax4v4-108": {
-    "sourceHash": "f26127fbaa2c5bf6c8af6bc062525d294dec12587fbd165a9e59b5f30bb3dd6c",
-    "english": "Israeli army warplanes launch airstrikes on the town of Mays al-Jabal in southern Lebanon.\n\nThe airstrikes came after a 53-hour lull without any recorded attacks in Lebanon.",
-    "by": "n8n"
-  },
-  "w10774": {
-    "sourceHash": "200df9e3da64307439bc1f245a5af1db8f9b81846099a0d73b849ee2b827ea14",
-    "english": "UKTDO: We received a late report of a tanker being hit by a projectile in the Strait of Hormuz",
-    "by": "n8n"
-  },
-  "2026-12-29-z41b7w-1rjli1u-56": {
-    "sourceHash": "9d964ba37b56cdc3f49685f9860f4d8130093f9866ce8adbb6e38f42640f3945",
-    "english": "Israeli aircraft launch a raid on the outskirts of the town of Muhaibib in southern Lebanon.",
-    "by": "n8n"
-  },
-  "2026-12-29-1ib549a-f3gnrq-507": {
-    "sourceHash": "b2bd391ce9a829b0611e6b4adbc8f2354c18ac19662c1582e0d512bad40f2fe0",
-    "english": "Security agencies in Sanaa announce thwarting a plot they said was managed by Saudi Arabia\n\nSecurity agencies in Sanaa reported that they succeeded in foiling a plot targeting citizens in areas under the control of the Houthi group, specifically in the capital Sanaa and Dhamar Governorate. The agencies stated that the plot was managed by an officer in the Saudi Special Committee named Brig. Gen. Zayed bin Misfer Ghidan Al-Issa, noting that the plot was executed through military commanders and Al-Qaeda operatives.",
-    "by": "n8n"
-  },
-  "w10764": {
-    "sourceHash": "cf94b74276db5ae498745b7691c804cc429f62241ae8d8dc1d23e1197ef1575a",
-    "english": "The Cabinet decides to suspend official working hours for Sunday and Monday of next week, corresponding to January 3 and 4, 2027, on the occasion of commemorating the martyrdom anniversary of Imam Musa al-Kadhim, peace be upon them",
-    "by": "n8n"
-  },
-  "w10770": {
-    "sourceHash": "837d7f00d1001bdb1548dcf91e9d4fbc6c1c5eb52bb3a31bdf0adad82ff07b92",
-    "english": "What happened in Cuba after the US attack? It was expected that Cuba would surrender, President Miguel Diaz-Canel would flee, his government would fall, and the Cuban army would accept US control over the state. It was expected that Trump and Pete Hegseth would enter Havana carrying the American flag and Marco Rubio would be carried on shoulders in victory. But sorry.. none of this happened..! The Cuban people rose up in Havana, and hundreds of thousands are chanting against Trump and his colonial administration and supporting their government and system, and for the first time the Cuban president himself descends wearing military uniform among them. What happened are popular demonstrations that swept the Western and Latin world, even in America the American people demonstrated in numerous cities. European peoples demonstrated and the American flag was burned in Paris, and the Spaniard and the Mexican rose up in huge numbers in the streets... And all governments and world organizations condemned this savage attack with a preliminary assessment that Trump failed in the attack and his haste led to a global and popular reaction that did not happen for Iran, so if Iran has military capability to defend itself and balance the scale, for militarily weak Cuba the entire world rose up for it, and balanced the scale, which means that the attack on Cuba is not as easy as the barbarian extremists in the White House thought. An unrepeatable opportunity for Cuba to lift the blockade against it, exploiting the world's support and the sympathy of 8 billion people, my expectation is that Cuba's blockaded status before the attack will differ from after it\nText by my pen\nImage Made With Ai\n\nWhat happened in Cuba after the US attack? It was expected that Cuba would surrender, President Miguel Diaz-Canel would flee, his government would fall, and the Cuban army would accept US control over the state. It was expected that Trump and Pete Hegseth would enter Havana carrying the American flag and Marco Rubio would be carried on shoulders in victory. But sorry.. none of this happened..! The Cuban people rose up in Havana, and hundreds of thousands are chanting against Trump and his colonial administration and supporting their government and system, and for the first time the Cuban president himself descends wearing military uniform among them. What happened are popular demonstrations that swept the Western and Latin world, even in America the American people demonstrated in numerous cities. European peoples demonstrated and the American flag was burned in Paris, and the Spaniard and the Mexican rose up in huge numbers in the streets... And all governments and world organizations condemned this savage attack with a preliminary assessment that Trump failed in the attack and his haste led to a global and popular reaction that did not happen for Iran, so if Iran has military capability to defend itself and balance the scale, for militarily weak Cuba the entire world rose up for it, and balanced the scale, which means that the attack on Cuba is not as easy as the barbarian extremists in the White House thought. An unrepeatable opportunity for Cuba to lift the blockade against it, exploiting the world's support and the sympathy of 8 billion people, my expectation is that Cuba's blockaded status before the attack will differ from after it\nText by my pen\nImage Made With Ai",
-    "by": "n8n"
-  },
-  "2026-12-29-1qf2muf-1k0dyh1-291": {
-    "sourceHash": "08182cbef3dc969af54a4f7071173d9b4a3275ce018fce20f7c072fe93bdaf08",
-    "english": "Referral of the file of 24 off-budget projects in Tafilah Governorate in Jordan to the Anti-Corruption Commission\n\nReports indicated the existence of 24 projects in Tafilah Governorate that were not implemented despite the allocation of 470,000 dinars outside the general budget framework, which prompted the referral of the file for investigation.",
-    "by": "n8n"
-  },
-  "x-2137847333333487728": {
-    "sourceHash": "005c76bfcc88d0b4893ccfdb33680b159102fd96eda17f627abb930651ef1ef6",
-    "english": "Child Mohammed Masaeed, 16 years old.\n\nHe was martyred yesterday evening by Israeli soldiers' gunfire in Tubas in the West Bank.",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
