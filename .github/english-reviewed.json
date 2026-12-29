@@ -299,6 +299,26 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
+  "w10747": {
+    "sourceHash": "6e90602b5e30f7eadb87c927f3b763b63893f8ea972361af8063a836f7b0c4a8",
+    "english": "Iraqi Integrity Commission arrests two Basra intelligence officers on bribery charges\n\nIraq's Federal Integrity Commission announced the arrest of two officers in the Basra Governorate intelligence directorate red-handed while receiving sums of money as bribes.",
+    "by": "n8n"
+  },
+  "w10743": {
+    "sourceHash": "1b13e622896bcd72d1f6e3574275b0094eec70729e5aaeca26bca79eb11c0ae5",
+    "english": "Egyptian House of Representatives approves a bill extending the term of labor union boards by an additional year\n\nThe decision came amid objections from opposition MPs who warned that this step, the second of its kind during the current term, leads to disrupting elections and confiscating workers' right to choose their representatives.",
+    "by": "n8n"
+  },
+  "2026-12-29-brkec2-t408qy-120": {
+    "sourceHash": "bdc2d29ba845e56422bbadf311c4cd11e7d220065b40ede3c22679d6dbaa4447",
+    "english": "Iranian Defense Minister announces the continuous and accelerated production of drones and missiles\n\nIranian Defense Minister Mehrdad Akhlaghi confirmed that his country is continuing its drone and missile production operations during the current year at an accelerated and uninterrupted pace.",
+    "by": "n8n"
+  },
+  "w10744": {
+    "sourceHash": "ffed3370a3d41499725b4e725798a51fef93818c433b1a60e61b38600605c8e0",
+    "english": "Forces affiliated with Barzani prevent Nineveh Provincial Council member Rabie Youssef Souran from entering an area within the administrative boundaries of Nineveh Governorate after taking control of it and annexing it to the region",
+    "by": "n8n"
+  },
   "2026-12-29-1mhr3bs-smrquw-75": {
     "sourceHash": "f90f07cbbf8547c3651d02126df41442c8b0e3bfb36e0989794acdda932a6878",
     "english": "An American KC-46 Pegasus refuelling aircraft arrives in Tel Aviv in Israel",
@@ -307,6 +327,11 @@
   "w10732": {
     "sourceHash": "73e77bca6cc5c1a6cde8b2b353c0277a1dbf91e89c752402b5f07b9d6d94236c",
     "english": "Jordanian Audit Bureau report reveals the existence of 105 stalled projects and uncollected public funds\n\nThe 2025 Audit Bureau report revealed the existence of 105 government projects without disbursement, in addition to 430.8 million dinars in public funds that have not been collected, while the report noted a 28% decrease in government violations.",
+    "by": "n8n"
+  },
+  "w10733": {
+    "sourceHash": "f80ec4b240c2378697290f70eb4ad4a7844ed97607091f536991f261c32de914",
+    "english": "Jordan grants exclusive rights for potash exploration east of the Dead Sea\n\nThe Jordanian government announced the granting of exclusive rights to explore for potash in the area located east of the Dead Sea, as part of its plans to boost investments in the mining and natural resources sector.",
     "by": "n8n"
   },
   "w10723": {
@@ -327,6 +352,11 @@
   "w10726": {
     "sourceHash": "8202933bd03d60922f20e13727fae1f4aa525363d33c3f6e9396b897b4a33aa5",
     "english": "Protests break out in European capitals and cities denouncing American strikes on Cuba\n\nSeveral European cities witnessed angry demonstrations protesting Washington's decision to bomb Cuba, with protesters expressing their solidarity with Havana and accusing the administration of US President Donald Trump of violating international law and threatening global stability.",
+    "by": "n8n"
+  },
+  "w10727": {
+    "sourceHash": "c5d4ce1fc010a27762e8d1cbbe52d3c162b211e9c764e6b79d28df697c418655",
+    "english": "Jordanian Audit Bureau reveals financial violations in the Social Security Corporation\n\nThe annual report of the Audit Bureau for 2025 revealed observations and financial violations in the Social Security Corporation, covering insurance revenue files, liabilities, and equity. The violations included unprocessed financial balances and mutual dues associated with hundreds of establishments, in addition to a book-suspended financial account dating back to 2007.",
     "by": "n8n"
   },
   "2026-12-29-lynizc-1tcgsvi-122": {
@@ -422,11 +452,6 @@
   "2026-12-29-1qwcysr-6z9c6j-64": {
     "sourceHash": "279e099214d5dd30e704685e7183c9e978e1c2e7d6ac57781f6945d0b9b6a55a",
     "english": "British maritime authority reports a vessel targeted off the coast of Basra in Iraq\n\nUnited Kingdom Maritime Trade Operations reported receiving a report that a ship was targeted in territorial waters off the southern Iraqi province of Basra.",
-    "by": "n8n"
-  },
-  "w10697": {
-    "sourceHash": "ff069851dbf288e24c20671219065c053ecccfc7d6b680eb2426c968f83b0972",
-    "english": "Explosions heard in Iraqi ports\n\nReports indicated that explosions occurred in Iraqi ports, with no further details available yet regarding the nature of the incident or the responsible party.",
     "by": "n8n"
   },
   "2026-12-29-pa7mjo-gak0vu-83": {
@@ -997,21 +1022,6 @@
   "w10504": {
     "sourceHash": "30ba700b280f5c84688c636044c6ffa66bce00146bf639822222f424cf12d56c",
     "english": "Pro‑Palestinian activists march in Montevideo to protest Israeli military operations in Gaza\nActivists supportive of the Palestinians organized a march that started in front of the Montevideo shopping centre and proceeded to the Israeli embassy in the Uruguayan capital, protesting what they described as the ongoing genocide in the Gaza Strip and expressing solidarity with the Palestinian people.",
-    "by": "n8n"
-  },
-  "w10500": {
-    "sourceHash": "083c1bcb4020cc5595765d0e0a0d5241868594cb81371b94115d649fd12ea0a3",
-    "english": "Russian president acknowledges Russian missile breach of Finnish airspace and apologises to Finnish counterpart\nPresident Vladimir Putin accepted responsibility for a Russian missile that entered Finland’s airspace, attributing the incident to a technical malfunction. Putin pledged an investigation and measures to prevent a recurrence.",
-    "by": "n8n"
-  },
-  "w10498": {
-    "sourceHash": "1fa8ed512f421e48b5ae651a7850f8cadb73e76059121c060cbaaf3e542139c4",
-    "english": "US national security adviser Mike Waltz defends military strikes in eight countries\nNational security adviser Mike Waltz said President Donald Trump is addressing what he called “continuous chaos” through strikes that have hit Somalia, Iraq, Yemen, Iran, Syria, Nigeria, Venezuela and Cuba. Waltz added that the moves are part of the current US administration’s policy, claiming there is international welcome for Trump’s support of Christians in Nigeria.",
-    "by": "n8n"
-  },
-  "2026-12-29-y7oyvw-1wqm7p2-284": {
-    "sourceHash": "62be474a3cdde0dd539adee1c23c27f8669d79695b2713d4479afc71b82075cb",
-    "english": "Security tension in south Beirut suburb and closure of Beirut International Airport road\n\nThe airport road closure and conflicting reports about explosions in the Madi district have raised questions about the Lebanese state's ability to control the streets and implement its decisions, amid concerns over limited access of security forces to the incident sites.",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
