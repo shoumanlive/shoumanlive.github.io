@@ -299,6 +299,16 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
+  "2026-12-29-1ib549a-f3gnrq-507": {
+    "sourceHash": "b2bd391ce9a829b0611e6b4adbc8f2354c18ac19662c1582e0d512bad40f2fe0",
+    "english": "Security agencies in Sanaa announce thwarting a plot they said was managed by Saudi Arabia\n\nSecurity agencies in Sanaa reported that they succeeded in foiling a plot targeting citizens in areas under the control of the Houthi group, specifically in the capital Sanaa and Dhamar Governorate. The agencies stated that the plot was managed by an officer in the Saudi Special Committee named Brig. Gen. Zayed bin Misfer Ghidan Al-Issa, noting that the plot was executed through military commanders and Al-Qaeda operatives.",
+    "by": "n8n"
+  },
+  "2026-12-29-1qf2muf-1k0dyh1-291": {
+    "sourceHash": "08182cbef3dc969af54a4f7071173d9b4a3275ce018fce20f7c072fe93bdaf08",
+    "english": "Referral of the file of 24 off-budget projects in Tafilah Governorate in Jordan to the Anti-Corruption Commission\n\nReports indicated the existence of 24 projects in Tafilah Governorate that were not implemented despite the allocation of 470,000 dinars outside the general budget framework, which prompted the referral of the file for investigation.",
+    "by": "n8n"
+  },
   "w10747": {
     "sourceHash": "6e90602b5e30f7eadb87c927f3b763b63893f8ea972361af8063a836f7b0c4a8",
     "english": "Iraqi Integrity Commission arrests two Basra intelligence officers on bribery charges\n\nIraq's Federal Integrity Commission announced the arrest of two officers in the Basra Governorate intelligence directorate red-handed while receiving sums of money as bribes.",
@@ -357,6 +367,11 @@
   "w10727": {
     "sourceHash": "c5d4ce1fc010a27762e8d1cbbe52d3c162b211e9c764e6b79d28df697c418655",
     "english": "Jordanian Audit Bureau reveals financial violations in the Social Security Corporation\n\nThe annual report of the Audit Bureau for 2025 revealed observations and financial violations in the Social Security Corporation, covering insurance revenue files, liabilities, and equity. The violations included unprocessed financial balances and mutual dues associated with hundreds of establishments, in addition to a book-suspended financial account dating back to 2007.",
+    "by": "n8n"
+  },
+  "w10728": {
+    "sourceHash": "f477021f978a9ccff0ec6cd7229786fdb6dc5fefbe6546dcea69050b2f8fbaa6",
+    "english": "Middle Generation current in Egypt announces a cut in communication with its founder Eslam Bahi El-Din\n\nThe current announced that communication with Bahi El-Din has been cut since yesterday noon, Monday, following his summons to a security agency in Kafr El-Sheikh Governorate, noting that he has not yet returned to his family and that there is no information about his whereabouts or his referral to the prosecution.",
     "by": "n8n"
   },
   "2026-12-29-lynizc-1tcgsvi-122": {
@@ -997,31 +1012,6 @@
   "w10517": {
     "sourceHash": "86da6baa275f2ba4022b4e2d22a70a79f81c12de40f0d5a412326ef13f3b6cb1",
     "english": "Jordan faces security challenges and military leadership changes in 2026\nAl‑Quds Al‑Arabi reported that Jordan confronted security challenges linked to the regional war and attacks inside the kingdom in 2026, coinciding with the launch of major strategic projects. The newspaper noted that the kingdom reshuffled its military and security leadership and resumed the national service program, while King Abdullah II intensified diplomatic efforts to strengthen international partnerships and contain regional repercussions.",
-    "by": "n8n"
-  },
-  "w10512": {
-    "sourceHash": "aea993b6319ac972cde27c2abf4f3e98ab0cbe806f8dcac8104151d4d87665ba",
-    "english": "Nazareth police administratively close luxury apartment belonging to the Bakri criminal organization\n\nPolice closed the apartment, located on the ninth and tenth floors, after suspicions of its use to manage criminal activities, as they welded the armored door of the apartment which was equipped with bulletproof windows and recreational facilities.",
-    "by": "n8n"
-  },
-  "w10513": {
-    "sourceHash": "5572b4ce7b01121b4a2d0854f36386310c9be2965e5bb098765457d001788607",
-    "english": "Death toll from Saudi-led coalition bombardment on Mocha city in Yemen rises to 26 martyrs",
-    "by": "n8n"
-  },
-  "w10514": {
-    "sourceHash": "7ab3a2e9750c74be2d8ef7053561af54df361cd0ca4c1ac8a7fdc280944e9c89",
-    "english": "Australia, China, and the United Nations condemn US strikes on Cuba\n\nReports stated that international parties expressed condemnation of the US strikes targeting Cuba, warning that the world cannot bear the outbreak of a new war at the present time.",
-    "by": "n8n"
-  },
-  "w10506": {
-    "sourceHash": "3db2ae1b9b4c54773b3282ad325edb179369786d767d9a2072ca139281f690d1",
-    "english": "Iranian Tasnim agency: Air flights resume between Tabriz and Najaf al‑Ashraf after six‑month suspension",
-    "by": "n8n"
-  },
-  "w10504": {
-    "sourceHash": "30ba700b280f5c84688c636044c6ffa66bce00146bf639822222f424cf12d56c",
-    "english": "Pro‑Palestinian activists march in Montevideo to protest Israeli military operations in Gaza\nActivists supportive of the Palestinians organized a march that started in front of the Montevideo shopping centre and proceeded to the Israeli embassy in the Uruguayan capital, protesting what they described as the ongoing genocide in the Gaza Strip and expressing solidarity with the Palestinian people.",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
