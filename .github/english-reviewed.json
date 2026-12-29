@@ -299,6 +299,46 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
+  "2026-12-29-10pcfel-1xn8a7f-91": {
+    "sourceHash": "e7e98a3d710833a63a1c315ccf8dfc8ceaec6c97077bfb19ac400102a543a348",
+    "english": "Chief of the Israeli army's general staff Eyal Zamir announces the establishment of a robotics and unmanned systems arm",
+    "by": "n8n"
+  },
+  "2026-12-29-1qax2th-1vu213n-166": {
+    "sourceHash": "e44943d307e73f3def748355bb05e3bf46faa26d57e37e48cbc6112315ae2014",
+    "english": "Hundreds of Houthis killed and wounded in battles and airstrikes in Yemen's Taiz governorate\n\nReports stated that 260 members of the Houthi group were killed and more than 400 others were injured as a result of battles and airstrikes targeting their positions on the fronts of Yemen's Taiz governorate.",
+    "by": "n8n"
+  },
+  "2026-12-29-2qfldj-1hcvhdz-63": {
+    "sourceHash": "223860cc329748dfe64d3ea134b8562f487da2d2dcdfb38078e81e86d6b3efd0",
+    "english": "Saudi-led coalition airstrikes target Mount Irf in the Al-Maqatra district of Yemen's Lahj governorate",
+    "by": "n8n"
+  },
+  "2026-12-29-1o1inuz-1qnq4o7-39": {
+    "sourceHash": "0843fd8c7506930e05d6cdf23da51d17208c5d3829f2b98a1b7f0e5c22916c17",
+    "english": "The Houthi group in Yemen announces the launch of missiles\n\nThe Houthi group announced the execution of a missile launch operation towards targets belonging to Israel.",
+    "by": "n8n"
+  },
+  "2026-12-29-12rd6ei-1832ori-76": {
+    "sourceHash": "bd5be25e75e94c7c5406b6755970d6ef43c88d335400fcb5c8c406713b366ee9",
+    "english": "The Ukrainian air force announces that Ukraine was subjected to an attack by 169 drones overnight",
+    "by": "n8n"
+  },
+  "w10612": {
+    "sourceHash": "f9ac0a6bf4b385a7e9ab475088be029e45cf8f8a8a4175d2894e33fed7ad89a3",
+    "english": "30 Yemenis, including children, were martyred and 12 others were injured in a new toll from Saudi-led coalition bombardment on workers in the city of Mocha\n\nThe Yemeni Ministry of Health announced the updated casualty toll resulting from the bombardment that targeted workers on the coast of the city of Mocha in Taiz governorate.",
+    "by": "n8n"
+  },
+  "w10596": {
+    "sourceHash": "4ada167d315c4dfff185b83c4bbf6c491e79d5c2e6b5dbf7ce3e0ae5568ff7e0",
+    "english": "The Iraqi government rejects an Iranian request to release leaders of Kataib Hezbollah arrested in Baghdad\n\nSources reported that Iranian Supreme National Security Council Secretary Mohsen Rezaei asked Iraqi mediators to expedite the release of Kataib Hezbollah leaders who were recently arrested, but Iraqi Prime Minister Ali al-Zeidi refused to interfere in the file, stressing that their fate is left to the judiciary. Preliminary investigations reveal, according to the sources, the faction's involvement in attacks targeting Iraqi oil tankers in Gulf waters, which led to heavy financial losses, amid continuous Iranian pressure to release them.",
+    "by": "n8n"
+  },
+  "w10598": {
+    "sourceHash": "2a8c9ed7bf209ad77b7d9c2d11d529df145c3ba4ecd882c396a129b78654f217",
+    "english": "The Pentagon prepared for a potential Cuban response following a US airstrike on military sites in Cuba\n\nThe US military stated that the Department of Defense (Pentagon) made preparations for potential counterattacks by Cuba, and planned an evacuation operation for US diplomats from Havana, prior to carrying out an airstrike targeting military sites on the island last Monday. The military pointed out that Cuba did not respond with any fire or retaliatory operations following the strike.",
+    "by": "n8n"
+  },
   "2026-12-29-a2tsmn-1frdvp-239": {
     "sourceHash": "99ffeb4c1e61f9ec7b0c50eec0bbc9a12088c34c1937834bd9affdab42fc3374",
     "english": "Banks in the Gaza Strip begin collecting loan installments from citizens despite suspended salaries\n\nThe Financial Times reported that families in the Gaza Strip are facing double financial burdens, as banks demand the repayment of loan installments alongside housing rental costs, amid salary interruptions and deteriorating living conditions.",
@@ -937,26 +977,6 @@
   "2026-12-29-owlgqd-eh7a4x-65": {
     "sourceHash": "066725d16cc05f910242d6de433eba0096822bf787bc4e7723376588c5617eee",
     "english": "Israeli forces storm Al-Dhahiyah neighborhood and eastern Kafr Qaleel village near Nablus",
-    "by": "n8n"
-  },
-  "2026-12-29-wqp8in-1jntyp1-100": {
-    "sourceHash": "7156f012b7157fbe8124ac17d1a536555199f6bb8c1cc993fc8dd6d6446db605",
-    "english": "Yemeni government forces announce a series of airstrikes targeting Houthi gatherings, mobilizations and weapons",
-    "by": "n8n"
-  },
-  "2026-12-29-1mhkdvo-c52w50-286": {
-    "sourceHash": "009d28e91e009f71c301917f056fb7ab4da9170ee1d642f4e587bc57045527d0",
-    "english": "Democrats in the U.S. House of Representatives consider options to curb President Donald Trump's military operations\nThe options under consideration include a non‑binding resolution on war powers that would prevent President Trump from using his veto, or a binding measure to end hostilities that he could veto, according to Axius. Estimates indicate that Democrats currently lack enough votes to override a presidential veto without Republican support.",
-    "by": "n8n"
-  },
-  "w10346": {
-    "sourceHash": "a8e76cdeefcb67ff6341dbb57d352dd8a6721b9e18903f36385155bae1af7890",
-    "english": "U.S. Senate majority leader Chuck Schumer says Democrats are moving to challenge military strikes\nSchumer said the Democratic Party will act quickly to use war powers and congressional funding authority to counter the strikes, adding that he expects Secretary of State Marco Rubio and Defense Secretary Pete Hegseth to testify before the committee.",
-    "by": "n8n"
-  },
-  "w10350": {
-    "sourceHash": "37d5b27e98789e8614292568823712810451e51dc01e2cfa39ed69b07b584777",
-    "english": "Speaker‑designate Hakeem Jeffries urges Democrats to challenge U.S. strikes on Cuba\nSix Democratic members of the U.S. House said Jeffries asked them to use all available tools to counter the administration's military moves, as Democrats plan to leverage their new House majority, which takes effect on Jan. 3, to block the actions.",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
