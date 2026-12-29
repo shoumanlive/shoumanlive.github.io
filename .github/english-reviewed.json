@@ -299,9 +299,19 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
+  "w11320": {
+    "sourceHash": "dd21f02738b765675bb4f3440ab6ebc0475a953ce06f59950af5961fa96db52e",
+    "english": "Two F-16 fighters collide at a National Guard base at Tucson International Airport\n\nThe incident occurred while the two fighters were moving on one of the base's runways in the state of Arizona, and damage reports are still ongoing.",
+    "by": "n8n"
+  },
   "2026-12-29-1ufnvqv-stcq4l-131": {
     "sourceHash": "a3ffdbe3ccdee54d10ea457acb083b2990acee51e4e2733d46d4b08ba297340c",
     "english": "Explosion at Hezbollah drone lab in south Beirut kills people\n\nReports say an explosion at a Hezbollah‑run site in the southern suburb of Lebanon’s capital Beirut resulted in fatalities, amid ongoing security tensions in the area.",
+    "by": "n8n"
+  },
+  "w11315": {
+    "sourceHash": "a5ce0494d081c980f58b4ab093e17b7d66544597ad76db787f71e484504d836b",
+    "english": "North Korean leader announces two new strategic missile units placed on combat alert in January 2027",
     "by": "n8n"
   },
   "2026-12-29-9ghwpn-p1nslh-135": {
@@ -312,6 +322,36 @@
   "2026-12-29-3lyl2k-155sv7m-104": {
     "sourceHash": "642a5714144ea2bc3d374cb91d71a95098b60e5a229c35486053df3f37b6fbe9",
     "english": "Israel set to join UNICEF board on Jan. 1, 2027",
+    "by": "n8n"
+  },
+  "w11308": {
+    "sourceHash": "c00234dac3073253e7020d5f4b59919f00364a04b109ee99a8e42663c003631e",
+    "english": "Three killed and four injured in Russian attacks in Zaporizhzhia province, Ukraine\n\nThe governor of the province announced fires and material damage in the area as a result of attacks launched by Russian forces one day before the New Year ceasefire began.",
+    "by": "n8n"
+  },
+  "w11306": {
+    "sourceHash": "70edb6a55e09351a3916f591f732b6f2f8a7f4ba40dcaf82b1dcc2d6673b5a73",
+    "english": "Egyptian woman seeks help after discovering marriage record and child registration in her name without her knowledge\n\nA citizen from Cairo said in a video that she discovered a marriage certificate registered under her name and national ID in the records of the city of Mit Ghamr in Dakahlia Governorate, containing her personal data alongside a photo of another woman. She explained that she has faced ongoing administrative and judicial difficulties since 2022 to cancel these entries, which included the registration of a child in her name, noting that the data belong to another woman who impersonated her, and she is demanding authorities intervene to correct her legal status.",
+    "by": "n8n"
+  },
+  "w11303": {
+    "sourceHash": "4928e42167b3b6bb5745016ddc1811cb7ee74a48afd88f1f18c91889fde23c08",
+    "english": "Hezbollah supporters block Ring Bridge in Beirut with burning tires\n\nThe official Lebanese news agency reported that a number of Hezbollah supporters on Tuesday evening blocked the road at Ring Bridge in the capital Beirut using burning tires, without details on security forces' intervention to reopen the road.",
+    "by": "n8n"
+  },
+  "w11305": {
+    "sourceHash": "109feb0292f37b792a76917f35546af9fe9e6535233d07d33dd19727cd135aa9",
+    "english": "Western allies say US strikes on Cuba violate international law\n\nReports indicate that President Donald Trump's administration is facing growing domestic criticism over expanding its military operations to include Cuba, while British Prime Minister Andy Burnham announced that the United Kingdom cannot support these strikes, calling for de‑escalation to avoid any retaliatory response.",
+    "by": "n8n"
+  },
+  "w11300": {
+    "sourceHash": "53183013cb29da49dd56968c392f5de626eb0c988069d5545ba0df5c6fe13f1d",
+    "english": "Israeli national security adviser meets Jay DeVans on Tuesday to discuss Iran",
+    "by": "n8n"
+  },
+  "w11283": {
+    "sourceHash": "9000b9ca9e6cccbc7eaa3fc421ce3fc3884fc6b2908c78fc0e570ba029191b37",
+    "english": "Broad international condemnation of US strikes on Cuba as Democrats call for administration officials to be questioned\n\nThe statements come amid shock on the streets of the United States and worsening economic hardship, with Democratic Party members threatening to launch investigations and hold the US administration accountable for the strikes.",
     "by": "n8n"
   },
   "w11309": {
@@ -332,11 +372,6 @@
   "w11307": {
     "sourceHash": "1cae9d04917cc5c023b20a565676cd622599a6f889896c7833f76117cc85d958",
     "english": "67 military aircraft detected in the region in the past 24 hours\n\nThe air traffic included six transport aircraft arriving from outside the region, among them three American, one Italian and two unidentified, as well as five regional military transport aircraft, 22 refueling aircraft, nine reconnaissance aircraft, 22 military transport aircraft operating within the region, and three military helicopters.",
-    "by": "n8n"
-  },
-  "x-2137958550081249336": {
-    "sourceHash": "d97684a85a093431cbcf69501981838fc6aa9ecad56fa3147488989c7ba46c92",
-    "english": "US State Department warns Bahrain citizens of rising Houthi threats\nThe US State Department cautions Bahrain residents about increasing threats of armed attacks by Iran‑backed Houthi militants and Iran’s efforts to target US officials and facilities. Travelers are advised to be prepared for possible flight cancellations, airspace closures and travel disruptions.",
     "by": "n8n"
   },
   "2026-12-29-1dlbzs7-9457ut-414": {
@@ -977,11 +1012,6 @@
   "w11058": {
     "sourceHash": "1a46f10d4659b49bb5130985b95aafd8a09e6f91e37085042c8404aefb324e14",
     "english": "Libya and Sudan agree to secure common borders and confront cross-border threats\n\nLibya's interim Government of National Unity and Sudanese authorities agreed to enhance border security between the two countries, with both parties condemning what they described as \"foreign interventions\".",
-    "by": "n8n"
-  },
-  "w11059": {
-    "sourceHash": "eac1a669b9172bfbcf7f043326a2b2091f3df7f8a9c6e7314698647552a39cce",
-    "english": "UN Security Council discusses American strikes on Cuba amid UN warnings of widening confrontation and worsening humanitarian crisis\n\nUN Secretary-General Antonio Guterres renewed, during a meeting held by the Council at the international organization's headquarters in the American city of New York, his condemnation of the military strikes launched by the United States against Cuba, considering them a violation of international law, and calling on Washington and Havana to refrain from any additional military action and exercise utmost restraint.",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
