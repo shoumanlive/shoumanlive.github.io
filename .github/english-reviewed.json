@@ -299,6 +299,31 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
+  "w10624": {
+    "sourceHash": "200fd8c7700a4d0757d764cb22ae609e3bccf6abfca19db35736c2476e08f1b2",
+    "english": "The Kremlin denies that US President Donald Trump informed Russian President Vladimir Putin of plans to attack Cuba",
+    "by": "n8n"
+  },
+  "2026-12-29-11vg623-1cndo0f-59": {
+    "sourceHash": "e63727fa2fc1961f6ba8913e8dfd2549c75b2a1c3c7c1571eaaa6db6c6286335",
+    "english": "Russia accuses European countries of undermining the chances of reaching a negotiated solution to the Ukrainian crisis",
+    "by": "n8n"
+  },
+  "2026-12-29-1ysec7d-1n1fh3z-149": {
+    "sourceHash": "10df90d6c06e42d1313702865306a76a8e1ebccf78ce8f21d4dc6bcc46a1c404",
+    "english": "Two Palestinians injured in a strike by an Israeli army drone in the Maghazi camp in the central Gaza Strip\n\nReports indicated that two Palestinians, one of them in critical condition, were injured as an Israeli army drone dropped a bomb on a group of civilians in the Maghazi camp in the central Gaza Strip.",
+    "by": "n8n"
+  },
+  "2026-12-29-1xfgai5-liqjzz-414": {
+    "sourceHash": "96259ed464bb0e55ac8dee6efc30c1bb86826287e40b0e45a3b4251c051bfd5b",
+    "english": "An Indian sailor martyred in a drone attack targeting a ship in the Strait of Hormuz\n\nIndian Ministry of External Affairs announced the martyrdom of an Indian sailor as a result of a drone attack on Monday targeting the Antigua and Barbuda-flagged ship Ocean Freedom. The ministry explained that the ship, which had 17 Indian sailors on board, was diverted to the UAE, confirming the safety of the other 16 crew members, and called for an end to attacks on commercial shipping without specifying the party responsible for the attack.",
+    "by": "n8n"
+  },
+  "w10617": {
+    "sourceHash": "3a7e0e4271a9700079cd990d98c231f67fe581de6246f864ec9a4c17f3c6d283",
+    "english": "Najran Airport and Jizan Airport have remained closed to incoming flights for more than 2015 hours, and Sharurah Airport for more than 1550 hours",
+    "by": "n8n"
+  },
   "w10614": {
     "sourceHash": "bae9442f0fe125dd3955057998c26093387b9d9b10e45a9aedc34e6fceddcce3",
     "english": "Head of Iraq's Popular Mobilization Forces Abu Fadak al-Muhammadawi orders the disengagement of the Baghdad Belt operations and the 12th Brigade from the al-Nujaba Movement and their integration into the Authority.\n\nThis came in an official directive issued by the head of the Popular Mobilization Forces, stipulating the disengagement of the \"Baghdad Belt operations\" affiliated with the Popular Mobilization Forces, and the 12th Brigade affiliated with the al-Nujaba Movement, and directly integrating them into the formations of the Popular Mobilization Forces.",
@@ -377,6 +402,21 @@
   "w10587": {
     "sourceHash": "1787b578638ce0a04f517be01934205585623947fa94a23c6e2cd868b68a2f9b",
     "english": "Rainwater floods displaced persons' tents in the northwest of Gaza City\n\nRainwater flooded displaced persons' tents near the Al-Fayrouz towers in the northwest of Gaza City, amid deteriorating shelter conditions and the lack of shelter to protect them from the cold and rain with every depression.",
+    "by": "n8n"
+  },
+  "w10588": {
+    "sourceHash": "767a726e8122e6ea02603f61afd2944ba447ee9db06e3ce5378dc7721c4a1b2e",
+    "english": "Detainee Alia Sawafta reveals details of the conditions under which female detainees are held in Israel's Damon prison\n\nDetainee Alia Sawafta (49 years old) reported that female detainees are subjected to policies of starvation, extreme cold, and deprivation of treatment, in addition to being subjected to repeated assaults and suppression operations inside the prison.",
+    "by": "n8n"
+  },
+  "w10589": {
+    "sourceHash": "33ac667e7784a889b4df71751ec9f067fb27ae1c22876bb6f5a735b1ca5bb89b",
+    "english": "UNICEF warns of increasing global famine risks due to declining funding and escalating crises\n\nThe organization stressed that the lack of international funding and the aggravation of conflicts and humanitarian crises threaten to increase famine rates in the most affected areas.",
+    "by": "n8n"
+  },
+  "w10590": {
+    "sourceHash": "d94e793de05ece7f68bc747bc72b11c376d25750e89b2ccb391a984c2522dc7e",
+    "english": "The Palestinian Ministry of Health warns of a total collapse of health services in the Gaza Strip\n\nThe ministry stressed that the electricity crisis in operating hospitals in the Strip has reached unprecedented levels, noting that three generators in three hospitals broke down over the past few days as a result of the blockade imposed by Israel.",
     "by": "n8n"
   },
   "2026-12-29-a2tsmn-1frdvp-239": {
@@ -967,31 +1007,6 @@
   "w10371": {
     "sourceHash": "6b12ff8569e110c0109f369389583c80d6e0c643250afc714a7b4c47258d2878",
     "english": "US Embassy in Santiago, Chile advises American citizens to avoid areas affected by protests, warning that demonstrations could turn violent and disrupt transportation",
-    "by": "n8n"
-  },
-  "x-2137658865844158505": {
-    "sourceHash": "0606bbe4d50767cdee75623ab5696f926347e2fe8bc1d600357061c43b7af15f",
-    "english": "US State Department warns of possible additional protests near the US embassy in Reykjavik, Iceland, noting they could close roads and disrupt traffic without warning",
-    "by": "n8n"
-  },
-  "w10375": {
-    "sourceHash": "9728057249572270769000f96c6c927232bbcfc8a8060ad93a7ebf6b35d1ed5a",
-    "english": "Palestinian martyr shot by Israeli forces in Tubas, northern West Bank\n\nPalestinian martyr shot by Israeli forces in Tubas, northern West Bank",
-    "by": "n8n"
-  },
-  "2026-12-29-vdcbtq-mtrb2q-60": {
-    "sourceHash": "c9077cc7bee1d1e041c410243c1e719a398651a7fe22ee9ff23574cdb484a63c",
-    "english": "Israeli forces storm the village of Beit Furik east of Nablus in the West Bank",
-    "by": "n8n"
-  },
-  "w10364": {
-    "sourceHash": "c484435615702a53c6ee5c1943d13c8a6a6458e919b2345805153556fce8bb4f",
-    "english": "At least eight buildings damaged after US strikes hit Havana port\n\nWashington Post reported that photos and video showed the extent of damage to at least eight buildings in Havana port after the United States carried out the strikes. President Donald Trump said the strikes destroyed Cuba's offensive missile and drone program, while the nature of what was inside the damaged buildings remains unclear.",
-    "by": "n8n"
-  },
-  "w10359": {
-    "sourceHash": "84038745e91a96190b24cc719c0e26c1b3e153b31410fbe9723874e8ac927838",
-    "english": "Popular opposition in Morocco rises against normalization with Israel amid Gaza war\n\nAnti-normalization protests resurfaced in Morocco after Zineb Bintahila was appointed as Morocco's first ambassador to Israel, amid popular calls to cut ties as the war in Gaza continues.",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
