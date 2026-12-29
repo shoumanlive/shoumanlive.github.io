@@ -299,6 +299,16 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
+  "w10538": {
+    "sourceHash": "8c12ad42220fc0eff009bfb883c694e692f63ce700fcadc7996755236b05bda4",
+    "english": "Democratic lawmaker calls to begin impeachment proceedings against US President Donald Trump following the attack on Cuba\n\nThis call came in the wake of US President Donald Trump justifying the attack launched by the US army on Cuba, as he claimed the operation targeted the destruction of drones, missiles and torpedoes that were threatening Americans and American shipping operations.",
+    "by": "n8n"
+  },
+  "w10536": {
+    "sourceHash": "92b03a590fd2924e3fdb458186357f371550586a90f62e50526910c8de2fa822",
+    "english": "US President Donald Trump affirms the continuation of military operations against Cuba amid international condemnation\n\nThe Guardian reported that US President Donald Trump stated that the United States is \"not done yet\" with its military operations against Cuba, at a time when the UN Security Council is holding an emergency session to discuss developments. While several cities are witnessing global protests denouncing the US strikes, Cuban President Miguel Diaz-Canel vowed to turn the island into a \"hell\" for the invading forces, announcing the mobilization of reserve forces and militias. The newspaper's analyses indicate that Washington may temporarily halt the strikes pending Havana's response, while seeking to use the military threat to pressure military leaders or members of the Castro family to overthrow Diaz-Canel in exchange for easing economic sanctions.",
+    "by": "n8n"
+  },
   "2026-12-29-c6dpph-i26i91-219": {
     "sourceHash": "35dc0fdb1005bec00d49723d77d4d4d43ec2578d354e4c178708cba2c0a37315",
     "english": "Israeli forces storm the house of a former Palestinian prisoner and abduct him in the town of Beit Furik east of Nablus.\n\nReports stated that Israeli forces raided the house of former Palestinian prisoner Zaher Khatatbeh in the town of Beit Furik east of Nablus in the West Bank, where they carried out search and vandalism operations inside the house before abducting him.",
@@ -307,6 +317,11 @@
   "2026-12-29-osf3iy-l9u6f0-572": {
     "sourceHash": "03a94a251e9833c4bf221c2e77ea063d7e9d9dd7bad0821893d30250b71d156c",
     "english": "Demonstrations break out in several countries worldwide protesting US military operations in Cuba.\n\nCities in the United States, Spain, Italy, Canada, France, and Sweden witnessed demonstrations organized by activists in protest against US President Donald Trump's administration's military moves in Cuba, where demonstrators raised slogans against US policy and Palestinian flags alongside Cuban flags.",
+    "by": "n8n"
+  },
+  "w10535": {
+    "sourceHash": "aed3cbc819931d80eadffe55a61a06fc5c528ef579fd51a9584239da7a3e4645",
+    "english": "Protests in South Korea and the United States denouncing US strikes on Cuba\n\nProtesters gathered in front of the US embassy in the South Korean capital, Seoul, while the US city of New York witnessed a demonstration denouncing the airstrikes carried out by the United States on the Cuban capital, Havana. In a related context, the Chinese Foreign Ministry demanded that the United States immediately halt its military operations in Cuba.",
     "by": "n8n"
   },
   "w10534": {
@@ -982,51 +997,6 @@
   "w10268": {
     "sourceHash": "192eaf1449529a857a93ec01e7af96059e629c81bde460ecc6c5402772c42faf",
     "english": "Israeli army plans to reduce its presence in Gaza and on the border by 2027\n\nThe Israeli army said the move is intended to ease pressure on reserve forces and allow regular troops to resume training.",
-    "by": "n8n"
-  },
-  "w10269": {
-    "sourceHash": "4feaa639de5dd1c693571f7a2c77cea6298f253d6fb4465aa2c6de8ca0f25f16",
-    "english": "Partial restrictions imposed on operations at Miami International Airport for security reasons\n\nAirport authorities in Miami, Florida announced the partial limitations on movement within the airport citing security concerns.",
-    "by": "n8n"
-  },
-  "2026-12-28-g5v7nq-1t3lhbu-194": {
-    "sourceHash": "fc7272117c8a325b7e7b4d5c533a3dba25bd8c05f2882a1aca7e49173029fb57",
-    "english": "Opposition leader Benjamin Netanyahu postpones publishing agreement on memoir royalties\n\nIsrael's broadcasting authority said the postponement concerns the financial returns from Netanyahu's memoirs published in 2022.",
-    "by": "n8n"
-  },
-  "2026-12-28-1conmg1-r9wy8p-284": {
-    "sourceHash": "84b7ce6c0a99fa1df3265995ae7b4af9bc4a074cd29de9f0cf25536f129a666a",
-    "english": "US intelligence sources doubt Trump administration's claim of Cuban drone threat\n\nSources said the drones manufactured locally in Cuba are rudimentary and lack the guidance technology needed to strike specific targets.",
-    "by": "n8n"
-  },
-  "w10253": {
-    "sourceHash": "3a346265c666992c5b7b2f80313026da43ffa9fb3659be7830273ff88efc3e29",
-    "english": "Houthi air defenses shoot down drone over Sana'a\n\nThe Houthi armed forces said their air defenses succeeded in downing a drone over the Yemeni capital Sana'a, without providing further details on the aircraft's identity or the circumstances of the incident.",
-    "by": "n8n"
-  },
-  "w10266": {
-    "sourceHash": "eeeddbfaa7c934eca915b3f548286d37ff6a0a5dc1328fc4ddfcdb04cbc42ade",
-    "english": "Israel army launches new branch for robotics and autonomous weapons\n\nThe Israel army announced the establishment of a new branch focused on robotics and autonomous systems during a ceremony at the Tel Nof air base south of Tel Aviv. Chief of the General Staff Iyal Zamer said the force aims to bring a radical transformation to field military capabilities.",
-    "by": "n8n"
-  },
-  "w10126": {
-    "sourceHash": "db81679642b161377cad8f7bc7874ed5c29354afdaf7c1f9ae86a970d1ade3af",
-    "english": "Visual analysis questions Trump’s claim of Cuban drone threat\n\nThe New York Times reported that weapons experts said the images released by President Donald Trump show short- to medium-range systems, noting it is unlikely they pose an immediate security threat to the U.S. mainland. The analysis comes as the administration continues to justify strikes it carried out on a ship‑building yard in Cuba on the grounds of an imminent threat.",
-    "by": "n8n"
-  },
-  "2026-12-28-vf4e7y-1cyvif8-133": {
-    "sourceHash": "55f4d0c974046e18bddcb55b775eba9bfc9bd66845a0c1a0421a3896913f792a",
-    "english": "US Federal Aviation Administration halts some flights to Miami Airport until 6 p.m.\nDue to a security incident that disabled a runway.",
-    "by": "n8n"
-  },
-  "2026-12-28-1opplb2-rty42a-181": {
-    "sourceHash": "f51251d1c4e19e5ba34b541de70ffb437f4519f9a43735ca09a0c35019524db4",
-    "english": "US official demands evidence of Cuba's alleged advanced drone production\n\nThe US official said any claims that Cuba can mass‑produce advanced drones capable of reaching the United States must be backed by evidence presented to the relevant members of Congress.",
-    "by": "n8n"
-  },
-  "w10257": {
-    "sourceHash": "195829f69740733f585c7d7cb3a931f95228697fde57c32004df21a72c626a02",
-    "english": "Algerian President Abdelmadjid Tebboune says denying Sahrawi right to self‑determination prolongs conflict\n\nPresident Abdelmadjid Tebboune said that failure to recognize the Sahrawi people's right to determine their own future will only lead to a continued and extended dispute in Western Sahara.",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
