@@ -299,6 +299,11 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
+  "2026-12-29-p0hs1w-xkn4ho-77": {
+    "sourceHash": "8a3a5f2db4d86a680647e13d3d8cf759bd8e9666e911ff7ea5dc81c1ec7fd45f",
+    "english": "A large number of aircraft unable to land at King Abdulaziz International Airport in Jeddah due to Yemeni attacks\n\nDisclaimer: This item has no body text.",
+    "by": "n8n"
+  },
   "2026-12-29-1gffmbn-128qnwh-110": {
     "sourceHash": "b3759661d40ec6dd0074aacc3457a5e840216be3fa096b8084c751b51fce1f87",
     "english": "End of Division 162's mission in the Gaza Strip and its transfer to a reserve force in the north\n\nIsraeli media outlets reported that Division 162 will end its mission in the Gaza Strip and is expected to become a reserve force for the Northern Command.",
@@ -379,9 +384,34 @@
     "english": "Cuba declares full combat readiness alert for its armed forces.\n\nReports stated that the Cuban delegate announced that the country's armed forces have been placed on full combat readiness alert.",
     "by": "n8n"
   },
+  "w11201": {
+    "sourceHash": "a11751f76732e185e657f931fb8c1f2b3cfbde911b55c072cb44c85c34ce53d8",
+    "english": "Israeli army sets up checkpoints and closes roads during incursions in the West Bank and Jerusalem\n\nIsraeli army forces launched a campaign of incursions resulting in the establishment of military checkpoints and the closure of a number of roads in various areas across the West Bank and occupied Jerusalem.",
+    "by": "n8n"
+  },
+  "w11192": {
+    "sourceHash": "5c16b50dd9fd54ddaa896f749811b9cff585b7d3303b3025b07d373f56e9434e",
+    "english": "Suffering of displaced people in the Gaza Strip due to the spread of rodents and insects around tents\n\nPalestinian documentation in the Gaza Strip highlights the suffering of displaced people caused by cockroaches and rodents crawling over their bodies while they sleep amid their proliferation around the tents.",
+    "by": "n8n"
+  },
+  "w11084": {
+    "sourceHash": "44b3107da1cfe1873970a7d4d962264212d8b13d901eacdb47401a4ba6a9794b",
+    "english": "B'Tselem human rights center: 1,535 Palestinians martyred in the Gaza Strip and the West Bank during 2026\n\nB'Tselem human rights center reported that Israeli forces killed 1,535 Palestinians in the Gaza Strip and the West Bank, and completely displaced 22 Palestinian communities from their lands during the aforementioned year.",
+    "by": "n8n"
+  },
   "2026-12-29-iw6lj7-1dvqfdr-78": {
     "sourceHash": "5d5379d38077cbaf07ec3daf8465b64af2c81dc9ad0f75d9fba9bc61edf8ff02",
     "english": "Military vehicles advance east of Gaza City amid heavy gunfire\n\nField reports stated that some military vehicles belonging to the Israeli army advanced east of Gaza City, coinciding with heavy gunfire from those vehicles.",
+    "by": "n8n"
+  },
+  "w11205": {
+    "sourceHash": "3e4a5e3a333bc98c2f41c1c99c252f87b839c82fe22373451967a948754f3ddf",
+    "english": "US Ambassador to the UN Mike Waltz displays images of missiles and drones belonging to Cuba\n\nUS Ambassador to the UN Mike Waltz displayed images of missiles and drones belonging to Cuba, questioning the justification for developing offensive capabilities and describing them as non-defensive and stockpiled in a way that requires recognizing the nature of dealing with them.",
+    "by": "n8n"
+  },
+  "w11191": {
+    "sourceHash": "7130e67d7f768417a4de8d8856deb7e9efcd7d95fda4f90a802221fd539a101a",
+    "english": "Ukraine announces reaching agreements to supply additional Patriot missiles\n\nUkrainian Foreign Minister Andrii Sybiha announced that the Ukrainian capital, Kyiv, has reached agreements with its partners regarding the supply of additional missiles for the US Patriot air defense systems.",
     "by": "n8n"
   },
   "2026-12-29-1vzf61h-byayf9-72": {
@@ -977,41 +1007,6 @@
   "w10918": {
     "sourceHash": "23837996a47d4bf8f3b0e208577ad09f2b0f745b25b4c45a7b4bafa080ca12e1",
     "english": "Tkiyet Um Ali dispatches convoys of sacrificial meat from Jordan to the West Bank after a three-year interruption\n\nThe Jordanian charitable organization resumed sending sacrificial meat convoys to the West Bank, after a halt that lasted for three years.",
-    "by": "n8n"
-  },
-  "w10904": {
-    "sourceHash": "f6bf06b20a8dce650805bcaac5e95a7f0570d7f90b78ca59ffcb78f0753e9874",
-    "english": "Sanitation workers continue their work in the streets of Gaza City despite heavy rain\n\nSanitation workers continue to perform their duties amid difficult field conditions in light of the continuous rainfall in the Gaza Strip.",
-    "by": "n8n"
-  },
-  "w10905": {
-    "sourceHash": "c7dc32a2cd3575625d9984035636ef046cb4602dcab1f3e4d87d2d2541b5879c",
-    "english": "German court gives suspended prison sentence to police officer who assaulted activist in Berlin\n\nA court in the German capital Berlin has sentenced police officer Niels Koluss to six months in prison with a suspended sentence, after he was convicted of assaulting Irish activist Katie O'Brien during a pro-Palestine demonstration in August 2025, with the judge describing the assault as unjustified.",
-    "by": "n8n"
-  },
-  "w10909": {
-    "sourceHash": "cafdfb2d1f6cf0cf337d2e79ffb299fee4cc51e77c3109966c71649b528fea56",
-    "english": "Marrakech airport management in Morocco approves establishment of a Jewish synagogue inside the airport\n\nMoroccan newspaper Hespress reported that airport director Sumaya Tabik held a meeting with a representative of the Jewish community in Morocco to discuss allocating space inside the airport for performing prayers, following the resumption of flights between Morocco and Israel. Reports indicated that the airport director expressed readiness to move forward with the implementation procedures of the initiative.",
-    "by": "n8n"
-  },
-  "w10910": {
-    "sourceHash": "4b2f999f02ed3eac2b1d2e8e80b1eeb550d4afd3c21539d23833124b8756ef82",
-    "english": "Funeral of the martyr child Muhammad Masaeed held in the West Bank city of Tubas\n\nResidents of the West Bank city of Tubas held the funeral of the martyr Muhammad Masaeed (16 years old), who was martyred by Israeli forces' gunfire during a raid on the city yesterday evening.",
-    "by": "n8n"
-  },
-  "w10902": {
-    "sourceHash": "3b2160722a3807c6a5c68fbdfc9ddfacd7deb92957283bfce7053a40967134ec",
-    "english": "British Prime Minister Andy Burnham announces his country does not support US military strikes in Cuba\n\nBritish Prime Minister Andy Burnham affirmed that the United Kingdom cannot support the military strikes launched by US President Donald Trump in Cuba, pointing to the absence of evidence justifying this action under international law. British Foreign Secretary Ed Miliband explained that the British government is currently focusing on de-escalation and diplomacy, stressing that Cuba's problems cannot be solved militarily, following US forces carrying out strikes targeting a military facility and a shipyard in Havana.",
-    "by": "n8n"
-  },
-  "w10903": {
-    "sourceHash": "ff72d371ab7c0fec906f7b757f29be28205425ab7fc937217f004875fce0d9b6",
-    "english": "Ghazi Al-Habashna, known as Abu Yazan, suffers a health setback requiring hospitalization in Jordan\n\nActivists circulated prayers for the recovery of Al-Habashna, who became famous for the saying \"We do not trust police stations with our daughters,\" which he uttered following a run-over incident that led to his son's death, at which time he refused to bury him before the release of the girl responsible for the accident.",
-    "by": "n8n"
-  },
-  "w10899": {
-    "sourceHash": "339b615c6b7f6b10865613b5783fc027940beab799567cb20a4bb1ad351320b0",
-    "english": "US raid targeting a naval facility in Cuba raises fears of wide escalation\n\nReports stated that China and Canada urged US President Donald Trump to refrain from taking further military action against Cuba, following the execution of an airstrike targeting a shipyard in Cuba.",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
