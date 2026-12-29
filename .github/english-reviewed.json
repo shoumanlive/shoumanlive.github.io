@@ -389,6 +389,11 @@
     "english": "Intense activity reported inside Israel’s Knesset tonight\nThe Knesset’s corridors are experiencing unusual activity during nighttime hours, with no details on the nature of the meetings.",
     "by": "n8n"
   },
+  "w10487": {
+    "sourceHash": "09128361dd6f8c5f78179c8ea25766a3d385d4615421f1eea3e8c2a71dabe56d",
+    "english": "Winter Emergency Committee in Gaza warns of low pressure system's impact on 230,000 displaced families\n\nThe Winter Emergency Committee in the Gaza Strip said that 230,000 families in displacement and shelter camps are threatened by the effects of the low pressure system that has been hitting the sector since early today.",
+    "by": "n8n"
+  },
   "w10479": {
     "sourceHash": "51571ee89080cc3b9c5a99294c7a2460b1c4e17f58571a2b699179ca082c29f3",
     "english": "United States launches military strikes in Havana\n\nResidents in Havana reported hearing the sound of several strong explosions in the early hours of Monday, in an attack the US president Donald Trump described as a precise strike against Cuba.",
@@ -977,26 +982,6 @@
   "w10265": {
     "sourceHash": "5f37e4788b5285a026d12d33227269ba665eaf33d692ba5dedde6ed297cf767a",
     "english": "Trinidad and Tobago issues safety warning urging aircraft to avoid Cuban airspace\n\nTrinidad and Tobago authorities released a NOTAM (A2280/26) warning of a serious security situation in Cuba, advising pilots to avoid the Havana flight information region (MUFH) due to a possible threat from surface‑to‑air weapons and intense military activity. The warning applies to all altitudes from surface to unlimited, effective from 22:01 UTC on 28 December until 14:00 UTC on 29 December.",
-    "by": "n8n"
-  },
-  "w10240": {
-    "sourceHash": "1f5be7f04025325265bc45443ff4f9f34498e976615443b6e53cf831e6a490a3",
-    "english": "Australian Prime Minister Anthony Albanese asks Washington for clarification on Cuba strikes",
-    "by": "n8n"
-  },
-  "w10237": {
-    "sourceHash": "1e356d31dfbdc93aa9fe32fd5db50aa7c73d212b4a55d2fa785eb1cae5a3116f",
-    "english": "US stock indices fall on Wall Street after military strikes on Cuba\n\nThe Nasdaq and S&P 500 closed lower amid geopolitical uncertainty in the markets after US forces carried out air raids on military facilities in Havana, Cuba's capital. President Donald Trump ordered the strikes early Monday, saying Cuba posed a \"direct threat\" to the United States, a move that heightened American threats toward the island's leadership.",
-    "by": "n8n"
-  },
-  "w10238": {
-    "sourceHash": "aff09308f4008744826476b6b05fd0706d93127fa53a20640f9a97a5c2e6e4f7",
-    "english": "US President Donald Trump launches military strikes on Cuba amid warnings of political risks\n\nThe Washington Post reported that the strikes ordered by President Donald Trump's administration against targets in Cuba could carry political risks and put Vice President JD Vance in a difficult position as the president's support base erodes. In a related development, The Guardian said Australian cities are planning pro‑Cuba protests denouncing the attack, amid political calls in Australia to end the AUKUS defence pact in response.",
-    "by": "n8n"
-  },
-  "2026-12-28-7qhpw6-18b4fgg-83": {
-    "sourceHash": "099bd61244bfa55d05d91b40447742602e79960dcc94f35e9ad00bdf727b5844",
-    "english": "Three Palestinians, including a child and a woman, martyred by Israeli army fire in Gaza Strip\n\nMedical sources said the three Palestinians were martyred since Monday morning as a result of gunfire carried out by the Israeli army in the Strip.",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
