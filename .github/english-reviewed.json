@@ -339,6 +339,26 @@
     "english": "The Israeli army seeks to recruit informants from among those working in Hamas's financial file\n\nThe Arabic-language spokesperson for the Israeli army called on individuals providing financial support to the movement to contact him confidentially, and published a telephone number for this purpose across social media platforms",
     "by": "n8n"
   },
+  "2026-12-29-1qwcysr-6z9c6j-64": {
+    "sourceHash": "279e099214d5dd30e704685e7183c9e978e1c2e7d6ac57781f6945d0b9b6a55a",
+    "english": "British maritime authority reports a vessel targeted off the coast of Basra in Iraq\n\nUnited Kingdom Maritime Trade Operations reported receiving a report that a ship was targeted in territorial waters off the southern Iraqi province of Basra.",
+    "by": "n8n"
+  },
+  "w10697": {
+    "sourceHash": "ff069851dbf288e24c20671219065c053ecccfc7d6b680eb2426c968f83b0972",
+    "english": "Explosions heard in Iraqi ports\n\nReports indicated that explosions occurred in Iraqi ports, with no further details available yet regarding the nature of the incident or the responsible party.",
+    "by": "n8n"
+  },
+  "2026-12-29-pa7mjo-gak0vu-83": {
+    "sourceHash": "67b3b831bd763e01ef7a27fb0ea95f29f83d7df8439809bc82c209e8122c727f",
+    "english": "Head of Iran's Plan and Budget Organization: We will begin exporting petroleum products next year",
+    "by": "n8n"
+  },
+  "w10687": {
+    "sourceHash": "3698f70fdb690931decc767c8f978564c3d21538774fa52f7276a06f70d94da2",
+    "english": "Demonstrators hold a solidarity vigil in the Spanish city of Bilbao protesting Israel's war in Gaza\n\nPro-Palestine activists held a solidarity vigil in the city of Bilbao, Spain, protesting what they described as the extermination war waged by Israel in the Gaza Strip and the resulting humanitarian crisis.",
+    "by": "n8n"
+  },
   "w10685": {
     "sourceHash": "fa2dd5e172a3a5ff01aac702a046a6dde5cf9d3b00714c417a190bded8f25c1e",
     "english": "Israeli air force strikes on the Gaza Strip and Lebanon have halted for about 48 hours\n\nThe Israeli air force reported that its last airstrike in Lebanon was carried out at around 10:30 PM on December 27, while the last airstrike on the Gaza Strip took place at around 3:00 PM on the same day. These figures include strikes by fighter jets and drones.",
@@ -972,46 +992,6 @@
   "w10485": {
     "sourceHash": "d4b2c96d1cae7072bed911ab5ab2950f8710d8cb92b5d199d655e4455149fa69",
     "english": "Crossing movement in Gaza on Tuesday 29 December 2026\nRafah land crossing and Kerem Abu Salem remain open, while the Zikim and Kessufim exits stay closed.",
-    "by": "n8n"
-  },
-  "w10486": {
-    "sourceHash": "1fb6c510c2cd7bee345c46b1c6c284eca932f51bab5bc20e7dd79613738a3649",
-    "english": "Intense activity reported inside Israel’s Knesset tonight\nThe Knesset’s corridors are experiencing unusual activity during nighttime hours, with no details on the nature of the meetings.",
-    "by": "n8n"
-  },
-  "w10487": {
-    "sourceHash": "09128361dd6f8c5f78179c8ea25766a3d385d4615421f1eea3e8c2a71dabe56d",
-    "english": "Winter Emergency Committee in Gaza warns of low pressure system's impact on 230,000 displaced families\n\nThe Winter Emergency Committee in the Gaza Strip said that 230,000 families in displacement and shelter camps are threatened by the effects of the low pressure system that has been hitting the sector since early today.",
-    "by": "n8n"
-  },
-  "2026-12-29-1kjjok6-33q0iw-204": {
-    "sourceHash": "9ca20815029ecfb54cdbf83d7577ff75d5864465ba122d8e91740872bb095a72",
-    "english": "Jordanian Senate debates amended social security law today\n\nThe discussion follows the bill’s approval by the Senate’s Labor Committee, in the version submitted by the House of Representatives.",
-    "by": "n8n"
-  },
-  "2026-12-29-8w0ivq-4pobs8-341": {
-    "sourceHash": "57676dbaf1f17a6ba22b5e94a78d7f18a60d82ea786e5381aa0758d2073b7eb8",
-    "english": "Indian sailor dies from injuries sustained in drone attack on ship off UAE coast\n\nIndian Minister of Ports and Shipping Sarbananda Sonowal announced the death of a sailor who suffered serious injuries after a drone targeted the vessel \"Ocean Freedom,\" which flies the Antigua and Barbuda flag, on Monday. The minister said the ship was carrying 17 Indian sailors and was later redirected to Khurfakan in the United Arab Emirates.",
-    "by": "n8n"
-  },
-  "2026-12-29-o6fgc1-1hznc45-95": {
-    "sourceHash": "2015d657d3f69bcac12facdd6d485bc7ebb97191bafd2b18d2cb9e96fa2bb431",
-    "english": "Politico cites source: Cuba file falls under Rubio’s portfolio, not the US vice president’s",
-    "by": "n8n"
-  },
-  "2026-12-29-1udrbgf-6i9fut-341": {
-    "sourceHash": "e2187639fe9ad3fa894f7e7d065b3d13485d5398ea17b72044b7db121dff5535",
-    "english": "Confrontation at Boston University between students and Israeli soldier\nBoston University in the United States witnessed a confrontation, where a masked young man pushed an Israeli army soldier who was participating in the war on Gaza, while the soldier was trying to speak with the students.",
-    "by": "n8n"
-  },
-  "w10435": {
-    "sourceHash": "1a802e427a5940ef229c21e56ec212095f484602c9d9cc3a95105c1f88b22e5f",
-    "english": "Protesters gather outside the US embassy in Spain to denounce US strikes on Cuba\n\nSeveral European cities saw a wave of popular protests opposing the strikes launched by the United States on Cuba.",
-    "by": "n8n"
-  },
-  "w10470": {
-    "sourceHash": "b079cf620fde46b33e58237edb61fc7675324f5299e794394c70098a0eb3b399",
-    "english": "Upper House discusses guarantee rate today",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
