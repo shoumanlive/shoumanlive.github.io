@@ -299,6 +299,21 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
+  "2026-12-29-14ho6ht-7hz5gl-285": {
+    "sourceHash": "c89b743d186188c70cac5a28f8c51544ccf88506c68293d97431893a92653ceb",
+    "english": "Widespread destruction hits the Zaytoun neighborhood in Gaza due to Israeli army operations\n\nAerial footage shows the extent of damage to buildings and residential facilities in parts of the Zaytoun neighborhood in Gaza, compared with its condition before the war.",
+    "by": "n8n"
+  },
+  "2026-12-29-16yxq0p-15rknxx-110": {
+    "sourceHash": "e19e32b1f7e81009cc56efed4d4a3ddea625e1816a12908493dfd88e690afe2f",
+    "english": "Death toll of Palestinian martyrs in Gaza rises to 75,000\n\nSearch operations continue for victims still trapped under rubble across the sector.",
+    "by": "n8n"
+  },
+  "w10479": {
+    "sourceHash": "51571ee89080cc3b9c5a99294c7a2460b1c4e17f58571a2b699179ca082c29f3",
+    "english": "United States launches military strikes in Havana\n\nResidents in Havana reported hearing the sound of several strong explosions in the early hours of Monday, in an attack the US president Donald Trump described as a precise strike against Cuba.",
+    "by": "n8n"
+  },
   "2026-12-29-1kjjok6-33q0iw-204": {
     "sourceHash": "9ca20815029ecfb54cdbf83d7577ff75d5864465ba122d8e91740872bb095a72",
     "english": "Jordanian Senate debates amended social security law today\n\nThe discussion follows the bill’s approval by the Senate’s Labor Committee, in the version submitted by the House of Representatives.",
@@ -982,61 +997,6 @@
   "2026-12-28-bky1bd-me6ynt-75": {
     "sourceHash": "0b8b601945ecc8a7573d353dcad17aee3d100a43bc6d9e3be10ec6d1bb7a69ee",
     "english": "Palestinian teen martyred by Israeli fire during raid on Tubas, West Bank\n\nThe Palestinian Health Ministry announced that a 16-year-old was martyred by Israeli forces during their raid on the city, adding that the forces seized his body.",
-    "by": "n8n"
-  },
-  "2026-12-28-106tnhj-kfo6f9-699": {
-    "sourceHash": "1d713561635244baaa43373c62534f9f4df83df87916e70420ab9c50c0cdc092",
-    "english": "US President Donald Trump says Mexico will be next US strike target\n\nTrump announced that Mexico will be the next destination for US military operations, following US army strikes that targeted sites in Cuba.",
-    "by": "n8n"
-  },
-  "w10124": {
-    "sourceHash": "e76bab6ba442f9ba78451db84c9e0770e544c9c6b771d1e2d62f4502ca5046ba",
-    "english": "Russia and China call for emergency UN Security Council meeting on US strikes against Cuba\n\nThe request came amid rising tensions between Washington and Havana, with Moscow and Beijing urging an international response to discuss the latest developments.",
-    "by": "n8n"
-  },
-  "2026-12-28-v9cl3t-1fwhzxh-421": {
-    "sourceHash": "de8e525b138918aca72cc1a011f0940d27f3a50a72d898e97895197f7623f1df",
-    "english": "Protesters in Paris burn US flag during rally supporting Cuba\n\nProtesters were the first to set fire to the US flag in Place de la République in Paris, following the US strikes that targeted the Cuban capital Havana.",
-    "by": "n8n"
-  },
-  "w10190": {
-    "sourceHash": "155d1421a517ce06649974296a22f2dcf4490c8fc7d5107a941cb3ba38e05a60",
-    "english": "Joint List leader Yusuf Jabarin criticizes performance of Israel's government led by Gadi Eisenkot\n\nProfessor Yusuf Jabarin told the newspaper Al-Quds Al-Arabi that the new Israeli government has not brought any tangible change to the situation of Palestinians living in the occupied territories, noting that crime rates and racist attacks continue to rise despite government promises, about twenty days after the government was formed.",
-    "by": "n8n"
-  },
-  "w10191": {
-    "sourceHash": "f0eb1655fe1f1150a8fdadf73908f7cda13c9cc67a1d89273b7b1bbb2bba2a77",
-    "english": "US President Donald Trump defends airstrikes on Cuban maritime facility\n\nPresident Donald Trump said the strikes were a response to what he described as a \"direct threat\" posed by Cuba to the United States, adding that \"all options are on the table\" after the attacks on the shipbuilding dock in Havana. In contrast, former US officials expressed doubt in a New York Times report about whether the drones Trump referred to constitute a real threat, arguing that Cuba's weak military capabilities limit Havana's ability to respond.",
-    "by": "n8n"
-  },
-  "w10184": {
-    "sourceHash": "5a5ce22fc42a12e7242676b69631850132f51863e1e8356177d552767aa5d4fc",
-    "english": "Yemen's deputy defense minister says second phase of Operation Fajr al-Yemen nearing completion\n\nThe deputy defense minister of Yemen's kingdom said they are close to finishing the second stage of the Fajr al-Yemen operation, which is the general attrition phase.",
-    "by": "n8n"
-  },
-  "w10185": {
-    "sourceHash": "77c26aabf1d2082d0057f73b6c89a6b89b1c2cd6cf63cd32eb8803a76cb299e4",
-    "english": "Some roads in Beirut remain blocked by Hezbollah supporters\n\nThe Lebanese army is working to reopen them.",
-    "by": "n8n"
-  },
-  "w10188": {
-    "sourceHash": "b6683603b373a661a5af1ccb9a1a66476384af3568f452ab73a67fb4e801942e",
-    "english": "Three martyrs reported in Gaza since this morning",
-    "by": "n8n"
-  },
-  "w10174": {
-    "sourceHash": "137ef3be68be787931b89336a63daee552f389bb9e9c6acee09b10a8bd22546c",
-    "english": "Democratic leader in US House announces plan to introduce resolution banning military operations against Cuba\n\nDemocratic minority leader in the US House of Representatives, Hakeem Jeffries, said his party will introduce a resolution next week aimed at prohibiting any military hostile actions against Cuba, emphasizing the need to end what he called the \"costly war\" in the Middle East.",
-    "by": "n8n"
-  },
-  "w10175": {
-    "sourceHash": "cf16d451397f65ae8652c6faa84ab0e4c03da866cd33d5deced460d90d07a8fe",
-    "english": "Israeli war minister Avigdor Lieberman announces seizure of electronic wallets linked to Iran, Hezbollah and Hamas\n\nIsraeli war minister Avigdor Lieberman said he signed an order to seize dozens of electronic wallets containing tens of millions of carriers, claiming they belong to the Iranian Revolutionary Guard, Hezbollah and Hamas and are used to purchase weapons. Lieberman said work will continue to disrupt Iran’s financing sources and affiliated groups, stressing that no one planning, funding or carrying out operations will have immunity.",
-    "by": "n8n"
-  },
-  "w10187": {
-    "sourceHash": "cbf29f7b858c475875a31ccf462606f5a6847bc5e36fb1d5b57ed0a954f5ca85",
-    "english": "King Hussein Bridge extends operating hours for departing travelers from Jan. 3, 2027\n\nJordan",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
