@@ -419,6 +419,16 @@
     "english": "The Palestinian Ministry of Health warns of a total collapse of health services in the Gaza Strip\n\nThe ministry stressed that the electricity crisis in operating hospitals in the Strip has reached unprecedented levels, noting that three generators in three hospitals broke down over the past few days as a result of the blockade imposed by Israel.",
     "by": "n8n"
   },
+  "w10595": {
+    "sourceHash": "ed115e8676c11ca7e7750577cef3f5f12d2a6ac5105915b25a1b7da1792e3c95",
+    "english": "Saudi Foreign Minister discusses regional developments with his Syrian and Turkish counterparts\n\nThe Saudi Foreign Ministry stated in a statement that Minister Faisal bin Farhan held two separate phone calls with Syrian Foreign Minister Asaad Al-Shaibani and Turkish Foreign Minister Hakan Fidan, during which they discussed regional developments and their implications for the security and stability of the region, while emphasizing the importance of enhancing joint coordination and diplomatic efforts regarding current issues.",
+    "by": "n8n"
+  },
+  "w10582": {
+    "sourceHash": "e164c7c2bbe5d1597dfda69340279a2144c5f4e0f18f79cce1d315b434e63547",
+    "english": "Resumption of testimony by the investigator in corruption cases involving former Israeli Prime Minister Benjamin Netanyahu\n\nTzachi Haifekin, the investigator in corruption cases (1000, 2000, 3000, 4000), returned to the witness stand before the court after a hiatus of more than a year to present his testimony in the files filed against Israeli opposition leader Benjamin Netanyahu.",
+    "by": "n8n"
+  },
   "2026-12-29-a2tsmn-1frdvp-239": {
     "sourceHash": "99ffeb4c1e61f9ec7b0c50eec0bbc9a12088c34c1937834bd9affdab42fc3374",
     "english": "Banks in the Gaza Strip begin collecting loan installments from citizens despite suspended salaries\n\nThe Financial Times reported that families in the Gaza Strip are facing double financial burdens, as banks demand the repayment of loan installments alongside housing rental costs, amid salary interruptions and deteriorating living conditions.",
@@ -982,31 +992,6 @@
   "2026-12-29-kw55to-3jn4sm-64": {
     "sourceHash": "aeb3221419f4fd72927079dc38b69c5896b1d689bd809a59a6ca09ff4c3140e9",
     "english": "Reports of intensive missile launches from Iran's Bandar Abbas towards the Strait of Hormuz.\n\nReports indicate missile launch operations from the city in southern Iran, with no further details on the nature of the movements or their targets at this time.",
-    "by": "n8n"
-  },
-  "w10377": {
-    "sourceHash": "ef60baeafa10fd1b5aef3657f874e70cf5ddc2c54b39621351ee331636db47c3",
-    "english": "Urgent\n\nAbu al-Saman inspects three road projects in Ramtha, Mafraq and Azraq\n\nJordan",
-    "by": "n8n"
-  },
-  "w10366": {
-    "sourceHash": "f8df77a0dbc9616e7a17432c0838b801fcbab6f076ba837d55a1c0635430581a",
-    "english": "American Airlines suspends its flights to Cuba until the end of the year.",
-    "by": "n8n"
-  },
-  "w10368": {
-    "sourceHash": "7e32a4df36c14ede8d3bb2566ee853f6abb6d890c22d50e09465bbe4349d890f",
-    "english": "Satellite images show destruction of military warehouses in Havana port, Cuba.\n\nSatellite photos taken by Planet satellites showed damage to at least three military warehouses in Havana port, with two buildings completely destroyed, following a series of strikes that targeted military infrastructure in the Cuban capital carried out by US Air Force F‑35A fighter jets on orders from President Donald Trump.",
-    "by": "n8n"
-  },
-  "x-2137658389941653639": {
-    "sourceHash": "2d7af4c5f684cfa0f6d693d18f7a3a3e1e66365eaacb2119b031db251648a610",
-    "english": "US State Department warns of scheduled protests in several French cities on Dec. 29, citing risk of violence or property damage",
-    "by": "n8n"
-  },
-  "w10371": {
-    "sourceHash": "6b12ff8569e110c0109f369389583c80d6e0c643250afc714a7b4c47258d2878",
-    "english": "US Embassy in Santiago, Chile advises American citizens to avoid areas affected by protests, warning that demonstrations could turn violent and disrupt transportation",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
