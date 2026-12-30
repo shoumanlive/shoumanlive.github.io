@@ -299,6 +299,11 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
+  "w12312": {
+    "sourceHash": "8edd6860fd4e9ac47daced9f0be85436d31d474bb1684965860598eff258cb43",
+    "english": "Yemeni military source reports Houthi short‑range missile strike in southwest Taiz\n📍 The Houthis launched a short‑range Ballista missile from the vicinity of Jabal al‑Armah, southwest of Taiz, targeting the Um al‑Qura neighborhood west of the city\n📍 The strike injured 46 civilians, including women and children",
+    "by": "n8n"
+  },
   "2026-12-30-o5eudw-oo8t22-972": {
     "sourceHash": "1bd445a4584f20dd04b0aca345eb4eabce197c1d6fe3e7f1c81a29ebce63391a",
     "english": "US State Department issues security warning for Americans in Saudi Arabia, Bahrain and Kuwait\n\nThe department warned of the possibility of attacks targeting US interests in those countries, noting that flights could be cancelled and airspace closed as tensions with Iran rise. It urged Americans to monitor air traffic and prepare emergency plans, as President Donald Trump convened a cabinet meeting to discuss the possible resumption of military operations against Iran.",
@@ -307,6 +312,41 @@
   "2026-12-30-163otdw-1sb81ic-86": {
     "sourceHash": "a29f6d50a25305c74a08c76e12dd893e2ededec8b9aa15216b6e067a2c72fe05",
     "english": "Ceasefire begins in the special military operation zone between Russia and Ukraine\n\nThe Russian and Ukrainian defense ministries announced that the ceasefire is now in effect in the special military operation zone.",
+    "by": "n8n"
+  },
+  "w12330": {
+    "sourceHash": "41e19c913ba1de3970e17558c870cef1db4463c2db5d7be5b13b10d2954cd6f9",
+    "english": "US President Donald Trump sharply criticizes Cuban authorities\nAl‑Quds Al‑Arabi newspaper reported that US President Donald Trump launched an attack on the authorities in Cuba, without providing additional details about the nature of the measures or specific statements linked to this attack in the report.",
+    "by": "n8n"
+  },
+  "w12318": {
+    "sourceHash": "13e7bd826d622f40b29f0d2a3044be65243f14ee1a1ab979ce739d8bfcd3f53e",
+    "english": "Unified Arab List files formal complaint with FIFA over racist chants in Israeli stadiums\nThe Unified Arab List party 'Raam' submitted a complaint to the International Federation of Association Football (FIFA), calling for an immediate investigation and disciplinary action against what it described as repeated and escalating displays of racism, anti‑Islam sentiment and incitement to violence in Israeli stadiums.\nThe party said in a statement that it addressed the complaint to FIFA president Gianni Infantino following incidents at a recent match.",
+    "by": "n8n"
+  },
+  "w12321": {
+    "sourceHash": "fcefa01d38f00155e5fd6adacea667c789edad4b013943232fd33023d8d1eadd",
+    "english": "White House says President Donald Trump committed to ending Ukraine conflict\nDeputy press secretary Anna Kelly affirmed President Donald Trump's commitment to continue working to end the war in Ukraine.",
+    "by": "n8n"
+  },
+  "w12322": {
+    "sourceHash": "cd54eb5fd84e3a3b9642e4aa23401dc3a1b492412e6513642d1ba3d1859d70ac",
+    "english": "Democratic lawmakers urge Israel to release American citizen of Palestinian origin\nDemocratic legislators in the United States called on Israel to free American citizen Hatim Mohtasab, whom they said is being held without charge during a visit to his family.",
+    "by": "n8n"
+  },
+  "w12323": {
+    "sourceHash": "d29b0a140db81fd93b25a0db40ce1b05928867d071e7ee33855edfa8c15620c5",
+    "english": "US sees protests and split over President Donald Trump's policy toward Cuba\nThe United States is experiencing demonstrations and a division of opinions regarding the American escalation against Havana, amid warnings from opponents about a repeat of a war‑on‑Iran scenario.",
+    "by": "n8n"
+  },
+  "w12314": {
+    "sourceHash": "426da0c758b599009f37969432955db00b36d5e7e47af59df990d53148271ff4",
+    "english": "Federal Reserve meeting minutes reveal a strong tilt toward further rate hikes in 2027\nFederal Reserve meeting minutes reveal a strong tilt toward further rate hikes in 2027",
+    "by": "n8n"
+  },
+  "w12316": {
+    "sourceHash": "e347bc417d0026bd653f9c370f47c37edbc2a77954d2cbaa4986c1b87e0240e8",
+    "english": "Al‑Tayyib says smart ID upgrade will include advanced security features without mandatory replacement of the 'sariyah'\nJordan, voice of the Kingdom",
     "by": "n8n"
   },
   "2026-12-30-cf2kbm-uaxlmk-49": {
@@ -947,26 +987,6 @@
   "2026-12-30-1pfi4pq-1dv6ovc-351": {
     "sourceHash": "7729d165da6f994fba59cc12d352d47058850385f8070e6dace25c1ae3ddaac4",
     "english": "Israeli Prime Minister Gadi Eisenkot announces a new national security concept within 140 days\n\nIsraeli Prime Minister Gadi Eisenkot said during a visit to the Ministry of National Security and his meeting with Minister of Public Security Yair Golan that the goals of the war have not yet been decided, considering that tackling crime in Arab society is a national interest.",
-    "by": "n8n"
-  },
-  "w12093": {
-    "sourceHash": "e3d23dc4e57a5bdc1fb261fd875f251751b60e463d7c153483aa076e1fdefe8f",
-    "english": "Release of the former governor of Wasit in Iraq under a political, governmental and judicial agreement",
-    "by": "n8n"
-  },
-  "2026-12-30-10qnvg8-sm7gqu-61": {
-    "sourceHash": "17af244bd09d84b3d575572792300a6ac4b03c30b48b412041ffbc41af2a45cc",
-    "english": "An Israeli army airstrike east of the Nuseirat camp in the central Gaza Strip\nField reports stated that Israeli army warplanes launched a strike targeting the eastern areas of the Nuseirat camp in the central Gaza Strip, coinciding with ambulances moving toward the location to handle potential casualties.",
-    "by": "n8n"
-  },
-  "2026-12-30-1xyf9j6-ssriuo-125": {
-    "sourceHash": "2d707f1567937324d41f74dd211c63e86af36e362dc41c5934b651410f86af2f",
-    "english": "Ukrainian General Staff announces targeting of Russian Khankala air base\n\nThe Ukrainian General Staff reported that its forces launched an attack targeting Russian warplanes at the Khankala air base, resulting in damage to them.",
-    "by": "n8n"
-  },
-  "w12090": {
-    "sourceHash": "f906cc2f30fda8511c513715b2e9e87dc7687b66395dd61ffb3ee382af1505ec",
-    "english": "Cuban President Miguel Diaz-Canel pledges not to submit to the US empire\n\nIn the Cuban capital Havana, the Cuban President affirmed that his country has not acquired or designed offensive weapons intended to attack US territory, two days after the US bombardment of the port of Havana.",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
