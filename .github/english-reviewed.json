@@ -299,6 +299,11 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
+  "2026-12-30-f4ekkm-1e04xy2-81": {
+    "sourceHash": "230d18bc8d197a5ebc92ec25754912cc7c086a1f633bae9bd71fba60cc89fc18",
+    "english": "Israeli army announces launching an airstrike on a bus in the northern Lebanese city of Tripoli\n\nThe Israeli army announced that the strike targeted a bus it claimed was transporting combat equipment for Hezbollah.",
+    "by": "n8n"
+  },
   "2026-12-30-2jwnm4-1dfb7es-281": {
     "sourceHash": "fc4f475b070f2c4a53bbb03c03cf779cabff59a83f54b5380c9b7453c16e042f",
     "english": "Military spokesman for the Houthi group denies targeting the city of Taiz with a ballistic missile\n\nMilitary spokesman for the Houthi group Brigadier General Yahya Saree denied what he described as enemy claims regarding the targeting of the Yemeni city of Taiz with a ballistic missile, stressing that the forces did not fire any missile toward the city. He added that the forces did not target the city during previous stages, emphasizing keenness on the safety of civilians.",
@@ -349,6 +354,16 @@
     "english": "A bus is targeted in the Lebanese city of Tripoli\n\nFootage showed the moment a bus was targeted in the northern Lebanese city of Tripoli.",
     "by": "n8n"
   },
+  "2026-12-30-18g5r53-nga9y7-45": {
+    "sourceHash": "12c50fcd51da0d029d633dfc84e1ae3dfc286ca6748e7de249e9a45b3d83def3",
+    "english": "Drone targets a car in the northern Lebanese city of Tripoli",
+    "by": "n8n"
+  },
+  "w11818": {
+    "sourceHash": "d8db700aeffa89b5223c44c7f0e31cb424e3d48a914e7ea5bf4b8ca0c192881d",
+    "english": "Iraqi Al-Nujaba faction announces respect for government decision to disengage from Popular Mobilization Forces\n\nIn a statement, the faction affirmed its continued operation under the leadership of the Wilayat al-Faqih.",
+    "by": "n8n"
+  },
   "2026-12-30-4jomiz-mfzgxb-40": {
     "sourceHash": "cac1926362de5da38621361462d4d6c92f95d2d98a5eb258115063b1067d60d6",
     "english": "Four explosions heard in the northern Lebanese city of Tripoli",
@@ -392,6 +407,11 @@
   "w11899": {
     "sourceHash": "4940c33ebc7865495e990fb8fb22d97fa1907d8ba97453ec4baab6726f3ddf41",
     "english": "US congressmen urge Israel to release a detained American citizen\n\nProminent members of the US Democratic Party called on Israel to release Hatem Al-Muhtaseb, a Palestinian-American citizen whose wife reported his arrest last Sunday while he was returning to the US following a family visit. For its part, the Israeli General Security Service (Shin Bet) claimed that Al-Muhtaseb is a member of the Popular Front for the Liberation of Palestine and is under investigation on suspicion of involvement in security-related activity.",
+    "by": "n8n"
+  },
+  "w11873": {
+    "sourceHash": "b5fb8ac0dca7f8bf9995fcdec9e78fbc8d981b208da6b6484fb6e95e4cac5099",
+    "english": "US envoy to Syria expresses hope for constructive dialogue between Damascus and Israeli government\n\nUS envoy to Syria Tom Barak affirmed that Washington hopes to launch a new dialogue without preconditions between Damascus and the Israeli government headed by Gadi Eisenkot, noting that both sides have shown openness to this. Barak explained that no date, place or format for the talks has been determined yet, pointing to pending issues related to security and sovereignty, while Eisenkot confirmed his agreement in principle to the dialogue while insisting on Israel's need to maintain a \"security zone\" inside Syrian territory.",
     "by": "n8n"
   },
   "2026-12-30-krqi2z-1dn6dml-50": {
@@ -972,36 +992,6 @@
   "w11702": {
     "sourceHash": "06e23d5fe29eb46c0d93a6d8d96769026d42371b79dd3ba30b7bf34dda43cd3c",
     "english": "Salah al-Din Governor during the central festival for the martyrdom of the victory leaders: In loyalty to their national positions and sacrifices and renewal of the pledge to preserve the legacy of the martyrs",
-    "by": "n8n"
-  },
-  "2026-12-30-187epkq-6ndhn6-235": {
-    "sourceHash": "5c1a97dc461f82b41b928194ae8c59520d528a8ee35eb6d4b4cd536bb887a9bd",
-    "english": "Iranian television announces the Revolutionary Guard navy caused explosions in two oil tankers near the Strait of Hormuz\n\nIranian state television reported that the Revolutionary Guard navy caused explosions targeting two oil tankers, claiming they were operating in violation of regulations east and west of the Strait of Hormuz.",
-    "by": "n8n"
-  },
-  "w11648": {
-    "sourceHash": "c2f357cd076e22d0a72b25bcc69587f702cd6ad535d309700968ab9d94d76449",
-    "english": "US President Donald Trump announces intensive talks with Cuba amid international warnings\n\nThe Guardian reported that US President Donald Trump stated before Latin American leaders that Washington's patience toward Cuba is \"not unlimited,\" noting that US Secretary of State Marco Rubio is holding daily talks with officials in Havana to inform them of US conditions. Trump claimed once again that Cuba produces \"very powerful\" weapons in its shipyards, suggesting that the technologies for those weapons may have come from Iran.\n\nMeanwhile, the White House faces mounting international pressure following airstrikes carried out by Washington last Monday, as US Ambassador to the United States Mike Waltz defended the US position before the Security Council, claiming that Cuba stored drone technologies that threaten the state of Florida—a claim denied by Havana, which stressed that it does not possess offensive weapons. Despite Cuba's announcement of cutting ties with Washington, newspaper reports indicate that diplomatic work continues between the two parties amid signs that both sides may seek to de-escalate.",
-    "by": "n8n"
-  },
-  "2026-12-30-11vzj4e-g2jrvu-160": {
-    "sourceHash": "5a60d320ed24ee30ceccfece1de15e0f280ffe432239ca9e5d4ed3aa30dc2679",
-    "english": "The Saudi-led coalition announces the interception and destruction of two Houthi drones heading towards southern and western Saudi Arabia\n\nThe Saudi-led coalition stated that its air defenses intercepted and destroyed two drones launched by the Houthis towards the southern and western regions of the Kingdom of Saudi Arabia.",
-    "by": "n8n"
-  },
-  "2026-12-30-1s5wy95-fwne19-55": {
-    "sourceHash": "d073775268afb71b57a988bfaa626547bc04aa87cf187ccdc161bd32ae31ebc4",
-    "english": "The prisoner exchange process between Russia and Ukraine begins in Belarus",
-    "by": "n8n"
-  },
-  "2026-12-30-1jo0jo1-1ck3bhh-119": {
-    "sourceHash": "eb3839c157ec8a0e124695e1c793345547b747da2c028ef963865a8dc8f3b1c1",
-    "english": "Two Palestinians martyred and injuries reported in shelling and gunfire by the Israeli army on the Gaza Strip\n\nThe Israeli army's military operations continue in various areas of the Gaza Strip, amid worsening humanitarian conditions and the suffering of displaced Palestinians due to ongoing bombardment.",
-    "by": "n8n"
-  },
-  "w11688": {
-    "sourceHash": "0a09403a1f72d7f0e466139e159300219f59f346c22667ecec1fff0d74fbd635",
-    "english": "Citizens place a bathtub in the middle of Petra Street in Irbid to warn drivers of a deep pothole\n\nCitizens in the Jordanian city of Irbid placed a bathtub in the middle of Petra Street as a protest and warning step for drivers regarding a large pothole that poses a danger to vehicles and road users' safety.",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
