@@ -299,6 +299,21 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
+  "2026-12-30-1kjeifc-1ppxieg-97": {
+    "sourceHash": "103ce9fd79b6555c659bf2831156590ed0f5e4fb9e5be46d205225d91b5a62a2",
+    "english": "Palestinian Ahmed Mahna martyred from wounds sustained in Israeli army shelling north of the Gaza Strip",
+    "by": "n8n"
+  },
+  "2026-12-30-1ln483g-sk4sn2-77": {
+    "sourceHash": "ed788109b2d4e55ca3da9ebe3e80d0b8578c7b7f365a0589848fe7202355c17a",
+    "english": "Syrian civilian injured after Israeli army helicopter targeted the plains of Abedin village in southern Daraa",
+    "by": "n8n"
+  },
+  "2026-12-30-10acdun-rnzimf-110": {
+    "sourceHash": "3899641e09778d3c0f859a1b70330de5046a9a058a60b121d4876918f718d59e",
+    "english": "President Donald Trump expected to hold a meeting today with senior government officials to discuss Iran",
+    "by": "n8n"
+  },
   "2026-12-30-1rbrvj5-13nf3rt-376": {
     "sourceHash": "61c1510a308b0af9e3a10dc78ce9b392747d9e8d6d99a83ad5e29960d2ac0a4f",
     "english": "Saudi-led coalition accused of using US-made bomb in attack on Yemen's Taiz\n\nImages and video published by local media showed remnants of a U.S.-made Paveway II bomb at the site where a missile fell in the city of Taiz, Yemen, after media reports had attributed the attack to a ballistic missile launched by the Houthis.",
@@ -392,6 +407,11 @@
   "w12208": {
     "sourceHash": "57a9948824fa36ab346f1302e3d6910880f37f9fa1df1afce768fa7bf3fccd10",
     "english": "Israeli forces chase Palestinian child in Al‑Arroub camp north of Hebron\n\nField reports said Israeli forces pursued a Palestinian child inside Al‑Arroub camp north of the city of Hebron, amid a climate of intimidation.",
+    "by": "n8n"
+  },
+  "w12210": {
+    "sourceHash": "cc879a9246f2a6adf11e752e48b857fc8515c12a06a753f23b3c00cfdd7ccf57",
+    "english": "22 Palestinians die in Gaza since the cold snap began, including 5 children who froze.\n\nThe Winter Emergency Committee said the deaths were caused by a severe shortage of tents, blankets, fuel and water pumps in the Gaza Strip.",
     "by": "n8n"
   },
   "2026-12-30-w8hxky-j7brxi-81": {
@@ -952,41 +972,6 @@
   "2026-12-30-z6cgq7-emk89f-963": {
     "sourceHash": "175742d7d6345d460fed77494c3c345b306da6eebeb25f70827390f8324c58cb",
     "english": "More than 40 civilians wounded in a Houthi bombardment on the Yemeni city of Taiz\n\nYemeni Foreign Minister Afrah Al-Zouba reported that the bombardment targeting densely populated residential neighborhoods in the city of Taiz resulted in dozens of casualties, including women and children, noting that more than 40 civilians were wounded as a result of a ballistic missile strike. Al-Zouba called on the international community to take immediate action to break the siege imposed on the city and prevent the flow of weapons to the Houthi group.",
-    "by": "n8n"
-  },
-  "2026-12-30-1qboq3x-3m7ddv-3863": {
-    "sourceHash": "7ae5cee309b4a05002f5c9eb3e3990df5bf43054e25cb6b59fa258cd666f4b1a",
-    "english": "Democratic lawmakers attack the Israeli government for arresting a Palestinian-American citizen\n\nA number of Democratic members of the US Congress denounced the arrest of Palestinian-American citizen Hatem Mohtaseb by Israel's General Security Agency, the Shin Bet, without giving reasons, demanding his immediate release and the release of other American detainees in Israeli prisons. US Senator from Michigan Abdul Rahman El-Sayed criticized the arrest process, while Senator Chris Van Hollen called on the US administration to press for the release of the detainees, pointing out the continued detention of American teenager Adam Qaraqe without trial for five months.",
-    "by": "n8n"
-  },
-  "w11870": {
-    "sourceHash": "e735699f7c21d98aefb15fbcdb8ba9bda0be050adac0ef560765c91fe909cbbc",
-    "english": "Dozens of tents sheltering displaced Palestinians are flooded in the Al-Mawasi area of Khan Younis in the southern Gaza Strip\n\nThis came as a result of heavy rains that fell on the Strip, accompanied by the prevailing depression, which led to the displacement tents being flooded with water.",
-    "by": "n8n"
-  },
-  "2026-12-30-6pdpk2-1djninq-120": {
-    "sourceHash": "c690bd1690f6f1e0556842e7a04aa344eefd99a6cf0773da76e096954d36e653",
-    "english": "The Israeli army launches the \"Clear Path\" operation to target Palestinian buildings in the West Bank\n\nSources reported that the Israeli army launched the military operation under the pretext of a lack of permits.",
-    "by": "n8n"
-  },
-  "2026-12-30-h8vqz5-1iprijp-577": {
-    "sourceHash": "e8987fefc18b955f4487bcafe691643ff5e72d6db65e8067b9535e6ec73a4049",
-    "english": "US President Donald Trump said the United States manages the oil sector in Venezuela and makes billions of dollars monthly\n\nTrump explained that oil revenues generate billions of dollars every month, pointing to the flow of hundreds of millions of barrels of oil, according to media reports.",
-    "by": "n8n"
-  },
-  "w12013": {
-    "sourceHash": "e79de9dcb527742b5dbce95eb1609eda779e759b6f25ef47f06007dc5fa9448d",
-    "english": "Jordan's Tkiyet Um Ali dispatches convoys of sacrificial meat to the West Bank\n\nIt resumed sending convoys of sacrificial meat from Jordan to the West Bank after a three-year hiatus, as part of its programs for the 2026 Eid al-Adha season.",
-    "by": "n8n"
-  },
-  "w12007": {
-    "sourceHash": "75fa38b8fce6ee6219348f90782cf22d8f3d1f1826761e5de94629439acf6f28",
-    "english": "The Jordanian Campaign and the Jordan Hashemite Charity Organization supply Khan Younis hospitals with winter heaters\n\nReports stated that the Jordanian Campaign and the Jordan Hashemite Charity Organization provided nurseries and care departments in Khan Younis hospitals in the Gaza Strip with winter heaters to cope with the severe cold.",
-    "by": "n8n"
-  },
-  "w12008": {
-    "sourceHash": "9de7ff465b1939abd1c4608b0b664f10a461f412df95fe8d3a9cfa0d1fa9b652",
-    "english": "Israeli Prime Minister Gadi Eisenkot backtracks on his decision to dismiss the heads of Shin Bet and Mossad\n\nPolitical sources in Tel Aviv confirmed that Eisenkot announced his confidence in General Security Service (Shin Bet) chief David Zini and Foreign Intelligence (Mossad) chief Roman Goffman, contrary to previous pledges to dismiss them. This reversal sparked shock among ministers in the Israeli government, amid fears that the motive was to avoid escalating demonstrations led by opposition leader Benjamin Netanyahu, while the ministers of national security and justice expressed surprise at the decision, especially in light of their recent disagreements with Zini over the characterization of attacks by Netanyahu supporters on Arabs and the police.",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
