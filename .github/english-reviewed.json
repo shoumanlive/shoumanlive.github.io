@@ -299,6 +299,11 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
+  "2026-12-30-1uoqxjb-v0umpb-28": {
+    "sourceHash": "b3b649128fd75c52dd02535f148c5316ea79e7e60ee346bead99f989a2ed85fd",
+    "english": "An explosion is heard in the port of Fujairah in the UAE\n\nReports indicated that the sound of an explosion was heard in the port of Fujairah in the United Arab Emirates, with no immediate details available regarding the causes or any losses.",
+    "by": "n8n"
+  },
   "2026-12-30-sy9qaj-pysp5l-100": {
     "sourceHash": "d96e9847fbdc8903970c0eedfd63c9451ce9f1d5d95b9a794b79a20827528887",
     "english": "Intense battles erupt between government forces and Houthis in Yemen's Taiz governorate\n\nViolent clashes are taking place in parts of Taiz between government forces and the Houthi group, coinciding with reciprocal air and artillery strikes by both sides.",
@@ -347,6 +352,26 @@
   "w11566": {
     "sourceHash": "25d82a3eb90729c9b167519d42cce8e6e1bb170bdf061b3d82036e94210698e3",
     "english": "Israeli army demolishes commercial premises in Anza village, south of Jenin\n\nIsraeli army forces carried out demolition of warehouses and shops in the village, following prior demolition notices. One business owner said the land has belonged to his family for many years before the forced demolition.",
+    "by": "n8n"
+  },
+  "w11568": {
+    "sourceHash": "cb7f3f58f0dc906e529c0f9103103e1661b6a826407eec41d878918d37cc2044",
+    "english": "Jean-Luc Mélenchon links Gaza and Cuba at a political rally in Paris\n\nFrance Unbowed leader and 2027 French presidential candidate Jean-Luc Mélenchon called during a rally at the Place de la République in Paris for international solidarity with Cuba, comparing its situation to what is happening in the Gaza Strip, and accusing the governments of major powers of silence regarding what he described as \"American strikes\".",
+    "by": "n8n"
+  },
+  "w11569": {
+    "sourceHash": "5d2edf3239ad43b7502e89ed8b82f3d352dac051e60bf6c0f6d5ac572c25e9ac",
+    "english": "Iranian army: The number of oil tankers targeted by naval mine explosions east of the Strait of Hormuz rises to 4\n\nThe Iranian army announced that the toll has risen to four oil tankers that have suffered explosions caused by naval mines in the area located east of the Strait of Hormuz since yesterday evening.",
+    "by": "n8n"
+  },
+  "w11570": {
+    "sourceHash": "2e5363a5cc77b4b469405e5de5809d34b570139754c63e4bbe66afc90f31a7f4",
+    "english": "US Senator Chris Van Hollen denies any threat to US national security from Cuba\n\nVan Hollen pointed out that these moves are aimed at serving the financial and political interests of supporters of US President Donald Trump, who are seeking to acquire Cuban assets in the port, real estate, and tourism sectors.",
+    "by": "n8n"
+  },
+  "w11571": {
+    "sourceHash": "79d0ea1c3971a1e79f87b5668b487004709d25e96875425446af18b0795c9981",
+    "english": "US Senator Chris Van Hollen calls for a ban on stock trading for members of Congress and the White House\n\nUS Senator Chris Van Hollen demanded immediate action to ban stock trading for members of Congress and White House officials, stressing the need to confront what he described as political corruption in political finance systems and dark money.",
     "by": "n8n"
   },
   "2026-12-30-a5845j-b7o77p-143": {
@@ -1007,21 +1032,6 @@
   "2026-12-29-lqxooa-1f4k7hg-41": {
     "sourceHash": "aa95cef57c0312e327f307e594858074f2ea5b1159fd447af5b89b69dd7d420a",
     "english": "Several cargo planes land at Mehrabad Airport in Tehran",
-    "by": "n8n"
-  },
-  "2026-12-29-5rbzcc-1fksv3w-190": {
-    "sourceHash": "a4309a87eba6a2303e5e0838ac1f87be43e9cf3618735f1ba654dc52be9be27f",
-    "english": "Iranian and Iraqi foreign ministers hold phone call on Iraq's internal developments\n\nThe two sides exchanged views on the latest internal developments in Iraq. Iraqi Foreign Minister Iraqji emphasized the need to preserve calm, stability and national cohesion in Iraq.",
-    "by": "n8n"
-  },
-  "2026-12-29-1cnmsxi-1hptkga-54": {
-    "sourceHash": "6d8de7d653ce06fe430993598a5a1fde3d0f8cbdf426fe1cff5e8499501883c0",
-    "english": "British navy says it targeted a ship off Oman\n\nThe UK Maritime Trade Operations Authority said it received a report of a ship being targeted in waters off the Sultanate of Oman.",
-    "by": "n8n"
-  },
-  "2026-12-29-3vnzfa-cs9nhq-250": {
-    "sourceHash": "db462f77bd5f54a75f225643230e0cd6516371dddbdf7f28bcf494a48ae3a24f",
-    "english": "F-16 fighter jets collide on U.S. airport runway\n\nA spokesperson for the U.S. Air Force said an F-16 fighter jet collision occurred on the runway of Tucson International Airport in Arizona on Tuesday, confirming that the pilots survived without injuries. Emergency crews worked to extinguish the fire that broke out after the incident.",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
