@@ -9,7 +9,9 @@ var note = document.getElementById('note');
 function say(t){ note.textContent = t || ''; note.hidden = !t; }
 if (!window.maplibregl) { say(T.fail); return; }
 try { maplibregl.setRTLTextPlugin('https://cdn.jsdelivr.net/npm/@mapbox/mapbox-gl-rtl-text@0.3.0/dist/mapbox-gl-rtl-text.js', false); } catch (e) {}
-var map = new maplibregl.Map({container:'map', style:'https://tiles.openfreemap.org/styles/liberty', center:[35.3,32.4], zoom:6, attributionControl:{compact:true}});
+var map;
+try { map = new maplibregl.Map({container:'map', style:'https://tiles.openfreemap.org/styles/liberty', center:[35.3,32.4], zoom:6, attributionControl:{compact:true}}); }
+catch (e) { say(T.fail); return; }
 map.dragRotate.disable(); map.touchZoomRotate.disableRotation();
 // One language on the map (no mixed scripts), and the channel's wording.
 var field = en ? ['match',['coalesce',['get','name:en'],['get','name_en'],''], 'Israel','', ['coalesce',['get','name:en'],['get','name_en'],'']]
