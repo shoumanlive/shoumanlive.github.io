@@ -299,9 +299,19 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
+  "2026-12-30-oiei92-1quuea0-160": {
+    "sourceHash": "116902acb290d8e7474d767df0cf18bc2a8717e9f4bb4fe89c4e445aac082e23",
+    "english": "British Foreign Secretary expresses concern over Rapid Support Forces attack on Sudan's Gedaref state launched from Ethiopia\n\nThe minister stressed that the attack comes despite Ethiopian Prime Minister Abiy Ahmed's pledge not to attack Sudan from Ethiopian territory, calling for an end to external support for all warring parties in Sudan.",
+    "by": "n8n"
+  },
   "2026-12-30-yupw6w-vyqyya-106": {
     "sourceHash": "1352d780a9757f6db13793004e40bccc5422858fd5fb1c5819a3cde91f4374a5",
     "english": "Hezbollah supporters block a number of roads in the Lebanese capital Beirut\n\nField reports stated that Hezbollah supporters began cutting off roads in Beirut in protest against the decisions of the Lebanese authorities.",
+    "by": "n8n"
+  },
+  "w11702": {
+    "sourceHash": "06e23d5fe29eb46c0d93a6d8d96769026d42371b79dd3ba30b7bf34dda43cd3c",
+    "english": "Salah al-Din Governor during the central festival for the martyrdom of the victory leaders: In loyalty to their national positions and sacrifices and renewal of the pledge to preserve the legacy of the martyrs",
     "by": "n8n"
   },
   "2026-12-30-id5loi-2zm5hc-29": {
@@ -312,6 +322,11 @@
   "2026-12-30-187epkq-6ndhn6-235": {
     "sourceHash": "5c1a97dc461f82b41b928194ae8c59520d528a8ee35eb6d4b4cd536bb887a9bd",
     "english": "Iranian television announces the Revolutionary Guard navy caused explosions in two oil tankers near the Strait of Hormuz\n\nIranian state television reported that the Revolutionary Guard navy caused explosions targeting two oil tankers, claiming they were operating in violation of regulations east and west of the Strait of Hormuz.",
+    "by": "n8n"
+  },
+  "w11648": {
+    "sourceHash": "c2f357cd076e22d0a72b25bcc69587f702cd6ad535d309700968ab9d94d76449",
+    "english": "US President Donald Trump announces intensive talks with Cuba amid international warnings\n\nThe Guardian reported that US President Donald Trump stated before Latin American leaders that Washington's patience toward Cuba is \"not unlimited,\" noting that US Secretary of State Marco Rubio is holding daily talks with officials in Havana to inform them of US conditions. Trump claimed once again that Cuba produces \"very powerful\" weapons in its shipyards, suggesting that the technologies for those weapons may have come from Iran.\n\nMeanwhile, the White House faces mounting international pressure following airstrikes carried out by Washington last Monday, as US Ambassador to the United States Mike Waltz defended the US position before the Security Council, claiming that Cuba stored drone technologies that threaten the state of Florida—a claim denied by Havana, which stressed that it does not possess offensive weapons. Despite Cuba's announcement of cutting ties with Washington, newspaper reports indicate that diplomatic work continues between the two parties amid signs that both sides may seek to de-escalate.",
     "by": "n8n"
   },
   "2026-12-30-11vzj4e-g2jrvu-160": {
@@ -327,6 +342,11 @@
   "2026-12-30-1jo0jo1-1ck3bhh-119": {
     "sourceHash": "eb3839c157ec8a0e124695e1c793345547b747da2c028ef963865a8dc8f3b1c1",
     "english": "Two Palestinians martyred and injuries reported in shelling and gunfire by the Israeli army on the Gaza Strip\n\nThe Israeli army's military operations continue in various areas of the Gaza Strip, amid worsening humanitarian conditions and the suffering of displaced Palestinians due to ongoing bombardment.",
+    "by": "n8n"
+  },
+  "w11688": {
+    "sourceHash": "0a09403a1f72d7f0e466139e159300219f59f346c22667ecec1fff0d74fbd635",
+    "english": "Citizens place a bathtub in the middle of Petra Street in Irbid to warn drivers of a deep pothole\n\nCitizens in the Jordanian city of Irbid placed a bathtub in the middle of Petra Street as a protest and warning step for drivers regarding a large pothole that poses a danger to vehicles and road users' safety.",
     "by": "n8n"
   },
   "2026-12-30-1vcsolc-ijumj4-68": {
@@ -1002,36 +1022,6 @@
   "2026-12-30-1sn1wid-szlk55-235": {
     "sourceHash": "f4f8017005a8bb20dd0a3dbc2c20f49690b6fc588b7570bed0efb077d35baa5f",
     "english": "US Congress to vote next week on halting military operations in Cuba\n\nThe New York Times reported that Democratic lawmakers plan to introduce a resolution aimed at ending military operations in Cuba, following widespread criticism by members of Congress of President Donald Trump's administration over strikes that targeted Havana's port. The move comes as Democrats previously pushed for legislation to end military operations in Iran.",
-    "by": "n8n"
-  },
-  "w11468": {
-    "sourceHash": "0f921925177a5885a1c58f26c56357138eb9049280f835e2b8ca4bdc776ecbe8",
-    "english": "President Donald Trump vows to work on changing Cuba's regime\n\nPresident Donald Trump said that previous U.S. administrations had not taken decisive steps toward Cuba except for former President John Kennedy's attempt, stressing his determination to achieve this during his term.",
-    "by": "n8n"
-  },
-  "w11467": {
-    "sourceHash": "001da753684dc3b27894fc5580359ce359246025d80b92abd2521666a6351d31",
-    "english": "President Donald Trump says Defense Secretary Pete Hegseth is the most dismissive of his own capabilities\n\nPresident Donald Trump said Defense Secretary Pete Hegseth possesses high competence, noting his ability to resolve disputes quickly and effectively.",
-    "by": "n8n"
-  },
-  "w11465": {
-    "sourceHash": "816aa95fafb92cf7eb0a7810534ab397c0ee3c7e2fa61d721e49b95ef4261f99",
-    "english": "Volunteers hold protest sit-ins in Ankara to support boycott of Israeli goods\n\nParticipants in the \"Boycott Caravan\" organized a protest sit-in in front of the Dotlok metro station in the Kishi Orin area of Turkey's capital Ankara, marking the hundredth consecutive day. Volunteers during the sit-ins inform passersby about brands that support Israel, urge local business owners to switch to national alternatives, and collect signatures on a petition opposing the presence of dual‑citizen Zionists in Turkey.",
-    "by": "n8n"
-  },
-  "w11466": {
-    "sourceHash": "091886c1c54706e7489b82985b7ac397246907218b150849cd39cf3e7b78c48e",
-    "english": "Argentine President Javier Milei calls Cuban government a \"deadly dictatorship\" and announces support for U.S. strikes on Cuba",
-    "by": "n8n"
-  },
-  "w11442": {
-    "sourceHash": "e836258f75eac592b5a91bf85dcc92487d15a2e61f09ebbefddb94e120124fec",
-    "english": "\"Iraqi 'Hezbollah Brigades' said on Wednesday they remain committed to an agreement reached last September with the government concerning the regulation of armed factions' weapons.\n\nIn a statement they added: 'Any mistake or divergence in positions that may arise between the parties must be addressed within the framework of the state and its institutions.'\"",
-    "by": "n8n"
-  },
-  "w11448": {
-    "sourceHash": "123690549763e3a2fb71339c6a16eac22d545e398848f8b382c0be0d970756ba",
-    "english": "US Secretary of State says we want Cuba to become like the countries represented here, whose peoples can choose their leaders",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
