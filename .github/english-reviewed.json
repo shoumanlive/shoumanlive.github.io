@@ -299,9 +299,34 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
+  "2026-12-30-oix251-xdh8x1-453": {
+    "sourceHash": "b7bd847643d5acd44fe0401106dd82659ecc3c4dc1d59b6c65492ecf0873896c",
+    "english": "A Palestinian girl has been martyred by Israeli army gunfire in Beit Lahia in the northern Gaza Strip.\n\nThe girl, Rawan al-Marnakh, who had not exceeded ten years of age, was martyred as a result of being hit by a bullet to the head fired by the Israeli army in the town of Beit Lahia in the northern Gaza Strip.",
+    "by": "n8n"
+  },
+  "w11631": {
+    "sourceHash": "ac1bfbfdcbe82babf57dd1fce8046f52d9c47fe9f5e47351e1581ce7fd3683b6",
+    "english": "Iraqi Interior Ministry spokesperson Saad Maan has confirmed that all factions are dealt with exclusively through the Popular Mobilization Forces.\n\nHe added that the centralization of arms will be the authority of the Popular Mobilization Forces.",
+    "by": "n8n"
+  },
   "2026-12-30-ypyrz4-q5pq42-55": {
     "sourceHash": "abf2700800a7fc5585e2fe64af4b38f3a4d328e87246b876c21dabc4269efaad",
     "english": "Israel shares information with US President Donald Trump about Cuba receiving drones from Iran\n\nReuters reported that Israel conveyed information to US President Donald Trump claiming that Cuba has received drones from Iran.",
+    "by": "n8n"
+  },
+  "w11616": {
+    "sourceHash": "f31e5df19faea12d51b292fe29e142e2c34fd4678e9676d3291d5da54558d209",
+    "english": "The Turkish Defense Ministry has announced the departure of the Russian S-400 air defense system from the country's territory.\n\nThe ministry confirmed in a statement that the long-range system has left Turkish territory, noting that Turkish Defense Minister Yasar Guler sent a message regarding the matter to his American counterpart.",
+    "by": "n8n"
+  },
+  "w11618": {
+    "sourceHash": "d1616567aff7d92d068a691dfca629cb802868837c37613107a3cc41b826a8c5",
+    "english": "The Iraqi Prime Minister has decided to disengage the al-Nujaba faction and integrate it into the Popular Mobilization Forces.\n\nIraqi Prime Minister Ali al-Zeidi has directed the disengagement of the Baghdad Belt Operations Command and the 12th Brigade affiliated with the Iran-backed al-Nujaba faction, and their reorganization within the Popular Mobilization Forces. An official document issued by the director of the office of the commander-in-chief of the Iraqi Armed Forces, Abdul Amir al-Shammari, stated that this decision comes within the framework of government procedures to disengage armed formations and reorganize them.",
+    "by": "n8n"
+  },
+  "w11624": {
+    "sourceHash": "aa6b3fcfd4a8e5f944c5c790786d4906be259db1a182ba4b1d0746fe6b7a78d8",
+    "english": "The Iraqi National Security Agency has seized 155 tankers that were being used in oil smuggling operations.",
     "by": "n8n"
   },
   "2026-12-30-3arjlf-vmrr0r-41": {
@@ -997,36 +1022,6 @@
   "2026-12-29-ubcqd4-1o310o0-102": {
     "sourceHash": "95cb51304217a983a3a1c8b385437ecfc23130519aab8bfd40107188250ff73e",
     "english": "Targeting of Dhimran clinic in Al‑Qabita district, Lahj governorate, by airstrike\n\nSaba News Agency in Sana’a reported that the Saudi‑led coalition air force targeted the Dhimran clinic located in the Al‑Qabita district in northern Lahj province, southern Yemen.",
-    "by": "n8n"
-  },
-  "2026-12-29-450f6x-1gpmg1t-514": {
-    "sourceHash": "9d42fa5c3b9420a10181a7c22f80718b8a1afac4f46e3237a97c3971cdcada9e",
-    "english": "Oil tanker attacked with unknown projectile in the Strait of Hormuz\n\nThe British Maritime Trade Operations Authority said it received a report that an oil tanker was attacked with an unknown projectile while transiting the Strait of Hormuz, confirming the crew were safe and there was no environmental damage. The authority urged vessels passing through the area to exercise caution and report any suspicious activity until investigations are completed.",
-    "by": "n8n"
-  },
-  "w11378": {
-    "sourceHash": "018ea00ba2cb2a696dc6ee446575f40ea62f068c5c4232894fb11240be1374bd",
-    "english": "Settler groups attack the Khella al-Natsh area south of Hebron in the West Bank",
-    "by": "n8n"
-  },
-  "2026-12-29-121g77l-zw8s83-202": {
-    "sourceHash": "f17233141bc91f243d9025eec07d1bf8abddddd346d59b41343a7dbbc0be3bd9",
-    "english": "US vice president J.D. Vance meets Israeli national security adviser Nitza Alon in Cincinnati\n\nThe two discussed the war with Iran and other regional issues, according to US sources.",
-    "by": "n8n"
-  },
-  "w11372": {
-    "sourceHash": "93be98720df231020ef9c2909d18ccb191070975dc5e288e5f945698112c427a",
-    "english": "Widespread criticism in the United States of President Trump's military strikes on Cuba\n\nThe U.S. military strikes on Cuba sparked a wave of criticism from Republican and Democratic figures within the United States, amid doubts about the Trump administration's justification for the operation and warnings of a slide toward a policy of military intervention and regime change. The Arab Jerusalem newspaper reported that former U.S. Defense Secretary Mark Esper questioned the administration's claims of a threat that would justify the strikes.",
-    "by": "n8n"
-  },
-  "w11368": {
-    "sourceHash": "57b85ece75e390fa6e8f8fb62dbd2cc8d4235339e62f936f72e4711ce4c0013a",
-    "english": "Israeli forces arrest a Palestinian and assault him during a raid on a displaced‑persons area from Jenin camp\n\nReports said Israeli forces arrested a Palestinian and beat him while storming an area housing displaced persons from the Jenin camp in the occupied West Bank.",
-    "by": "n8n"
-  },
-  "w11369": {
-    "sourceHash": "43a038557fda34e97d54bd2d67d41e2d50b42b35df5477578cfa1175390300d1",
-    "english": "Director of the civil society network in Gaza warns of health crises due to sewage mixing with rainwater\n\nMohammed Saleh said Gaza's infrastructure is completely pulverized, noting that the mixing of sewage with rainwater worsens the humanitarian and health crisis in the enclave.",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
