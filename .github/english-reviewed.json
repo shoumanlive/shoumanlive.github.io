@@ -299,6 +299,46 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
+  "2026-12-30-dwa6p1-euxw5v-202": {
+    "sourceHash": "ecb7c786bc9d6e2516a6d910cd1018a115f3d3798fae3ade28291e52b53d789e",
+    "english": "Houthi group targets Wadi al-Qadi neighborhood in Taiz, Yemen, with ballistic missiles\n\nField reports stated that the missile bombardment launched by the Houthi group targeted residential areas in the Wadi al-Qadi neighborhood of Taiz, with no immediate details reported on the scale of human or material losses resulting from the attack.",
+    "by": "n8n"
+  },
+  "2026-12-30-1b3cimc-iuotuq-97": {
+    "sourceHash": "dbf86da8b4fefdaf96f6fd985b72030b0b791ab76473198dc984a3e1d5ac33f4",
+    "english": "Saudi-led coalition warplanes target citizens' homes in Al-Nabiya village in Lahij Governorate, Yemen, with two airstrikes\n\nAccording to field reports, the Saudi-led coalition warplanes launched two airstrikes targeting citizens' homes in the village of Al-Nabiya in the Al-Modaribah and Ras al-Aara district of Yemen's Lahij Governorate, without immediate details on casualties.",
+    "by": "n8n"
+  },
+  "w11874": {
+    "sourceHash": "61734dc7261cb482449d9fa57d02df8bf5c319dbdbfc17723170e8c247e2d6ae",
+    "english": "Democratic pressure on Israeli Prime Minister Gadi Eisenkot to change his predecessor's policy in Gaza\n\nPressure from the US Democratic Party is mounting on Israeli Prime Minister Gadi Eisenkot to change the policy pursued by his predecessor Benjamin Netanyahu in the Gaza Strip, less than a week before the new US Congress members are sworn in, according to the Israeli website Walla.",
+    "by": "n8n"
+  },
+  "w11875": {
+    "sourceHash": "04e895bb3c422290d81c8af924453ff2fdf032efcdda740a14eac4b9449604e0",
+    "english": "Report: US President Donald Trump's attack on Cuba aims to intimidate its leadership\n\n The Wall Street Journal reported that US President Donald Trump's decision to strike a naval shipyard in Havana is aimed in part at intimidating Cuba's communist leaders to push them toward making concessions. The newspaper noted that this attack could lead to increased intransigence by the Cuban leadership and complicate US efforts to find an asset inside the Cuban regime.",
+    "by": "n8n"
+  },
+  "w11876": {
+    "sourceHash": "9043d50290fbec6de3e3671e77f15ad475e24f97f5ebbe68d51d47dc201d3f5d",
+    "english": "Ethiopian government denies involvement in the war in Sudan and criticizes accusations from Cairo and Khartoum\n\n The Ethiopian government affirmed that it is not a party to the ongoing conflict in Sudan, describing the accusations directed against it by Egypt and Sudan as a \"pretext\" and a \"suspicious narrative,\" and warned that it would respond if its territory faced any attacks from the two countries. In a related context, the Ethiopian Foreign Ministry criticized what it described as hostile and threatening rhetoric issued by officials in the Sudanese Armed Forces.",
+    "by": "n8n"
+  },
+  "w11864": {
+    "sourceHash": "5e0ddcebe7664a39bf8b674c9e2f3bae2e8d678d5babb5d785cbf913fe179397",
+    "english": "Warnings of hospitals and health facilities in the Gaza Strip stopping work\n\nMedical Relief reported that health facilities in the Gaza Strip face the risk of a complete shutdown due to the breakdown of electricity generators and a severe shortage of fuel and spare parts needed to operate them.",
+    "by": "n8n"
+  },
+  "w11865": {
+    "sourceHash": "7aef7b2b896996aa17e1976d0f91e68d05a5e1e2705dc362bc673573259cb886",
+    "english": "Continued closure of the main gate of Salfit Governorate in the West Bank for the second consecutive week\n\nThe continued closure of the gate causes daily disruption to the movement of citizens to and from the city of Salfit, amid popular demands to end the closure and lift the suffering of the residents.",
+    "by": "n8n"
+  },
+  "w11867": {
+    "sourceHash": "b73584487beb5b7b8690cca679ba22a51c81a0a12b0ea5bd36023249e62bdeb0",
+    "english": "British report describes 2026 in the Gaza Strip as a year of death, displacement, and despair\n\nThe report pointed to the ongoing suffering of Palestinians in the Strip due to continued bombardment and siege, more than a year after the ceasefire.",
+    "by": "n8n"
+  },
   "2026-12-30-w7q8d4-1318nj6-145": {
     "sourceHash": "6276e8884a8d0e15e3c1924286d4fa49eb2f67f0fb91bb7159b2fcde9406fae8",
     "english": "Settlers attack a Palestinian family in Yatta, south of Hebron in the West Bank\n\nSettlers assaulted a Palestinian family in the town of Yatta in the Hebron Governorate, before Israeli occupation forces proceeded to arrest two members of the family.",
@@ -312,11 +352,6 @@
   "2026-12-30-1vioybl-13sjs9x-265": {
     "sourceHash": "6f0fb10555dab18ae24d58807b194674968bf3e4943fa46615037c4cd83c84ef",
     "english": "Palestinian martyred in an occupation raid on Jabalia and over 160,000 tents damaged by rain\n\nA Palestinian was martyred in a raid launched by the Israeli army on the Jabalia area in the northern Gaza Strip, and an elderly Palestinian was wounded in a shelling targeting Deir al-Balah in the central Strip. In a related context, heavy rains caused flooding in more than 160,000 displaced persons' tents, exacerbating the difficult humanitarian conditions they are experiencing.",
-    "by": "n8n"
-  },
-  "2026-12-30-manual-barghouti": {
-    "sourceHash": "aaa166039d01bbe1d1249432453a1f2d5a917f1875803a80a42acf71d31b6f23",
-    "english": "Palestinian source: Official consensus on nominating prisoner Marwan Barghouti for the Palestinian Authority presidential election\n\nAccording to the source, Palestinian President Mahmoud Abbas will issue a decree to advance the date of the legislative elections, and no official confirmation has been received yet from the presidency or the Fatah movement.",
     "by": "n8n"
   },
   "w11853": {
@@ -947,11 +982,6 @@
   "w11646": {
     "sourceHash": "8ca04cdead2c8b789ba3c3264ef3c2b776ee2538e3b122a62afa31bd6547fa74",
     "english": "US President Donald Trump claims his country's victory in a one-day war against Venezuela\n\nUS President Donald Trump stated that Cuba had always posed a threat and received funding from Venezuela, pointing out that the United States is now on good terms with Venezuela following a US attack that he described as lasting one day and ending in his country's victory.",
-    "by": "n8n"
-  },
-  "w11634": {
-    "sourceHash": "23631ac68771e0777011dbf73a2d50b460091ddb230af6699663babc25beb66b",
-    "english": "Reports indicate fears of Hezbollah threatening international air traffic at Beirut airport\n\nReports indicated that there are growing concerns about the possibility of military tensions affecting the safety of international flights using Beirut airport in Lebanon.",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
