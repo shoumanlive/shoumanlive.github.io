@@ -299,6 +299,11 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
+  "2026-12-29-ryej15-j0jgh1-305": {
+    "sourceHash": "9a4d964c856cf96bc0e7972404aebfc81097ba0351e94bee1d2f7c3c9aead0ff",
+    "english": "Chinese UN ambassador criticises US ambassador Mike Walters at UN session\n\nThe Chinese ambassador said falsehoods and fabrications cannot justify U.S. military strikes, sanctions and the embargo imposed on Cuba.",
+    "by": "n8n"
+  },
   "2026-12-30-xx6vqz-xrl6eh-208": {
     "sourceHash": "8ac92e98a7c7160959decb83cfe5089eed05d12171c23c05d4c46623fd642542",
     "english": "US sources say Iran may launch an attack in the Gulf and Israel\n\nUS sources said Iran could launch a first strike in the Gulf region and Israel, noting that diplomatic channels between the parties have stalled. The sources also said Israel's civil defense forces are reworking defense plans against chemical weapons, after a decade of waning attention to the threat.",
@@ -387,6 +392,31 @@
   "w12136": {
     "sourceHash": "8ecad3300b2de69107287a7a251df07f082a9ed2f3681bb7d1476aa44b246116",
     "english": "586 Palestinian families affected by floods in Gaza\n\nThe UN Office for the Coordination of Humanitarian Affairs confirmed that more than 3,100 people across 16 displacement sites in Gaza were affected by the floods.",
+    "by": "n8n"
+  },
+  "w12137": {
+    "sourceHash": "92e27b045ab7f9753f7f3b6e10f51a9768fca32292888a6fd87517a91b5ec48e",
+    "english": "Scottish authorities charge man under terrorism law for raising pro‑Palestine banner\n\nReports say the man recorded a video while being processed by police, questioning what constitutes \"terrorism\" in his act, as police continue to press forward with the case.",
+    "by": "n8n"
+  },
+  "w12139": {
+    "sourceHash": "3dfdc86f11e535a46875dec2b60734cd62da362e047e13c3098d6dc5ef1d9f5b",
+    "english": "Freezing temperatures threaten thousands of children in Gaza displacement tents\n\nThe Gaza winter emergency committee announced the evacuation of more than 200 residents and logged 160 distress calls during the latest cold snap, warning that the risk of child deaths is rising due to extreme cold and severe infections.",
+    "by": "n8n"
+  },
+  "w12138": {
+    "sourceHash": "d43aaafa60058e21ea8196bd5f59ef10acfc0a16b88a3672f34a3c20061b9fed",
+    "english": "Israeli army fires shots and flares in western Daraa countryside, Syria\n\nSyrian sources said Israeli forces opened fire on agricultural land around the town of Abedin in western Daraa, while also launching illumination flares over the same area.",
+    "by": "n8n"
+  },
+  "w12163": {
+    "sourceHash": "f2caca00ca937b69b95c56af761f45976e59dd214d921451e0fade50fb1ae92c",
+    "english": "Alert level raised over possible attack on Iran\n\nReports said the alert level was increased this evening in anticipation of a potential strike on Iran, noting that the final decision rests with U.S. President Donald Trump.",
+    "by": "n8n"
+  },
+  "w12160": {
+    "sourceHash": "137cce85a91c1e4ca86f596ce17842b9fbde3a60311685f888964ef4654206df",
+    "english": "Syria receives bodies of six people martyred by Israeli fire in south\n\nSyrian authorities on Wednesday took custody of the bodies of six people martyred earlier this month by Israeli fire in southern Syria, through the United Nations Disengagement Observer Force (UNDOF). Israel had announced on Dec. 4 that six people were martyred in the \"security zone\" it occupies in southern Syria.",
     "by": "n8n"
   },
   "2026-12-30-16fcth1-1vubws9-1499": {
@@ -957,41 +987,6 @@
   "w11905": {
     "sourceHash": "9ace4627870ff920a0f53c91b5ff5093c65a92479aa794cda9833cbc258aec62",
     "english": "US President Donald Trump announces talks with Russian President Vladimir Putin on ending the war\n\nUS President Donald Trump confirmed that he held talks with Russian President Vladimir Putin ahead of a third round of prisoner exchanges scheduled for tomorrow in Belarus, noting his sense of Putin's desire to end the war and achieve peace.\n\nMeanwhile, Russia launched a new wave of missile and drone strikes last night targeting energy, heating and water infrastructure in the Ukrainian capital Kyiv and its surroundings, resulting in at least one martyr and leaving more than 420,000 families without electricity, hours before the start of the New Year truce sponsored by President Trump and negotiated by the United States.",
-    "by": "n8n"
-  },
-  "w11895": {
-    "sourceHash": "73b0bf1c84e402dc18b960917f304d7f77f4d845873e6f244fcb0a1f72a12f80",
-    "english": "Activists organize a solidarity vigil in Cape Town, South Africa, condemning the military operations in Gaza\n\nActivists organized a vigil in front of St George's Cathedral in the South African city of Cape Town, condemning the ongoing military operations in the Gaza Strip and the US military strikes on Cuba.",
-    "by": "n8n"
-  },
-  "w11898": {
-    "sourceHash": "b5bb79cd350e6af2e511a6aba7fdebd8be1dd5e9433c03bfd26b628734826b1b",
-    "english": "Israeli forces detain a young Palestinian woman and her father south of Hebron\n\nIsraeli forces detained the young woman and her father following an attack by settlers against them while they were on their land in the Hawara area east of the town of Yatta, south of Hebron.",
-    "by": "n8n"
-  },
-  "w11899": {
-    "sourceHash": "4940c33ebc7865495e990fb8fb22d97fa1907d8ba97453ec4baab6726f3ddf41",
-    "english": "US congressmen urge Israel to release a detained American citizen\n\nProminent members of the US Democratic Party called on Israel to release Hatem Al-Muhtaseb, a Palestinian-American citizen whose wife reported his arrest last Sunday while he was returning to the US following a family visit. For its part, the Israeli General Security Service (Shin Bet) claimed that Al-Muhtaseb is a member of the Popular Front for the Liberation of Palestine and is under investigation on suspicion of involvement in security-related activity.",
-    "by": "n8n"
-  },
-  "w11873": {
-    "sourceHash": "b5fb8ac0dca7f8bf9995fcdec9e78fbc8d981b208da6b6484fb6e95e4cac5099",
-    "english": "US envoy to Syria expresses hope for constructive dialogue between Damascus and Israeli government\n\nUS envoy to Syria Tom Barak affirmed that Washington hopes to launch a new dialogue without preconditions between Damascus and the Israeli government headed by Gadi Eisenkot, noting that both sides have shown openness to this. Barak explained that no date, place or format for the talks has been determined yet, pointing to pending issues related to security and sovereignty, while Eisenkot confirmed his agreement in principle to the dialogue while insisting on Israel's need to maintain a \"security zone\" inside Syrian territory.",
-    "by": "n8n"
-  },
-  "2026-12-30-krqi2z-1dn6dml-50": {
-    "sourceHash": "981b8e184e6999cd16f743646714a828f2f2e686aa97f72de9e00df43d75c8f7",
-    "english": "Israel raises the security alert level in its security apparatus\n\nReports stated that Israel has raised the alert and readiness level in its security apparatus.",
-    "by": "n8n"
-  },
-  "2026-12-30-8xteka-1fcnfyq-86": {
-    "sourceHash": "94cdf95f2246e7140eacabc77ec71fc7e9ebbd99c7cd7f55089ac65ea63ea110",
-    "english": "The Iranian Islamic Revolutionary Guard Corps announces targeting a tanker in the port of Fujairah in the UAE\n\n早上，伊朗伊斯兰革命卫队宣布，其在阿联酋富查伊拉港袭击了一艘被其描述为违规的油轮。",
-    "by": "n8n"
-  },
-  "2026-12-30-manual-barghouti": {
-    "sourceHash": "aaa166039d01bbe1d1249432453a1f2d5a917f1875803a80a42acf71d31b6f23",
-    "english": "Palestinian source: Official consensus on nominating prisoner Marwan Barghouti for the Palestinian Authority presidential election\n\nAccording to the source, Palestinian President Mahmoud Abbas will issue a decree to advance the date of the legislative elections, and no official confirmation has been received yet from the presidency or the Fatah movement.",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
