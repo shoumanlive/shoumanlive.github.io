@@ -299,9 +299,34 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
+  "2026-12-30-krqi2z-1dn6dml-50": {
+    "sourceHash": "981b8e184e6999cd16f743646714a828f2f2e686aa97f72de9e00df43d75c8f7",
+    "english": "Israel raises the security alert level in its security apparatus\n\nReports stated that Israel has raised the alert and readiness level in its security apparatus.",
+    "by": "n8n"
+  },
+  "2026-12-30-8xteka-1fcnfyq-86": {
+    "sourceHash": "94cdf95f2246e7140eacabc77ec71fc7e9ebbd99c7cd7f55089ac65ea63ea110",
+    "english": "The Iranian Islamic Revolutionary Guard Corps announces targeting a tanker in the port of Fujairah in the UAE\n\n早上，伊朗伊斯兰革命卫队宣布，其在阿联酋富查伊拉港袭击了一艘被其描述为违规的油轮。",
+    "by": "n8n"
+  },
   "2026-12-30-manual-barghouti": {
     "sourceHash": "aaa166039d01bbe1d1249432453a1f2d5a917f1875803a80a42acf71d31b6f23",
     "english": "Palestinian source: Official consensus on nominating prisoner Marwan Barghouti for the Palestinian Authority presidential election\n\nAccording to the source, Palestinian President Mahmoud Abbas will issue a decree to advance the date of the legislative elections, and no official confirmation has been received yet from the presidency or the Fatah movement.",
+    "by": "n8n"
+  },
+  "w11891": {
+    "sourceHash": "84aabd1a17d452bd61e839734c9f2563e573c307eb0b2ac987119eb1f1952f0d",
+    "english": "The Vatican announces the resignation of the Archbishop of Rabat amid sexual assault allegations\n\nThe Vatican announced the resignation of Cardinal Cristobal Romero from his position as Archbishop of Rabat, and Pope Leo XIV appointed Father Mario Leon Dorado as his successor. The resignation comes following allegations directed at Romero by at least five women regarding sexual violence and inappropriate behavior, allegations that the cardinal had previously denied, announcing that he would suspend his duties until a preliminary investigation conducted by the Vatican is completed.",
+    "by": "n8n"
+  },
+  "2026-12-30-14kjid5-1xq7xjb-119": {
+    "sourceHash": "22a8f891bcdc36ce6f8515599e80eb328971b1f059580490b50cc18af95a23ba",
+    "english": "Trump: I just spoke with President Vladimir Putin about the war between Russia and Ukraine. I have a strong feeling that Putin wants to end the war.",
+    "by": "n8n"
+  },
+  "w11892": {
+    "sourceHash": "880210959364a044d70cec62f7e9a1a742ea0a5e2b90c48d47a1a9a4184f9ca4",
+    "english": "Saladin Governorate announces the suspension of official working hours in schools tomorrow, Thursday, and a 50 percent reduction in official working hours in all government departments",
     "by": "n8n"
   },
   "2026-12-30-dwa6p1-euxw5v-202": {
@@ -382,6 +407,16 @@
   "w11878": {
     "sourceHash": "9372738627e7a248e1cde5ad8a988f68b6dd6de7118aa70aecb3d80a54ab3479",
     "english": "Shelling targets a residential neighborhood in the Yemeni city of Taiz\n\nThe shelling caused material damage to civilians' homes in the targeted residential neighborhood in the city of Taiz.",
+    "by": "n8n"
+  },
+  "2026-12-30-15ejvnj-o2qean-87": {
+    "sourceHash": "87a15f16337e220baf15554c040d68c0c3035acf6ab974f4b9e32ce28e9ed042",
+    "english": "Civilians martyred and wounded in a Houthi shelling on Yemen's Taiz Governorate\n\nYemeni government forces reported casualties and injuries among civilians as a result of an attack launched by the Houthi group on the governorate.",
+    "by": "n8n"
+  },
+  "w11856": {
+    "sourceHash": "a642c9419a7f9405fe7d130d9c27502bd05aa6d2ad7d23f9bb66eae71e87fcc8",
+    "english": "The Jordanian Ministry of Health approves emergency instructions for natural disasters and epidemics\n\nThe new instructions include providing treatment and medicines free of charge to all those present on the territory of the Kingdom in cases of emergencies and crises.",
     "by": "n8n"
   },
   "2026-12-30-w7q8d4-1318nj6-145": {
@@ -517,6 +552,11 @@
   "w11816": {
     "sourceHash": "6afac2ec9500f81553478737c987dd38a5a5a65eace1b84f3ee3d31b5f54699a",
     "english": "US President Donald Trump hosts leaders of the \"Americas Shield\" alliance in Florida.\n\nUS President Donald Trump hosted more than 12 Latin American leaders at his Mar-a-Lago residence, amid international criticism of a strike last Monday that targeted a warehouse and a shipyard in the port of Havana, Cuba.",
+    "by": "n8n"
+  },
+  "w11815": {
+    "sourceHash": "c2cb8778129a9ea90225817e8f77df56572a5137bc39b32e6e8fecf4972f68d1",
+    "english": "The Russian Ministry of Defence announces a large-scale strike targeting military and energy facilities in Ukraine\n\nThe Russian Ministry of Defence announced that its forces carried out overnight a large-scale strike using high-precision ground- and air-based weapons and drones, targeting facilities in the military-industrial complex and energy sector used to support the forces of the Kyiv regime in the Ukrainian capital and the city of Lviv, and also targeted a cargo ship in the port of Odessa.",
     "by": "n8n"
   },
   "2026-12-30-17huag3-8dkoqf-419": {
@@ -677,11 +717,6 @@
   "w11758": {
     "sourceHash": "f0372daf88b94e3ee5e4e57738470adffa2767b8feafe3da1d16a93660f7af14",
     "english": "Dozens killed and injured in mutual bombardment between Russia and Ukraine\n\nUkrainian President Volodymyr Zelenskyy announced that Russia launched more than 50 missiles, while local authorities in Ukraine reported that 5 people were martyred and 24 others were wounded in Zaporizhzhia. Reports also indicated 10 dead and 27 injured in the city of Lgov in Russia's Kursk region, while the Russian Ministry of Defense claimed the-downing of 69 drones. For his part, US envoy Steve Witkoff expressed hope that the New Year truce would be respected, announcing the imminent return of 1,400 prisoners.",
-    "by": "n8n"
-  },
-  "w11766": {
-    "sourceHash": "a24391f35b987d27ce8fc2b561e4e36badeece63ca230dda020bd1bd51ca31d9",
-    "english": "Iraq's Harakat al-Nujaba announces its respect for the Iraqi government's decision to disengage from the Popular Mobilization Forces\n\nThe movement emphasized that its participation in founding the Popular Mobilization Forces came in response to what it described as the onslaught launched against sanctities and the Iraqi people by the ISIS organization.",
     "by": "n8n"
   },
   "2026-12-30-iuefd-n6x2nh-2524": {
@@ -962,51 +997,6 @@
   "2026-12-30-1l3t09h-g43bet-576": {
     "sourceHash": "40d91fcc551abc8e97970e658ffe10dfd14750f2c5ae38d8fc3987765b0ccf84",
     "english": "A New York Times investigation claims an Iranian aircraft penetrated Kuwaiti airspace and attacked an American camp in 2026.\n\nThe newspaper stated that an Iranian F-5 aircraft carried out an attack on a camp hosting US forces in Kuwait on March 1, 2026, leading to a state of alert among Kuwaiti air defense ranks, and the newspaper claimed the incident caused the downing of three American aircraft the following day.",
-    "by": "n8n"
-  },
-  "w11567": {
-    "sourceHash": "b8ceb877d2a5c44267cf61710cf177de10831a624e3e80cecb52eeffda567c1b",
-    "english": "US Senator demands release of a Palestinian-American citizen detained by Israel\n\nUS Senator Abdul Rahman Al-Sayed demanded action to secure the release of Palestinian-American citizen Hatem Muhtaseb, who was detained by Israeli authorities while visiting his family in occupied Jerusalem. Al-Sayed questioned the value of a US passport if Washington is unable to protect its citizens abroad.",
-    "by": "n8n"
-  },
-  "w11659": {
-    "sourceHash": "fef28d2264d25982254f947c5a859a655db7bf9c16b8f89493c76500ccc21654",
-    "english": "Iraqi Integrity Commission sentences former deputy governor of Salah al-Din to seven years in prison\n\nSpecialized court convicted the former official on charges of public funds waste, after he caused the loss of approximately three billion Iraqi dinars.",
-    "by": "n8n"
-  },
-  "w11658": {
-    "sourceHash": "7c30254c85265320c15c11816dc6f57d7447a15f0db6e5bf8b89cbe13d2fc0b8",
-    "english": "Najran and Jazan airports remain suspended from receiving flights for more than 2,039 hours, and Sharurah airport for more than 1,574 hours.",
-    "by": "n8n"
-  },
-  "w11647": {
-    "sourceHash": "b6f4499f443fc0e8925aa31cb3c2a1724f1f0dbcba34d3b0393d0d9cde60ad56",
-    "english": "Israeli army arrests 17 Palestinians during widespread raids in the West Bank\n\nThe Israeli army arrested 17 Palestinians at dawn on Wednesday, including two former prisoners and a journalist's wife, during raids across various areas in the occupied West Bank. The Prisoners' Media Office reported that forces stormed displaced persons' housing in the Jenin camp in the northern West Bank and arrested seven Palestinians, while other arrests took place in various areas.",
-    "by": "n8n"
-  },
-  "w11649": {
-    "sourceHash": "f16697625a932d03b62d77b52bd7298db2f255fcd67372d9eb262ee5d2e76ab1",
-    "english": "Economist magazine: Cuban-Americans' expectations of Trump waging a war to liberate Cuba may be dashed\n\nThe Economist magazine pointed to a discrepancy between the political expectations of Cuban-Americans regarding US President Donald Trump and his commitment to avoiding wars, citing Trump's statement at a rally before winning the 2024 election when he affirmed that he would not wage a war during his presidency.",
-    "by": "n8n"
-  },
-  "2026-12-30-1ublp75-1vmptxz-76": {
-    "sourceHash": "cb82030170a80dfda2305823f22c50bbab653485bf1f309b9ae5ee59c2c0bbd2",
-    "english": "Columns of smoke rise from Bandar Abbas port in Iran\n\nMedia platforms circulated footage showing columns of smoke rising from the port of Bandar Abbas in the Islamic Republic of Iran.",
-    "by": "n8n"
-  },
-  "2026-12-30-1t9r10u-1h9l2bg-75": {
-    "sourceHash": "fb37cfbb3f977ad365dcb3ec610eee01e777c309b5d640ea2cb7f7bdb4b33aec",
-    "english": "Vehicle carrier struck and damaged by a projectile of unknown origin east of Fujairah in the UAE\n\nBritain's United Kingdom Maritime Trade Operations reported receiving a report that a vehicle carrier was involved in an incident 5 nautical miles east of Fujairah, resulting in a fire breaking out on board.",
-    "by": "n8n"
-  },
-  "w11650": {
-    "sourceHash": "884a656ebdbfce14eaab765f9ccf0354f82fa7edc21f88dca3fb813b64debaf9",
-    "english": "South Korean activists protest in front of the US embassy in Seoul denouncing US strikes in Cuba\n\nDozens of activists in South Korea staged a protest on Tuesday, December 29, featuring chants denouncing the airstrikes carried out by the United States in Cuba, where one of the participants handcuffed himself while wearing a mask mimicking US President Donald Trump.\nIn a related context, the South Korean Foreign Ministry raised its travel warning level for Cuba to level three on December 28, calling on its citizens to leave the country. The ministry also held an emergency meeting and formed a task force to follow up on the conditions of Korean nationals abroad.",
-    "by": "n8n"
-  },
-  "w11641": {
-    "sourceHash": "4cb8d813fb87c6a5074545b0de0060ed4aff54e4be31de69c0c17d30e7dc7a15",
-    "english": "Israeli forces arrest a citizen during a raid on the city of Beit Jala in the West Bank",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
