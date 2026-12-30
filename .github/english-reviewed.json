@@ -299,6 +299,31 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
+  "2026-12-30-12p8m2d-105851p-70": {
+    "sourceHash": "061044a041de1cef081913a24f45b1b0ee68c0c0489a71b52f0a770e068b4843",
+    "english": "Israeli army shells near Abu Alba roundabout on Al-Jalaa Street in Gaza City",
+    "by": "n8n"
+  },
+  "w12451": {
+    "sourceHash": "34da0d51cd118d2420afcc61d8a326156ce428374e1f5c305c9e49d127502828",
+    "english": "US intelligence says Iran has a limited presence in Cuba with no evidence of drone development.\n\nAmerican intelligence reports say Iran maintains a limited presence in Cuba, while US President Donald Trump indicated the possibility of Tehran supplying the island with some weapons, according to CNN.",
+    "by": "n8n"
+  },
+  "w12437": {
+    "sourceHash": "e6006ffc745d0514b93171937bd42911a0b019d444302953d026f2a512e8c96a",
+    "english": "Several aircraft observed circling in holding patterns near Saudi capital Riyadh.",
+    "by": "n8n"
+  },
+  "w12435": {
+    "sourceHash": "c596a9841e4d139ed29cb28539ab3adc9d821e964a34673745652992b9e323df",
+    "english": "Israeli security forces on alert for possible attacks from Iran and Hezbollah.\n\nReports say Israeli security agencies are conducting field preparations to counter potential security threats that could come from Iran or Hezbollah in Lebanon.",
+    "by": "n8n"
+  },
+  "w12433": {
+    "sourceHash": "4130666a5d73c01a350796ed5b125d43ae135f7d658c248afe79a91d93ce65cb",
+    "english": "Houthi forces in Yemen call for evacuation of Al-Majdoul Tower in Riyadh.\n\nHouthi troops loyal to the Sana'a government urged workers and occupants near the Al-Majdoul commercial tower in Saudi capital Riyadh to evacuate the site immediately, deeming it a legitimate target in response to Saudi military operations in Yemen.",
+    "by": "n8n"
+  },
   "2026-12-30-2l4wl7-1c9totv-23": {
     "sourceHash": "d2b79ca76e73dd966d9d19c526923318d3c12f888862d9034ca44c2b2a0eb957",
     "english": "Yemeni attack targets Riyadh, Saudi Arabia\n\nReports say a Yemeni attack struck the city of Riyadh in the Kingdom of Saudi Arabia.",
@@ -352,6 +377,21 @@
   "2026-12-30-1x2aq81-kbtvqv-96": {
     "sourceHash": "af494e6add1d861475ad0d70881666cfbb8319682f3fff24d3deab8663670d49",
     "english": "US official: War Secretary and Joint Chiefs Chairman attend Trump meeting on Iran options\n\nWar Secretary and Joint Chiefs Chairman are attending the meeting convened by Trump to discuss options regarding Iran.",
+    "by": "n8n"
+  },
+  "w12418": {
+    "sourceHash": "6e42e96a36debbe6181a6bfcf371ed5a4f34719c4a21277335ee446fa850bfa6",
+    "english": "Benjamin Netanyahu shows his apartment in Jerusalem amid claims he refused to vacate the prime minister's office.\n\nNetanyahu displayed his Jerusalem apartment following reports that he declined to hand over the prime minister's headquarters to his successor, Israeli government head Gadi Eisenkot.",
+    "by": "n8n"
+  },
+  "w12420": {
+    "sourceHash": "04a7c476cbb23348a33b1f29cf3d218cb013b50c6bf192e14ef265d0cb5f0d2b",
+    "english": "Houthi group attacks sites in Saudi Arabia including ports, an airport and a power plant\n\nThe Yemeni Houthi movement announced on Wednesday that it targeted four sites in Saudi Arabia, including two ports, Abha Airport and a power plant in Riyadh. The claim followed a report by the UK Maritime Trade Operations (UKMTO) that a tanker at an Aramco refinery in the border region of Jazan was hit by an unidentified projectile early Wednesday morning, confirming the crew were safe and no environmental impact. The Saudi-led coalition said a projectile launched by the group fell in Jazan in the kingdom’s southwest, noting authorities are assessing damage, while Saudi civil defence issued a warning in the area before declaring the danger cleared.",
+    "by": "n8n"
+  },
+  "w12411": {
+    "sourceHash": "22d63c4f2b6556f7117a8d11b2ba92594bd3ebbd8a716dfe0ae8dd83835c3ce7",
+    "english": "Artists in Gaza turn war tragedies into artworks in Khan Younis\n\nArtists in Khan Younis, Gaza, held an exhibition titled “On the Edge of Creativity,” depicting the war’s tragedies through a variety of artworks.",
     "by": "n8n"
   },
   "2026-12-30-1li3big-m4dcdm-72": {
@@ -942,41 +982,6 @@
   "w12059": {
     "sourceHash": "e7a5f110023a07447fc488311bcdb5d201e96063fd150620a428a64e567f0bb7",
     "english": "Israeli foreign minister decides to recall its ambassador to the UAE for consultation amid assessment of his future\n\nThe newspaper Yedioth Ahronoth reported that minister Yaïr Lapid decided to recall ambassador Yossi Shili to Israel for consultations and to assess his continuation in the post, noting that Shili did not take part in Lapid's recent visit.",
-    "by": "n8n"
-  },
-  "w12198": {
-    "sourceHash": "4a48240ccf18f5b1d5547a50e882190ddf3a7c8dc18bc57c23e15d4ab4d73cd8",
-    "english": "Kurdistan region rejects Baghdad's decisions and says all crossings are operating at full capacity, even those Baghdad deems unofficial",
-    "by": "n8n"
-  },
-  "2026-12-30-1xqfkvy-nh8tiy-176": {
-    "sourceHash": "72f333dbedd34f3173f49c33bb9cbd04d9dcfe8b3eec2eb9d204d1d51317c6df",
-    "english": "$930 billion loss in U.S. stock value since the start of the U.S. attacks on Cuba\n\nU.S. stocks recorded losses of $520 billion in today’s trading, bringing total losses to $930 billion since the U.S. attacks on Cuba began",
-    "by": "n8n"
-  },
-  "w12196": {
-    "sourceHash": "190ed252cd5242c77e241245c406cea52e61b5ed4100761a98311397919ea451",
-    "english": "Hezbollah Brigades spokesperson in Iraq warns of military operations on the Lebanon‑Syria border\n\nThe political wing’s spokesperson said they have intelligence indicating preparations for military operations targeting the resistance in Lebanon along the Lebanon‑Syria border",
-    "by": "n8n"
-  },
-  "w12194": {
-    "sourceHash": "feca9ad1b816e5a247f9055ac80c4cbc1f1f24b5852718ab4910f1b6cda5a952",
-    "english": "Israel’s army continues its raids in Gaza amid harsh humanitarian conditions caused by rain\n\nAl-Quds Al-Arabi newspaper reported that Israel’s army kept carrying out heavy artillery bombardments and intense gunfire inside the Gaza Strip, while heavy rains continued to flood displaced persons’ tents. The health ministry in the Strip warned of a health crisis threatening children and the elderly because of these conditions",
-    "by": "n8n"
-  },
-  "2026-12-29-ryej15-j0jgh1-305": {
-    "sourceHash": "9a4d964c856cf96bc0e7972404aebfc81097ba0351e94bee1d2f7c3c9aead0ff",
-    "english": "Chinese UN ambassador criticises US ambassador Mike Walters at UN session\n\nThe Chinese ambassador said falsehoods and fabrications cannot justify U.S. military strikes, sanctions and the embargo imposed on Cuba.",
-    "by": "n8n"
-  },
-  "w12186": {
-    "sourceHash": "1cda873af8d64cdd79f0fe708c208e42ef2655cce8d9d4ca1b2ba1a49872b452",
-    "english": "US official says Trump’s drone images were not from US intelligence\n\nReports say the images shown by President Donald Trump after the strike on Cuba were not obtained from US intelligence agencies.",
-    "by": "n8n"
-  },
-  "w12184": {
-    "sourceHash": "a39f53f240cc53ef3115b8b791fbe4283d7943330939038f3c6b95b87cdba670",
-    "english": "Protests intensify in Israel as police deploy sharp barbed wire\n\nReports say Israeli police used sound bombs and water hoses to disperse demonstrators, with rumors that authorities are studying the possibility of returning protester transport buses to their points of origin, amid warnings of an escalating security crackdown on the protests.",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
