@@ -299,6 +299,21 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
+  "2026-12-30-o0g7ts-1lehojs-465": {
+    "sourceHash": "d72ef44f5f45694789e0f32284ce4cca604b4d6a20a0d536aa3764085b4bc7e5",
+    "english": "Palestinian death toll in Gaza rises to 75,000 since the start of the war with Israel\n\nThe Palestinian Ministry of Health in Gaza announced the martyrdom of nurse Anwar Nahid Abu Riyala, 42, by Israeli army fire in the Sudaniya area in the northwest of the strip, raising the ministry's documented death toll since October 2023 to 75,000 martyrs.",
+    "by": "n8n"
+  },
+  "w11496": {
+    "sourceHash": "73ca2c20559b23725df91cf9f024e3b9f7dcbb66527b139ea68c3a75819af7e9",
+    "english": "US Secretary of State Marco Rubio refuses to reveal identities of contacts in Cuba\n\nHe said the United States does not seek to control Cuba, noting that Washington is holding talks with figures there to present its conditions, without disclosing their identities.",
+    "by": "n8n"
+  },
+  "w11497": {
+    "sourceHash": "f5265dd4f1d5ffbeaa8cf59facfcffcd3015f3659f1a94b6f123cdee4ed26911",
+    "english": "British Maritime Trade Operations Authority reports incident at Jazan refinery in Saudi Arabia",
+    "by": "n8n"
+  },
   "w11489": {
     "sourceHash": "8b84ff61adde58e767d47a48309c743fbb5395ad6e0f4e3c3ba4f6d02b24158d",
     "english": "Cuban UN envoy says his country poses no threat to any state\n\nThe Cuban representative to the United Nations said his country does not constitute a threat to any nation in the world, calling the U.S. strikes against it unjustified.",
@@ -1002,36 +1017,6 @@
   "w11245": {
     "sourceHash": "8b0ad328dac0aa75e80266a04b2bd4c63da56405ad4e8a0584856923a42858a3",
     "english": "Major roads reopened in Beirut\n\nReports said the Lebanese army and internal security forces reopened five main roads in the capital, including the Ring, Salim Salam and Bishara Al‑Khoury, after they had been closed for about an hour.",
-    "by": "n8n"
-  },
-  "w11246": {
-    "sourceHash": "da797f2cad2381a41918f3bf632bfcf9e521a380c6f2b09a288f6d6feb61e58f",
-    "english": "Israeli army promotes a devout female officer to brigadier general for the first time in its history",
-    "by": "n8n"
-  },
-  "w11253": {
-    "sourceHash": "6d0ee5429fa9ba9de6aa3b26f64a8e6650ba8b160f9e5010732ddf64c61cf165",
-    "english": "Political source to Al‑Naya\n\nThe three‑hour meeting held at Haj Al‑Amari’s office saw Al‑Amari play a strategic and important role in the crisis, while Al‑Zaydi spoke in a highly diplomatic tone that surprised everyone. A source present at the meeting confirmed it was the first time the session was marked by calm and satisfaction among all parties.",
-    "by": "n8n"
-  },
-  "2026-12-29-1r78ygx-1bnuqdv-29": {
-    "sourceHash": "45affedf96a50219a78cdcab2f72fe4be1700e1583478e2cc550f48159d34e0e",
-    "english": "Air raid sirens sound in Saudi Arabia's Jazan region",
-    "by": "n8n"
-  },
-  "2026-12-29-fwey43-g9y4vd-197": {
-    "sourceHash": "bae32bcbec80b9edbc42fbe93447097787a670e91c70d482209929a6214cc22a",
-    "english": "Iranian foreign ministry calls South Korea's decision to expand the \"Chunghae\" unit operations toward the Strait of Hormuz irresponsible.\n\nThe Iranian foreign ministry said South Korea will bear responsibility for the consequences of this decision, describing it as unjustified.",
-    "by": "n8n"
-  },
-  "2026-12-29-1jdarp-s5q7xl-139": {
-    "sourceHash": "032b21841b432de5a42d9e5fdb6a8697a5ae9b37a2a8a4a33b158df4b3f98a3a",
-    "english": "Denmark says any US military move against Cuba violates the UN charter.\n\nThe Danish foreign ministry called for restraint and for giving dialogue a chance.",
-    "by": "n8n"
-  },
-  "w11236": {
-    "sourceHash": "8a73890050fc879f0d01048eb0ff405f2a11175bf9774358d8d266d25d1d0690",
-    "english": "Lebanese Hezbollah denies drone manufacturing facility at Beirut blast site.\n\nHezbollah rejected media reports that it had a facility for manufacturing drones at the site of the explosions that rocked the southern suburb of Beirut, stating in a statement that no people were injured in the blast that occurred in the Madi district early Monday.",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
