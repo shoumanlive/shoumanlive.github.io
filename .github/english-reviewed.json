@@ -299,6 +299,21 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
+  "2026-12-30-1vcsolc-ijumj4-68": {
+    "sourceHash": "2a705390b5bb6e4feba7b1485e6fa9579435fd6bff38ae265ced25c536abc1e3",
+    "english": "Ukrainian President Volodymyr Zelenskyy announces Russia has launched more than 50 missiles at Ukraine\n\nZelenskyy added that there is a possibility of new attacks during the day.",
+    "by": "n8n"
+  },
+  "2026-12-30-hj9m2e-1efjdm6-166": {
+    "sourceHash": "620d0d61d81670bbc8d532a6ae788dde12723265aea855e81a5f78b52247c1b2",
+    "english": "Ukrainian President Volodymyr Zelenskyy announced that Ukraine's energy infrastructure has been subjected to a massive Russian attack\n\nZelenskyy explained that the attack included the launch of 55 missiles and about 350 drones targeting energy facilities in the country.",
+    "by": "n8n"
+  },
+  "2026-12-30-1rr502c-1tpq6z0-69": {
+    "sourceHash": "5f41c6638a9e50068c5fa53f692669a993abf1271e9051d661d93bda20cd8473",
+    "english": "The Saudi-led coalition launches a series of airstrikes on Mount Sabr in Yemen's Taiz governorate.\n\nReports indicated that the airstrikes targeted the strategic site with the aim of impeding the progress of Yemeni government forces in the region.",
+    "by": "n8n"
+  },
   "2026-12-30-1aqt427-19njvqr-180": {
     "sourceHash": "f7073be975a00c0d8198cd82a4887c2e25ee5a7f831c3e8ac97f76e02a10a348",
     "english": "Royal decrees issued in Jordan approving laws on social security, Amman municipality, counter-terrorism and correctional centers\n\nRoyal decrees have been issued endorsing amendments to the Social Security Law, the Amman Municipality Law, the Counter-Terrorism Law, and the Correctional and Rehabilitation Centers Law.",
@@ -307,6 +322,16 @@
   "2026-12-30-1j0uekm-oqkmrg-79": {
     "sourceHash": "f17da9122434583be4969e83589523ea02fcba1c3ae090408d73e97207666601",
     "english": "China urges the United States to listen to the international community\n\nChina's Foreign Ministry urged the United States in China to listen to the voice of the international community.",
+    "by": "n8n"
+  },
+  "w11687": {
+    "sourceHash": "fd3b3c86bec40191f5dc2390788fa3b47587989770d61df62d659c761a0685c0",
+    "english": "US administration accelerates steps to implement the Lincoln Memorial grounds development project\n\nThe US administration intends to submit the project plans for official review next Thursday, amid criticism from parties that expressed concern over the accelerated pace of work and raised questions about the proposed design.",
+    "by": "n8n"
+  },
+  "w11684": {
+    "sourceHash": "38196d404a45e1977b19754154935bbd3659060dac5e3f8f04be408d8cbee547",
+    "english": "French-American writer Guy Sorman believes Trump seeks a political or military victory in Cuba\n\nIn an article published by the French newspaper Le Monde, writer and thinker Guy Sorman pointed out that US President Donald Trump is trying to seek an achievement in the Cuban file to compensate for a series of failures faced by his administration, considering that this comes within the framework of his attempt to strengthen his ideological facade.",
     "by": "n8n"
   },
   "2026-12-30-1grmqnf-exashl-178": {
@@ -319,9 +344,19 @@
     "english": "Suicide drones detected heading towards the Strait of Hormuz",
     "by": "n8n"
   },
+  "w11667": {
+    "sourceHash": "e1b4dae8ece2f7326ae0c03a90c5a6db3b209cbdd80fb89e3c84445f00796b68",
+    "english": "US President Donald Trump reiterates his claim to US entitlement to the island of Greenland",
+    "by": "n8n"
+  },
   "2026-12-30-1xm3z57-1t5n2kl-169": {
     "sourceHash": "843a685b742a907d8770933a088f385dbd8c26af0f6afc4d3c1df61bafccb1a7",
     "english": "Aerial footage shows displaced Palestinians' tents along the Gaza Strip coast amid ongoing displacement.\n\nThe aerial footage shows the overcrowding of displaced Palestinians' tents along the coastal strip of the Gaza Strip, amid ongoing displacement conditions and humanitarian suffering at the end of another year.",
+    "by": "n8n"
+  },
+  "w11664": {
+    "sourceHash": "59bcfae1678293a82a9fa2f1e13fb5f30fe1ac9af0c409db029f1b1a244c4409",
+    "english": "Eurasian Development Bank lists its first UAE dirham-denominated bonds on Abu Dhabi Securities Exchange\n\nThe bank announced the listing of the tradable bonds on the Abu Dhabi Securities Exchange, in a step aimed at expanding its operations in the capital markets of the United Arab Emirates and diversifying its funding sources.",
     "by": "n8n"
   },
   "2026-12-30-11di8o6-7x7juw-38": {
@@ -442,11 +477,6 @@
   "2026-12-30-oix251-xdh8x1-453": {
     "sourceHash": "b7bd847643d5acd44fe0401106dd82659ecc3c4dc1d59b6c65492ecf0873896c",
     "english": "A Palestinian girl has been martyred by Israeli army gunfire in Beit Lahia in the northern Gaza Strip.\n\nThe girl, Rawan al-Marnakh, who had not exceeded ten years of age, was martyred as a result of being hit by a bullet to the head fired by the Israeli army in the town of Beit Lahia in the northern Gaza Strip.",
-    "by": "n8n"
-  },
-  "w11627": {
-    "sourceHash": "f7e81a6c0671941d42bc6bc2dddc6f63ea8a7a10e633d2f6ff9eca4c39e144d0",
-    "english": "Ukrainian President Volodymyr Zelenskyy warns that Russia is preparing to launch a new attack on Ukraine\n\nZelenskyy's warning came ahead of the start of the New Year truce, pointing to observed Russian movements indicating escalatory intentions on the ground.",
     "by": "n8n"
   },
   "w11631": {
@@ -987,46 +1017,6 @@
   "2026-12-30-10bl9m-4ijkle-540": {
     "sourceHash": "b67d1eec310e3908963e2ff54823a02264a10d0a531d713c77981fb8ededd857",
     "english": "US Secretary of State Marco Rubio holds talks with Cuban officials\n\nPresident Donald Trump said Secretary of State Marco Rubio is conducting \"very good\" daily talks with the Cuban side following Washington's strike on a ship‑building dock in Havana. Trump noted that Rubio is tasked with presenting U.S. conditions and, in a separate context, suggested that the technology used to manufacture weapons in Cuba may originate from Iran. He affirmed that the United States retains all options to defend its interests.",
-    "by": "n8n"
-  },
-  "w11453": {
-    "sourceHash": "66c3855ca9a6c501069d783eae25e0ecda4ccdb86b62697bceae862630131601",
-    "english": "Violent clash erupts between protesters outside the Cuban embassy in Chile.\n\nThe two sides exchanged blows using flagpoles, with one side raising the Cuban flag and the other brandishing the flag of the \"26 July\" movement led by Fidel Castro, amid the backdrop of US military strikes.",
-    "by": "n8n"
-  },
-  "w11422": {
-    "sourceHash": "131607a3ded9d63fa2a5c4dfebca1517aebf4ae09c948e2693d6a9281fe6943b",
-    "english": "Argentine President fully supports the military operations carried out by President Trump in Cuba",
-    "by": "n8n"
-  },
-  "2026-12-29-1cmvckp-26lyjp-417": {
-    "sourceHash": "13c000189d19f15a8cd0fccba6ebfc82a9d341b829ff6582a235cb90551d4aa2",
-    "english": "Reports say Israel convinced US President Donald Trump to launch an attack on Cuba\n\nReports said Israeli intelligence warned US President Donald Trump that Iranian drones in Cuba could pose a potential threat to the United States and the Mar-Alg region.",
-    "by": "n8n"
-  },
-  "w11439": {
-    "sourceHash": "3fa9b8476954694bdd94697a5216fbc58b08fb9f11b791f655a3a0454d624e1f",
-    "english": "Hezbollah supporters block roads in Beirut and set fire to trees around the Ring Bridge\n\nLebanon",
-    "by": "n8n"
-  },
-  "w11440": {
-    "sourceHash": "2e406151c88f1de8a392827dce2e8ac3d76f0bd3b5d43a04134ec7d6b7fe9058",
-    "english": "Dutch banks curb services because of cyber threats\n\nNetherlands",
-    "by": "n8n"
-  },
-  "w11430": {
-    "sourceHash": "da03ed3a5d0fbfac7bbf11c6d9ddccfdf65fb40f0ea5bea93639f26bddfb7537",
-    "english": "UN Security Council fails to adopt resolution on Sudan-Ethiopia crisis as Arab League steps in\n\nReports say the UN Security Council failed to take action on the tensions between Sudan and Ethiopia, as the Arab League began a diplomatic move to intervene in the crisis.",
-    "by": "n8n"
-  },
-  "w11438": {
-    "sourceHash": "e08b06e26558cd5e8f29d6bf716b4e1f217b4ec871a8e8bf061819590668cb64",
-    "english": "Threat of bomb on flight to New York\n\nThreat of a bomb on board a flight bound for New York.",
-    "by": "n8n"
-  },
-  "w11437": {
-    "sourceHash": "ac94d89ea9e27a0648e3058ab3226a526de2ff93546b0b0f45dbc38f38a1d5a2",
-    "english": "Explosions heard in Kyiv\n\nSounds of explosions were heard in the Ukrainian capital Kyiv.",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
