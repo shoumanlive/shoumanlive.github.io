@@ -299,9 +299,34 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
+  "2026-12-30-xx6vqz-xrl6eh-208": {
+    "sourceHash": "8ac92e98a7c7160959decb83cfe5089eed05d12171c23c05d4c46623fd642542",
+    "english": "US sources say Iran may launch an attack in the Gulf and Israel\n\nUS sources said Iran could launch a first strike in the Gulf region and Israel, noting that diplomatic channels between the parties have stalled. The sources also said Israel's civil defense forces are reworking defense plans against chemical weapons, after a decade of waning attention to the threat.",
+    "by": "n8n"
+  },
+  "2026-12-30-eqm10n-170ue6r-79": {
+    "sourceHash": "acf804cddc774752e46f0c8586fcb9a29606b0642f34e672b5f68b766d0abd21",
+    "english": "Two Palestinians martyred, seven injured in Israeli army strike on house in Al-Burij camp, Gaza\n\nThe death toll from the raid that hit a house in Block 10 of Al-Burij camp rose to two martyrs and seven injured.",
+    "by": "n8n"
+  },
+  "2026-12-30-1hhc2eb-kucfsj-90": {
+    "sourceHash": "ba20b9dc3dbb5007d20a068f2a35a689ae9e6b3950a136674120a4418c4486b0",
+    "english": "Palestinians injured by Israeli army shelling west of Al-Burij camp, Gaza\n\nThe injured were taken to Al-Oda Hospital for treatment, amid reports that the area was hit by artillery fire.",
+    "by": "n8n"
+  },
+  "2026-12-30-1jgd1ls-q7ie6k-111": {
+    "sourceHash": "2eb6dd258f8868353652aea6ad53a674991560485f93f16ebb516840838eb0ca",
+    "english": "Houthi forces say they shot down a Bayraktar TB2 combat drone in Saada province, Yemen\n\nThe Houthi armed forces announced the downing of a Bayraktar TB2 combat drone in Yemen's Saada province.",
+    "by": "n8n"
+  },
   "2026-12-30-1hbjpi8-zh821m-288": {
     "sourceHash": "d783a8cd3d4483a3e639a68049faa3ee7f5debdf2889c81ec64e7afaaf883cd8",
     "english": "Kim Jong Un says two new ICBM units to enter combat readiness in January 2027.\n\nNorth Korean leader Kim Jong Un told the Supreme People's Assembly in Pyongyang that two new strategic missile units will achieve combat readiness with mobile intercontinental ballistic missile systems starting in January 2027. He also condemned the United States' strikes on Cuba in the same speech.",
+    "by": "n8n"
+  },
+  "w12164": {
+    "sourceHash": "281239aaaa7d9b719ed9537393fb68aa193871a3bd265f399ad72c4ec8e9a684",
+    "english": "Human rights report documents food security collapse and rising unemployment in Gaza\n\nA report issued by a human rights organization said unemployment in Gaza reached 78% in 2025, alongside widespread destruction of agricultural land.\n\nThe report said Palestinians in Gaza face a daily struggle to secure food as reliance on humanitarian aid grows, warning of a direct link between the economic collapse and rising child malnutrition.",
     "by": "n8n"
   },
   "2026-12-30-b9yc38-1hxgwrc-65": {
@@ -347,6 +372,21 @@
   "w12151": {
     "sourceHash": "274acb5413a171cab36214ccbf432e9f96ccc28b7a8e503e020e8a423e43a75e",
     "english": "US President Donald Trump announces air strikes on a maritime facility in Havana, Cuba\n\nTrump said the strikes are part of what he called a renewed \"Donro Doctrine,\" emphasizing that the United States will ensure it faces no threat in the hemisphere to which it belongs. According to a report by Al‑Sharq Al‑Awsat, the offensive approach aims to curb Chinese and Russian influence in the region, eliminate regimes hostile to U.S. interests, and seize control of strategic resources.",
+    "by": "n8n"
+  },
+  "w12152": {
+    "sourceHash": "c330381af6050e8b8b42094f5506d45b6dcb27e074cfaab4b4b8fc1ed387da58",
+    "english": "At least 11 killed, dozens injured in reciprocal attacks between Russia and Ukraine\n\nReports said at least 11 people were killed and dozens injured on Wednesday in reciprocal attacks between Russia and Ukraine, hours before a 48‑hour temporary ceasefire for the New Year took effect, amid Ukrainian warnings of new Russian strikes.",
+    "by": "n8n"
+  },
+  "w12153": {
+    "sourceHash": "09bd51a6dd0482d4414681178a52f574aa60f5d4fd2e3432f75b61351c69f1d2",
+    "english": "Son of former Armenian president says transfer of his father from hospital to prison was an assassination attempt\n\nArmenian MP Levon Kocharyan, son of former president Robert Kocharyan, said the authorities' decision to move his father from the hospital to a reserve prison centre was a continuation of an assassination attempt.",
+    "by": "n8n"
+  },
+  "w12136": {
+    "sourceHash": "8ecad3300b2de69107287a7a251df07f082a9ed2f3681bb7d1476aa44b246116",
+    "english": "586 Palestinian families affected by floods in Gaza\n\nThe UN Office for the Coordination of Humanitarian Affairs confirmed that more than 3,100 people across 16 displacement sites in Gaza were affected by the floods.",
     "by": "n8n"
   },
   "2026-12-30-16fcth1-1vubws9-1499": {
@@ -522,11 +562,6 @@
   "w12085": {
     "sourceHash": "94f5c5125dfb1f03d659e4f7914dbf252c50292c28a6ca19810160fa19cb1c0b",
     "english": "Libyan call for the inauguration of Saddam Haftar as head of state\nReports indicated that Presidential Council member in Libya Moussa Al-Kouni called for the inauguration of Saddam Khalifa Haftar as head of state with full powers, granting him the right to choose his deputy, in a move reports said exacerbates the state of political division existing in the country.",
-    "by": "n8n"
-  },
-  "w12086": {
-    "sourceHash": "39981c0762c68aac71737eaf521590cfcf48ed369d79e4669d28b227be59a391",
-    "english": "Trump says US Secretary of State holds very good talks with Cuban officials\n\nPresident Donald Trump said US Secretary of State Marco Rubio is holding intensive talks with Cuban officials following the US strikes that targeted a military facility in Havana, warning that his country's patience with Cuba is not unlimited.",
     "by": "n8n"
   },
   "w12087": {
@@ -957,26 +992,6 @@
   "2026-12-30-manual-barghouti": {
     "sourceHash": "aaa166039d01bbe1d1249432453a1f2d5a917f1875803a80a42acf71d31b6f23",
     "english": "Palestinian source: Official consensus on nominating prisoner Marwan Barghouti for the Palestinian Authority presidential election\n\nAccording to the source, Palestinian President Mahmoud Abbas will issue a decree to advance the date of the legislative elections, and no official confirmation has been received yet from the presidency or the Fatah movement.",
-    "by": "n8n"
-  },
-  "w11891": {
-    "sourceHash": "84aabd1a17d452bd61e839734c9f2563e573c307eb0b2ac987119eb1f1952f0d",
-    "english": "The Vatican announces the resignation of the Archbishop of Rabat amid sexual assault allegations\n\nThe Vatican announced the resignation of Cardinal Cristobal Romero from his position as Archbishop of Rabat, and Pope Leo XIV appointed Father Mario Leon Dorado as his successor. The resignation comes following allegations directed at Romero by at least five women regarding sexual violence and inappropriate behavior, allegations that the cardinal had previously denied, announcing that he would suspend his duties until a preliminary investigation conducted by the Vatican is completed.",
-    "by": "n8n"
-  },
-  "2026-12-30-14kjid5-1xq7xjb-119": {
-    "sourceHash": "22a8f891bcdc36ce6f8515599e80eb328971b1f059580490b50cc18af95a23ba",
-    "english": "Trump: I just spoke with President Vladimir Putin about the war between Russia and Ukraine. I have a strong feeling that Putin wants to end the war.",
-    "by": "n8n"
-  },
-  "w11892": {
-    "sourceHash": "880210959364a044d70cec62f7e9a1a742ea0a5e2b90c48d47a1a9a4184f9ca4",
-    "english": "Saladin Governorate announces the suspension of official working hours in schools tomorrow, Thursday, and a 50 percent reduction in official working hours in all government departments",
-    "by": "n8n"
-  },
-  "2026-12-30-dwa6p1-euxw5v-202": {
-    "sourceHash": "ecb7c786bc9d6e2516a6d910cd1018a115f3d3798fae3ade28291e52b53d789e",
-    "english": "Houthi group targets Wadi al-Qadi neighborhood in Taiz, Yemen, with ballistic missiles\n\nField reports stated that the missile bombardment launched by the Houthi group targeted residential areas in the Wadi al-Qadi neighborhood of Taiz, with no immediate details reported on the scale of human or material losses resulting from the attack.",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
