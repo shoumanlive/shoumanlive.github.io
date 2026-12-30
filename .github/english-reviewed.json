@@ -309,6 +309,46 @@
     "english": "Two Palestinians martyred as a result of an Israeli drone targeting a passenger bus\n\nFootage showed signs of destruction at the site where an Israeli drone targeted a passenger bus.",
     "by": "n8n"
   },
+  "2026-12-30-yqrdui-bn7w8q-263": {
+    "sourceHash": "c01d909dadd1c14d6cb05b42be34df0f061566e7f86fc96b4579816aeb94ee79",
+    "english": "A bus is targeted in the northern Lebanese city of Tripoli\n\nReports stated that an Israeli drone launched between two and four missiles toward a bus traveling on the Beddawi highway toward the port of Tripoli, and sources indicated that the bus carries Syrian license plates.",
+    "by": "n8n"
+  },
+  "w11922": {
+    "sourceHash": "f973d1e0f5e22b8974cb814560316f91e06faecc7ead0726b3a9261d16707758",
+    "english": "A Russian attack on the Ukrainian capital Kyiv damages areas surrounding residential buildings\n\nThe attack took place hours before the New Year's truce came into effect, and resulted in material damage in the residential areas surrounding the targeted sites.",
+    "by": "n8n"
+  },
+  "w11916": {
+    "sourceHash": "f1e345308deb0320685f7abcf266f40b34bc4813bd48955a72e112bd3dd461d2",
+    "english": "The Cuban president acknowledges the presence of marches in his country and stresses that they pose no threat to the United States\n\nThe Cuban president acknowledged the presence of protest marches in his country, emphasizing at the same time that they do not represent a threat to the United States.",
+    "by": "n8n"
+  },
+  "2026-12-30-1y7eour-1osyct9-180": {
+    "sourceHash": "c880c4ae63f30c0793e482ba29e8869ac3a8af3860d209c46ee12ddfb0c01271",
+    "english": "A leader in the Islamic Jihad movement is martyred in the Gaza Strip",
+    "by": "n8n"
+  },
+  "2026-12-30-1pzokbg-tox2my-283": {
+    "sourceHash": "62955c9cf0c22ba2fa58e9b317139e06063ecc0fe70406e69134641d03ffa3f0",
+    "english": "US Ambassador to Israel Mike Huckabee attacks the Palestinian Authority over its position on Cuba\n\nUS Ambassador to Israel Mike Huckabee criticized the Palestinian Authority following the announcement by the Palestinian Foreign Ministry of solidarity with Cuba following the US strikes against it, directing accusations related to economic management and holding elections. For its part, the Palestinian Ministry of Foreign Affairs affirmed respect for the sovereignty of states, calling for an end to escalation and prioritizing dialogue and diplomacy.",
+    "by": "n8n"
+  },
+  "2026-12-30-1mion64-xlku70-574": {
+    "sourceHash": "ae2fcd8f5d442782b2874ef69f6fc651232cfe5ca6fca79c9bf6aabc781761ec",
+    "english": "Freed prisoner Karam Moussa Turabi from the village of Surra, southwest of Nablus, is martyred after a battle with cancer\n\nA statement by the Prisoners' Club and the Commission of Detainees' Affairs reported that the prisoner Turabi spent 16 months in Israeli prisons before her release in June 2026, as her suffering with the disease began during the final period of her detention, and its spread throughout her body was discovered following medical examinations after her release.",
+    "by": "n8n"
+  },
+  "w11929": {
+    "sourceHash": "30f6d249e6a936af6104e12ed281c14b8e29f2b60870327d5295934eb0d664bb",
+    "english": "Columns of smoke rise from a bus in Iraq\n\nReports stated that a bus was targeted in Iraq, where columns of smoke were seen rising from it.",
+    "by": "n8n"
+  },
+  "2026-12-30-4u1e5l-1xywg9t-28": {
+    "sourceHash": "f9a4acb27625085cee2d3e3382aaf782310795f70d0de6b9b60a6c7afd3ee4a4",
+    "english": "A bus is targeted in the Lebanese city of Tripoli\n\nFootage showed the moment a bus was targeted in the northern Lebanese city of Tripoli.",
+    "by": "n8n"
+  },
   "2026-12-30-4jomiz-mfzgxb-40": {
     "sourceHash": "cac1926362de5da38621361462d4d6c92f95d2d98a5eb258115063b1067d60d6",
     "english": "Four explosions heard in the northern Lebanese city of Tripoli",
@@ -962,36 +1002,6 @@
   "w11688": {
     "sourceHash": "0a09403a1f72d7f0e466139e159300219f59f346c22667ecec1fff0d74fbd635",
     "english": "Citizens place a bathtub in the middle of Petra Street in Irbid to warn drivers of a deep pothole\n\nCitizens in the Jordanian city of Irbid placed a bathtub in the middle of Petra Street as a protest and warning step for drivers regarding a large pothole that poses a danger to vehicles and road users' safety.",
-    "by": "n8n"
-  },
-  "2026-12-30-1vcsolc-ijumj4-68": {
-    "sourceHash": "2a705390b5bb6e4feba7b1485e6fa9579435fd6bff38ae265ced25c536abc1e3",
-    "english": "Ukrainian President Volodymyr Zelenskyy announces Russia has launched more than 50 missiles at Ukraine\n\nZelenskyy added that there is a possibility of new attacks during the day.",
-    "by": "n8n"
-  },
-  "2026-12-30-hj9m2e-1efjdm6-166": {
-    "sourceHash": "620d0d61d81670bbc8d532a6ae788dde12723265aea855e81a5f78b52247c1b2",
-    "english": "Ukrainian President Volodymyr Zelenskyy announced that Ukraine's energy infrastructure has been subjected to a massive Russian attack\n\nZelenskyy explained that the attack included the launch of 55 missiles and about 350 drones targeting energy facilities in the country.",
-    "by": "n8n"
-  },
-  "w11683": {
-    "sourceHash": "a1187621c1283b75f02681d7deb0406f586b207e3a0b1e094bedf57743ad40ff",
-    "english": "The United Nations warns of a worsening humanitarian crisis in the Gaza Strip due to heavy rains\n\nFloods that swept through 16 displacement sites in the Gaza Strip affected more than 3,100 people, amid severe shortages of water pumps and fuel required to operate them faced by relief crews.",
-    "by": "n8n"
-  },
-  "w11686": {
-    "sourceHash": "29cb197027c2d39b52103ae7feead312d61c0d33fdea0dc4043e974b74d96a03",
-    "english": "The United States takes control of Venezuela and places it under its tutelage after a year of intervention\n\nThe Washington Post reported that Venezuela continues to suffer from political and economic instability nearly a year after the United States took control of the country, noting that remnants of the former regime still exist, while the path back to democracy remains suspended.",
-    "by": "n8n"
-  },
-  "w11678": {
-    "sourceHash": "175f4c1cf2699c070592494bef5b93d55d73bb823978113a14fefbea5c24ebc0",
-    "english": "Israeli forces demolish a Palestinian shop in the town of Idhna, west of Hebron in the West Bank\n\nIsraeli forces proceeded to demolish the commercial shop under the pretext of building without a permit issued by the Israeli authorities.",
-    "by": "n8n"
-  },
-  "w11679": {
-    "sourceHash": "d41a7325371ff0cf0caa04312f6e554fe8048216fcdbbb72282c57f42547704e",
-    "english": "Iran expands the scope of its naval operations to include the Gulf of Oman and the northern Indian Ocean\n\nIranian authorities announced the expansion of their forces' maritime control operations from east of the Strait of Hormuz to the Gulf of Oman and the northern Indian Ocean, affirming that this step aims to counter what it described as an \"illegal naval blockade\" imposed by the United States.",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
