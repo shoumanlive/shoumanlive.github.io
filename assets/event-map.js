@@ -35,7 +35,7 @@ function card(p){
   box.appendChild(el('b','pl', en ? p.placeEn : p.place));
   p.stories.forEach(function(s){
     var item = el('div','st');
-    var text = en ? String(english[s.msg] || '').split('\n')[0] : s.text;
+    var text = en ? String(english[s.msg] || '').split('\n')[0] : String(s.text).replace(/^[«»\s🚨|:]*عاجل[«»\s|:]*/u, '');
     if (text) item.appendChild(el('p','', text));
     item.appendChild(el('small','', when(s.at) + ' · '));
     var a = el('a','', T.open); a.href = 'https://t.me/shoumanm/' + encodeURIComponent(s.msg); a.target = '_blank'; a.rel = 'noopener';
@@ -59,6 +59,8 @@ function load(){
   if (en) jobs.push(fetch('/assets/english-edition.json', {cache:'no-store'}).then(function(r){ return r.json(); }).catch(function(){ return {}; }));
   Promise.all(jobs).then(function(res){
     pins = (res[0].pins || []).filter(function(p){ return isFinite(p.lat) && isFinite(p.lng) && p.stories && p.stories.length; });
+    // «مسيرة» is also a march: a march is not a strike.
+    pins.forEach(function(p){ if (/(تنظيم|تنطلق|انطلقت) مسيرة|مسيرة (تضامن|حاشدة|احتجاج)/.test(p.stories[0].text)) p.kind = 'o'; });
     ((res[1] || {}).posts || []).forEach(function(x){ english[x.msg] = x.text; });
     draw();
   }).catch(function(){ if (!markers.length) say(T.fail); });
