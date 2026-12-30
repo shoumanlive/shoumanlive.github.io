@@ -299,6 +299,11 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
+  "w12287": {
+    "sourceHash": "f316896d3774d79de63504921f24c286521b75642661d658619b9842c623fce8",
+    "english": "Israel's prime minister condemns attacks on Arabs, Eisenkot vows to combat crime\n\nPrime Minister Isaac Herzog condemned the attacks that target Arab citizens, while Prime Minister of Israel Gadi Eisenkot pledged to work on confronting the phenomenon of crime.",
+    "by": "n8n"
+  },
   "w12289": {
     "sourceHash": "cddb874bf7fb5bc406260812006fefad2f10081ef2081e454231c493270710c4",
     "english": "Trump summons senior officials to discuss Iran issue at cabinet meeting\nTrump summons senior officials of his administration to discuss the Iranian file at a cabinet meeting",
@@ -352,6 +357,41 @@
   "w12247": {
     "sourceHash": "be5801619eabe6986e680d805e35dab93733ce965a88841896a02867c6b7b883",
     "english": "Israel joins UNICEF executive board\nReports say Israel will join the United Nations Children's Fund (UNICEF) executive board, despite reports that more than 20,000 Palestinian children have been martyred in Gaza as a result of Israel's military operations.",
+    "by": "n8n"
+  },
+  "w12248": {
+    "sourceHash": "fa8afc597708a52d5944e834b45b578eea3352c6ae0342fc4f5dac15809d14bc",
+    "english": "Iraq closes the \"Fischhabur-Simalka\" border crossing with northeastern Syria\n\nIraqi authorities announced the closure of the unofficial crossing linking the Iraqi Kurdistan region with the far northeast of Syria. The Syrian Customs and Border Authority said it took no reciprocal measures, stressing that the decision is an Iraqi matter concerning the Kurdistan region and has no relation to the Syrian side.",
+    "by": "n8n"
+  },
+  "w12237": {
+    "sourceHash": "f609b255f35a2c3d5125a7f335ac4355b074d546fca2cde5b5d35e660e03ff00",
+    "english": "Israel releases Palestinian detainee from Qalqilya after administrative arrest\n\nIsraeli authorities released prisoner Adam Raed Azam Maghari from the city of Qalqilya in the northern West Bank after he had spent four months in administrative detention in Israeli prisons.",
+    "by": "n8n"
+  },
+  "w12238": {
+    "sourceHash": "0682b7cc44a60a87bd89e40679ba25c2118b9a2ada63064009fd3f3a4676415c",
+    "english": "North Korea's Kim Jong Un says abandoning nuclear weapons is impossible\n\nKim Jong Un announced that his country will not give up its nuclear arsenal unless the world undergoes a radical change, calling calls for nuclear disarmament merely a military threat cloaked in political language.",
+    "by": "n8n"
+  },
+  "w12240": {
+    "sourceHash": "e16096a418fca1911eacf0947716582b067bdd634739bc6a10c15f6200658991",
+    "english": "Palestinian court sentences former transport minister Tareq Zaarab to 7½ years\n\nThe Palestinian Corruption Court handed down a sentence of imprisonment to former minister Tareq Zaarab after convicting him of illegal enrichment and trading in influence, and ordered the seizure of assets obtained from the two crimes.",
+    "by": "n8n"
+  },
+  "w12241": {
+    "sourceHash": "a0efed4b6a133e3d10b0529bf22aa58f19cd90c943eec2d6d48b20c88ea518ce",
+    "english": "Mothers in Gaza welcome new year hoping to return home and secure safe lives for their children\n\nChildren in Gaza endure harsh humanitarian conditions in tents and shelters, deprived of basic childhood needs because of the war. According to Palestinian data, 21,000 Palestinians and 976 children have been martyred in Gaza over three years since 7 October 2023.",
+    "by": "n8n"
+  },
+  "w12242": {
+    "sourceHash": "7a7c8d7830b1cfbd06c20680483a899d73a32505cf8683dabb5912d5d7efc619",
+    "english": "US President Donald Trump notifies Congress of planned military strikes in Cuba\n\nIn a letter to Congress, President Donald Trump confirmed that no U.S. ground forces would take part in the operation, emphasizing that the forces are ready to defend the naval base in Guantanamo Bay and the U.S. embassy in Havana should the Cuban government escalate the situation.",
+    "by": "n8n"
+  },
+  "w12244": {
+    "sourceHash": "12ac28e8100ae0c3cc0b2ff23c199dbb53390d00f3fc97843286aa1388af9669",
+    "english": "Israeli warplanes conduct drills over southern Syria\n\nThe moves come amid Israeli media reports about the possible launch of a joint U.S.-Israeli attack against Iran.",
     "by": "n8n"
   },
   "2026-12-30-1rbrvj5-13nf3rt-376": {
@@ -997,16 +1037,6 @@
   "w11959": {
     "sourceHash": "169c61eb2d11041e44486aab992d1b69b691bc8b0b7ac104722a75fa3653402d",
     "english": "10 civilians injured in shelling targeting a residential neighborhood in the Yemeni city of Taiz\n\nTaiz governor reported the targeting of a residential neighborhood in Wadi Al-Qadi in the Yemeni city of Taiz, resulting in 10 civilian injuries.",
-    "by": "n8n"
-  },
-  "2026-12-30-1dz848c-v2icfo-72": {
-    "sourceHash": "63ff32a68c380deb2ac633fe60fbbacb0f3cca1cc8aeab25d5570a8e258bf300",
-    "english": "Two Palestinians martyred as a result of an Israeli drone targeting a passenger bus\n\nFootage showed signs of destruction at the site where an Israeli drone targeted a passenger bus.",
-    "by": "n8n"
-  },
-  "2026-12-30-fe1qo3-nnzh7t-289": {
-    "sourceHash": "b6cd5d31a297233dd5cc64edf37706abcad8dfdd33d505b2891759b97e2a10f0",
-    "english": "A Turkish-made armed reconnaissance drone belonging to the Saudi-led coalition is shot down in Saada\n\nHouthi military spokesperson Brigadier General Yahya Saree announced that their forces managed to shoot down a Turkish-made Bayraktar TB2 armed reconnaissance drone belonging to the Saudi-led coalition while it was carrying out hostile acts in the airspace of Yemen's Saada governorate, using a suitable weapon. He noted that this drone is the second of the same type that their forces have managed to shoot down since the escalation began.",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
