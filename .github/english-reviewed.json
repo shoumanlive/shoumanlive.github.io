@@ -299,6 +299,16 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
+  "2026-12-29-1i9pvpu-ndo94k-75": {
+    "sourceHash": "cf7daa8a3f9c8b27b0409cf90a3c60649f15f77f63cb63710ee07b6a74de2c5d",
+    "english": "Israeli forces raid a shop during their incursion on Hawash Street in Nablus, West Bank",
+    "by": "n8n"
+  },
+  "2026-12-29-1ofr89u-ibzhie-51": {
+    "sourceHash": "8a33ce6d1977635442a61aa3bb2e5668d5e4d332e5ec852a3d119b933e225fb8",
+    "english": "Israeli army forces raid Ras al‑Ain neighbourhood in central Nablus in the West Bank",
+    "by": "n8n"
+  },
   "2026-12-29-1syyutf-1ky46nj-211": {
     "sourceHash": "ac74c40182715820a40df28b690137eace24a198b26af01923503654656a6b30",
     "english": "Iran warns South Korea against expanding naval operations near the Strait of Hormuz\n\nThe Iranian warning came after the South Korean parliament voted to extend its naval unit's mandate to operate in waters south of Oman, aiming to secure ship navigation.",
@@ -317,11 +327,6 @@
   "w11392": {
     "sourceHash": "389cf912fc4b5aad55c34011b2348f8b36ea1063a03e7b8bd654482b4e18aefc",
     "english": "Pentagon claims Cuba has weapons capable of reaching US cities\n\nThe US Department of Defense said Cuba possesses weapons located just 90 miles from the US coast, capable of targeting towns and cities in the United States.",
-    "by": "n8n"
-  },
-  "w11393": {
-    "sourceHash": "cf7daa8a3f9c8b27b0409cf90a3c60649f15f77f63cb63710ee07b6a74de2c5d",
-    "english": "Israeli forces raid a commercial shop during a raid on Hawash Street in Nablus, West Bank",
     "by": "n8n"
   },
   "w11394": {
@@ -372,11 +377,6 @@
   "w11387": {
     "sourceHash": "1b31caa68207125835ba0c104021223302a546452bacdd95bc83f5383a62873b",
     "english": "Lebanese public works minister says Damascus International Airport could be considered if developments occur in the country\n\nThe Lebanese minister of public works said there is no alternative to Beirut International Airport, noting that Damascus International Airport could become an option if developments arise in Lebanon, especially as protests by Hezbollah supporters continue.",
-    "by": "n8n"
-  },
-  "w11383": {
-    "sourceHash": "8a33ce6d1977635442a61aa3bb2e5668d5e4d332e5ec852a3d119b933e225fb8",
-    "english": "Israeli forces storm Ras al‑Ain neighbourhood in central Nablus, West Bank",
     "by": "n8n"
   },
   "2026-12-29-ubcqd4-1o310o0-102": {
@@ -1022,26 +1022,6 @@
   "w11158": {
     "sourceHash": "ab014e331569b6ad54114b4ff30a2b51c8ef3a53928ae9d4a7cc176d95cfc9be",
     "english": "Former spokeswoman for Zelensky accuses him of failing to address Ukraine's energy crisis\n\nIuliia Mendel accused the Ukrainian authorities of failing to prepare conditions to face the winter, despite Ukrainian President Volodymyr Zelenskyy's awareness of the conditions of energy facilities in and around Kyiv.",
-    "by": "n8n"
-  },
-  "w11157": {
-    "sourceHash": "6436d201322e03bb090cedfa79fb2fda30ecc9127b29d73dd147cf5280ffff62",
-    "english": "Teenager Mohammed Masaeed martyred in Tubas as West Bank martyr toll rises to 128\n\nThe people of the West Bank city of Tubas mourned the body of teenager Mohammed Masaeed, as the toll of Palestinian martyrs in the West Bank rose to 128 martyrs.",
-    "by": "n8n"
-  },
-  "w11085": {
-    "sourceHash": "1d0cc03112be6f9717f016355906da71e831aa62d5fdc91a1ec9467509787eaa",
-    "english": "Russia calls for an immediate halt to provocative acts against Cuba and the lifting of the blockade imposed on it\n\nRussia's Permanent Representative to the United Nations Vasily Nebenzya demanded that the situation be returned to the political and diplomatic track to prevent escalation, stressing the need for the full and unconditional lifting of the blockade, the removal of energy restrictions, and the removal of Cuba's name from the list of state sponsors of terrorism.",
-    "by": "n8n"
-  },
-  "x-2137946052120498455": {
-    "sourceHash": "af1d4a394aa9f3e16fe09420b97fc1cb728f6489c7193f156cc556d5fc1fcb94",
-    "english": "Trump announces an exchange of 1,400 prisoners of war between Russia and Ukraine before New Year's",
-    "by": "n8n"
-  },
-  "2026-12-29-17sg1o6-126po0w-161": {
-    "sourceHash": "d04e6dc091788b12d86bce879f83ec43ecd98d3a1066c8d8832ad5e99affbcce",
-    "english": "Heavy rain floods displaced persons camps in the Gaza Strip and submerges tents\n\nHeavy rain continues to fall on displaced persons camps throughout the Gaza Strip, leading to the submergence of tents and leaving thousands of Palestinian families exposed to the harsh weather conditions of this year's winter.",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
