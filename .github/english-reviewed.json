@@ -299,6 +299,11 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
+  "2026-12-30-manual-barghouti": {
+    "sourceHash": "aaa166039d01bbe1d1249432453a1f2d5a917f1875803a80a42acf71d31b6f23",
+    "english": "Palestinian source: Official consensus on nominating prisoner Marwan Barghouti for the Palestinian Authority presidential election\n\nAccording to the source, Palestinian President Mahmoud Abbas will issue a decree to advance the date of the legislative elections, and no official confirmation has been received yet from the presidency or the Fatah movement.",
+    "by": "n8n"
+  },
   "2026-12-30-dwa6p1-euxw5v-202": {
     "sourceHash": "ecb7c786bc9d6e2516a6d910cd1018a115f3d3798fae3ade28291e52b53d789e",
     "english": "Houthi group targets Wadi al-Qadi neighborhood in Taiz, Yemen, with ballistic missiles\n\nField reports stated that the missile bombardment launched by the Houthi group targeted residential areas in the Wadi al-Qadi neighborhood of Taiz, with no immediate details reported on the scale of human or material losses resulting from the attack.",
@@ -337,6 +342,46 @@
   "w11867": {
     "sourceHash": "b73584487beb5b7b8690cca679ba22a51c81a0a12b0ea5bd36023249e62bdeb0",
     "english": "British report describes 2026 in the Gaza Strip as a year of death, displacement, and despair\n\nThe report pointed to the ongoing suffering of Palestinians in the Strip due to continued bombardment and siege, more than a year after the ceasefire.",
+    "by": "n8n"
+  },
+  "w11868": {
+    "sourceHash": "fc0fc7caff33c26378c371f9cd17a0697fe0a866c52ee004e1ac1a74fadf3bf9",
+    "english": "Ministry of Women's Affairs: More than 12,500 women martyred in the Gaza Strip since October 2023\n\nThe ministry stated that about one million women and girls have been displaced in the Gaza Strip, while the number of female-headed households has reached 86,290 families, pointing out that 702,000 women and girls are facing severe food insecurity amid the collapse of the health system and a scarcity of safe water and shelter, as of October 12, 2026.",
+    "by": "n8n"
+  },
+  "w11861": {
+    "sourceHash": "c9ca9ebc0d5e2c0cf810155e0940e1e8d011a3ed0d315eb7767f53b0a81a267c",
+    "english": "Lebanese judiciary suspends security and military officials and requests examination of measures against former President Michel Aoun\n\nThis decision comes against the backdrop of investigations into the 2020 Beirut port explosion, while a judicial source stated that the indictment issued by judicial investigator Tarek Bitar indicates that no Lebanese party was involved in transporting or using the explosives, and contains no mention of Hezbollah.",
+    "by": "n8n"
+  },
+  "w11846": {
+    "sourceHash": "b39485fa356d3daf12c42fc5b50c359445ecef5e0de92275f238a16f7b8f3b2b",
+    "english": "Iraqi government and Hezbollah Brigades reach understandings to integrate the faction into the Popular Mobilization Forces\n\nReports stated that Iraqi Prime Minister Ali Al-Zaidi and Hezbollah Brigades Secretary-General Abu Hussein Al-Hamidawi reached an agreement providing for the integration of the faction's formations into the Popular Mobilization Forces and the severing of their organizational ties, in a meeting sponsored by Badr Organization head Hadi Al-Amiri in Baghdad. The understandings included, according to political sources, guarantees regarding the non-prosecution of Al-Hamidawi, his family, and his financial interests, while the Brigades affirmed their commitment to the provisions of the \"Sovereignty Document\" concerning the disarmament of factions and their reintegration into the security forces.",
+    "by": "n8n"
+  },
+  "w11751": {
+    "sourceHash": "838d49a494c6094c3d8916a727f21b23b0121baf2eb7f1e2afc60bfbfe073b95",
+    "english": "Israel warns US President Donald Trump of Cuban drones\n\nReports stated that Israeli authorities issued warnings to US President Donald Trump regarding Cuban drones, while Washington has not confirmed the existence of this threat.",
+    "by": "n8n"
+  },
+  "w11882": {
+    "sourceHash": "14f18d94cc836a6e84e7cf19b51bd6f88bf81071ef11513c39d18295601d33ec",
+    "english": "Military aircraft spotted flying over Iraqi airspace on Tuesday, December 29, 2026\n\nReports stated that 7 MQ-9 aircraft and one Rafale aircraft were spotted flying over Iraqi airspace, indicating that they launched from bases in Jordan.",
+    "by": "n8n"
+  },
+  "w11880": {
+    "sourceHash": "d718585beca7dba3a9adea6d64249c0f8aa1b87c8552c4dedc5900165ae4f361",
+    "english": "A massive fire breaks out at a gas station in the Soran district of Erbil province in Iraq",
+    "by": "n8n"
+  },
+  "w11879": {
+    "sourceHash": "4631a5a94af13441cba9cf5737e68eb9e05bdb4bf07dd36916e712b676080db0",
+    "english": "Network involved in corruption, forgery, and embezzlement cases in the Samawah municipality in Iraq overthrown\n\nThe Federal Intelligence and Investigations Agency in Iraq announced the dismantling of a network involved in financial and administrative corruption operations, in addition to forgery and embezzlement inside the Samawah municipality in Muthanna province.",
+    "by": "n8n"
+  },
+  "w11878": {
+    "sourceHash": "9372738627e7a248e1cde5ad8a988f68b6dd6de7118aa70aecb3d80a54ab3479",
+    "english": "Shelling targets a residential neighborhood in the Yemeni city of Taiz\n\nThe shelling caused material damage to civilians' homes in the targeted residential neighborhood in the city of Taiz.",
     "by": "n8n"
   },
   "2026-12-30-w7q8d4-1318nj6-145": {
@@ -962,26 +1007,6 @@
   "w11641": {
     "sourceHash": "4cb8d813fb87c6a5074545b0de0060ed4aff54e4be31de69c0c17d30e7dc7a15",
     "english": "Israeli forces arrest a citizen during a raid on the city of Beit Jala in the West Bank",
-    "by": "n8n"
-  },
-  "w11643": {
-    "sourceHash": "bedcbaabb73b7b2350497b59ec9bed77d76dd44b54560a1e2aa26ec2467d17da",
-    "english": "Hamas military wing calls on Muslims worldwide to fast and pray in solidarity with Gaza\n\nAl-Qassam Brigades called on Muslims and Arabs around the world to fast on the coming Thursday, coinciding with the end of the Gregorian year, along with intensifying supplication and prayer in mosques to lift the suffering from the Gaza Strip and Palestine.",
-    "by": "n8n"
-  },
-  "w11644": {
-    "sourceHash": "c9e2201f3af3fbfafffd6e9da507eb5a522cd5b6feba2be85106adca0dc90b44",
-    "english": "US presidential envoy to Syria and Iraq calls for dialogue between Damascus and Israel\n\nUS Special Presidential Envoy to Syria and Iraq, Tom Barak, expressed Washington's hope for a serious and productive dialogue between Damascus and the Israeli government headed by Gadi Eisenkot, without preconditions from either side. Barak stressed in a statement that the United States will participate in the next round of talks under the direction of US President Donald Trump, pointing out that there are pending issues related to Israeli security and Syrian sovereignty, while emphasizing the need to prevent incidents between Israel and Turkey inside Syrian territory. Regarding the Syrian governorate of Sweida, he explained that mediation efforts are ongoing, stressing the need for accountability for the events and ensuring the safety of the Druze community within any settlement.",
-    "by": "n8n"
-  },
-  "w11645": {
-    "sourceHash": "e6d4e18a5aa593ec806bf34d8f1570c69284676005b0fb7c8c0e723cfcf1430e",
-    "english": "A car carrier hit by an unknown projectile in the Gulf of Oman off the coast of Fujairah, UAE\n\nUnited Kingdom Maritime Trade Operations reported that the carrier was hit by a projectile of unknown origin five nautical miles east of Fujairah, resulting in a fire on board.",
-    "by": "n8n"
-  },
-  "w11646": {
-    "sourceHash": "8ca04cdead2c8b789ba3c3264ef3c2b776ee2538e3b122a62afa31bd6547fa74",
-    "english": "US President Donald Trump claims his country's victory in a one-day war against Venezuela\n\nUS President Donald Trump stated that Cuba had always posed a threat and received funding from Venezuela, pointing out that the United States is now on good terms with Venezuela following a US attack that he described as lasting one day and ending in his country's victory.",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
