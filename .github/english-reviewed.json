@@ -299,14 +299,49 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
+  "2026-12-30-16fcth1-1vubws9-1499": {
+    "sourceHash": "a622ff0a7e0e7ebdcaa186b4a78695e433e3ea4e4b399761b82a196061560e66",
+    "english": "Hezbollah condemns bus attack near Tripoli in northern Lebanon\n\nHezbollah said in a statement that a bus was targeted near the city of Tripoli in northern Lebanon, calling it an assault on the country's sovereignty. The group denied the Israeli army's claims that weapons were inside the bus, blaming the Lebanese authorities for the repercussions of these policies.",
+    "by": "n8n"
+  },
+  "2026-12-30-l5jskn-a2d2kl-253": {
+    "sourceHash": "276789c080fa1291bf478020c9f826cceab80f07b73e79fdd17ce54c8df967c0",
+    "english": "Israeli airstrike hits area of children's entertainment event in Gaza\n\nReports said Israeli aircraft carried out a raid in the vicinity where children were gathered to attend an entertainment event, causing terror among those present.",
+    "by": "n8n"
+  },
+  "w12144": {
+    "sourceHash": "195e5a5468b5739904fdefc12aa5abd68b22ad1b91cae808ae90ce9b04595f58",
+    "english": "Israel's broadcasting authority says maximum alert against Iran remains in effect",
+    "by": "n8n"
+  },
   "2026-12-30-spfams-hiw8si-96": {
     "sourceHash": "0c32879fc3547ef2a9a1fb3a6a1c9019ddf68578db480d93f22490aea7c26bc1",
     "english": "Israeli army drone fires at displaced persons' tents near Al-Tawam roundabout northwest of Gaza City",
     "by": "n8n"
   },
+  "w12128": {
+    "sourceHash": "bc7098bfc56a92c3a86e780e3f241e77e2d8767df55244b8ca29960cd0e8d12b",
+    "english": "Security concerns over fallout from deportation of 'Arab al-Mahamid' from Niger to Lake Chad basin\n\nThe deportation of 'Arab al-Mahamid' from Niger raises fears of increased activity by armed groups, including Boko Haram and ISIS in West Africa, amid warnings that humanitarian and security tensions could spread across the region.",
+    "by": "n8n"
+  },
+  "w12127": {
+    "sourceHash": "57f5cdf5283f850e4782abf866323fdd3956ef3191595710de32a1411dcccab7",
+    "english": "Saudi Prince Alwaleed bin Talal sells $2 billion in shares of international firms\n\nPrince Alwaleed bin Talal sold shares worth $2 billion in 12 U.S. and Chinese companies between November and December 2026, including Meta, Uber, Citigroup, Alibaba, Tencent and Baidu. He directed his capital toward firms backed by the Public Investment Fund, offering to buy a 17% stake in Riyadh Bank, acquiring most of the fund’s holdings in Al‑Hilal Club, and investing in Lucid, the electric‑car company.",
+    "by": "n8n"
+  },
   "2026-12-30-achp7x-114t2ux-162": {
     "sourceHash": "7ab24fcccd5094e9f94b58f0abc7a5ef99ce8a97cf1563094cd90bec01a9d56e",
     "english": "A Palestinian is martyred and an elderly man injured by Israeli army gunfire in the Gaza Strip\n\nThis coincided with renewed airstrikes and artillery shelling launched by the Israeli army on various areas in the Gaza Strip.",
+    "by": "n8n"
+  },
+  "w12133": {
+    "sourceHash": "ea1b177646fd927179076c8e2e9e7aee8ea815fa271cbed4f602bbe6160856bc",
+    "english": "Hostile warplanes enter Syrian airspace heading east\n\nReports said squadrons of enemy warplanes entered Syrian airspace and moved toward the eastern region.",
+    "by": "n8n"
+  },
+  "w12119": {
+    "sourceHash": "9de5bf805a8ba753d7ee11f76c7243817fe926b57b1820a774a6ec5f119e0a3f",
+    "english": "Israeli Prime Minister Gadi Eisenkot stays in Jerusalem hotel as move to official residence stalls\n\nThe development follows Israeli opposition leader Benjamin Netanyahu’s delay in vacating the official residence, with reports that Netanyahu is postponing the evacuation agreement citing security concerns, after previously agreeing to leave the apartment on 10 January.",
     "by": "n8n"
   },
   "w12116": {
@@ -967,26 +1002,6 @@
   "2026-12-30-1vioybl-13sjs9x-265": {
     "sourceHash": "6f0fb10555dab18ae24d58807b194674968bf3e4943fa46615037c4cd83c84ef",
     "english": "Palestinian martyred in an occupation raid on Jabalia and over 160,000 tents damaged by rain\n\nA Palestinian was martyred in a raid launched by the Israeli army on the Jabalia area in the northern Gaza Strip, and an elderly Palestinian was wounded in a shelling targeting Deir al-Balah in the central Strip. In a related context, heavy rains caused flooding in more than 160,000 displaced persons' tents, exacerbating the difficult humanitarian conditions they are experiencing.",
-    "by": "n8n"
-  },
-  "w11853": {
-    "sourceHash": "0e2bca0f7d8b2871c7f55fc37c6c1591bf3af93b730bd33b4793abaece9bfd78",
-    "english": "Daughter of former Cuban president Fidel Castro expresses support for US strikes on Havana\n\nThe daughter of former Cuban president Fidel Castro expressed her support for the US strikes that targeted the capital Havana, while ruling out the occurrence of a near surrender by the Cuban leadership.",
-    "by": "n8n"
-  },
-  "w11851": {
-    "sourceHash": "a5dba0d938eda8e509d62217228b5b231821855d3115d4d77d8d2e2c61e35c7e",
-    "english": "Controversy in Morocco following the head of government spending the New Year holiday in an Alpine resort\n\nPictures circulated by citizens of Moroccan Head of Government Fatima Zahra Mansouri in a French Alpine resort coinciding with the Christmas holidays sparked widespread criticism, less than three months after she assumed her post.",
-    "by": "n8n"
-  },
-  "2026-12-30-fvyl7h-1h2cmch-88": {
-    "sourceHash": "9cb544912a0fe450ca1a9e1f16c205e78614bc0ff4a461c3ca0557424667e315",
-    "english": "Two Palestinians wounded in an Israeli army drone strike south of Khan Younis in the Gaza Strip\n\nThe strike targeted the Batn al-Samin area south of the city.",
-    "by": "n8n"
-  },
-  "2026-12-30-w55ryk-wt7ryk-59": {
-    "sourceHash": "10884f3ceb8a682a476c57ad18a8dae18c2bafef0b3a5cd612ca364bababa840",
-    "english": "Israeli airstrike targets a residential building west of Gaza City\n\nAn airstrike carried out by the Israeli army targeted a room on the roof of a residential building in Gaza City, with no immediate details reported on martyrs or injuries.",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
