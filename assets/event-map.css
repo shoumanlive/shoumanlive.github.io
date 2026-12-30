@@ -1,0 +1,16 @@
+html,body{margin:0;height:100%;background:#0d0f14;color:#eef1f6;font-family:'Noto Kufi Arabic',system-ui,sans-serif}
+body{display:flex;flex-direction:column;height:100dvh}
+header{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:8px 14px}
+header h1{margin:0;font-size:17px;flex:1;text-align:center}
+header a{color:#eef1f6;text-decoration:none;font-weight:700;font-size:14px}
+button#all{background:#E6B422;color:#111;border:0;border-radius:999px;padding:8px 14px;font:700 13px inherit}
+main{position:relative;flex:1}
+#map{position:absolute;inset:0}
+#note{position:absolute;top:12px;left:50%;transform:translateX(-50%);background:#151924;padding:8px 14px;border-radius:8px;font-size:14px;z-index:2;white-space:nowrap}
+.dot{width:24px;height:24px;border-radius:50%;border:3px solid #fff;box-shadow:0 1px 6px rgba(0,0,0,.45);color:#fff;font:700 11px system-ui;padding:0;cursor:pointer}
+.pc{color:#111;font-size:14px;line-height:1.6;max-height:45vh;overflow:auto;text-align:start}
+[dir=rtl] .pc{direction:rtl}
+.pc .pl{display:block;margin-bottom:4px}
+.pc .st{border-top:1px solid #ddd;padding:6px 0}
+.pc p{margin:0 0 2px}
+.pc small{color:#666}.pc a{color:#c8102e;font-weight:700}
