@@ -299,6 +299,26 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
+  "2026-12-30-kchgnm-1rzf4pi-109": {
+    "sourceHash": "f545204b8507941bf9f8979a313e8736e7a8f2ee3cefea19b724f285d589eea5",
+    "english": "Airstrike targets Wadi Zaqbeen in the Sour district of southern Lebanon\n\nReports say the Wadi Zaqbeen area in the Sour district of southern Lebanon was hit by an airstrike, in a location close to the border with Israel.",
+    "by": "n8n"
+  },
+  "2026-12-30-16dk79d-1104kyh-49": {
+    "sourceHash": "efa6837023211c3fd1ae8c2e68fbc2fa8427d02a819ffee0eb32956691ca08b5",
+    "english": "Israeli air force carries out raid on Wadi Zaqbeen in southern Lebanon",
+    "by": "n8n"
+  },
+  "2026-12-30-rysgk1-smxvmt-233": {
+    "sourceHash": "5b1e88d85a4c8ab699934ba5f1010a0a617ecae4151d03abdc683072526b2f2b",
+    "english": "Israeli media anticipate US strikes on Iran after alleged plot to assassinate President Donald Trump\n\nIsraeli media reported that expectations point to a possible US strike on Iran following the disclosure of an alleged Iranian plot to assassinate President Donald Trump in Florida using drones.",
+    "by": "n8n"
+  },
+  "2026-12-30-1ilw3bk-1p291u2-107": {
+    "sourceHash": "cb6086cdce25091d4a762d2cb1d4163e98d1fca769b84a103c16a1e5c92db572",
+    "english": "Yemeni military source accuses Saudi air force of targeting fishermen, workers and medics in Al‑Mokha\n\nA Yemeni military source said Saudi‑led coalition airstrikes, carried out in three waves, targeted fishermen, workers and medics along the coast of the Mokha district in Taiz governorate, using UGB2‑1 bombs.",
+    "by": "n8n"
+  },
   "2026-12-30-10dzyy5-whif3f-45": {
     "sourceHash": "4e5c6b7fc6b1e86453a3482d704faffbeba5c61528c7973b4b55791d1f36a7cb",
     "english": "Israeli airstrike targets Wadi al-Hijr area in southern Lebanon",
@@ -389,6 +409,16 @@
     "english": "EgyptAir flight lands safely in New York after false bomb threat.\n\nEgyptAir said its flight bound for New York arrived safely at its scheduled destination after authorities at John Kennedy Airport received a false report of an explosive device on board the aircraft carrying 245 passengers. The airline confirmed the plane underwent a thorough inspection that found no hazardous material, and that passenger disembarkation was carried out safely according to standard procedures.",
     "by": "n8n"
   },
+  "w12298": {
+    "sourceHash": "49dbeceec8ae945c9a337d9fe40f2225308c57d1c5d89dd5e562317038cfd057",
+    "english": "Prime Minister of Iraq announces armed factions' commitment to state‑controlled weapons limitation path\n\nPrime Minister Ali al‑Zaydi said that the declaration by the formations \"Hezbollah\", \"Al‑Najaba\", \"Ansar Allah\" and \"Sayyid al‑Shuhada\" of their commitment to a weapons‑regulation path is consistent with the government programme, stressing that the state, through its constitutional institutions, is a state for all Iraqis and is keen to protect its sovereignty, security and economy in partnership with everyone.",
+    "by": "n8n"
+  },
+  "w12255": {
+    "sourceHash": "b4c950798967d721ba3b6d335ed8985f258bfe093d83951ff234970e0e803bba",
+    "english": "Members of the Al‑Bujiyash al‑Huwaysh tribes flock to the Barakat tribal host in Iraq after the arrest of its chief, Fahem Khazal al‑Hajimi.",
+    "by": "n8n"
+  },
   "2026-12-30-cf2kbm-uaxlmk-49": {
     "sourceHash": "8e63ae501694a7041cfa9ff015ed41bc4db049ccca0d949a0dbd95344a3a4d76",
     "english": "Air traffic halted at King Abdulaziz International Airport in Jeddah, Saudi Arabia",
@@ -399,9 +429,19 @@
     "english": "Houthi forces advance inside Yemen's city of Taiz\n\nReports say Houthi forces have moved into Taiz and are now only two kilometres from the city centre.",
     "by": "n8n"
   },
+  "w12326": {
+    "sourceHash": "3d37bf7c73fdc943d3b253e2192d789ce64f7e0bda16197e0cf22026501d9074",
+    "english": "78 military aircraft detected in the area over the past 24 hours\n\nThe air traffic included four American transport aircraft and a Dutch aircraft that arrived from outside the area, plus three regional military transport planes, 18 refuelling aircraft, 16 reconnaissance aircraft, 33 military transport planes operating within the area, and three military helicopters.",
+    "by": "n8n"
+  },
   "2026-12-30-bvgzxm-1i8axi0-132": {
     "sourceHash": "6a44d1feb4330e86f1ea17b5ddb9f51c82f51bd3101fefc00f51cba3edd6fdb9",
     "english": "Fire breaks out on oil tanker in eastern Strait of Hormuz after colliding with marine debris\n\nThe Iranian navy's public affairs office said an oil tanker caught fire in the eastern Strait of Hormuz after hitting marine debris, adding it was the sixth vessel to suffer such an incident within 24 hours.",
+    "by": "n8n"
+  },
+  "w12294": {
+    "sourceHash": "df9c3c584846faae37521512d34ddea64138abb41dd9157db98251aa4aa61033",
+    "english": "Cuban president vows not to submit to the United States after strike targeting Havana\n\nPresident Miguel Díaz‑Canel pledged that his country will not submit to the U.S. administration, at a time when Washington is hinting at ending communist rule in Cuba. U.S. President Donald Trump said his administration is holding talks with the Cuban leadership following strikes that hit a ship‑building dock in Havana, which Trump claimed involved drones.",
     "by": "n8n"
   },
   "2026-12-30-1bmk4sw-15v4no8-618": {
@@ -967,41 +1007,6 @@
   "2026-12-30-jlzyaq-1u8c8yo-413": {
     "sourceHash": "1a9b2313e60fbb916ce409bca774394c3035875ea8fe0259f0fcf0983913b92b",
     "english": "Hundreds of workers evacuated from mines in Ukraine after power outages caused by Russian strikes\n\nThe Ukrainian State Emergency Service announced that rescue teams evacuated 332 workers who were trapped underground in the Kryvyi Rih and Kirovohrad regions, after Russian strikes on the power grid caused mining operations to halt. The agency explained that the workers were at depths ranging from 1,500 to 3,700 feet, as rescue teams used generators to operate the braking systems of hoisting mechanisms to bring them out safely.",
-    "by": "n8n"
-  },
-  "w12124": {
-    "sourceHash": "e697b844d5065b858ac97a34dd8157655e8113fb095ac3b1ac4079f7c9ec1958",
-    "english": "Armed deployment of members of the Bani Hojeim tribe in the vicinity of the Al-Barakat clan guest house in Iraq's Al-Muthanna Governorate",
-    "by": "n8n"
-  },
-  "w12123": {
-    "sourceHash": "a43440887be65aee7d268b6ca84c98e0a47e761142643df09b2bc2a7f7392ac5",
-    "english": "Mobilization by the Al-Barakat clans to completely shut down Al-Muthanna Governorate, including main roads and government offices, in protest against the arrest of their paramount sheikh",
-    "by": "n8n"
-  },
-  "w12117": {
-    "sourceHash": "e181dd15155a8b2f835b89f7c7d0a5f61492f43b87f08fd3d8094c4ed9fc3e4b",
-    "english": "Ethiopian Foreign Ministry: Sudanese army drone attacks caused damage to civilian facilities\n\nThe Ethiopian Foreign Ministry announced that attacks launched by the Sudanese army with drones inflicted damage on vital civilian facilities inside Ethiopian territory.",
-    "by": "n8n"
-  },
-  "2026-12-30-l6fnqf-6k38l9-47": {
-    "sourceHash": "a19a7b26e8b3a7985ccd4b3bf377368ee82298c0d7ce02432bcb72494f638909",
-    "english": "Washington Post points to signs of Iranian activity in Mount al-Fass area",
-    "by": "n8n"
-  },
-  "w12118": {
-    "sourceHash": "495b1f498bc6cb9b3c880c942de9773a5e49233b623be888d29c9f15eff237ac",
-    "english": "Two airstrikes target cyber headquarters east of Iranian capital Tehran\n\nReports indicated that two strikes targeted two headquarters of the cyber warfare units belonging to the Revolutionary Guard and the armed forces in Tehran, amid estimates of about 100 deaths, with no independent verification of these data available.",
-    "by": "n8n"
-  },
-  "2026-12-30-urredv-12z9f4l-251": {
-    "sourceHash": "ff7f4d6b22c7f49bc2f027336c13a64f70eb2085dae7256ab199ac27b983b48b",
-    "english": "Russian‑American agreement on a new round of peace talks on Ukraine\n\nThe Kremlin announced that Russian President Vladimir Putin and US President Donald Trump agreed during a 40‑minute phone call to hold a new round of peace talks on Ukraine in the United Arab Emirates next January, adding that the two sides also discussed a prisoner‑exchange deal and a ceasefire over the holidays and US military strikes in Cuba.",
-    "by": "n8n"
-  },
-  "2026-12-30-g06lx1-nbgej3-245": {
-    "sourceHash": "d22b0e3622d97864e056c3f60169c2cdc41aecf9267b809288140e5fc51e71d4",
-    "english": "Organising a march in Ramallah, West Bank, in solidarity with Cuba, denouncing US strikes\n\nPalestinians marched in the city of Ramallah in the West Bank, expressing solidarity with Cuba following US strikes on the island, denouncing Washington's military aggression, and affirming support for the Cuban people.",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
