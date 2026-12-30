@@ -14,14 +14,14 @@
   var T = en ? {
     menu: 'Menu', close: 'Close menu', search: 'Search the news', go: 'Search',
     groups: [
-      ['News', [['Latest news', '#latest'], ['Top story', '#live'], ['News videos', '#videos']]],
+      ['News', [['Event map', '/en/map/'], ['Latest news', '#latest'], ['Top story', '#live'], ['News videos', '#videos']]],
       ['Mustafa Shouman', [['Live now', '#watch'], ['Interviews', '#mustafa'], ['Analysis', '#analysis'], ['Library', '#library']]],
       ['More', [['Saved news', 'saved'], ['العربية', '/']]]
     ]
   } : {
     menu: 'القائمة', close: 'إغلاق القائمة', search: 'ابحث في الأخبار واللقاءات', go: 'بحث',
     groups: [
-      ['الأخبار', [['آخر الأخبار', '#latest'], ['فلسطين', '#palestine'], ['الأردن', '#jordan'], ['المنطقة', '#region'], ['الأكثر تداولاً', '#popular'], ['فيديو الأخبار', '#video']]],
+      ['الأخبار', [['خريطة الأحداث', '/map/'], ['آخر الأخبار', '#latest'], ['فلسطين', '#palestine'], ['الأردن', '#jordan'], ['المنطقة', '#region'], ['الأكثر تداولاً', '#popular'], ['فيديو الأخبار', '#video']]],
       ['مصطفى شومان', [['بث مباشر', '#live'], ['أحدث الفيديوهات', '#mustafa'], ['اللقاءات', '#interviews'], ['التحليلات', '#analysis'], ['المكتبة', '#books']]],
       ['المزيد', [['الأرشيف والخريطة', '#news-desk'], ['الأخبار المحفوظة', 'saved'], ['عن شومان لايف', '#about'], ['English', '/en/']]]
     ]
