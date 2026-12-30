@@ -299,6 +299,21 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
+  "2026-12-30-1rbrvj5-13nf3rt-376": {
+    "sourceHash": "61c1510a308b0af9e3a10dc78ce9b392747d9e8d6d99a83ad5e29960d2ac0a4f",
+    "english": "Saudi-led coalition accused of using US-made bomb in attack on Yemen's Taiz\n\nImages and video published by local media showed remnants of a U.S.-made Paveway II bomb at the site where a missile fell in the city of Taiz, Yemen, after media reports had attributed the attack to a ballistic missile launched by the Houthis.",
+    "by": "n8n"
+  },
+  "2026-12-30-147xaxg-sw18om-41": {
+    "sourceHash": "45b6e8577c4293faee35a1a1ab91950b293eb02a219dfafdef89f3352c731a85",
+    "english": "Iranian army says ship targeted in Strait of Hormuz\n\nThe Iranian army reported that a ship was targeted inside the Strait of Hormuz, without providing further details about the vessel's identity or the nature of the targeting.",
+    "by": "n8n"
+  },
+  "2026-12-30-1fwg979-1qkhngh-59": {
+    "sourceHash": "c05e62dcbf2296f2ce79be02f9fcb6441608ef6f046b5b4b6f047d0e0dc74b9a",
+    "english": "Video shows gunfire aimed at Israeli forces\n\nCirculating footage shows the initial moments of a gunfire incident that targeted Israeli forces.",
+    "by": "n8n"
+  },
   "2026-12-30-opleg8-1h5m372-300": {
     "sourceHash": "9182c9c4aec5307cd6925aeca8254822b9a624764fcfac3448d88fcc10daa0ad",
     "english": "Two Palestinians were martyred and 11 others wounded in the Gaza Strip over the past 24 hours\n\nThe Ministry of Health in the Gaza Strip announced that the death toll since the ceasefire on October 11, 2025 has risen to 1,853 martyrs and 6,676 injured, in addition to 862 recovered bodies, while the cumulative toll since the beginning of the aggression on the Strip reached 75,004 martyrs and 176,828 injured.",
@@ -354,6 +369,31 @@
     "english": "Pope Francis calls for respect of Cuba's sovereignty and prioritising its people's welfare\n\nThe pope issued a statement expressing his support for Cuba, emphasizing the need to respect its national sovereignty in the wake of US strikes, and stressing that the welfare of the Cuban people must be at the heart of every consideration and guide every decision.",
     "by": "n8n"
   },
+  "w12212": {
+    "sourceHash": "75797fa80910a6530774bbb73054b1d65c3b4a87efdc99c5a2320ac4472365dc",
+    "english": "Jordanian speaker reaffirms country's support for Kuwait's security and stability",
+    "by": "n8n"
+  },
+  "w12204": {
+    "sourceHash": "6622f408bea127068622209463bb2ba820730e70f565ba38c0298bb539466533",
+    "english": "18‑metre 'Hanazla' balloon erected over Istanbul ahead of Gaza solidarity march",
+    "by": "n8n"
+  },
+  "w12205": {
+    "sourceHash": "5f902bae6eb6b932dab6d12392c0f066dead9182b19690c3bd85946404ce7894",
+    "english": "41 children missing in Israeli‑controlled areas of Gaza\n\nA journalistic investigation reported that families of the missing children are forcibly continuing searches for any information that could reveal the fate of their sons in areas under Israeli army control inside the Gaza Strip.",
+    "by": "n8n"
+  },
+  "w12206": {
+    "sourceHash": "270cc48145759434900b7fa8cf380776eee6416cb70990579d7d44db7c432964",
+    "english": "Gaza cancer centre director warns patients' condition deteriorating due to drug shortage and evacuation halt\n\nThe centre director said that loss of time poses the greatest danger to patients' lives, emphasizing that cancer does not wait for border crossings to reopen for treatment.",
+    "by": "n8n"
+  },
+  "w12208": {
+    "sourceHash": "57a9948824fa36ab346f1302e3d6910880f37f9fa1df1afce768fa7bf3fccd10",
+    "english": "Israeli forces chase Palestinian child in Al‑Arroub camp north of Hebron\n\nField reports said Israeli forces pursued a Palestinian child inside Al‑Arroub camp north of the city of Hebron, amid a climate of intimidation.",
+    "by": "n8n"
+  },
   "2026-12-30-w8hxky-j7brxi-81": {
     "sourceHash": "d9d4f76be4671f87ab8f9010b3fe5c2c83e5cb49b4c07ad0955c018bd112aee8",
     "english": "Clashes erupt between resistors and Israeli army forces in the village of Abedin in western Daraa countryside, Syria\n\nReports say Israeli army vehicles entered the village, coinciding with violent clashes with local armed fighters.",
@@ -382,11 +422,6 @@
   "w12213": {
     "sourceHash": "e1a939e561f8726137f653e61dea236fc0952933380c3cb296c2e0f7f6253a21",
     "english": "Iraqi coordination framework denies discussing a message from the Najaf religious authority",
-    "by": "n8n"
-  },
-  "w12214": {
-    "sourceHash": "84705a5a3143cc2e1e09dfbbb024f7417ff879f3dafdbc74875abd9d0fa9adc6",
-    "english": "Israeli military vehicles enter Abedin village in Syria's Daraa countryside\n\nField reports said a military force was attacked in the village located in western Daraa countryside, amid reports of Israeli military vehicle movements in the area.",
     "by": "n8n"
   },
   "2026-12-30-1c94k3u-13b1in0-153": {
@@ -952,56 +987,6 @@
   "w12008": {
     "sourceHash": "9de7ff465b1939abd1c4608b0b664f10a461f412df95fe8d3a9cfa0d1fa9b652",
     "english": "Israeli Prime Minister Gadi Eisenkot backtracks on his decision to dismiss the heads of Shin Bet and Mossad\n\nPolitical sources in Tel Aviv confirmed that Eisenkot announced his confidence in General Security Service (Shin Bet) chief David Zini and Foreign Intelligence (Mossad) chief Roman Goffman, contrary to previous pledges to dismiss them. This reversal sparked shock among ministers in the Israeli government, amid fears that the motive was to avoid escalating demonstrations led by opposition leader Benjamin Netanyahu, while the ministers of national security and justice expressed surprise at the decision, especially in light of their recent disagreements with Zini over the characterization of attacks by Netanyahu supporters on Arabs and the police.",
-    "by": "n8n"
-  },
-  "w12010": {
-    "sourceHash": "04c661e18cb48052e88656be91ab703754a3a67088b6609c656b19524c3e1ce7",
-    "english": "Eisenkot stays in a Jerusalem hotel after Netanyahu refuses to vacate the government headquarters\n\nReports stated that Israeli Prime Minister Gadi Eisenkot is currently staying at a hotel in Jerusalem after his predecessor Benjamin Netanyahu refused to vacate the official residence. Media outlets mentioned that Netanyahu refused to comply with the deadline set to leave the apartment under the pretext that his private home is undergoing renovations and security preparations requested by the Shin Bet, at a time when reports quoting people close to Eisenkot conveyed his determination to move into the official residence as soon as possible.",
-    "by": "n8n"
-  },
-  "2026-12-30-2m5ksq-14mbyvw-309": {
-    "sourceHash": "1da0add90ea14a93b69e8a9da3956f45527f77bcdc5f64fed682ff621003d59b",
-    "english": "Houthi military spokesperson announces carrying out four military operations deep inside Saudi Arabia\n\nThe spokesperson reported that the operations targeted power station number (8) in Riyadh, Jeddah port, Jizan economic port and an oil vessel in it, and Abha International airport, claiming direct hits in response to Saudi bombardment.",
-    "by": "n8n"
-  },
-  "w12006": {
-    "sourceHash": "9c72516be6f480edf67dfa347f3c83b01cb4d8dccc377915a1e73ad998a15142",
-    "english": "Five elements were martyred and others were injured in raids launched by the Israeli army on various areas in the Gaza Strip.\n\nLocal sources reported that the shelling targeted homes and the vicinity of shelter centers, leading to martyrs and wounded, and the destruction of a number of buildings.",
-    "by": "n8n"
-  },
-  "2026-12-30-7phiae-ofp420-73": {
-    "sourceHash": "2cb3d3eabcc6d90129961f18c38a0591e7d5e53b250d1efb0caa4b372b204019",
-    "english": "US army publishes photo of soldier claimed to have been killed in a car accident in Jordan\n\nThe US army published a photo of the soldier claimed to have been killed as a result of a car accident in Jordan, without providing further official details regarding the circumstances of the incident.",
-    "by": "n8n"
-  },
-  "w11992": {
-    "sourceHash": "7aed49e0362c5f26fa17d1573b56c48ac9a926f432cefa6586788d91fc59aed8",
-    "english": "Disruption in air traffic over the Saudi capital, Riyadh.\n\nReports indicated that there was a disruption in the airspace over Riyadh in Saudi Arabia, following the launch of missiles or drones from Yemen.",
-    "by": "n8n"
-  },
-  "w11988": {
-    "sourceHash": "785612f253537e47f355d3dd081b4c2c99ad660713fddeebbc3e0241337b2f90",
-    "english": "The Knesset approves the appointment of former National Security Minister Itamar Ben-Gvir as head of a parliamentary committee.\nThe Israeli Knesset approved the appointment of former National Security Minister Itamar Ben-Gvir as head of the Committee on the Rights of the Child after his move to the opposition ranks, despite his extensive record of calls to target children in the Gaza Strip and violations and starvation against hundreds of Palestinian minors in prisons during his tenure overseeing the prison service.",
-    "by": "n8n"
-  },
-  "2026-12-30-1pzjenc-10pcl5k-45": {
-    "sourceHash": "1279bedecb0ef2bfa9ee20f1b175241e7c6a0d8f0edca4c55fda9d52cf7509f5",
-    "english": "Missiles target Najran area in southern Saudi Arabia",
-    "by": "n8n"
-  },
-  "w11995": {
-    "sourceHash": "21a9f4bd1cc24462906bea92a7d916f511c058ba7d8f95fec8dea795a7fc884b",
-    "english": "Iran's Tasnim news agency claims the assassination of an Iranian scientist in a car bombing and accuses Israel of standing behind it.",
-    "by": "n8n"
-  },
-  "w11980": {
-    "sourceHash": "27f1129802b99dd9d613bd5121af558f33b66e7aca159189b11f873e9f528c69",
-    "english": "Ethiopia rejected the Arab League resolution on Sudan, denying any attacks on its territory.\n\nThe Ethiopian Ministry of Foreign Affairs announced its rejection of the resolution adopted by the Arab League Council regarding the Ethiopian attacks on Sudan, affirming that its country has not launched any attacks on Sudanese territory.",
-    "by": "n8n"
-  },
-  "w11971": {
-    "sourceHash": "bb60c71891ad583b960a1bfa7ec315e81bc98f497b473aff8ef1adf184e60573",
-    "english": "The Ministry of Education approves the cancellation of the current version of the Bologna Process in Iraqi universities and colleges starting from the 2026-2027 academic year.",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
