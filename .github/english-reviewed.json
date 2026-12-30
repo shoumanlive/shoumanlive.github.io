@@ -299,6 +299,11 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
+  "2026-12-30-lt6map-rtyy29-135": {
+    "sourceHash": "a1182dd3d8345fe84ac1f30725a16b6df8cb8bc74b1c69b2553c28d994da5926",
+    "english": "6 people injured in a gas pipeline explosion in the Ain Shams area of the Egyptian capital, Cairo\n\n- Initial reports indicated that the explosion occurred in the Ain Shams area, resulting in 6 injuries as an initial toll.",
+    "by": "n8n"
+  },
   "2026-12-30-cgt8h2-mk4wx0-78": {
     "sourceHash": "f9a34c541eeb1ecf76e877ac681763f8c3b3b10842e7a41092e74487f071f83f",
     "english": "Aircraft landing operations are disrupted at King Abdulaziz International Airport in Saudi Arabia\n\nReports indicated that a large number of aircraft were unable to land at Jeddah International Airport as a result of Yemeni attacks.",
@@ -309,9 +314,39 @@
     "english": "A settler attacks a Palestinian bus driver with stones in the occupied city of Jerusalem",
     "by": "n8n"
   },
+  "w11714": {
+    "sourceHash": "2b31b08e9eb250ad12038892d8dd3314140dd7a9d8c4a69db192fa32d470691c",
+    "english": "US bond yields fall and oil prices drop following a tentative agreement to end the conflict with Iran\n\nAsharq Al-Awsat newspaper reported that the 10-year US Treasury bond yields recorded their lowest level since last May, following US President Donald Trump's announcement of reaching a tentative agreement with Iran to end the conflict and reopen the Strait of Hormuz next Friday, noting that orders have been issued to end the US blockade on Iranian ports. In energy markets, West Texas Intermediate crude fell by more than 5 percent, while Iranian Deputy Foreign Minister Kazem Gharibabadi stated that wider negotiations will resume during the 60-day ceasefire period.",
+    "by": "n8n"
+  },
+  "w11723": {
+    "sourceHash": "132ecd107f7f9ef335e67fc23d4a5c112a2d8cd34d516067f37683d7d03168f4",
+    "english": "Head of the Iraqi parliament's security and defense committee expresses concern over suspicious security appointments\n\n- The head of the parliamentary Security and Defense Committee in Iraq expressed deep concern over any assignment of key security positions to individuals suspected of links to the \"ISIL\" group or those covered by accountability, justice, and Baath de-ification procedures, calling on the competent authorities to conduct strict vetting and adhere to the constitution and the law.",
+    "by": "n8n"
+  },
   "2026-12-30-oiei92-1quuea0-160": {
     "sourceHash": "116902acb290d8e7474d767df0cf18bc2a8717e9f4bb4fe89c4e445aac082e23",
     "english": "British Foreign Secretary expresses concern over Rapid Support Forces attack on Sudan's Gedaref state launched from Ethiopia\n\nThe minister stressed that the attack comes despite Ethiopian Prime Minister Abiy Ahmed's pledge not to attack Sudan from Ethiopian territory, calling for an end to external support for all warring parties in Sudan.",
+    "by": "n8n"
+  },
+  "w11721": {
+    "sourceHash": "394478093f71e28ffd65603457fbe150fb94b3c08b286e744ad13702a8ad4d7b",
+    "english": "British maritime agency announces the seizure of a fishing vessel off the coast of Durdora, Somalia\n\n- The United Kingdom Maritime Trade Operations reported that eight armed individuals seized a sailing fishing vessel off the coast of Durdora in Somalia.",
+    "by": "n8n"
+  },
+  "w11722": {
+    "sourceHash": "ba0169ff50c9e20f19b2159300b754202f97be0c7d9f87502d5f4758ada2903b",
+    "english": "The Israeli prime minister denies holding any talks regarding security arrangements on the Syrian border\n\n- The Israeli prime minister affirmed that his government has not conducted and is not currently conducting any negotiations concerning the establishment of security arrangements on the border with Syria.",
+    "by": "n8n"
+  },
+  "w11716": {
+    "sourceHash": "9460574b0aad9ff6232fdb6a151393bae534c102084b54fc3a9b72ace3d4d180",
+    "english": "Setting up mourning tents and service processions: Ongoing preparations in the Iraqi capital, Baghdad, to commemorate Airport Night.",
+    "by": "n8n"
+  },
+  "w11712": {
+    "sourceHash": "c73876cf3cd4e8c52ba841b325711bc35b1a3ad26a1beac824b6518caa79381a",
+    "english": "Military criminal court in Syria issues a prison sentence against a policeman who caused the death of a young man in Latakia\n\n- The Military Criminal Court in Aleppo issued a sentence on Wednesday of one year, 6 months, and 20 days in prison against policeman Ahmed Mustafa Jawad, after finding him guilty of causing the death of the young man Mohammed Hossam al-Din Ghomayra at the Haffa police station in the Latakia countryside, following the dropping of personal rights. The court ordered the dismissal of the convict from service and his civil disenfranchisement, with the period of his detention counted from August 12, 2026, in a ruling issued in his presence and subject to appeal. A ministerial committee had previously confirmed that the policeman was proven to have slapped the victim on the neck during his summons, while his family indicated that he suffered from hemophilia.",
     "by": "n8n"
   },
   "2026-12-30-yupw6w-vyqyya-106": {
@@ -992,31 +1027,6 @@
   "2026-12-30-ypqrge-mpo768-316": {
     "sourceHash": "98fc3752c4b7cfb47f49da6610011fed0faadf224b2faac1023c5018d97c58bd",
     "english": "Israeli government faces financial challenges amid plans to increase military spending\n\nLe Monde reported that the new government in Israel plans to increase military spending after three years of war, amid financial pressures stemming from obligations to coalition partners. The newspaper noted that the approval of the general budget, on which the government's survival depends, is encountering severe difficulties.",
-    "by": "n8n"
-  },
-  "w11481": {
-    "sourceHash": "a33ea1a796dd8a589731ef98003abe600779fd0f31389e849632a1c98560a0c5",
-    "english": "US UN envoy Mike Waller accuses Cuba of developing offensive military capabilities\n\nThe US envoy displayed photos of missiles and naval drones, claiming that some were captured inside a building destroyed by US strikes in Cuba, and asserting that Havana produces this equipment on a large scale.",
-    "by": "n8n"
-  },
-  "w11479": {
-    "sourceHash": "55154884014284e9301007dc257d51b148ee794fe85c176e1c43de61bd814334",
-    "english": "Panama's president corrects Donald Trump's claim about the Panama Canal\n\nPanama's President Jose Raul Molina corrected a statement made by US President Donald Trump, who claimed that the United States sold the Panama Canal for only one dollar.",
-    "by": "n8n"
-  },
-  "w11477": {
-    "sourceHash": "a06f2dbf51cb8c4a17e813aa405d38a0082ecc8c5722b5d3cb06238883d23fae",
-    "english": "Donald Trump says his administration can secure US cities within weeks\n\nIn press statements, US President Donald Trump said his administration is addressing security concerns related to military activities in the Caribbean region, confirming that they are working to make nations and cities safer.",
-    "by": "n8n"
-  },
-  "w11473": {
-    "sourceHash": "da55e5843cb2f18c2a467945d231d36a7aaddd496437755541bd3da6aa85d35b",
-    "english": "Dr. Ahmed Lashine, professor of Iranian studies: Trump seeks to impose global economic dominance and control energy hubs",
-    "by": "n8n"
-  },
-  "2026-12-30-zujouv-lhzll1-143": {
-    "sourceHash": "00f608b8e3e216f6e8ff3b89411297408622aa0717564fabfc3942199b09aabe",
-    "english": "Palestinian displaced person's tent collapses in Gaza due to low pressure system\n\nReports said a displaced person in the Gaza Strip complained that his tent collapsed as a result of the weather conditions and the low pressure system hitting the area.",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
