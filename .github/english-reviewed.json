@@ -299,9 +299,44 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
+  "2026-12-30-opleg8-1h5m372-300": {
+    "sourceHash": "9182c9c4aec5307cd6925aeca8254822b9a624764fcfac3448d88fcc10daa0ad",
+    "english": "Two Palestinians were martyred and 11 others wounded in the Gaza Strip over the past 24 hours\n\nThe Ministry of Health in the Gaza Strip announced that the death toll since the ceasefire on October 11, 2025 has risen to 1,853 martyrs and 6,676 injured, in addition to 862 recovered bodies, while the cumulative toll since the beginning of the aggression on the Strip reached 75,004 martyrs and 176,828 injured.",
+    "by": "n8n"
+  },
   "2026-12-30-f4ekkm-1e04xy2-81": {
     "sourceHash": "230d18bc8d197a5ebc92ec25754912cc7c086a1f633bae9bd71fba60cc89fc18",
     "english": "Israeli army announces launching an airstrike on a bus in the northern Lebanese city of Tripoli\n\nThe Israeli army announced that the strike targeted a bus it claimed was transporting combat equipment for Hezbollah.",
+    "by": "n8n"
+  },
+  "w11955": {
+    "sourceHash": "a1c253aae0651af0790cf3659d87314df1e1513e5a1e2f1754c41a59ef6cd7f9",
+    "english": "Ethiopia denies military intervention in Sudan and affirms it is not a party to the conflict\n\nThe Ethiopian government rejected the Arab League Council resolution issued on December 29, denied the accusations leveled against it of launching attacks on Sudan, and described them as baseless, misleading, and politically motivated.",
+    "by": "n8n"
+  },
+  "w11950": {
+    "sourceHash": "f18455e26896c91fcaeccfdbf500aa73e7267779a9c7f7a8892dd99a11f0fc93",
+    "english": "Sources claim the targeted car was carrying weapons intended for Hezbollah",
+    "by": "n8n"
+  },
+  "w11947": {
+    "sourceHash": "22f8afb7efc5cbf1e9e08047d90bd2e71604f854cd3e77c18a257b88cdc8665a",
+    "english": "The Palestine Liberation Organization demands accelerating the implementation of the second phase of US President Donald Trump's plan regarding Gaza\n\nDuring a meeting held in Ramallah, the Executive Committee of the Palestine Liberation Organization demanded the acceleration of the implementation of the US plan to ensure a ceasefire and the complete withdrawal of the Israeli army from the Gaza Strip, reiterating its categorical rejection of the displacement of Palestinians.",
+    "by": "n8n"
+  },
+  "2026-12-30-125omv5-z1vwr3-119": {
+    "sourceHash": "ed78e77d91c52126287dacf52e4ac838dc64f50466203f067917e8c4d2711adf",
+    "english": "The Houthi forces announced the execution of military operations deep inside Saudi Arabia\n\nThe military spokesperson for the Houthi group reported that the operations targeted locations deep inside Saudi Arabia at exactly 6:40 this evening.",
+    "by": "n8n"
+  },
+  "2026-12-30-1xvn75c-r9waw2-185": {
+    "sourceHash": "c6ec2a988a01dab502a3aad2593ff977af737fa0d9195f5373e1a98e3c4ac2f8",
+    "english": "An Israeli airstrike targets the Tripoli area in northern Lebanon\n\nSecurity reports stated that Israeli warplanes launched a strike targeting the Tripoli area in northern Lebanon, in an unusual event for the region. For its part, a security source in the Israeli army claimed that the attack targeted combat means in Lebanon.",
+    "by": "n8n"
+  },
+  "2026-12-30-1iny1fv-zzkj57-50": {
+    "sourceHash": "d0605e66528bb0949d662cdebbd218aac11a92bca52a33c2d3c3f6a7142e05ae",
+    "english": "Sirens sound inside the US embassy in the Iraqi capital, Baghdad",
     "by": "n8n"
   },
   "2026-12-30-2jwnm4-1dfb7es-281": {
@@ -972,26 +1007,6 @@
   "w11722": {
     "sourceHash": "ba0169ff50c9e20f19b2159300b754202f97be0c7d9f87502d5f4758ada2903b",
     "english": "The Israeli prime minister denies holding any talks regarding security arrangements on the Syrian border\n\n- The Israeli prime minister affirmed that his government has not conducted and is not currently conducting any negotiations concerning the establishment of security arrangements on the border with Syria.",
-    "by": "n8n"
-  },
-  "w11716": {
-    "sourceHash": "9460574b0aad9ff6232fdb6a151393bae534c102084b54fc3a9b72ace3d4d180",
-    "english": "Setting up mourning tents and service processions: Ongoing preparations in the Iraqi capital, Baghdad, to commemorate Airport Night.",
-    "by": "n8n"
-  },
-  "w11712": {
-    "sourceHash": "c73876cf3cd4e8c52ba841b325711bc35b1a3ad26a1beac824b6518caa79381a",
-    "english": "Military criminal court in Syria issues a prison sentence against a policeman who caused the death of a young man in Latakia\n\n- The Military Criminal Court in Aleppo issued a sentence on Wednesday of one year, 6 months, and 20 days in prison against policeman Ahmed Mustafa Jawad, after finding him guilty of causing the death of the young man Mohammed Hossam al-Din Ghomayra at the Haffa police station in the Latakia countryside, following the dropping of personal rights. The court ordered the dismissal of the convict from service and his civil disenfranchisement, with the period of his detention counted from August 12, 2026, in a ruling issued in his presence and subject to appeal. A ministerial committee had previously confirmed that the policeman was proven to have slapped the victim on the neck during his summons, while his family indicated that he suffered from hemophilia.",
-    "by": "n8n"
-  },
-  "2026-12-30-yupw6w-vyqyya-106": {
-    "sourceHash": "1352d780a9757f6db13793004e40bccc5422858fd5fb1c5819a3cde91f4374a5",
-    "english": "Hezbollah supporters block a number of roads in the Lebanese capital Beirut\n\nField reports stated that Hezbollah supporters began cutting off roads in Beirut in protest against the decisions of the Lebanese authorities.",
-    "by": "n8n"
-  },
-  "w11702": {
-    "sourceHash": "06e23d5fe29eb46c0d93a6d8d96769026d42371b79dd3ba30b7bf34dda43cd3c",
-    "english": "Salah al-Din Governor during the central festival for the martyrdom of the victory leaders: In loyalty to their national positions and sacrifices and renewal of the pledge to preserve the legacy of the martyrs",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
