@@ -299,6 +299,11 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
+  "2026-12-30-170o6t7-1b2hqmd-487": {
+    "sourceHash": "b1f65066661e3b23a5083ae3b672dda89a94137855ba6b0e58b217b87d0229e2",
+    "english": "Pope Francis calls for respect of Cuba's sovereignty and prioritising its people's welfare\n\nThe pope issued a statement expressing his support for Cuba, emphasizing the need to respect its national sovereignty in the wake of US strikes, and stressing that the welfare of the Cuban people must be at the heart of every consideration and guide every decision.",
+    "by": "n8n"
+  },
   "2026-12-30-w8hxky-j7brxi-81": {
     "sourceHash": "d9d4f76be4671f87ab8f9010b3fe5c2c83e5cb49b4c07ad0955c018bd112aee8",
     "english": "Clashes erupt between resistors and Israeli army forces in the village of Abedin in western Daraa countryside, Syria\n\nReports say Israeli army vehicles entered the village, coinciding with violent clashes with local armed fighters.",
@@ -317,6 +322,21 @@
   "2026-12-30-3aectl-1btmj0r-239": {
     "sourceHash": "dfac0b38cf9d660955f0d17d152da402280a04a8c2637ae93ab0a314507cd81b",
     "english": "Israeli army forces penetrate the village of Abedin in western Daraa countryside, southern Syria\n\nIsraeli soldiers said they came under fire while on patrol near Abedin, while media reports say Israeli army forces entered the village and raided homes in the area. The Israeli army called in reinforcements and combat helicopters, with no casualties reported so far.",
+    "by": "n8n"
+  },
+  "w12213": {
+    "sourceHash": "e1a939e561f8726137f653e61dea236fc0952933380c3cb296c2e0f7f6253a21",
+    "english": "Iraqi coordination framework denies discussing a message from the Najaf religious authority",
+    "by": "n8n"
+  },
+  "w12214": {
+    "sourceHash": "84705a5a3143cc2e1e09dfbbb024f7417ff879f3dafdbc74875abd9d0fa9adc6",
+    "english": "Israeli military vehicles enter Abedin village in Syria's Daraa countryside\n\nField reports said a military force was attacked in the village located in western Daraa countryside, amid reports of Israeli military vehicle movements in the area.",
+    "by": "n8n"
+  },
+  "2026-12-30-1c94k3u-13b1in0-153": {
+    "sourceHash": "d13c8eacf279f5e72b0e4623da49c904df6cf7967a63f1f898a1fc67b5d97f30",
+    "english": "Israeli army warns Gaza‑border settlers of hearing explosions\n\nThe Israeli army claimed the explosions are part of operations to destroy infrastructure inside the Gaza Strip in the coming hours.",
     "by": "n8n"
   },
   "2026-12-30-udt47k-8cy8h6-47": {
@@ -977,51 +997,6 @@
   "w11950": {
     "sourceHash": "f18455e26896c91fcaeccfdbf500aa73e7267779a9c7f7a8892dd99a11f0fc93",
     "english": "Sources claim the targeted car was carrying weapons intended for Hezbollah",
-    "by": "n8n"
-  },
-  "w11947": {
-    "sourceHash": "22f8afb7efc5cbf1e9e08047d90bd2e71604f854cd3e77c18a257b88cdc8665a",
-    "english": "The Palestine Liberation Organization demands accelerating the implementation of the second phase of US President Donald Trump's plan regarding Gaza\n\nDuring a meeting held in Ramallah, the Executive Committee of the Palestine Liberation Organization demanded the acceleration of the implementation of the US plan to ensure a ceasefire and the complete withdrawal of the Israeli army from the Gaza Strip, reiterating its categorical rejection of the displacement of Palestinians.",
-    "by": "n8n"
-  },
-  "2026-12-30-125omv5-z1vwr3-119": {
-    "sourceHash": "ed78e77d91c52126287dacf52e4ac838dc64f50466203f067917e8c4d2711adf",
-    "english": "The Houthi forces announced the execution of military operations deep inside Saudi Arabia\n\nThe military spokesperson for the Houthi group reported that the operations targeted locations deep inside Saudi Arabia at exactly 6:40 this evening.",
-    "by": "n8n"
-  },
-  "2026-12-30-1xvn75c-r9waw2-185": {
-    "sourceHash": "c6ec2a988a01dab502a3aad2593ff977af737fa0d9195f5373e1a98e3c4ac2f8",
-    "english": "An Israeli airstrike targets the Tripoli area in northern Lebanon\n\nSecurity reports stated that Israeli warplanes launched a strike targeting the Tripoli area in northern Lebanon, in an unusual event for the region. For its part, a security source in the Israeli army claimed that the attack targeted combat means in Lebanon.",
-    "by": "n8n"
-  },
-  "2026-12-30-1iny1fv-zzkj57-50": {
-    "sourceHash": "d0605e66528bb0949d662cdebbd218aac11a92bca52a33c2d3c3f6a7142e05ae",
-    "english": "Sirens sound inside the US embassy in the Iraqi capital, Baghdad",
-    "by": "n8n"
-  },
-  "w11935": {
-    "sourceHash": "295452c13c8ca74739c70867d95b27114eadccce16799206a922996b755fdf0a",
-    "english": "Gaza Health Ministry announces an increase in the toll of Palestinian martyrs and wounded as a result of Israeli aggression\n\nThe Gaza Health Ministry announced the martyrdom of 1,853 Palestinians and the wounding of 6,676 others by Israeli army fire since the ceasefire agreement on October 11, 2025. The ministry also noted that the death toll since the start of the war in October 2023 has reached 75,004 martyrs, in addition to 176,828 wounded.",
-    "by": "n8n"
-  },
-  "w11932": {
-    "sourceHash": "0148f4432bfee65ee8accb7d18ecbb8601189e5cde075db26811b1a59e80008f",
-    "english": "Russian Foreign Ministry: Europe is not yet ready for dialogue with Russia regarding Ukraine\n\nRussian Deputy Foreign Minister Alexander Grushko said that Russia is open to a dialogue based on mutual respect with Europe regarding Ukraine, pointing out that the European side is not ready to dialogue on this matter.",
-    "by": "n8n"
-  },
-  "w11894": {
-    "sourceHash": "26efda53a4d8591a0a4f624de9a8edd2e531899c0cd87dfe2f0610924c86a6b6",
-    "english": "Funeral procession held for Al-Quds Brigades commander Ahmed Muhanna in the Gaza Strip\n\nPalestinian crowds held the funeral procession for Al-Quds Brigades commander Ahmed Muhanna, after the funeral procession set off from the Al-Shifa Medical Complex in the Gaza Strip.",
-    "by": "n8n"
-  },
-  "2026-12-30-2jwnm4-1dfb7es-281": {
-    "sourceHash": "fc4f475b070f2c4a53bbb03c03cf779cabff59a83f54b5380c9b7453c16e042f",
-    "english": "Military spokesman for the Houthi group denies targeting the city of Taiz with a ballistic missile\n\nMilitary spokesman for the Houthi group Brigadier General Yahya Saree denied what he described as enemy claims regarding the targeting of the Yemeni city of Taiz with a ballistic missile, stressing that the forces did not fire any missile toward the city. He added that the forces did not target the city during previous stages, emphasizing keenness on the safety of civilians.",
-    "by": "n8n"
-  },
-  "2026-12-30-yqrdui-bn7w8q-263": {
-    "sourceHash": "c01d909dadd1c14d6cb05b42be34df0f061566e7f86fc96b4579816aeb94ee79",
-    "english": "A bus is targeted in the northern Lebanese city of Tripoli\n\nReports stated that an Israeli drone launched between two and four missiles toward a bus traveling on the Beddawi highway toward the port of Tripoli, and sources indicated that the bus carries Syrian license plates.",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
