@@ -299,9 +299,24 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
+  "w12006": {
+    "sourceHash": "9c72516be6f480edf67dfa347f3c83b01cb4d8dccc377915a1e73ad998a15142",
+    "english": "Five elements were martyred and others were injured in raids launched by the Israeli army on various areas in the Gaza Strip.\n\nLocal sources reported that the shelling targeted homes and the vicinity of shelter centers, leading to martyrs and wounded, and the destruction of a number of buildings.",
+    "by": "n8n"
+  },
   "2026-12-30-7phiae-ofp420-73": {
     "sourceHash": "2cb3d3eabcc6d90129961f18c38a0591e7d5e53b250d1efb0caa4b372b204019",
     "english": "US army publishes photo of soldier claimed to have been killed in a car accident in Jordan\n\nThe US army published a photo of the soldier claimed to have been killed as a result of a car accident in Jordan, without providing further official details regarding the circumstances of the incident.",
+    "by": "n8n"
+  },
+  "w11992": {
+    "sourceHash": "7aed49e0362c5f26fa17d1573b56c48ac9a926f432cefa6586788d91fc59aed8",
+    "english": "Disruption in air traffic over the Saudi capital, Riyadh.\n\nReports indicated that there was a disruption in the airspace over Riyadh in Saudi Arabia, following the launch of missiles or drones from Yemen.",
+    "by": "n8n"
+  },
+  "w11988": {
+    "sourceHash": "785612f253537e47f355d3dd081b4c2c99ad660713fddeebbc3e0241337b2f90",
+    "english": "The Knesset approves the appointment of former National Security Minister Itamar Ben-Gvir as head of a parliamentary committee.\nThe Israeli Knesset approved the appointment of former National Security Minister Itamar Ben-Gvir as head of the Committee on the Rights of the Child after his move to the opposition ranks, despite his extensive record of calls to target children in the Gaza Strip and violations and starvation against hundreds of Palestinian minors in prisons during his tenure overseeing the prison service.",
     "by": "n8n"
   },
   "2026-12-30-1pzjenc-10pcl5k-45": {
@@ -309,9 +324,34 @@
     "english": "Missiles target Najran area in southern Saudi Arabia",
     "by": "n8n"
   },
+  "w11995": {
+    "sourceHash": "21a9f4bd1cc24462906bea92a7d916f511c058ba7d8f95fec8dea795a7fc884b",
+    "english": "Iran's Tasnim news agency claims the assassination of an Iranian scientist in a car bombing and accuses Israel of standing behind it.",
+    "by": "n8n"
+  },
+  "w11980": {
+    "sourceHash": "27f1129802b99dd9d613bd5121af558f33b66e7aca159189b11f873e9f528c69",
+    "english": "Ethiopia rejected the Arab League resolution on Sudan, denying any attacks on its territory.\n\nThe Ethiopian Ministry of Foreign Affairs announced its rejection of the resolution adopted by the Arab League Council regarding the Ethiopian attacks on Sudan, affirming that its country has not launched any attacks on Sudanese territory.",
+    "by": "n8n"
+  },
+  "w11971": {
+    "sourceHash": "bb60c71891ad583b960a1bfa7ec315e81bc98f497b473aff8ef1adf184e60573",
+    "english": "The Ministry of Education approves the cancellation of the current version of the Bologna Process in Iraqi universities and colleges starting from the 2026-2027 academic year.",
+    "by": "n8n"
+  },
   "2026-12-30-tjp3pe-1ig6akg-2038": {
     "sourceHash": "36079f982acd8c4f234557bd3ab39457a043caed964fe92a0576ebbe9e110fa7",
     "english": "Suspicion grows regarding a drone facility in Beirut's southern suburb following a security cordon imposed by Hezbollah\n-A judicial source told Asharq Al-Awsat newspaper that the security cordon imposed by Hezbollah around the site of the three explosions in Madi neighborhood in Beirut's southern suburb at dawn on Monday reinforces suspicions about the existence of a drone manufacturing facility, pointing out that military and security authorities have not informed the judiciary of executing the judicial warrant to inspect the place due to secrecy and preventing media outlets from filming. While the Lebanese army announced that the explosions resulted from a fire in one of the buildings, local and French reports indicated that Hezbollah suspects sabotage behind which stands Israel, targeting a building housing an adjoining shoe factory and drone workshop.",
+    "by": "n8n"
+  },
+  "w11972": {
+    "sourceHash": "3c2ef0fe66d51007b5cfba0e9808888f24478338c56e8f5d844ec01bbd36a9ea",
+    "english": "Palestinians protest in the West Bank against the Israeli authorities' closure of the main entrance to the town of Azzun.\n\nPalestinians organized protests in the town of Azzun in the Qalqilya Governorate in the West Bank in protest against the continued closure of its main entrance for more than three years, which has exacerbated the suffering of about 13,000 residents, led to the closure of 135 commercial establishments, and created difficulties for 600 students in reaching their universities, in addition to depriving farmers of access to their lands.",
+    "by": "n8n"
+  },
+  "w11975": {
+    "sourceHash": "9a83684e019800c944eafc0506b677b7d8568dd1b15e9a5db5d2befd09e823ee",
+    "english": "Israeli army forces arrest at least 20 Palestinians in a raid campaign in the West Bank.\n\nLast night, the Israeli army forces launched a large-scale raid and arrest campaign in various areas of the West Bank, targeting at least 20 Palestinians, including a woman.",
     "by": "n8n"
   },
   "2026-12-30-1a7vqfx-mri0f-376": {
@@ -392,11 +432,6 @@
   "2026-12-30-2jwnm4-1dfb7es-281": {
     "sourceHash": "fc4f475b070f2c4a53bbb03c03cf779cabff59a83f54b5380c9b7453c16e042f",
     "english": "Military spokesman for the Houthi group denies targeting the city of Taiz with a ballistic missile\n\nMilitary spokesman for the Houthi group Brigadier General Yahya Saree denied what he described as enemy claims regarding the targeting of the Yemeni city of Taiz with a ballistic missile, stressing that the forces did not fire any missile toward the city. He added that the forces did not target the city during previous stages, emphasizing keenness on the safety of civilians.",
-    "by": "n8n"
-  },
-  "2026-12-30-1dz848c-v2icfo-72": {
-    "sourceHash": "63ff32a68c380deb2ac633fe60fbbacb0f3cca1cc8aeab25d5570a8e258bf300",
-    "english": "Two Palestinians martyred as a result of an Israeli drone targeting a passenger bus\n\nFootage showed signs of destruction at the site where an Israeli drone targeted a passenger bus.",
     "by": "n8n"
   },
   "2026-12-30-yqrdui-bn7w8q-263": {
