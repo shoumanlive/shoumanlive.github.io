@@ -299,6 +299,16 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
+  "2026-12-30-spfams-hiw8si-96": {
+    "sourceHash": "0c32879fc3547ef2a9a1fb3a6a1c9019ddf68578db480d93f22490aea7c26bc1",
+    "english": "Israeli army drone fires at displaced persons' tents near Al-Tawam roundabout northwest of Gaza City",
+    "by": "n8n"
+  },
+  "2026-12-30-achp7x-114t2ux-162": {
+    "sourceHash": "7ab24fcccd5094e9f94b58f0abc7a5ef99ce8a97cf1563094cd90bec01a9d56e",
+    "english": "A Palestinian is martyred and an elderly man injured by Israeli army gunfire in the Gaza Strip\n\nThis coincided with renewed airstrikes and artillery shelling launched by the Israeli army on various areas in the Gaza Strip.",
+    "by": "n8n"
+  },
   "w12116": {
     "sourceHash": "0e1ada06efafe47c3f69ac3db92eaab10f91e0845a566d3df6d73335ae5f0a5b",
     "english": "Ethiopian Foreign Ministry: Dozens of civilians killed and wounded in Sudanese shelling in Al-Matama\n\nThe Ethiopian Foreign Ministry announced on Sunday that dozens of civilians were killed and injured following shelling carried out by the Sudanese army on the border city of Al-Matama last Sunday.",
@@ -407,6 +417,26 @@
   "w12085": {
     "sourceHash": "94f5c5125dfb1f03d659e4f7914dbf252c50292c28a6ca19810160fa19cb1c0b",
     "english": "Libyan call for the inauguration of Saddam Haftar as head of state\nReports indicated that Presidential Council member in Libya Moussa Al-Kouni called for the inauguration of Saddam Khalifa Haftar as head of state with full powers, granting him the right to choose his deputy, in a move reports said exacerbates the state of political division existing in the country.",
+    "by": "n8n"
+  },
+  "w12086": {
+    "sourceHash": "39981c0762c68aac71737eaf521590cfcf48ed369d79e4669d28b227be59a391",
+    "english": "Trump says US Secretary of State holds very good talks with Cuban officials\n\nPresident Donald Trump said US Secretary of State Marco Rubio is holding intensive talks with Cuban officials following the US strikes that targeted a military facility in Havana, warning that his country's patience with Cuba is not unlimited.",
+    "by": "n8n"
+  },
+  "w12087": {
+    "sourceHash": "8ae4f3cede54f44efee76395d882499aaa17b5f08ad7419474411bd3c2c4fc7c",
+    "english": "Egyptian banks require local SIM cards to access apps abroad\n\nEgyptian banks, including the National Bank of Egypt, Banque Misr and the Commercial International Bank (CIB), announced new measures to regulate access to their digital banking applications from outside the country.",
+    "by": "n8n"
+  },
+  "w12079": {
+    "sourceHash": "e515ce263a926370dcf8cfde3f4aece013b9e16fb2c707f6d5127aaddfc58d54",
+    "english": "US Treasury Secretary says Iran has not loaded any oil shipment since Aug. 25\n\nUS Treasury Secretary:\n\nIran has not loaded any oil shipment since August 25.",
+    "by": "n8n"
+  },
+  "w12073": {
+    "sourceHash": "48fd2a66375da35c328947c620ca7a498a1a1e97cb5721bc9712898e36bd51c4",
+    "english": "Gaza civil defence warns of low pressure system's impact on services and displaced\n\nGaza civil defence warned that the ominous low pressure system could affect the basic services system and the situation of displaced persons in the sector.",
     "by": "n8n"
   },
   "2026-12-30-1paar6l-1ooh8lj-293": {
@@ -957,46 +987,6 @@
   "2026-12-30-w55ryk-wt7ryk-59": {
     "sourceHash": "10884f3ceb8a682a476c57ad18a8dae18c2bafef0b3a5cd612ca364bababa840",
     "english": "Israeli airstrike targets a residential building west of Gaza City\n\nAn airstrike carried out by the Israeli army targeted a room on the roof of a residential building in Gaza City, with no immediate details reported on martyrs or injuries.",
-    "by": "n8n"
-  },
-  "w11848": {
-    "sourceHash": "cd4ef249a683ac756b393ca5b8eb2b14480f7a5b460adea478ce66e47659c810",
-    "english": "Jordan Audit Bureau report raises questions about government support for bakeries\n\nThe Audit Bureau report raised questions regarding how subsidies allocated to bakeries in Jordan were spent, as part of regulatory authorities' review of public spending.",
-    "by": "n8n"
-  },
-  "w11842": {
-    "sourceHash": "4ea12f526b5994a3b91cac84e41e5aea7bad6a222f7c6eef630cac696fab7059",
-    "english": "Israel joining the UNICEF Executive Board sparks widespread criticism\n\nIsrael joined the United Nations Children's Fund (UNICEF) Executive Board, amid widespread condemnation of the grave violations committed by the Israeli army against children in the Gaza Strip, which have led to the martyrdom of more than 21,000 children.",
-    "by": "n8n"
-  },
-  "w11843": {
-    "sourceHash": "d1b0c8daeace2f5e9148b6e5c1d821d3f0b45ec146416f4f581c5f6fc1a92bdf",
-    "english": "Division among Cubans in the United States over ways to change the regime in Cuba\n\nThree-quarters of Cuban Americans in Miami support US military intervention in Cuba, amid differing views on the appropriate mechanisms to end the existing regime, and fears of the repercussions this may have on their relatives on the island.",
-    "by": "n8n"
-  },
-  "w11845": {
-    "sourceHash": "e60abb383ce59da7bd4bb92163fb6df92f126f20b883b041adeef385fd4e92ed",
-    "english": "Proposal for an international scientific and investment initiative to revive tourism in Jordan\n\nPlaent Brain City proposed that the Jordanian government adopt a specialized research program to study the relationship between weather characteristics and revitalizing the tourism sector, according to Ammon News.",
-    "by": "n8n"
-  },
-  "w11831": {
-    "sourceHash": "bc5c54c14659a9ae3e595309575c9fcf18d4d74c4925a3420577fa5584ec97dd",
-    "english": "Public Security detaches 75 \"Shamousa\" heaters as part of the security and awareness campaign\n\nJordan",
-    "by": "n8n"
-  },
-  "w11832": {
-    "sourceHash": "e0d55b1e950764af78dd446a18b060ba5139ba5719da665a28ce62f325c05fb4",
-    "english": "Issuance of the amended Anti-Terrorism Law No. 22 of 2026 in the Official Gazette\n\nJordan",
-    "by": "n8n"
-  },
-  "w11833": {
-    "sourceHash": "2ee89fd720447f240541e828b85cbd428db1db223e8a539a0a3506115c43db6d",
-    "english": "Promulgation of the 2027 General Budget Law in the Official Gazette\n\nJordan",
-    "by": "n8n"
-  },
-  "w11835": {
-    "sourceHash": "129159c5fd00eea1e43cd93b35e2d4295e5f3810043283de5f21de6c5e2f5c12",
-    "english": "Iraqi Armed Forces: We have completed important stages in the file of integrating Hezbollah Brigades into the Popular Mobilization Forces\n\nIraq",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
