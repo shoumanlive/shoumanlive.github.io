@@ -299,6 +299,31 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
+  "2026-12-30-o5eudw-oo8t22-972": {
+    "sourceHash": "1bd445a4584f20dd04b0aca345eb4eabce197c1d6fe3e7f1c81a29ebce63391a",
+    "english": "US State Department issues security warning for Americans in Saudi Arabia, Bahrain and Kuwait\n\nThe department warned of the possibility of attacks targeting US interests in those countries, noting that flights could be cancelled and airspace closed as tensions with Iran rise. It urged Americans to monitor air traffic and prepare emergency plans, as President Donald Trump convened a cabinet meeting to discuss the possible resumption of military operations against Iran.",
+    "by": "n8n"
+  },
+  "2026-12-30-163otdw-1sb81ic-86": {
+    "sourceHash": "a29f6d50a25305c74a08c76e12dd893e2ededec8b9aa15216b6e067a2c72fe05",
+    "english": "Ceasefire begins in the special military operation zone between Russia and Ukraine\n\nThe Russian and Ukrainian defense ministries announced that the ceasefire is now in effect in the special military operation zone.",
+    "by": "n8n"
+  },
+  "2026-12-30-cf2kbm-uaxlmk-49": {
+    "sourceHash": "8e63ae501694a7041cfa9ff015ed41bc4db049ccca0d949a0dbd95344a3a4d76",
+    "english": "Air traffic halted at King Abdulaziz International Airport in Jeddah, Saudi Arabia",
+    "by": "n8n"
+  },
+  "2026-12-30-t56jes-84d1nq-83": {
+    "sourceHash": "b102a5a5cec6f6ec0dfcab4dc68d472a10f8fe5419a76501370a66b6d58929c6",
+    "english": "Houthi forces advance inside Yemen's city of Taiz\n\nReports say Houthi forces have moved into Taiz and are now only two kilometres from the city centre.",
+    "by": "n8n"
+  },
+  "2026-12-30-bvgzxm-1i8axi0-132": {
+    "sourceHash": "6a44d1feb4330e86f1ea17b5ddb9f51c82f51bd3101fefc00f51cba3edd6fdb9",
+    "english": "Fire breaks out on oil tanker in eastern Strait of Hormuz after colliding with marine debris\n\nThe Iranian navy's public affairs office said an oil tanker caught fire in the eastern Strait of Hormuz after hitting marine debris, adding it was the sixth vessel to suffer such an incident within 24 hours.",
+    "by": "n8n"
+  },
   "2026-12-30-1bmk4sw-15v4no8-618": {
     "sourceHash": "7bf749806e7849e936a067f496a2aa2c35cfbaddc6850e2cf9749f2cb1249a50",
     "english": "Reports say US President Donald Trump plans to resume large‑scale military operations against Iran\n\nAmerican commentator Tucker Carlson said a decision could be taken at a meeting in Washington tomorrow, noting that US Defense Secretary Pete Hegseth and CENTCOM commander General Brad Cooper are pushing for an intensive campaign that would include airstrikes and assassinations targeting Iranian military leaders and sites.",
@@ -942,86 +967,6 @@
   "w12090": {
     "sourceHash": "f906cc2f30fda8511c513715b2e9e87dc7687b66395dd61ffb3ee382af1505ec",
     "english": "Cuban President Miguel Diaz-Canel pledges not to submit to the US empire\n\nIn the Cuban capital Havana, the Cuban President affirmed that his country has not acquired or designed offensive weapons intended to attack US territory, two days after the US bombardment of the port of Havana.",
-    "by": "n8n"
-  },
-  "w12081": {
-    "sourceHash": "2ec1bf1a867937453aa7d433506ecbded17b45424e5ec1bf3945f54ebc8aa626",
-    "english": "Accusations against a former Israeli politician of embezzling donations and purchasing real estate in Syria's Suwayda\nAsharq Al-Awsat newspaper reported that sources in Syria's Suwayda province accused former Israeli politician Ayoob Kara of exploiting circumstances and investing funds from expatriate donations to buy hundreds of apartments and commercial properties, registering them under the names of his affiliates. The sources mentioned that Kara opened a commercial relations office and began establishing a commercial influence network in cooperation with the \"Bayraq Habran\" faction and with the support of local figures, coinciding with his promises to establish a separate entity and open an international crossing.",
-    "by": "n8n"
-  },
-  "w12082": {
-    "sourceHash": "d0d4dcc93bf9aa619e0de50c27cae9939bc0f0c23080745283ee2d3b31c96e51",
-    "english": "Arab members of the Knesset file official complaint with FIFA over racist chants\n\nArab members of the Knesset filed an official complaint with the International Federation of Association Football (FIFA) after a match in Jerusalem was subjected to racist chants and the display of a model of a pig's head covered with a keffiyeh. The Joint List indicated in its letter to FIFA President Gianni Infantino that the match between Beitar Jerusalem and Ihid Bnei Sakhnin witnessed chants inciting the burning of Palestinian villages and chanting for the death of politician Ahmad Tibi and the Prophet Muhammad, demanding a comprehensive investigation and deterrent sanctions against the clubs responsible for the discriminatory behavior.",
-    "by": "n8n"
-  },
-  "w12084": {
-    "sourceHash": "75e5cab546b005415e238585da5da15624e5031782e649c7753caf58f33a85c5",
-    "english": "Reports of Israeli threat of a ground operation in the Gaza Strip in mid-2027 and potential approval of the deployment of international forces next month\n\nPolitical sources briefed on the talks with Washington reported that Israel is proposing to use Hamas's Rafah Brigade solution as a pilot project to test the movement's readiness to disarm, according to what was published. According to the plan, Hamas will be required to disarm this brigade within three months of the anticipated entry of international forces into the Gaza Strip in the coming weeks.",
-    "by": "n8n"
-  },
-  "w12085": {
-    "sourceHash": "94f5c5125dfb1f03d659e4f7914dbf252c50292c28a6ca19810160fa19cb1c0b",
-    "english": "Libyan call for the inauguration of Saddam Haftar as head of state\nReports indicated that Presidential Council member in Libya Moussa Al-Kouni called for the inauguration of Saddam Khalifa Haftar as head of state with full powers, granting him the right to choose his deputy, in a move reports said exacerbates the state of political division existing in the country.",
-    "by": "n8n"
-  },
-  "w12087": {
-    "sourceHash": "8ae4f3cede54f44efee76395d882499aaa17b5f08ad7419474411bd3c2c4fc7c",
-    "english": "Egyptian banks require local SIM cards to access apps abroad\n\nEgyptian banks, including the National Bank of Egypt, Banque Misr and the Commercial International Bank (CIB), announced new measures to regulate access to their digital banking applications from outside the country.",
-    "by": "n8n"
-  },
-  "w12079": {
-    "sourceHash": "e515ce263a926370dcf8cfde3f4aece013b9e16fb2c707f6d5127aaddfc58d54",
-    "english": "US Treasury Secretary says Iran has not loaded any oil shipment since Aug. 25\n\nUS Treasury Secretary:\n\nIran has not loaded any oil shipment since August 25.",
-    "by": "n8n"
-  },
-  "w12073": {
-    "sourceHash": "48fd2a66375da35c328947c620ca7a498a1a1e97cb5721bc9712898e36bd51c4",
-    "english": "Gaza civil defence warns of low pressure system's impact on services and displaced\n\nGaza civil defence warned that the ominous low pressure system could affect the basic services system and the situation of displaced persons in the sector.",
-    "by": "n8n"
-  },
-  "2026-12-30-1paar6l-1ooh8lj-293": {
-    "sourceHash": "f8cb19ad8edafdd9546f4f9a2310591f7fd9a6e304a13b9a32dd459a0c7a4919",
-    "english": "Israeli opposition leader Benjamin Netanyahu informs the Knesset of opposition support for a strike on Iran\n\nBenjamin Netanyahu explained before the Israeli Knesset that a plan for strong action was prepared weeks before the elections and rejected six times, stressing that the goal must be to overthrow the Iranian government.",
-    "by": "n8n"
-  },
-  "2026-12-30-1i75pyw-16y12q6-275": {
-    "sourceHash": "5f1b5d7b9dba7bedf59014e0c0fb12dd13c2df262aad7a66f1080e19693e1e90",
-    "english": "Palestinian martyred and 6 others injured in Israeli airstrike on central Gaza Strip\n\nReports stated that an Israeli army attack helicopter fired two missiles toward a house in Al-Bureij camp in the central Strip, resulting in the martyrdom of young man Baraa Hassan Taha and the injury of others.",
-    "by": "n8n"
-  },
-  "2026-12-30-182b7qz-1jaku93-119": {
-    "sourceHash": "6c299dfddf20e09b0861f146bfe9786a56ad2e1ab010071374a2da0e9c318682",
-    "english": "One person martyred and others injured in airstrike targeting a house in Al-Bureij camp\n\nMedical sources reported the arrival of a martyr and injured people to Al-Awda Hospital as a result of shelling launched by Israeli army aircraft targeting a house belonging to the Salah family in Al-Bureij camp in the central Gaza Strip.",
-    "by": "n8n"
-  },
-  "2026-12-30-7l4gv5-1d5i31b-109": {
-    "sourceHash": "e622653c2afb84a876d67b5cf301fffa53a392d830ca5a7ceee177b649ca65ef",
-    "english": "Israeli occupation forces storm the West Bank town of Beit Liqya\n\nReports indicated that Israeli occupation forces stormed the town of Beit Liqya, located southwest of the city of Ramallah in the West Bank, and opened fire during the operation.",
-    "by": "n8n"
-  },
-  "2026-12-30-krnduy-8w67p6-278": {
-    "sourceHash": "3a7a17b1cee5bb36f57168ed757f605386b75a072811f7428ca56aadc13addbe",
-    "english": "An explosion hits the Ukrainian capital Kyiv near a nuclear and radiological safety facility\n\nThe blast, which occurred inside an administrative building adjacent to the facility, left four people injured.",
-    "by": "n8n"
-  },
-  "w12069": {
-    "sourceHash": "72e7cbfe40f6d9d1409630a9cfef835c71aa3fcee1040bff55359b6d1dcf65c7",
-    "english": "Criticism directed at British opposition leaders over their silence regarding the US strike on Cuba\n\nThe Guardian reported that British Prime Minister Andy Burnham stated that Britain cannot support the US military strikes targeting military sites in Havana and has seen no evidence to justify them, while Conservative Party leader Kemi Badenoch and Reform UK leader Nigel Farage faced scathing criticism for maintaining silence over the strikes.",
-    "by": "n8n"
-  },
-  "w12063": {
-    "sourceHash": "ea6e01a0c3d85915c49499c882e4d4c1a0b057de7ae7522cc15c2461780a5c89",
-    "english": "Lebanese MPs warn of a Hezbollah attempt to overthrow state authority in Beirut\nLebanese MPs warned that Hezbollah's protests and blocking of public roads in the capital Beirut and its suburbs constitute an attempt to overthrow state authority and impose a fait accompli. During a press conference held by a number of MPs, MP Fouad Makhzoumi condemned the use of weapons, road closures, and the attack on the government palace, affirming their support for the state in implementing its decisions and confining weapons to its hands, alongside a call by Lebanese Forces party leader Samir Geagea for the government and President Joseph Aoun to assume their responsibilities and hold the paralyzed cabinet sessions.",
-    "by": "n8n"
-  },
-  "w12060": {
-    "sourceHash": "e7d34364966c5f588a1ec1b88ecc4b5ab790cafdc33fa94ffe919ecc4463ed3e",
-    "english": "North Korean leader Kim Jong Un made statements condemning the US attack on Cuba.\n\nState media reported on Wednesday that North Korean leader Kim Jong Un condemned the US attack on Cuba in a speech praising his personal relationship with US President Donald Trump, while reiterating his rejection of Washington's demands for the denuclearization of Pyongyang.",
-    "by": "n8n"
-  },
-  "w12061": {
-    "sourceHash": "627a952ba6298eebf4cdac0892ff2237cc877638a70f8dc4668e0554024ccf42",
-    "english": "Two Americans stranded in Cuba recounted the details of their ordeal after receiving a text message informing them of the US strikes in Havana.\n\nThe two expressed shock and concern over the escalating military presence, affirming that their Cuban friends provided them with more support than the US embassy despite their attempts to contact it and the State Department, and they confirmed their readiness to leave should a flight become available.",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
