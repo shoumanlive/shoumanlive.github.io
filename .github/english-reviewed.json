@@ -299,6 +299,26 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
+  "2026-12-30-1a7vqfx-mri0f-376": {
+    "sourceHash": "d57a8d1ef09376792b46aa639d281b65813dbe5b626de8bafdb8a63683ee7a0b",
+    "english": "Houthis announce targeting an oil tanker at the Jazan refinery port in southern Saudi Arabia\n\nReports stated that the Houthi group targeted an oil tanker that was docked at the Jazan refinery port during the night hours, while the spokesman for the Saudi-led coalition claimed the interception of all targets.",
+    "by": "n8n"
+  },
+  "2026-12-30-1s6k5cy-pbo5os-80": {
+    "sourceHash": "092bc76c895140064eb198ee556b0f5e3d65ba4695907f66a704170767e7352b",
+    "english": "Iranian army announces an oil tanker was subjected to an explosion in the Strait of Hormuz\n\n- The Iranian army reported that the explosion occurred as a result of the tanker colliding with a sea mine while passing through the strait.",
+    "by": "n8n"
+  },
+  "w11962": {
+    "sourceHash": "71a96cf2cf25ced246144cd6d9e2b7ce056eb05583bd2a74981efe0ddf390c45",
+    "english": "Israel's government dismisses its ambassador to the UAE following Abu Dhabi's protest over his actions\n\nReports stated that the decision came against the backdrop of an official protest submitted by the Emirati authorities regarding the ambassador's actions.",
+    "by": "n8n"
+  },
+  "w11957": {
+    "sourceHash": "bd46fde78434fa7f73118f1d71ba21dd52119ae732568d6724a161c39656d19a",
+    "english": "US Senator Mark Warner describes US President Donald Trump's justifications for bombing Cuba as unconvincing\n\nThis came in a response by Senator Warner to the pretexts presented by President Trump to carry out military strikes against Cuba.",
+    "by": "n8n"
+  },
   "2026-12-30-opleg8-1h5m372-300": {
     "sourceHash": "9182c9c4aec5307cd6925aeca8254822b9a624764fcfac3448d88fcc10daa0ad",
     "english": "Two Palestinians were martyred and 11 others wounded in the Gaza Strip over the past 24 hours\n\nThe Ministry of Health in the Gaza Strip announced that the death toll since the ceasefire on October 11, 2025 has risen to 1,853 martyrs and 6,676 injured, in addition to 862 recovered bodies, while the cumulative toll since the beginning of the aggression on the Strip reached 75,004 martyrs and 176,828 injured.",
@@ -337,6 +357,21 @@
   "2026-12-30-1iny1fv-zzkj57-50": {
     "sourceHash": "d0605e66528bb0949d662cdebbd218aac11a92bca52a33c2d3c3f6a7142e05ae",
     "english": "Sirens sound inside the US embassy in the Iraqi capital, Baghdad",
+    "by": "n8n"
+  },
+  "w11935": {
+    "sourceHash": "295452c13c8ca74739c70867d95b27114eadccce16799206a922996b755fdf0a",
+    "english": "Gaza Health Ministry announces an increase in the toll of Palestinian martyrs and wounded as a result of Israeli aggression\n\nThe Gaza Health Ministry announced the martyrdom of 1,853 Palestinians and the wounding of 6,676 others by Israeli army fire since the ceasefire agreement on October 11, 2025. The ministry also noted that the death toll since the start of the war in October 2023 has reached 75,004 martyrs, in addition to 176,828 wounded.",
+    "by": "n8n"
+  },
+  "w11932": {
+    "sourceHash": "0148f4432bfee65ee8accb7d18ecbb8601189e5cde075db26811b1a59e80008f",
+    "english": "Russian Foreign Ministry: Europe is not yet ready for dialogue with Russia regarding Ukraine\n\nRussian Deputy Foreign Minister Alexander Grushko said that Russia is open to a dialogue based on mutual respect with Europe regarding Ukraine, pointing out that the European side is not ready to dialogue on this matter.",
+    "by": "n8n"
+  },
+  "w11894": {
+    "sourceHash": "26efda53a4d8591a0a4f624de9a8edd2e531899c0cd87dfe2f0610924c86a6b6",
+    "english": "Funeral procession held for Al-Quds Brigades commander Ahmed Muhanna in the Gaza Strip\n\nPalestinian crowds held the funeral procession for Al-Quds Brigades commander Ahmed Muhanna, after the funeral procession set off from the Al-Shifa Medical Complex in the Gaza Strip.",
     "by": "n8n"
   },
   "2026-12-30-2jwnm4-1dfb7es-281": {
@@ -972,41 +1007,6 @@
   "w11743": {
     "sourceHash": "79e6cf1eb65c9afe31c3952f09be05ee051b31d57618db26956f6baf84ae4b89",
     "english": "A drone enters Moldovan airspace coming from Ukraine's Odesa region\n\nThe Moldovan army announced that a jet-powered drone breached Moldovan airspace coming from the Odesa region in Ukraine at 12:11 PM, before returning toward Ukrainian territory after one minute.",
-    "by": "n8n"
-  },
-  "2026-12-30-cgt8h2-mk4wx0-78": {
-    "sourceHash": "f9a34c541eeb1ecf76e877ac681763f8c3b3b10842e7a41092e74487f071f83f",
-    "english": "Aircraft landing operations are disrupted at King Abdulaziz International Airport in Saudi Arabia\n\nReports indicated that a large number of aircraft were unable to land at Jeddah International Airport as a result of Yemeni attacks.",
-    "by": "n8n"
-  },
-  "2026-12-30-1w1ujw1-1d7ia35-90": {
-    "sourceHash": "84fbc05cb3d73a18c9f617249ed82d3b7acf017abfc96c307ad9c4e17275b1ca",
-    "english": "A settler attacks a Palestinian bus driver with stones in the occupied city of Jerusalem",
-    "by": "n8n"
-  },
-  "w11714": {
-    "sourceHash": "2b31b08e9eb250ad12038892d8dd3314140dd7a9d8c4a69db192fa32d470691c",
-    "english": "US bond yields fall and oil prices drop following a tentative agreement to end the conflict with Iran\n\nAsharq Al-Awsat newspaper reported that the 10-year US Treasury bond yields recorded their lowest level since last May, following US President Donald Trump's announcement of reaching a tentative agreement with Iran to end the conflict and reopen the Strait of Hormuz next Friday, noting that orders have been issued to end the US blockade on Iranian ports. In energy markets, West Texas Intermediate crude fell by more than 5 percent, while Iranian Deputy Foreign Minister Kazem Gharibabadi stated that wider negotiations will resume during the 60-day ceasefire period.",
-    "by": "n8n"
-  },
-  "w11723": {
-    "sourceHash": "132ecd107f7f9ef335e67fc23d4a5c112a2d8cd34d516067f37683d7d03168f4",
-    "english": "Head of the Iraqi parliament's security and defense committee expresses concern over suspicious security appointments\n\n- The head of the parliamentary Security and Defense Committee in Iraq expressed deep concern over any assignment of key security positions to individuals suspected of links to the \"ISIL\" group or those covered by accountability, justice, and Baath de-ification procedures, calling on the competent authorities to conduct strict vetting and adhere to the constitution and the law.",
-    "by": "n8n"
-  },
-  "2026-12-30-oiei92-1quuea0-160": {
-    "sourceHash": "116902acb290d8e7474d767df0cf18bc2a8717e9f4bb4fe89c4e445aac082e23",
-    "english": "British Foreign Secretary expresses concern over Rapid Support Forces attack on Sudan's Gedaref state launched from Ethiopia\n\nThe minister stressed that the attack comes despite Ethiopian Prime Minister Abiy Ahmed's pledge not to attack Sudan from Ethiopian territory, calling for an end to external support for all warring parties in Sudan.",
-    "by": "n8n"
-  },
-  "w11721": {
-    "sourceHash": "394478093f71e28ffd65603457fbe150fb94b3c08b286e744ad13702a8ad4d7b",
-    "english": "British maritime agency announces the seizure of a fishing vessel off the coast of Durdora, Somalia\n\n- The United Kingdom Maritime Trade Operations reported that eight armed individuals seized a sailing fishing vessel off the coast of Durdora in Somalia.",
-    "by": "n8n"
-  },
-  "w11722": {
-    "sourceHash": "ba0169ff50c9e20f19b2159300b754202f97be0c7d9f87502d5f4758ada2903b",
-    "english": "The Israeli prime minister denies holding any talks regarding security arrangements on the Syrian border\n\n- The Israeli prime minister affirmed that his government has not conducted and is not currently conducting any negotiations concerning the establishment of security arrangements on the border with Syria.",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
