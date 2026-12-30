@@ -299,9 +299,34 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
+  "w11534": {
+    "sourceHash": "1bfcfaeeedfbe48ccf440e01ed374b91a403929ef2a28f0598a162335ae75561",
+    "english": "Trump on Cuban weapons\n\nTrump on Cuban weapons:\n\nWe are verifying their source. They may have come from Iran.",
+    "by": "n8n"
+  },
+  "w11525": {
+    "sourceHash": "0216c1b52732c214b62f3d99edb01e66cf9b536230bea7ca628d3c096d9977ba",
+    "english": "Trump criticizes Vietnam War management\n\nTrump criticizes Vietnam War management, calling it \"extremely bad\".\n\nThe president said the Vietnam War was managed extremely badly, noting that if his administration had been in charge at the time, the war would have ended quickly.",
+    "by": "n8n"
+  },
+  "w11524": {
+    "sourceHash": "ecf1e0b552884e8b47a4551e618e2afa3a1e611b6bbfac90df63371e498feb61",
+    "english": "Trump says US earning huge oil revenues\n\nTrump says US earning huge oil revenues.\n\nThe president stated that the United States generates billions of dollars each month from oil production, noting that output reaches hundreds of millions of barrels.",
+    "by": "n8n"
+  },
+  "w11523": {
+    "sourceHash": "081af9644b7c9f97afaad979356c862b1856c065cb548e8eb25c464429e19055",
+    "english": "White House: Trump took decisive action against Cuba",
+    "by": "n8n"
+  },
   "2026-12-30-tf8wab-eef1ft-101": {
     "sourceHash": "b1691ace8cc6b35296faa4904b34693647827e351452b7edf6e21649bb264797",
     "english": "Iranian army spokesperson says Iran's administration for the Strait of Hormuz has raised the cost of any attack on our country for the American side",
+    "by": "n8n"
+  },
+  "w11482": {
+    "sourceHash": "39d359150e37340a545230bf90215e4c31ab125feaba4bbc85aba87f3fbc6b9d",
+    "english": "Mexico says it may offer asylum to Cuban officials\n\nMexico says it may offer asylum to Cuban officials.\n\nGovernment sources said that President Claudia Sheinbaum's administration will consider receiving Cuban officials seeking asylum, as part of efforts to reach a peaceful solution after US strikes on Cuba.",
     "by": "n8n"
   },
   "x-2138105644288778357": {
@@ -997,26 +1022,6 @@
   "w11281": {
     "sourceHash": "3cfebe2fe2ddd3d40e017680745b965f1d750876b27fc9a8c58821c7d4579bbb",
     "english": "Israel's prosecutor deems 'death to Arabs' chant a serious incitement beyond free speech\n\nThe head of the investigations division of the Israel Police issued directives to officers to be ready to investigate anyone who repeats the chant, with the possibility of arrests and online content monitoring.\n\nIn contrast, Israel's Channel 13 reported that police sources said the decision would be difficult to enforce during demonstrations and would be limited to the online sphere only.",
-    "by": "n8n"
-  },
-  "w11307": {
-    "sourceHash": "1cae9d04917cc5c023b20a565676cd622599a6f889896c7833f76117cc85d958",
-    "english": "67 military aircraft detected in the region in the past 24 hours\n\nThe air traffic included six transport aircraft arriving from outside the region, among them three American, one Italian and two unidentified, as well as five regional military transport aircraft, 22 refueling aircraft, nine reconnaissance aircraft, 22 military transport aircraft operating within the region, and three military helicopters.",
-    "by": "n8n"
-  },
-  "2026-12-29-1dlbzs7-9457ut-414": {
-    "sourceHash": "777bd4d4ced5738f129c5eaafa18533f6bec8bd5bdcbfb02ae06e6ff4a7524a7",
-    "english": "US ambassador to Israel attacks Palestinian Authority over Cuba solidarity\nThe US ambassador to Israel, Mike Hakabi, on Tuesday, criticized the Palestinian Authority after Palestine announced solidarity with Cuba and its people following the US military strike on Al Jazeera. Hakabi wrote on X that he was surprised by the Palestinian stance, claiming the Authority was siding with Cuba.",
-    "by": "n8n"
-  },
-  "w11285": {
-    "sourceHash": "5464ae7f4c4a3831191a26602bddce4319419b6351ec40d7f1ffa999230364ce",
-    "english": "Frontier Airlines flight to New York reports possible bombs on board\n\nReports said the crew of the Frontier Airlines flight reported a possible presence of five or six bombs on the aircraft while en route to New York City in the United States.",
-    "by": "n8n"
-  },
-  "2026-12-29-r9dz5a-1y9qvt0-108": {
-    "sourceHash": "4c17bea5d12ef2aa2e55118f38ba301559319ae7469a9cc52a853f385143701a",
-    "english": "Israeli army says Palestinian who crossed the ceasefire line in northern Gaza was martyred\n\nThe Israeli army reported that its forces opened fire on a person who crossed the line in the northern Gaza area, resulting in his martyrdom.",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
