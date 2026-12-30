@@ -324,6 +324,11 @@
     "english": "Security concerns over fallout from deportation of 'Arab al-Mahamid' from Niger to Lake Chad basin\n\nThe deportation of 'Arab al-Mahamid' from Niger raises fears of increased activity by armed groups, including Boko Haram and ISIS in West Africa, amid warnings that humanitarian and security tensions could spread across the region.",
     "by": "n8n"
   },
+  "w12130": {
+    "sourceHash": "acc9ea4a50f1e254cca556baa39d480ebcc3244522a214b35d25b7e51ff12985",
+    "english": "Sudanese army says it foils drone attack of more than 20 drones targeting the city of Al-Qadarif.\n\nSudanese military sources said air defenses intercepted the drones that launched from the Asosa base inside Ethiopian territory, since dawn on Wednesday.",
+    "by": "n8n"
+  },
   "w12127": {
     "sourceHash": "57f5cdf5283f850e4782abf866323fdd3956ef3191595710de32a1411dcccab7",
     "english": "Saudi Prince Alwaleed bin Talal sells $2 billion in shares of international firms\n\nPrince Alwaleed bin Talal sold shares worth $2 billion in 12 U.S. and Chinese companies between November and December 2026, including Meta, Uber, Citigroup, Alibaba, Tencent and Baidu. He directed his capital toward firms backed by the Public Investment Fund, offering to buy a 17% stake in Riyadh Bank, acquiring most of the fund’s holdings in Al‑Hilal Club, and investing in Lucid, the electric‑car company.",
@@ -342,6 +347,21 @@
   "w12119": {
     "sourceHash": "9de5bf805a8ba753d7ee11f76c7243817fe926b57b1820a774a6ec5f119e0a3f",
     "english": "Israeli Prime Minister Gadi Eisenkot stays in Jerusalem hotel as move to official residence stalls\n\nThe development follows Israeli opposition leader Benjamin Netanyahu’s delay in vacating the official residence, with reports that Netanyahu is postponing the evacuation agreement citing security concerns, after previously agreeing to leave the apartment on 10 January.",
+    "by": "n8n"
+  },
+  "w12109": {
+    "sourceHash": "04aff2531b180971d606c15b9fea41a080430ab847e795f6474c3e709420e6c0",
+    "english": "Lebanese army begins investigation of Syrian detainees on targeted bus.\n\nA Lebanese military source said the army in Lebanon has begun investigating the Syrian detainees who were aboard the bus that was targeted.",
+    "by": "n8n"
+  },
+  "w12112": {
+    "sourceHash": "af528590a143353acca0226dc6e948add2d7feba4027b9f0192af0b6312aeb07",
+    "english": "US court strips former ambassador Manuel Roca of American citizenship.\n\nThe US Department of Justice said a federal court revoked American citizenship from former ambassador Manuel Roca, who is serving a 15‑year prison sentence after being convicted of acting as a spy for Cuba.",
+    "by": "n8n"
+  },
+  "w12009": {
+    "sourceHash": "3e92d015c7eb69415605fa9a1ff0a7ea840d5d998042e9d8a2548ac143f600a8",
+    "english": "Russia and Ukraine announce completion of prisoner swap involving 700 soldiers with US and UAE mediation.\n\nThe Russian defence ministry said it released 350 Russian soldiers in exchange for an equal number of Ukrainian troops in a new swap carried out with joint mediation by the United States and the United Arab Emirates, while Abu Dhabi said the total number of prisoners exchanged between the two countries through mediation efforts has risen to 11,241.",
     "by": "n8n"
   },
   "w12116": {
@@ -942,66 +962,6 @@
   "w11867": {
     "sourceHash": "b73584487beb5b7b8690cca679ba22a51c81a0a12b0ea5bd36023249e62bdeb0",
     "english": "British report describes 2026 in the Gaza Strip as a year of death, displacement, and despair\n\nThe report pointed to the ongoing suffering of Palestinians in the Strip due to continued bombardment and siege, more than a year after the ceasefire.",
-    "by": "n8n"
-  },
-  "w11868": {
-    "sourceHash": "fc0fc7caff33c26378c371f9cd17a0697fe0a866c52ee004e1ac1a74fadf3bf9",
-    "english": "Ministry of Women's Affairs: More than 12,500 women martyred in the Gaza Strip since October 2023\n\nThe ministry stated that about one million women and girls have been displaced in the Gaza Strip, while the number of female-headed households has reached 86,290 families, pointing out that 702,000 women and girls are facing severe food insecurity amid the collapse of the health system and a scarcity of safe water and shelter, as of October 12, 2026.",
-    "by": "n8n"
-  },
-  "w11861": {
-    "sourceHash": "c9ca9ebc0d5e2c0cf810155e0940e1e8d011a3ed0d315eb7767f53b0a81a267c",
-    "english": "Lebanese judiciary suspends security and military officials and requests examination of measures against former President Michel Aoun\n\nThis decision comes against the backdrop of investigations into the 2020 Beirut port explosion, while a judicial source stated that the indictment issued by judicial investigator Tarek Bitar indicates that no Lebanese party was involved in transporting or using the explosives, and contains no mention of Hezbollah.",
-    "by": "n8n"
-  },
-  "w11846": {
-    "sourceHash": "b39485fa356d3daf12c42fc5b50c359445ecef5e0de92275f238a16f7b8f3b2b",
-    "english": "Iraqi government and Hezbollah Brigades reach understandings to integrate the faction into the Popular Mobilization Forces\n\nReports stated that Iraqi Prime Minister Ali Al-Zaidi and Hezbollah Brigades Secretary-General Abu Hussein Al-Hamidawi reached an agreement providing for the integration of the faction's formations into the Popular Mobilization Forces and the severing of their organizational ties, in a meeting sponsored by Badr Organization head Hadi Al-Amiri in Baghdad. The understandings included, according to political sources, guarantees regarding the non-prosecution of Al-Hamidawi, his family, and his financial interests, while the Brigades affirmed their commitment to the provisions of the \"Sovereignty Document\" concerning the disarmament of factions and their reintegration into the security forces.",
-    "by": "n8n"
-  },
-  "w11751": {
-    "sourceHash": "838d49a494c6094c3d8916a727f21b23b0121baf2eb7f1e2afc60bfbfe073b95",
-    "english": "Israel warns US President Donald Trump of Cuban drones\n\nReports stated that Israeli authorities issued warnings to US President Donald Trump regarding Cuban drones, while Washington has not confirmed the existence of this threat.",
-    "by": "n8n"
-  },
-  "w11882": {
-    "sourceHash": "14f18d94cc836a6e84e7cf19b51bd6f88bf81071ef11513c39d18295601d33ec",
-    "english": "Military aircraft spotted flying over Iraqi airspace on Tuesday, December 29, 2026\n\nReports stated that 7 MQ-9 aircraft and one Rafale aircraft were spotted flying over Iraqi airspace, indicating that they launched from bases in Jordan.",
-    "by": "n8n"
-  },
-  "w11880": {
-    "sourceHash": "d718585beca7dba3a9adea6d64249c0f8aa1b87c8552c4dedc5900165ae4f361",
-    "english": "A massive fire breaks out at a gas station in the Soran district of Erbil province in Iraq",
-    "by": "n8n"
-  },
-  "w11879": {
-    "sourceHash": "4631a5a94af13441cba9cf5737e68eb9e05bdb4bf07dd36916e712b676080db0",
-    "english": "Network involved in corruption, forgery, and embezzlement cases in the Samawah municipality in Iraq overthrown\n\nThe Federal Intelligence and Investigations Agency in Iraq announced the dismantling of a network involved in financial and administrative corruption operations, in addition to forgery and embezzlement inside the Samawah municipality in Muthanna province.",
-    "by": "n8n"
-  },
-  "2026-12-30-15ejvnj-o2qean-87": {
-    "sourceHash": "87a15f16337e220baf15554c040d68c0c3035acf6ab974f4b9e32ce28e9ed042",
-    "english": "Civilians martyred and wounded in a Houthi shelling on Yemen's Taiz Governorate\n\nYemeni government forces reported casualties and injuries among civilians as a result of an attack launched by the Houthi group on the governorate.",
-    "by": "n8n"
-  },
-  "w11856": {
-    "sourceHash": "a642c9419a7f9405fe7d130d9c27502bd05aa6d2ad7d23f9bb66eae71e87fcc8",
-    "english": "The Jordanian Ministry of Health approves emergency instructions for natural disasters and epidemics\n\nThe new instructions include providing treatment and medicines free of charge to all those present on the territory of the Kingdom in cases of emergencies and crises.",
-    "by": "n8n"
-  },
-  "2026-12-30-w7q8d4-1318nj6-145": {
-    "sourceHash": "6276e8884a8d0e15e3c1924286d4fa49eb2f67f0fb91bb7159b2fcde9406fae8",
-    "english": "Settlers attack a Palestinian family in Yatta, south of Hebron in the West Bank\n\nSettlers assaulted a Palestinian family in the town of Yatta in the Hebron Governorate, before Israeli occupation forces proceeded to arrest two members of the family.",
-    "by": "n8n"
-  },
-  "w11862": {
-    "sourceHash": "38906b8a6ae66c479d7d8c5906b45ea7e220bf363e01ad1c5a8d6ca905790f62",
-    "english": "Environment Ministry announces clearance of 60% of areas contaminated with mines and war remnants while over 2,700 km² remain, led by Basra, and confirms Iraq's move to request an extension of the Ottawa and Cluster Munitions treaties beyond 2028 due to financial and logistical challenges.",
-    "by": "n8n"
-  },
-  "2026-12-30-1vioybl-13sjs9x-265": {
-    "sourceHash": "6f0fb10555dab18ae24d58807b194674968bf3e4943fa46615037c4cd83c84ef",
-    "english": "Palestinian martyred in an occupation raid on Jabalia and over 160,000 tents damaged by rain\n\nA Palestinian was martyred in a raid launched by the Israeli army on the Jabalia area in the northern Gaza Strip, and an elderly Palestinian was wounded in a shelling targeting Deir al-Balah in the central Strip. In a related context, heavy rains caused flooding in more than 160,000 displaced persons' tents, exacerbating the difficult humanitarian conditions they are experiencing.",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
