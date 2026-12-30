@@ -304,6 +304,11 @@
     "english": "A Russian jet-powered drone is detected near Novovolynsk in Ukraine\n\nReports indicated that the drone was detected at 11:00 UTC, in an area close to the border with Poland.",
     "by": "n8n"
   },
+  "w11740": {
+    "sourceHash": "a26eaadf388cf5c27306b3968e225ec67e9b6a302283e3c57d04863c37e36fbb",
+    "english": "Egyptian anaesthetist arrives in the Gaza Strip to perform surgeries for patients\n\nAn Egyptian anaesthetist documented his nearly 16-hour journey to reach the Gaza Strip to join a medical delegation with the aim of performing about 25 surgeries for patients who cannot travel to receive treatment outside the Strip.",
+    "by": "n8n"
+  },
   "2026-12-30-1c88fz8-1quv6by-242": {
     "sourceHash": "abb404163c693a86a330790a2837532472288769b618369ea12a0151e8527d5e",
     "english": "The Israeli prime minister's office denies reports regarding talks on deploying forces and security arrangements on the Syrian border\n\nThe office clarified that the prime minister expressed readiness to conduct initial dialogue with Syria based on a request by US President Donald Trump.",
@@ -312,6 +317,41 @@
   "2026-12-30-1illjr3-swrdan-126": {
     "sourceHash": "30377fc3e945a0886f5b674bd2a34b828eb213a122821127f261f086623378c2",
     "english": "10 people killed and 27 others injured in Ukrainian shelling targeting Russia's Kursk region\n\nLocal authorities in Russia's Kursk region announced that the Ukrainian shelling resulted in casualties and injuries, without providing additional details on the nature of the targets hit by the shelling.",
+    "by": "n8n"
+  },
+  "w11733": {
+    "sourceHash": "67f514a896ade60b00af149c74325fd60b33e5acabd2f236bb3d5cbdf5befe71",
+    "english": "Official Palestinian consensus on nominating Marwan Barghouti for the upcoming presidential elections\n\nReports indicated that there is an official Palestinian consensus to nominate Fatah movement leader and prisoner Marwan Barghouti to run in the upcoming Palestinian presidential elections.",
+    "by": "n8n"
+  },
+  "w11734": {
+    "sourceHash": "edb0a51e484c9020bc60d3833431e3da751dcf9a191c909a2c350862b586e6da",
+    "english": "The Iranian army affirms confronting any threat or aggression with an immediate and decisive response\n\nIn a statement, the Iranian army announced that its personnel will not hesitate to safeguard the country's independence, security and territorial integrity, stressing that any threat or aggression targeting Iran will be met with an immediate, decisive and effective response.",
+    "by": "n8n"
+  },
+  "w11735": {
+    "sourceHash": "aaa0daae89c34a935f76fde4efa7436140abef96030aaae7e16fe489f5fe33a3",
+    "english": "Deputy Chairman of the Russian Security Council wishes for the disappearance of the Ukrainian president and European leaders in the new year\n\nDeputy Chairman of the Russian Security Council Dmitry Medvedev expressed his wishes that the year 2026 would take with it Ukrainian President Volodymyr Zelenskyy and a number of European leaders, threatening them with a new year dominated by fear.",
+    "by": "n8n"
+  },
+  "w11736": {
+    "sourceHash": "c2e7b23fb9c32e4c6369da7d03184f97e702d3d426954871acf201dc9030b756",
+    "english": "A New York Times investigation reveals flaws in American planning for the war against Iran\n\nAn investigation by the newspaper revealed miscalculations by the US regarding potential Iranian reactions, which exposed US forces in the Gulf region to direct risks. The report indicated that the first days of American planning were marked by a state of chaos and confusion, which the investigation described as a tragic result.",
+    "by": "n8n"
+  },
+  "w11737": {
+    "sourceHash": "7f3b570c566f842ea27140dbe4d7063d77758a46d5d5b9dc380b26ad038eb80b",
+    "english": "The Qatari Cabinet renews its condemnation of what it described as the \"Iranian aggression\" on the gas tanker Al-Shamal\n\nIn its meeting on Wednesday, the council affirmed Qatar's strongest condemnation of the targeting of the liquefied natural gas tanker while sailing in the Gulf, stressing Doha's reserve of its right to take the necessary measures to protect its security, and noted that a message in this regard was sent to Iraq.",
+    "by": "n8n"
+  },
+  "w11738": {
+    "sourceHash": "c238fd6592693d144b644ac5b7a45c1d92f59ff91fe6e69c2ee0006957507f5d",
+    "english": "Iran warns South Korea of the consequences of expanding the missions of its naval unit near the Strait of Hormuz\n\nTehran warned Seoul of the ramifications of the South Korean parliament's decision to extend the deployment of the Cheonghae naval unit to include waters south of the Sultanate of Oman. Iranian Foreign Ministry spokesperson Esmaeil Baghaei considered the decision irresponsible and a violation of international law, warning that the South Korean government will bear responsibility for the consequences of this decision. For its part, the South Korean government justified the move by the need to enhance monitoring capabilities and deal with sea mines, stressing that the decision does not represent a deployment of forces in the Strait of Hormuz.",
+    "by": "n8n"
+  },
+  "w11729": {
+    "sourceHash": "962a6369a3246853021f92a8cfb8280ac7418b421bb049648f80f3c971ff8606",
+    "english": "The Israeli army announces the end of the Kfir Brigade's missions in southern Lebanon and the West Bank\n\nThe Israeli army claimed the destruction of hundreds of Hezbollah facilities and the neutralization of 9 underground routes in southern Lebanon, alongside the execution of more than 120 arrest operations and 230 interrogation operations in the West Bank.",
     "by": "n8n"
   },
   "w11748": {
@@ -987,16 +1027,6 @@
   "2026-12-30-hmugh1-1ptnwqn-80": {
     "sourceHash": "7c95dde8358e72311344761b36254ab34f33d2fd10f7b3d2a41203e317f693c2",
     "english": "Israeli tanks fire heavily in eastern and southern Khan Younis, southern Gaza Strip",
-    "by": "n8n"
-  },
-  "2026-12-30-o0g7ts-1lehojs-465": {
-    "sourceHash": "d72ef44f5f45694789e0f32284ce4cca604b4d6a20a0d536aa3764085b4bc7e5",
-    "english": "Palestinian death toll in Gaza rises to 75,000 since the start of the war with Israel\n\nThe Palestinian Ministry of Health in Gaza announced the martyrdom of nurse Anwar Nahid Abu Riyala, 42, by Israeli army fire in the Sudaniya area in the northwest of the strip, raising the ministry's documented death toll since October 2023 to 75,000 martyrs.",
-    "by": "n8n"
-  },
-  "w11503": {
-    "sourceHash": "50e7425b60af90cf02d8570763466fcc003e806d7c3d41d89d7e0c75dd34d010",
-    "english": "Sudanese army says it shot down Rapid Support Forces drone targeting Al-Shawak airport\n\nA source in the Sudanese army said a drone belonging to the Rapid Support Forces was downed after it attempted to strike Al-Shawak airport in Al-Qadarif city, eastern Sudan.",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
