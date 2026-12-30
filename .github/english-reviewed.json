@@ -304,9 +304,29 @@
     "english": "Turkish army prevents residents of Bradost villages in Iraq's Erbil governorate from returning to their homes\n\nTurkish forces informed the residents that the area has become affiliated with them and is no longer their villages.",
     "by": "n8n"
   },
+  "w11799": {
+    "sourceHash": "108017060a9cd34546ce56d7d3203ee814d5a4ac25d7a57dc764729ee99d6fe6",
+    "english": "Twenty Palestinian children are martyred by Israeli army fire in Gaza and the West Bank\n\nReports stated that at least 20 Palestinian children have been martyred as a result of bombardment and gunfire carried out by the Israeli army in the Gaza Strip and the West Bank since Gadi Eisenkot assumed the premiership of Israel, amid the continuation of attacks despite the US-backed ceasefire agreement.",
+    "by": "n8n"
+  },
+  "w11796": {
+    "sourceHash": "e51d0b41b872bfaff192c243dd2181b27481e609883b27b28ad4853c793137e0",
+    "english": "Sudan's Foreign Minister accuses Ethiopia of launching drones towards Sudan's eastern border\n\nSudan's Foreign Minister affirmed that his country possesses complete documents proving the launch of drones from Ethiopia, describing it as an aggression against Sudan's eastern border.",
+    "by": "n8n"
+  },
   "2026-12-30-1pvg1fk-qck6k0-52": {
     "sourceHash": "fff443395897878532eab7cbf0e3e0284ac2883cdde9f7e32993204df5bdbee1",
     "english": "Oil tanker catches fire after being targeted off the coast of Jizan in Saudi Arabia\n\nCirculated footage showed flames rising from an oil tanker after it was targeted off the coast of the city of Jizan in southern Saudi Arabia.",
+    "by": "n8n"
+  },
+  "2026-12-30-1xblpe1-3mmwzj-97": {
+    "sourceHash": "6910fb0db5cc9ae4dd145cb542cf49e13a34f9dd9d4812a8d314e986fab0cd15",
+    "english": "Turkish Ministry of Defense: The Russian S-400 systems have left Turkey and the US Secretary of War has been informed regarding their transfer.",
+    "by": "n8n"
+  },
+  "w11783": {
+    "sourceHash": "c068d779978c371967e7982ae826f19e386ec85d54eece3d9ef16b0f853bf8e9",
+    "english": "Iraqi Hezbollah Brigades reaffirm their commitment to the weapons regulation agreement with the Iraqi government\n\nIraq's Iran-backed brigades announced their commitment to the agreement concluded last September with the Iraqi government regarding the regulation of weapons of armed factions. In a statement following a meeting between its Secretary-General Abu Hussein al-Hamidawi and the Iraqi Prime Minister, the group stressed that any divergence in positions between the two sides must be addressed through the framework of the state and its institutions.",
     "by": "n8n"
   },
   "2026-12-30-id5loi-2zm5hc-29": {
@@ -319,6 +339,11 @@
     "english": "A gas pipeline explosion in the Ain Shams area of the Egyptian capital Cairo",
     "by": "n8n"
   },
+  "w11780": {
+    "sourceHash": "67f19e3d008b1ad6fdfb7b5c1c8fdf87ec6da27095544693470a9bad6dd35dd1",
+    "english": "General Secretariat of the Council of Ministers: Next Wednesday, corresponding to January 6, 2027, is an official holiday across Iraq on the occasion of the 106th anniversary of the founding of the Iraqi army.",
+    "by": "n8n"
+  },
   "2026-12-30-u01d1-17ht7yr-140": {
     "sourceHash": "182e308af535252efe6a3b72c70d75a5b7cd9c774b76c0a213f455c62c5acb97",
     "english": "An Iranian scientist from the Islamic Revolutionary Guard Corps is assassinated in Tehran province.\n\nIranian television reported the assassination of the researcher and Islamic Revolutionary Guard Corps scientist Ali Asghar Abhari in Tehran province, accusing Israel of being behind the operation, and indicated that his funeral procession will be held in the city of Tabriz.",
@@ -327,6 +352,21 @@
   "2026-12-30-1khgeqw-6wcdiy-315": {
     "sourceHash": "8f5e6560022add0219eca2a32d7ff74935a61b88dc40d4ecc9a9e791161f62f5",
     "english": "A Palestinian citizen is martyred following an Israeli police raid on his son's house in the city of Tayibe.\n\nKhitam Masarwa reported that her husband Ziyad Masarwa was martyred after suffering a severe heart attack during a raid by about 30 Israeli police officers on their son's house, noting that the forces searched the house and prevented her husband from reaching his medicines as his health condition deteriorated.",
+    "by": "n8n"
+  },
+  "w11777": {
+    "sourceHash": "e903660cc9b7a4795c8a00d2609cd8f54e13cecd2823d861bd0740597d8980dd",
+    "english": "Iranian President affirms his country's security is non-negotiable and stresses the importance of the Strait of Hormuz\n\nIranian President Masoud Pezeshkian said the pulse of the global economy passes through the Strait of Hormuz, stressing that joint regional stability is the only way forward. For his part, Iranian army spokesman Brigadier General Mohammad Akrami Nia vowed a crushing response to any new US adventure in the strait, warning that this would impose heavy costs on the United States and the countries hosting it.",
+    "by": "n8n"
+  },
+  "w11778": {
+    "sourceHash": "a9f561dd79eddf250694649051ea81838d564b3df31801160abc9c9e8cb0e283",
+    "english": "Palestine solidarity activists in London defy a municipal notice to evacuate their encampment\n\nActivists are insisting on continuing their sit-in, ongoing for more than two years opposite the US Embassy in London, despite receiving a notice from Wandsworth Council on December 16 giving them 21 days to dismantle the camp, threatening legal action in the event of non-compliance, following moves by a pro-Israel group.",
+    "by": "n8n"
+  },
+  "w11772": {
+    "sourceHash": "0df728c57623699c862e60a5aba5be2f2050c6bb627a98b1ad3f19ec638cef9b",
+    "english": "Waed Prisoners Association warns of the deteriorating health condition of prisoner Mohammed al-Natsheh in Israeli prisons\n\nWaed Association for Prisoners and Ex-Prisoners reported that prisoner Mohammed Jamal al-Natsheh from the city of Hebron, re-arrested since March 2025, is suffering from serious health complications including memory and cognitive disorders and worsening neurological symptoms as a result of interrogation. The association affirmed that the Israeli prison administration continues its policy of procrastination in removing a tube implanted in the prisoner's head despite doctors' recommendations regarding the necessity of removing it, holding the Israeli authorities fully responsible for his life and demanding urgent international intervention to provide the necessary medical care for him.",
     "by": "n8n"
   },
   "w11781": {
@@ -987,21 +1027,6 @@
   "2026-12-30-rj56wt-5br4jn-211": {
     "sourceHash": "66e27c95e2b72fd735531322cf5edc273743e516d3542f96936020ecc0a48b5d",
     "english": "Displaced people in Gaza devise makeshift ways to heat shower water using war debris\n\nDisplaced residents in the Gaza Strip face daily hardship obtaining hot water, prompting them to use tools and war debris as alternatives for heating water amid harsh humanitarian conditions.",
-    "by": "n8n"
-  },
-  "w11547": {
-    "sourceHash": "19e33c65db5f8a70e28ba56191e9d4487d35318fc936819b65b4d99f20b3fde4",
-    "english": "Former Iraqi Ministry of Defense advisor Maan al-Jubouri says factions have yielded to the decision to restrict weapons\n\nAl-Jubouri explained that this yielding came as a result of government and popular pressure exerted on those factions.",
-    "by": "n8n"
-  },
-  "2026-12-30-1iq5zs2-mrf5ws-102": {
-    "sourceHash": "00b547b6b978272a9d2b42e4c6b2260af12fa4a5f3e56cb718ea19c9ddd27737",
-    "english": "Large-scale Israeli army raid on American University housing area in Jenin\n\nThe area, which hosts displaced people from the Jenin camp in the West Bank, is witnessing a large-scale raid by Israeli army forces.",
-    "by": "n8n"
-  },
-  "w11536": {
-    "sourceHash": "076128a5ccc764d4b17a58483a5c29c4f2792e804bbc75aa824030d2baecb0fb",
-    "english": "Iranian mission to UN condemns US strikes in Cuba\n\nThe Iranian mission issued a statement sharply condemning what it described as the American \"aggression\" in Cuba.",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
