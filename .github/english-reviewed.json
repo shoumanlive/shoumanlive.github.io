@@ -299,6 +299,16 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
+  "2026-12-30-2jwnm4-1dfb7es-281": {
+    "sourceHash": "fc4f475b070f2c4a53bbb03c03cf779cabff59a83f54b5380c9b7453c16e042f",
+    "english": "Military spokesman for the Houthi group denies targeting the city of Taiz with a ballistic missile\n\nMilitary spokesman for the Houthi group Brigadier General Yahya Saree denied what he described as enemy claims regarding the targeting of the Yemeni city of Taiz with a ballistic missile, stressing that the forces did not fire any missile toward the city. He added that the forces did not target the city during previous stages, emphasizing keenness on the safety of civilians.",
+    "by": "n8n"
+  },
+  "2026-12-30-1dz848c-v2icfo-72": {
+    "sourceHash": "63ff32a68c380deb2ac633fe60fbbacb0f3cca1cc8aeab25d5570a8e258bf300",
+    "english": "Two Palestinians martyred as a result of an Israeli drone targeting a passenger bus\n\nFootage showed signs of destruction at the site where an Israeli drone targeted a passenger bus.",
+    "by": "n8n"
+  },
   "2026-12-30-4jomiz-mfzgxb-40": {
     "sourceHash": "cac1926362de5da38621361462d4d6c92f95d2d98a5eb258115063b1067d60d6",
     "english": "Four explosions heard in the northern Lebanese city of Tripoli",
@@ -337,6 +347,11 @@
   "w11898": {
     "sourceHash": "b5bb79cd350e6af2e511a6aba7fdebd8be1dd5e9433c03bfd26b628734826b1b",
     "english": "Israeli forces detain a young Palestinian woman and her father south of Hebron\n\nIsraeli forces detained the young woman and her father following an attack by settlers against them while they were on their land in the Hawara area east of the town of Yatta, south of Hebron.",
+    "by": "n8n"
+  },
+  "w11899": {
+    "sourceHash": "4940c33ebc7865495e990fb8fb22d97fa1907d8ba97453ec4baab6726f3ddf41",
+    "english": "US congressmen urge Israel to release a detained American citizen\n\nProminent members of the US Democratic Party called on Israel to release Hatem Al-Muhtaseb, a Palestinian-American citizen whose wife reported his arrest last Sunday while he was returning to the US following a family visit. For its part, the Israeli General Security Service (Shin Bet) claimed that Al-Muhtaseb is a member of the Popular Front for the Liberation of Palestine and is under investigation on suspicion of involvement in security-related activity.",
     "by": "n8n"
   },
   "2026-12-30-krqi2z-1dn6dml-50": {
@@ -977,36 +992,6 @@
   "w11679": {
     "sourceHash": "d41a7325371ff0cf0caa04312f6e554fe8048216fcdbbb72282c57f42547704e",
     "english": "Iran expands the scope of its naval operations to include the Gulf of Oman and the northern Indian Ocean\n\nIranian authorities announced the expansion of their forces' maritime control operations from east of the Strait of Hormuz to the Gulf of Oman and the northern Indian Ocean, affirming that this step aims to counter what it described as an \"illegal naval blockade\" imposed by the United States.",
-    "by": "n8n"
-  },
-  "2026-12-30-1rr502c-1tpq6z0-69": {
-    "sourceHash": "5f41c6638a9e50068c5fa53f692669a993abf1271e9051d661d93bda20cd8473",
-    "english": "The Saudi-led coalition launches a series of airstrikes on Mount Sabr in Yemen's Taiz governorate.\n\nReports indicated that the airstrikes targeted the strategic site with the aim of impeding the progress of Yemeni government forces in the region.",
-    "by": "n8n"
-  },
-  "2026-12-30-1aqt427-19njvqr-180": {
-    "sourceHash": "f7073be975a00c0d8198cd82a4887c2e25ee5a7f831c3e8ac97f76e02a10a348",
-    "english": "Royal decrees issued in Jordan approving laws on social security, Amman municipality, counter-terrorism and correctional centers\n\nRoyal decrees have been issued endorsing amendments to the Social Security Law, the Amman Municipality Law, the Counter-Terrorism Law, and the Correctional and Rehabilitation Centers Law.",
-    "by": "n8n"
-  },
-  "2026-12-30-1j0uekm-oqkmrg-79": {
-    "sourceHash": "f17da9122434583be4969e83589523ea02fcba1c3ae090408d73e97207666601",
-    "english": "China urges the United States to listen to the international community\n\nChina's Foreign Ministry urged the United States in China to listen to the voice of the international community.",
-    "by": "n8n"
-  },
-  "w11687": {
-    "sourceHash": "fd3b3c86bec40191f5dc2390788fa3b47587989770d61df62d659c761a0685c0",
-    "english": "US administration accelerates steps to implement the Lincoln Memorial grounds development project\n\nThe US administration intends to submit the project plans for official review next Thursday, amid criticism from parties that expressed concern over the accelerated pace of work and raised questions about the proposed design.",
-    "by": "n8n"
-  },
-  "w11684": {
-    "sourceHash": "38196d404a45e1977b19754154935bbd3659060dac5e3f8f04be408d8cbee547",
-    "english": "French-American writer Guy Sorman believes Trump seeks a political or military victory in Cuba\n\nIn an article published by the French newspaper Le Monde, writer and thinker Guy Sorman pointed out that US President Donald Trump is trying to seek an achievement in the Cuban file to compensate for a series of failures faced by his administration, considering that this comes within the framework of his attempt to strengthen his ideological facade.",
-    "by": "n8n"
-  },
-  "2026-12-30-1grmqnf-exashl-178": {
-    "sourceHash": "03b6dbd25f22600a9cbd52816600e0bfa81cf34fe184ce3f8307410aad0b684e",
-    "english": "Al-Quds Brigades leader Ahmed Suhail Muhanna is martyred of his wounds in the Gaza Strip\n\nLeader Muhanna was martyred from injuries he sustained days ago in an Israeli army airstrike on the Jabalia refugee camp in the northern Gaza Strip. He is the brother of the martyred Al-Quds Brigades commander Shadi Suhail Muhanna.",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
