@@ -304,14 +304,54 @@
     "english": "Oil prices rise 7% amid reports that former US President Donald Trump is studying a resumption of strikes against Iran.",
     "by": "n8n"
   },
+  "w13345": {
+    "sourceHash": "d2272da7996d682d6cd7f0c42c01b62aa9e6299e4023d1e853b9be317f8438f3",
+    "english": "Saudi-led coalition says it was hit by cruise missiles, drones and a boat bomb\n\nThe Saudi-led coalition said it was attacked with at least one cruise missile and two drones launched by the Yemeni armed forces toward Riyadh and western Saudi Arabia, in addition to an attack by a boat bomb in the southern Red Sea in recent hours.",
+    "by": "n8n"
+  },
+  "2026-12-31-1c5b1h8-1b3pav0-232": {
+    "sourceHash": "16f46a453ae549d4dd1e2bf3798cfcdde1c6cc03af2039b800ae44e4f40625c8",
+    "english": "Saudi-led coalition says it intercepted and destroyed missiles, drones and a boat bomb launched by the Houthis\n\nThe Saudi-led coalition said it intercepted and destroyed a ballistic missile and a drone heading toward Riyadh, a drone heading toward the western region, and a boat bomb in the southern Red Sea, noting that all were launched by the Houthi group.",
+    "by": "n8n"
+  },
   "2026-12-31-idutm1-c0aox-58": {
     "sourceHash": "f03183358527dc39bac91d1ef4858e7abbb5aa2bf557338b2d710207babe9224",
     "english": "Saudi Arabia says it was hit by multiple attacks from Yemen in recent hours\n\nSaudi authorities announced that the kingdom was targeted by several Yemeni attacks in the past few hours.",
     "by": "n8n"
   },
+  "w13342": {
+    "sourceHash": "233dc1281a65582117c156821bf216f6538e8ccdb7937d077820d6b5c6805405",
+    "english": "GPS signals used for air navigation around Qatar and the UAE were reported to be jammed",
+    "by": "n8n"
+  },
   "2026-12-31-ao2he9-hzi3v3-71": {
     "sourceHash": "61adf79b56db522a57b1dc7b889ef698423cba0b78a3a33958081726486becc9",
     "english": "Saudi navy intercepts and destroys a booby‑trapped boat in the southern Red Sea\n\nThe Saudi‑led coalition announced it intercepted and destroyed a booby‑trapped boat launched by the Houthis in the southern Red Sea.",
+    "by": "n8n"
+  },
+  "w13319": {
+    "sourceHash": "925f0b4866cad7e3ee15b97687afa4a189e4bf3f8baff4c97df533d2d1ba17d6",
+    "english": "Sudan denies Ethiopia's accusations that its forces killed civilians and calls for a UN Security Council fact‑finding mission\n\nThe Sudanese government rejected Ethiopia's accusations that the Sudanese armed forces killed dozens of civilians in the border town of Al‑Matama, stating that the attacks on its forces originated from Ethiopian territory.",
+    "by": "n8n"
+  },
+  "w13320": {
+    "sourceHash": "d392547d3318a620ea64b4c1030661475fbcf28c3030c559b01bae277dc07a27",
+    "english": "UN says about 4,400 migrants have died or gone missing on sea migration routes in 2026\n\nThe Mediterranean migration monitoring agency reported that more than 100 migrants are struggling to survive off the coasts of Libya and Tunisia.",
+    "by": "n8n"
+  },
+  "w13321": {
+    "sourceHash": "24305e6617527c0281e72672eca37b4938b9b6ba1bfda8ac6f347e9c9e58ee41",
+    "english": "White House lawyer seeks to change federal committee rules to speed up Donald Trump’s projects\n\nThe Washington Post reported that a rule‑change proposal would give two appointees of President Donald Trump the authority to move forward with his projects even if the committee overseeing them becomes deadlocked.",
+    "by": "n8n"
+  },
+  "w13322": {
+    "sourceHash": "cb574598135ff47c32413c316f25b892a6344731f6a4a888a82fb3604aca3f85",
+    "english": "Three people killed in Ukraine since the New Year ceasefire with Russia began\n\nUkraine’s General Staff announced that three people have been killed since the second ceasefire with Russia took effect during New Year celebrations.",
+    "by": "n8n"
+  },
+  "w13323": {
+    "sourceHash": "7fa3cf8274250a4014482ab10d368d085ed825849a9673a0993dc5649081cec3",
+    "english": "Twenty‑something man dies after being hit by a vehicle in Madaba Governorate, Jordan\n\nA security source said the man died after being struck by a vehicle, and his body was taken to Al‑Nadim Government Hospital.",
     "by": "n8n"
   },
   "2026-12-31-1soqoxs-apo0hm-32": {
@@ -967,31 +1007,6 @@
   "w13042": {
     "sourceHash": "6b1fa7279879f19d00b0cbf26f168f0e227af74b2564c55994bbfca83dd505c2",
     "english": "Tehran is ready for more war through 2027 amid reports Washington is studying new strikes\nReports stated that Iranian Foreign Minister Abbas Araghchi warned that his country has reached maximum readiness to engage in war, coinciding with press reports that US President Donald Trump is studying a new wave of military strikes against Iran after ten months of conflict.",
-    "by": "n8n"
-  },
-  "w13038": {
-    "sourceHash": "f765e449fffa7b6006f2035363cc33124dd2540a2b44c818b91964891f041a95",
-    "english": "Fatah movement members mark their 62nd founding anniversary in the Gaza Strip\n\nSources in the Gaza Strip reported that Fatah movement members organized events to mark the 62nd anniversary of the movement's launch, which falls tomorrow, in the Al-Shati camp in Gaza City and the Deir al-Balah area in the central Strip.",
-    "by": "n8n"
-  },
-  "w13039": {
-    "sourceHash": "e20fa361414a1bea4b7462844aff68ae3e6e86918619c64b477befa379786102",
-    "english": "Settlers close a road near Nablus and attack Palestinian vehicles\n\nReports stated that a group of settlers closed Route 5 in the area of the village of Jurish, south of Nablus in the West Bank, where they set fire to car tires and attacked Palestinian vehicles passing through the area.",
-    "by": "n8n"
-  },
-  "w13040": {
-    "sourceHash": "739c49610a0ee8528affcbc9aa4105a41bc2143976489b811fe828a94c85be33",
-    "english": "Settler gatherings at the entrance of the town of Qusra, south of Nablus in the West Bank\n\nField reports stated that there were settler gatherings at the main entrance of the town located in the Nablus governorate.",
-    "by": "n8n"
-  },
-  "w13041": {
-    "sourceHash": "6bba3faeee5366d5e77d91c6323ca4dcc3f694686c0c0b0a266b77541172f575",
-    "english": "The Palestinian Islamic Jihad movement called for pursuing Israel's leaders and holding them accountable\n\nThe call came on Palestinian Journalist Loyalty Day, demanding that Israel's leaders be held accountable for killing hundreds of Palestinian journalists while performing their professional duties during the war on the Gaza Strip.",
-    "by": "n8n"
-  },
-  "w13034": {
-    "sourceHash": "ce4bda9f5dd8ac4c1cb4acbea789a8fccca11c38d5034f1698fd880f416fbbf2",
-    "english": "Brazilian President Luiz Inacio Lula da Silva questions the lack of progress in reconstructing the Gaza Strip\n\nBrazilian President Luiz Inacio Lula da Silva criticized the slow pace of reconstruction operations in the Gaza Strip, questioning the fate of the promised housing and stressing that families who lost loved ones remain homeless at a time when settlers continue to kill Palestinians.",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
