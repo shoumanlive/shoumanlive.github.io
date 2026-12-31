@@ -299,9 +299,24 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
+  "2026-12-31-105nfkp-ze909v-61": {
+    "sourceHash": "882a02efa9f15309aaf6732ecd500a1ac478b0617facf902ac1cee77545392e5",
+    "english": "Injuries reported in Israeli army shelling that hit a house east of Al‑Shuwaa Square in Gaza City",
+    "by": "n8n"
+  },
+  "w13398": {
+    "sourceHash": "83b5298fbbb4c385223cf2a1180128544b5a069c662c6e24dc9029eddfa9bb13",
+    "english": "Why does Hezbollah backtrack on the leaks that spoke of a ceasefire during the holidays and the New Year period without closing the airport road?",
+    "by": "n8n"
+  },
   "2026-12-31-feqcn6-cpo7h2-88": {
     "sourceHash": "08e56c2dcb352b2fbc6afe0e7dae5bb9887159daabcbb54500412041ccb02138",
     "english": "Drone sounds heard over Yemen's capital Sana'a as air defenses are activated\n\nDrone sounds were heard in the airspace over Sana'a, coinciding with the activation of air defenses.",
+    "by": "n8n"
+  },
+  "w13381": {
+    "sourceHash": "23677988688424457ad101d8edc2d170acdc039fc66b1ae3a4983d207e19fb99",
+    "english": "Israeli army forces detonate homes of displaced Palestinians in Jabalia camp in northern Gaza",
     "by": "n8n"
   },
   "w13369": {
@@ -342,11 +357,6 @@
   "w13371": {
     "sourceHash": "e006f55f9f0ea3604dcea46c91f670448f7f788801fb872d20f3f88dd9ac6b0e",
     "english": "Jordanian army foils 362 infiltration and smuggling attempts this year\n\nThe Jordanian armed forces reported thwarting 362 infiltration and smuggling attempts during the current year, including 63 drones and 299 directed balloons.",
-    "by": "n8n"
-  },
-  "w13354": {
-    "sourceHash": "95a1b0811381b317cf472a7994ecccc7339be6816d1f7381957ba2371c7ef693",
-    "english": "Qatar emir and US President Trump discuss regional de‑escalation\n\nThe Qatari Amiri Diwan said the emir of Qatar and US President Donald Trump discussed developments in Gaza and Syria in a phone call, as well as ways to achieve security and stability in the region.",
     "by": "n8n"
   },
   "w13358": {
@@ -977,66 +987,6 @@
   "w13119": {
     "sourceHash": "da664754860e9514a3b889b3d3c0811cdbb79b4041ee9ddc3d56ff57237147cd",
     "english": "Jordanian earthquake observatory records 3.4‑magnitude tremor south of Dead Sea\n\nThe quake was recorded on Thursday at 5:59 p.m.",
-    "by": "n8n"
-  },
-  "w13120": {
-    "sourceHash": "6cc6c179bca549396c28458b7758a74b1b3becd835421bebbf45c523244efde6",
-    "english": "Diesel and gasoline (90 and 95) prices cut, kerosene and gas prices frozen",
-    "by": "n8n"
-  },
-  "w13121": {
-    "sourceHash": "a0948be814e3bf3f7dac15e2306aac553776fbed31ee573786dabcda6a8de308",
-    "english": "Israeli media reports initial gunfire on suspect in Ben Gurion Airport parking lot\n\nIsraeli media: preliminary reports of gunfire on a suspect in a parking area at Ben Gurion Airport",
-    "by": "n8n"
-  },
-  "w13110": {
-    "sourceHash": "ebdeca9bcfd78a22d4fc2babd111026fb614b2532c89fc90422289651631ea55",
-    "english": "Hezbollah supporters block key roads and bridges in Beirut\n\nHezbollah supporters have blocked several roads and bridges in Beirut, including Airport Road, the Ring Bridge and the Venice Tunnel, amid reports of a partial closure of the Beirut Airport road.\n\nThe Sudanese army has launched air raids on Rapid Support Forces positions in Nyala, Darfur.",
-    "by": "n8n"
-  },
-  "w13111": {
-    "sourceHash": "3b5125f511ee49b19dcf5bf3c61b03715c5634ccc28f84081c4d30ec8cb15639",
-    "english": "Palestinians hold protest in Deir al-Balah demanding Rafah crossing to open\n\nPalestinians, including children, staged a protest in front of Al‑Aqsa Martyrs Hospital in Deir al-Balah, Gaza Strip, calling for the Rafah crossing to be opened and for residents to be allowed to leave the enclave for medical treatment.",
-    "by": "n8n"
-  },
-  "w13138": {
-    "sourceHash": "0fc4313d31175cd1c8dcea66c36d3ddb507f5db9fe3b7e29687e42d355cb3781",
-    "english": "Ships targeted off the coast of Oman\n\nFootage circulating shows ships being targeted off the coast of Oman.",
-    "by": "n8n"
-  },
-  "w13136": {
-    "sourceHash": "d42e3b4f15addcce70e1ef3189b5d5ea649ae731de56f83578b5e9ec14666d26",
-    "english": "Mini security and political ministerial council meets in Israel to discuss Iran file",
-    "by": "n8n"
-  },
-  "2026-12-31-1deakv7-yu2qir-507": {
-    "sourceHash": "2f3c4cef8cff2231036b8fec90643af6da60acb14ed6ef76017a02feb99c1387",
-    "english": "Four Iranian oil tankers explode in the Strait of Hormuz\n\nThe public relations office of the Iranian Revolutionary Guard Navy reported the explosion of four oil tankers violating a contract to transport and smuggle oil via ship‑to‑ship transfers in the vicinity of the Strait of Hormuz since the early hours of the day. It said explosions and fires broke out on a tanker north of Ganm Island, a tanker west of the Strait of Hormuz, and two other tankers east of the strait, warning oil tankers and shipping companies attempting to cross the strait via unauthorized routes that they are under the protection of what it described as the aggressive US army that sponsors smuggling, and stressing that dealing with them will not be limited to any geographic area.",
-    "by": "n8n"
-  },
-  "w13133": {
-    "sourceHash": "209681383541f34839804c90d267a434c76d956c8e5d39c67b5121ea31c64316",
-    "english": "Iranian Revolutionary Guard says four oil tankers transporting and smuggling oil exploded\n\nThe Revolutionary Guard said the explosions occurred since the early hours of the day and caused fires on the tankers, noting that one exploded off Oman's Umm al‑Ghanam Island, another west of the Strait of Hormuz, and two east.",
-    "by": "n8n"
-  },
-  "w13122": {
-    "sourceHash": "c0128afa6a0eed566f1a56f2e83d430da549acf11509d5e0c76d3f5ec3546309",
-    "english": "Coalition says Houthis deployed sea mines in southern Red Sea\n\n- Houthis began randomly laying sea mines in the southern Red Sea\n\n- Our naval forces discovered and removed 26 sea mines deliberately placed by the Houthis in global navigation and trade routes\n\n- Houthis' random deployment of sea mines constitutes deliberate maritime terrorism threatening navigation and the global economy",
-    "by": "n8n"
-  },
-  "w13061": {
-    "sourceHash": "4ffb6f0de691bb26ab936a79e391ba05064fcfda36c85954fee641935c09206b",
-    "english": "Turkish activists hang Palestinian keffiyeh on landmarks in Istanbul and Ankara\n\nReports said a youth initiative in Turkey saw activists hanging the Palestinian keffiyeh on prominent landmarks in Istanbul and Ankara, including Galata Bridge, the Maiden's Tower and Ataköy, ahead of a solidarity march in the first days of the new year.",
-    "by": "n8n"
-  },
-  "2026-12-31-16qwk0p-1260kwh-294": {
-    "sourceHash": "7ac30da313a5290d9e1f40d7b79cb61027149cc9e9474d83c7474862b7395467",
-    "english": "The British Foreign Office has updated its travel advice for Israel against the backdrop of political protests\n\nThe ministry reported that regular protests continue across Israel, particularly in Tel Aviv, noting that some have turned violent, while existing warnings against travel to specific areas remain in effect.",
-    "by": "n8n"
-  },
-  "x-2138663570023837908": {
-    "sourceHash": "ae824a3917316ef433536abb56a13c7f80a7423284b1563ae983f4fccf4ab0a9",
-    "english": "A scene that sums up what is happening behind bars: the red execution jumpsuit of prisoner Qadura Samara\n\nQadura Samara becomes the first Palestinian to wear a special execution jumpsuit.\n\nThe Israeli army has killed 100 Palestinian prisoners under torture inside detention camps since October 7.\n\nThere are still 9,100 Palestinian prisoners and abductees inside Israeli detention camps.",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
