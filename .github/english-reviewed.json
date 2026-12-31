@@ -299,6 +299,36 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
+  "2026-12-31-zsu64n-sgfipn-527": {
+    "sourceHash": "b8e01d8006122f5527d2ad2251c71adcc40af0bb89fb8f45c5e3b1680ec935a3",
+    "english": "Iranian strategic research chief threatens to strike any state involved in attack on Iran\n\nThe Iranian official said the country's armed and security forces are on high alert, emphasizing that any hostile attempt will meet a decisive response, and that Tehran no longer considers geography, as Iranian missiles would target any Asian or European state that serves as a source of an attack against Iran.",
+    "by": "n8n"
+  },
+  "2026-12-31-1rq07kp-13t45iz-101": {
+    "sourceHash": "4835bfcf7ca39ab3e48665d2ee4034bd4fe33f83ac4fcde4f4b31e127585351a",
+    "english": "Palestinian child martyred and others injured after Israeli army strike on Gaza displacement tent\n\nA child was martyred in an Israeli airstrike on a tent sheltering displaced people in the Gaza Strip, as parties prepare to welcome the new year.",
+    "by": "n8n"
+  },
+  "w13299": {
+    "sourceHash": "82d7b3e09cb161fe495b0db4ef734db6a79681c96af70f923de007a1756698c6",
+    "english": "Artillery shelling by Israel targets eastern Gaza\n\nReports say the body of a martyr and injured were taken to the Shifa Medical Complex after an Israeli strike hit the Halawa camp in northern Gaza.",
+    "by": "n8n"
+  },
+  "2026-12-31-13k1n4e-dyv6uw-74": {
+    "sourceHash": "9b59b98bbb1c33ead2ec42555feaf4a85b2f2e2db0ea3bfdf62ab2027a01a020",
+    "english": "Several Lebanese army personnel injured by bomb in Beirut\n\nA security source said the injuries occurred near the American University in the Lebanese capital Beirut after a bomb targeted army soldiers.",
+    "by": "n8n"
+  },
+  "w13281": {
+    "sourceHash": "74619c3e098ba6a8c95a673201e5dba5363a3ce1cd2f1a459fe51383379e7e7c",
+    "english": "Israeli finance minister Smotrich says attack on Iran is essential for Israel's survival\n\nIsraeli finance minister Smotrich said launching an attack on Iran is necessary for Israel's survival and security.",
+    "by": "n8n"
+  },
+  "w13292": {
+    "sourceHash": "d9675d22a273c92d968336f98aad2e1543fcae08f90db2a6059962ff2c5be382",
+    "english": "Armed attack reported on military post in al-Tarmiya north of Baghdad",
+    "by": "n8n"
+  },
   "2026-12-31-kylnjo-11qhiei-139": {
     "sourceHash": "b0a5c4aa449d6b918c252d909cef611136996ce1b3bf836c77dec60accff47e6",
     "english": "President Donald Trump receives intelligence briefing on possible Cuban drone threat\n\nPresident Donald Trump told U.S. media that he received a briefing on intelligence from Israel indicating a possible attack by Cuban drones on his Mar-a-Lago residence.",
@@ -307,6 +337,11 @@
   "2026-12-31-kgos83-1yh7izj-409": {
     "sourceHash": "b76aceda9f6c195341a3e31544d72d3375bc643f41ba73df7d31fc975a4c9de1",
     "english": "False activation of warning sirens during Jerusalem protest\n\nAn Israeli police officer accidentally triggered a rocket warning message over his loudspeaker while on patrol during a protest in Jerusalem.",
+    "by": "n8n"
+  },
+  "w13277": {
+    "sourceHash": "73299d49c4276cb72656fcaa2de112d8063041cc5ebc2792b6093fd6f9852baa",
+    "english": "Military operations in Gaza continue after Gadi Eisenkot assumes leadership of Israel's government\n\nL'Obs reported that military operations and killings in the Palestinian enclave have continued since Gadi Eisenkot was appointed head of Israel's government on Dec. 10, noting that the death toll of Palestinian martyrs since Oct. 7, 2023 has exceeded 75,000, according to local health authorities.",
     "by": "n8n"
   },
   "2026-12-31-wtwatf-fsg849-165": {
@@ -997,31 +1032,6 @@
   "2026-12-31-1r29h39-vbzt7x-96": {
     "sourceHash": "a9b1af54d3f5d913a6e7f73d89f827792ddf2d84a2aec6e985ca10a18de82eb3",
     "english": "Israeli army intends to reduce its forces on the border with Lebanon next year\n\nIsraeli media reported that the Israeli army plans to reduce the size of its forces deployed on the border with Lebanon next year, with the aim of easing the burden on reserve soldiers.",
-    "by": "n8n"
-  },
-  "w13006": {
-    "sourceHash": "829f6f13244a4c3cd497f58e23952df5da2e8062d83124a2a091d68cb1767d38",
-    "english": "Fears in Lebanon of Israel expanding the rules of engagement as UNIFIL forces approach withdrawal\n\nThe Lebanese are preparing to welcome the New Year in light of a gradual withdrawal of international emergency forces from southern Lebanon, with the absence of any alternative UN force to assume the tasks.",
-    "by": "n8n"
-  },
-  "2026-12-31-16wtw11-5kfpwd-255": {
-    "sourceHash": "9562c70293c470bb6967fd20e52db15934e48aea222b36b6b8aba0d18a88522e",
-    "english": "US President Donald Trump is considering resuming military operations against Iran\n\nThe Israeli Home Front Command is working to enhance its measures in preparation for a potential missile attack, without changing instructions directed to the public.",
-    "by": "n8n"
-  },
-  "w12983": {
-    "sourceHash": "29b544591ad0099e193ada8e287504bb01b40ae6e8fb5654de62c2ca139678a1",
-    "english": "Mysterious profits are tracked on the Polymarket platform ahead of an attack in Cuba\n\nReports indicated that there were unexplained financial movements on the Polymarket prediction platform that preceded an attack in Cuba, raising questions about the possibility that some traders had prior information.",
-    "by": "n8n"
-  },
-  "2026-12-31-1mhr3bs-smrquw-75": {
-    "sourceHash": "6171ab3f7f0df66050d9fc90d54d0131ff4199163f4c627f623f182420818945",
-    "english": "US KC-46 Pegasus aerial refuelling aircraft arrives in Tel Aviv in Israel",
-    "by": "n8n"
-  },
-  "x-2138584678860816802": {
-    "sourceHash": "5a4578e775dc033c6ecac59fe082593f90379da40c9cf138a9443c78781dd52c",
-    "english": "What Lieberman boasts about just 3 weeks after taking office as Israel's minister of war\n\nLieberman says he killed 43 people in Lebanon and Gaza during his tenure, but medical sources documented the martyrdom of 121 Palestinians and Lebanese.\n\nDoes this mean, according to Lieberman's own admission if taken credibly, that he killed 78 Palestinians and Lebanese, including children.\n\nLieberman also boasts that he worked on developing settlements, and 3,455 new housing units were approved for construction in the West Bank in recent weeks alone, while at the same time, 53 Palestinian buildings were demolished.",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
