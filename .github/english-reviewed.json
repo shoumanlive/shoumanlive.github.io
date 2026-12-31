@@ -299,6 +299,11 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
+  "w12593": {
+    "sourceHash": "ce05c80b42bb5b71c1930cda7fabd890b6436c34c12ca3a79e36a207b29ee235",
+    "english": "US State Department warns of complex security environment in Cuba\nThe department says the security situation in Cuba is unpredictable, with possible regional impacts on air travel. It advises travelers to avoid large crowds and demonstrations, stay informed through airlines, and enroll in the Smart Traveler Enrollment Program (STEP) to contact the embassy if needed.",
+    "by": "n8n"
+  },
   "2026-12-31-43llyf-13cganb-85": {
     "sourceHash": "282c26055f0eec27a4132112ad1b5c5e10ce1beab253dff3ddc61a875d8b1e9f",
     "english": "Airstrike hits bus in Lebanon's Tripoli and road closures in Beirut\n\nA strike in Tripoli targeted a bus, while roads were blocked in the capital Beirut. Reports also said the UNIFIL mission in Lebanon has ended.",
@@ -1007,41 +1012,6 @@
   "w12365": {
     "sourceHash": "bca5079460e3e9e473f63d3a2a12e57958e53f1f66a34e5ee788bc57b0c99b80",
     "english": "Axios reports US official says Trump is considering a new strike round to bring Iranians back to the negotiating table",
-    "by": "n8n"
-  },
-  "2026-12-30-kchgnm-1rzf4pi-109": {
-    "sourceHash": "f545204b8507941bf9f8979a313e8736e7a8f2ee3cefea19b724f285d589eea5",
-    "english": "Airstrike targets Wadi Zaqbeen in the Sour district of southern Lebanon\n\nReports say the Wadi Zaqbeen area in the Sour district of southern Lebanon was hit by an airstrike, in a location close to the border with Israel.",
-    "by": "n8n"
-  },
-  "2026-12-30-16dk79d-1104kyh-49": {
-    "sourceHash": "efa6837023211c3fd1ae8c2e68fbc2fa8427d02a819ffee0eb32956691ca08b5",
-    "english": "Israeli air force carries out raid on Wadi Zaqbeen in southern Lebanon",
-    "by": "n8n"
-  },
-  "2026-12-30-rysgk1-smxvmt-233": {
-    "sourceHash": "5b1e88d85a4c8ab699934ba5f1010a0a617ecae4151d03abdc683072526b2f2b",
-    "english": "Israeli media anticipate US strikes on Iran after alleged plot to assassinate President Donald Trump\n\nIsraeli media reported that expectations point to a possible US strike on Iran following the disclosure of an alleged Iranian plot to assassinate President Donald Trump in Florida using drones.",
-    "by": "n8n"
-  },
-  "2026-12-30-1ilw3bk-1p291u2-107": {
-    "sourceHash": "cb6086cdce25091d4a762d2cb1d4163e98d1fca769b84a103c16a1e5c92db572",
-    "english": "Yemeni military source accuses Saudi air force of targeting fishermen, workers and medics in Al‑Mokha\n\nA Yemeni military source said Saudi‑led coalition airstrikes, carried out in three waves, targeted fishermen, workers and medics along the coast of the Mokha district in Taiz governorate, using UGB2‑1 bombs.",
-    "by": "n8n"
-  },
-  "2026-12-30-10dzyy5-whif3f-45": {
-    "sourceHash": "4e5c6b7fc6b1e86453a3482d704faffbeba5c61528c7973b4b55791d1f36a7cb",
-    "english": "Israeli airstrike targets Wadi al-Hijr area in southern Lebanon",
-    "by": "n8n"
-  },
-  "2026-12-30-1u7bjg4-wbyo76-110": {
-    "sourceHash": "78305879f0c41ba3e57b441ed24fe0fe03bbc5ba0608c885169aa929d11a92c5",
-    "english": "18 people martyred in a Ukrainian drone attack on the Kursk border area in Russia.\n\nThe regional governor announced the attack that caused that number of casualties.",
-    "by": "n8n"
-  },
-  "2026-12-30-1kjtjpj-qqor25-105": {
-    "sourceHash": "490dfc61df9e5bc1c8daca1c3df122616cad3a1be0538ec07e4665cb26df0685",
-    "english": "Palestinians martyred in Gaza and warnings of children in tents dying from cold, plus demolition of homes in Masfar Yatta.\n\nPalestinian deaths continue in the Gaza Strip amid humanitarian warnings about the risk of children in tents dying from severe cold, while Israeli forces carried out demolitions of Palestinian homes in the Masfar Yatta area of the West Bank.",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
