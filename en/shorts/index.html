@@ -1,0 +1,12 @@
+<!doctype html><html lang="en" dir="ltr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#000000"><title>Shorts · Shouman Live</title><link rel="icon" href="/assets/brand/favicon-48.png"><link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@500;800&amp;display=swap" rel="stylesheet">
+<style>*{margin:0;padding:0;box-sizing:border-box}html,body{height:100%;background:#000;color:#fff;font-family:Tajawal,system-ui,sans-serif;overflow:hidden}
+#sh-feed{height:100vh;height:100dvh;max-width:520px;margin:auto;overflow-y:auto;scroll-snap-type:y mandatory;scrollbar-width:none}
+.sh-slide{height:100vh;height:100dvh;position:relative;overflow:hidden;scroll-snap-align:start;scroll-snap-stop:always;display:flex;flex-direction:column;justify-content:center}
+.sh-bg{position:absolute;inset:-40px;background:center/cover;filter:blur(24px) brightness(.45)}
+.sh-slide video{position:relative;width:100%;max-height:calc(100% - 190px);margin-bottom:70px;object-fit:contain;cursor:pointer}
+.sh-title{position:absolute;left:14px;right:14px;bottom:calc(22px + env(safe-area-inset-bottom));padding:14px 16px;border-radius:18px;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.3);border-inline-start:5px solid #c8102e;font-size:19px;line-height:1.55;font-weight:800;text-align:center;text-shadow:0 2px 8px #000;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+.top{position:fixed;z-index:2;top:env(safe-area-inset-top);left:0;right:0;max-width:520px;margin:auto;display:flex;justify-content:space-between;align-items:center;padding:12px 14px;text-shadow:0 2px 6px #000}
+.top a{color:#fff;text-decoration:none;font-size:15px}.top b{font-size:20px}
+button,.sh-share{width:44px;height:44px;border-radius:50%;border:1px solid #fff4;background:#0008;color:#fff;font-size:20px;cursor:pointer}
+.sh-share{position:absolute;inset-inline-end:12px;top:80px}#sh-sound{position:fixed;z-index:2;top:80px;inset-inline-start:max(12px,calc(50% - 248px))}</style></head>
+<body><div class="top"><a href="/en/">← Home</a><b>Shorts</b><a href="/shorts/">العربية</a></div><button id="sh-sound" aria-label="Sound">🔇</button><main id="sh-feed"></main><script src="/assets/shorts.js?v=1"></script></body></html>
