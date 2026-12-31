@@ -299,6 +299,11 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
+  "2026-12-31-10mze1b-wko5t7-425": {
+    "sourceHash": "ded95cb782ee12c0755bfebc7604af7bff181fad5b9eef2d02bf88f908aa4a71",
+    "english": "Israel's army releases its 2026 military operations tally on the Iran, Lebanon and Gaza fronts\n\nAccording to Israel's army, the Iranian front saw 10,800 raids targeting 4,000 targets, and the destruction of 250 air defense systems, with 570 missile launch incidents observed against Israel.\nIn the Lebanese front, the army claimed to have targeted 11,700 targets and destroyed 38,000 pieces of infrastructure, with 2,640 missile launch incidents recorded.\nIn the Gaza Strip, the army announced targeting 1,200 targets, noting that no missile launches were detected from the sector during the year, and claimed more than 2,000 people were eliminated by drones across all fronts.",
+    "by": "n8n"
+  },
   "2026-12-31-af0xxj-vdhp03-35": {
     "sourceHash": "18f60df50ab578f8fe5c0d060ff9ea70f8b5972edd91723446294375b8816b17",
     "english": "Hezbollah supporters block roads to the Central Bank of Lebanon in Beirut\n\nReports said a number of Hezbollah supporters cut Hamra Street, the main thoroughfare in Beirut, and closed the roads leading to the Central Bank of Lebanon’s headquarters.",
@@ -1012,41 +1017,6 @@
   "2026-12-30-xjlmbh-14k9fg3-608": {
     "sourceHash": "ccac355641751a3d4dfe69296ba6e6fefbcf517291ea9ee995f2660f25925c75",
     "english": "Israeli army's Home Front Command prepares for possible Iranian use of chemical weapons\n\nReports say that the commander of the Home Front Command, Brigadier General Shay Kalbar, issued orders to prepare for this scenario, including reviewing infrastructure and stockpiles and coordinating with government ministries to ensure a rapid response if escalation occurs. A senior official in the command described the threat as \"real,\" while senior officials criticized the slow pace of preparations, saying the army is shifting responsibility to the political leadership.",
-    "by": "n8n"
-  },
-  "w12375": {
-    "sourceHash": "0d003e9713139835f1268f621b27c9e4b6e1483afd38e63c8955c4960f11c316",
-    "english": "Tucker Carlson says Trump likely to resume major combat operations within days\n\nTucker Carlson says Trump likely to resume major combat operations within days.",
-    "by": "n8n"
-  },
-  "2026-12-30-1mion64-xlku70-574": {
-    "sourceHash": "ae2fcd8f5d442782b2874ef69f6fc651232cfe5ca6fca79c9bf6aabc781761ec",
-    "english": "Freed prisoner Karam Moussa Turabi from the village of Surra, southwest of Nablus, is martyred after a battle with cancer\n\nA statement by the Prisoners' Club and the Commission of Detainees' Affairs reported that the prisoner Turabi spent 16 months in Israeli prisons before her release in June 2026, as her suffering with the disease began during the final period of her detention, and its spread throughout her body was discovered following medical examinations after her release.",
-    "by": "n8n"
-  },
-  "w12371": {
-    "sourceHash": "d1bcacbed3fd8bb52d76be05af9dd9dd76d753c42b4aa97291c2f3b85a0a88e3",
-    "english": "Former Israeli police officer warns colleagues against excessive force on protesters\n\nFormer Israeli police officer in the Yassam units, Avishai Edri (Swiss), urged police officers to exercise restraint and avoid assaulting protesters, stating that excessive violence leaves long‑term psychological effects on the officer himself. Edri warned in a message to his colleagues that the regime could abandon them if they are subjected to investigations, emphasizing that legal and moral responsibility rests with the individual on the ground.",
-    "by": "n8n"
-  },
-  "w12377": {
-    "sourceHash": "bfea2d5a4159b30e9fa18248ed37d2ed44e0fc28093c707e96c2ebf9bb0c65bb",
-    "english": "Ban on soldier movement in Israel's military bases\n\nMedia reports from Israel said a decision has been issued prohibiting soldiers from moving within military bases and preventing them from leaving their posts, as a precaution against a possible war with Iran and Hezbollah.",
-    "by": "n8n"
-  },
-  "w12363": {
-    "sourceHash": "c07f75e0688f06b3c313384b99d5c4c36edf379fcbd61bc89a29bda2c26b33a1",
-    "english": "US President Donald Trump announces plans to ban financial transfers to Somalia\n\nThe New York Times reported that President Trump announced his intention to ban financial transfers sent from the United States to Somalia, claiming without evidence that the funds serve 'terrorists', in a move that threatens a vital source of income for millions of Somalis.",
-    "by": "n8n"
-  },
-  "w12353": {
-    "sourceHash": "af6f2e884b77936b6f0592299959de2612343eb99af041b09ae0164325aea48e",
-    "english": "Satellite images show progress at Iranian site on Mount Al-Faas\n\nNew satellite imagery indicates signs of advancement at the location suspected to be a nuclear facility, which President Donald Trump identified as a potential target.",
-    "by": "n8n"
-  },
-  "w12355": {
-    "sourceHash": "586ab33fead4cda77f2874d44c0eb4c74f0d182550cc21a125f367905ae8e741",
-    "english": "Israeli government investigation committee decides to summon opposition leader Benjamin Netanyahu to testify\n\nThe government committee tasked with investigating the submarine case issued a warning to Netanyahu and summoned him to give testimony on February 10, after his previous attempts to delay the proceedings.",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
