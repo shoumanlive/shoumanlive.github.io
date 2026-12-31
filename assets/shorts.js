@@ -8,9 +8,13 @@ const src=(c,x)=>'/assets/shorts/'+encodeURIComponent(c.id)+x;
 if(feed){
  let sound=false;const seen=new Set();
  const vids=()=>feed.querySelectorAll('video');
- const io=new IntersectionObserver(es=>es.forEach(e=>{const v=e.target;if(e.intersectionRatio>.6){v.muted=!sound;v.play().catch(()=>{v.muted=true;v.play().catch(()=>{})})}else v.pause()}),{root:feed,threshold:[0,.6,1]});
+ const io=new IntersectionObserver(es=>es.forEach(e=>{const v=e.target;v.parentNode.classList.toggle('on',e.intersectionRatio>.6);if(e.intersectionRatio>.6){v.muted=!sound;v.play().catch(()=>{v.muted=true;v.play().catch(()=>{})})}else v.pause()}),{root:feed,threshold:[0,.6,1]});
  const btn=document.getElementById('sh-sound');
  btn.onclick=()=>{sound=!sound;vids().forEach(v=>v.muted=!sound);btn.textContent=sound?'🔊':'🔇'};
+ // Headline in short stacked pills that wipe in one by one, the last one white.
+ const title=text=>{const h=el('h2','sh-title'),lines=[''],max=en?26:24;
+  text.split(' ').forEach(w=>{const i=lines.length-1;if(lines[i]&&(lines[i]+' '+w).length>max)lines.push(w);else lines[i]+=(lines[i]?' ':'')+w});
+  lines.forEach((t,i)=>{const p=el('span',i&&i===lines.length-1?'w':'',t);p.style.animationDelay=(.25+i*.35)+'s';h.append(p,' ')});return h};
  const slide=c=>{
   const s=el('section','sh-slide');s.id=c.id;
   const bg=el('div','sh-bg');bg.style.backgroundImage=`url("${src(c,'.jpg')}")`;
@@ -18,7 +22,7 @@ if(feed){
   v.onclick=()=>v.paused?v.play():v.pause();
   const share=el('button','sh-share','↗');share.setAttribute('aria-label',en?'Share':'مشاركة');
   share.onclick=()=>{const url=location.origin+page+'#'+c.id;if(navigator.share)navigator.share({title:en?c.en:c.ar,url}).catch(()=>{});else navigator.clipboard?.writeText(url).then(()=>share.textContent='✓')};
-  s.append(bg,v,share,el('h2','sh-title',en?c.en:c.ar));io.observe(v);return s};
+  s.append(bg,v,share,title(en?c.en:c.ar));io.observe(v);return s};
  const run=async first=>{const list=await load(),fresh=list.filter(c=>!seen.has(c.id));fresh.forEach(c=>seen.add(c.id));
   if(first){feed.append(...fresh.map(slide));const h=location.hash&&document.getElementById(location.hash.slice(1));if(h)h.scrollIntoView()}else feed.append(...fresh.map(slide))};
  run(true);setInterval(()=>run(false),60000);
