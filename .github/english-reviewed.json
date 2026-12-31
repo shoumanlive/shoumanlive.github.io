@@ -304,6 +304,26 @@
     "english": "US Central Command announces the seizure of digital assets linked to Iran valued at about $475 million in 2026.\n\nCentral Command reported that the mentioned amount includes $125 million seized over the past two months, explaining that the funds linked to the Central Bank of Iran will be distributed to more than 1,300 US service members, contractors, and families of military personnel killed in attacks attributed to Iran-backed groups in Iraq and Afghanistan between 2003 and 2019.",
     "by": "n8n"
   },
+  "w13070": {
+    "sourceHash": "b7375f0fee2f960d6e9f38fe81af13cdc17f3d5871951cfe5dbeb2465d599123",
+    "english": "Three Israeli army officers are interrogated over the suspected use of Palestinians as human shields in Gaza.\n\nReports stated that the Israeli army's military advocate general, Maj. Gen. Yifat Tomer-Yerushalmi, approved opening a criminal investigation against three officers on suspicion of forcing Palestinian civilians to participate in dangerous military missions, including searching buildings that may be booby-trapped. This marks the first time high-ranking officers have been interrogated in this case, which Israeli media outlets have referred to as the \"mosquito protocol,\" while Defense Minister Israel Katz rejected the accusations as \"false\" without confirming that an investigation is taking place.",
+    "by": "n8n"
+  },
+  "w13068": {
+    "sourceHash": "2021cf51be23326e55b359b5d12ea7086788e2bf799fcbd1b48ca3adbde64fbb",
+    "english": "The CIA denies statements by US President Donald Trump regarding Cuban missiles.\n\nIn a statement, the agency confirmed that what the US President reported regarding the Cuban missile file is incorrect, without providing additional details.",
+    "by": "n8n"
+  },
+  "w13062": {
+    "sourceHash": "af1dff1642eb8a5abae33d3dfd31313863aaf27129786d95bcdf9b11ea2aed12",
+    "english": "A German minister confirms seeing tons of humanitarian aid rotting in Jordan due to being blocked from entering Gaza.\n\nGerman Minister for Economic Cooperation and Development Reem Alabali-Radovan revealed that she saw with her own eyes in Jordan tons of humanitarian aid rotting due to being blocked from entering the Gaza Strip, noting that she did not personally obtain permission to enter the Strip and was forced to rely on the United Nations to view the situation there remotely.",
+    "by": "n8n"
+  },
+  "w13064": {
+    "sourceHash": "1e400d8daea1ad6022d2b0cb8c906d6af36463341c94b528ca9d147e7df386ea",
+    "english": "Israeli Defense Minister and Deputy Prime Minister Avigdor Lieberman reviews the results of his first three weeks in office.\n\nDuring his review, Lieberman revealed data concerning security operations, settlement expansion, and the conscription of Haredi ultra-Orthodox Jews, in addition to moving to pass a law limiting the prime minister's term, speaking about what he described as \"zero surprises,\" thwarting plots, and demolishing homes.",
+    "by": "n8n"
+  },
   "2026-12-31-cmb4p4-176wj5y-54": {
     "sourceHash": "55d5303dd06c0be388b8f2c49c50e9af006f033a9130d0e9c8f8048e8d23ce35",
     "english": "Pakistani army begins military operations on the border with Afghanistan\n\nThe Pakistani army reported that its forces have begun intelligence-based operations in the Nushki area on the border with Afghanistan.",
@@ -1012,21 +1032,6 @@
   "2026-12-31-1ciwzes-1rkylhw-68": {
     "sourceHash": "e9510bcb798244137bc5d1f8b7e4dc69ebd664a004f54a7c8686d97e90b415f7",
     "english": "The Israeli security cabinet is holding a meeting today at 16:00 to discuss the Iran file.",
-    "by": "n8n"
-  },
-  "w12802": {
-    "sourceHash": "6f6f911183d45d9c1e4794ba6515fbe0f10bc4f8f37957480eb01ea4d36e567d",
-    "english": "Investigations continue in Finland regarding a missile impact in the Pyhajärvi area\n\nThe National Bureau of Investigation and the Border Guard in Finland are continuing to examine the missile parts found at the impact site and analyze information related to the incident that occurred on December 23, 2026",
-    "by": "n8n"
-  },
-  "2026-12-31-1cpmegs-qzvofa-255": {
-    "sourceHash": "7f0ebbcd05f58caa062c2e3dc007c75f5f7a9db939ba434fc295dca02bbad904",
-    "english": "Hezbollah Brigades and three other armed factions in Iraq join the state's weapons consolidation process\n\n-The Iraqi Prime Minister's office announced the joining of Hezbollah Brigades and three other armed factions to the process of confining arms to the state, while a number of Iraqi journalists expressed doubts about the success of the disarmament process.",
-    "by": "n8n"
-  },
-  "w12807": {
-    "sourceHash": "ff8cb1b85f4b8ba4d8f159786687dc985cb12b6eb29c54f62fb10e60a5d0241a",
-    "english": "Indictment in Israel against Palestinians on charges of planning an attack in Jerusalem\n\nIsraeli authorities filed an indictment against Abdullah Jamjoum (24) and Mohammed Shalabi, alleging that the former helped manufacture explosive devices and purchase chemical materials, and planned to carry out an attack at the Al-Aqsa Mosque.",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
