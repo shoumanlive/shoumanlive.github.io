@@ -299,6 +299,11 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
+  "2026-12-31-fvvpfq-1fklv1g-128": {
+    "sourceHash": "3ab4444451e431cf6f983c7880e4f9b1112b42685257190fc843c29e22158149",
+    "english": "Gaza Strip crossing movements for Thursday, December 31, 2026\n\nThe crossings movement reported that the Rafah land crossing and Kerem Shalom are open, while the Zikim and Kissufim crossings are closed.",
+    "by": "n8n"
+  },
   "2026-12-31-x262af-evx5hv-82": {
     "sourceHash": "e9d238fc747da32e6337cb05b5ace0358551542fc2e51b153ddaf07a32930743",
     "english": "Oil prices rise by more than 4% amid reports that US President Donald Trump's administration is considering new strikes on Iran\n\nReports stated that US President Donald Trump held a meeting with senior national security officials in his administration to discuss the next steps toward Iran, at a time when the US administration is seriously considering executing new strikes.",
@@ -322,11 +327,6 @@
   "w12598": {
     "sourceHash": "9ac62fe1a9edbe761b00d903f769a5c50dd9ed39e58f3d2dcfd5f847f8a6db4e",
     "english": "How Tehran's secret plans and a fatal error reshaped the Iranian war\n\nThe New York Times reported that an early strike from the attack launched by Israel and the US army led to the martyrdom of Ayatollah Ali Khamenei and senior military officials, noting that the Iranian regime resorted to \"Plan 110.\" Reports also indicated that US President Donald Trump is considering launching new military strikes against Iran.",
-    "by": "n8n"
-  },
-  "w12590": {
-    "sourceHash": "3ab4444451e431cf6f983c7880e4f9b1112b42685257190fc843c29e22158149",
-    "english": "Crossing movements in the Gaza Strip for Thursday, December 31, 2026\n\nThe crossing authority reported that the Rafah land crossing and Kerem Shalom are open, while the Zikim and Kissufim terminals are closed.",
     "by": "n8n"
   },
   "w12591": {
@@ -1042,11 +1042,6 @@
   "w12358": {
     "sourceHash": "77028451bb082dfe1824c4220d4beec5ed3110334cef1e7dbe845376122583ea",
     "english": "Casualties reported in Kyiv forces' shelling of Antratsyt in Luhansk region\n\nReports said that deaths and injuries occurred after Kyiv forces struck a residential building and infrastructure facilities in the city of Antratsyt, Luhansk region, two hours before the New Year ceasefire took effect.",
-    "by": "n8n"
-  },
-  "w12365": {
-    "sourceHash": "bca5079460e3e9e473f63d3a2a12e57958e53f1f66a34e5ee788bc57b0c99b80",
-    "english": "Axios reports US official says Trump is considering a new strike round to bring Iranians back to the negotiating table",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
