@@ -1,7 +1,7 @@
 // Shorts: a swipe feed on /shorts/ and /en/shorts/, and a small row on the two home pages. Clips are listed in /assets/shorts/list.json.
 (()=>{
 const en=document.documentElement.lang==='en',feed=document.getElementById('sh-feed');
-const name=en?'Shorts':'لقطات',page=en?'/en/shorts/':'/shorts/';
+const name=en?'Shorts':'مشاهد',page=en?'/en/shorts/':'/shorts/';
 const el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x)e.textContent=x;return e};
 const load=()=>fetch('/assets/shorts/list.json',{cache:'no-store'}).then(r=>r.ok?r.json():[]).catch(()=>[]);
 const src=(c,x)=>'/assets/shorts/'+encodeURIComponent(c.id)+x;
