@@ -299,6 +299,31 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
+  "2026-12-31-1dh9vgt-1fo0ysr-86": {
+    "sourceHash": "3638fd457376f471bc01f38e16c4a50ea7bd5994db55987ba5eaac74a5370536",
+    "english": "Oil prices rise 7% amid reports that former US President Donald Trump is studying a resumption of strikes against Iran.",
+    "by": "n8n"
+  },
+  "2026-12-31-idutm1-c0aox-58": {
+    "sourceHash": "f03183358527dc39bac91d1ef4858e7abbb5aa2bf557338b2d710207babe9224",
+    "english": "Saudi Arabia says it was hit by multiple attacks from Yemen in recent hours\n\nSaudi authorities announced that the kingdom was targeted by several Yemeni attacks in the past few hours.",
+    "by": "n8n"
+  },
+  "2026-12-31-ao2he9-hzi3v3-71": {
+    "sourceHash": "61adf79b56db522a57b1dc7b889ef698423cba0b78a3a33958081726486becc9",
+    "english": "Saudi navy intercepts and destroys a booby‑trapped boat in the southern Red Sea\n\nThe Saudi‑led coalition announced it intercepted and destroyed a booby‑trapped boat launched by the Houthis in the southern Red Sea.",
+    "by": "n8n"
+  },
+  "2026-12-31-1soqoxs-apo0hm-32": {
+    "sourceHash": "f2590658806711e90a52c9ea0bf06bbd772c6ed3a6cafc700a00310489e8b26a",
+    "english": "Sounds of explosions heard in western Saudi Arabia\n\nPreliminary reports say explosions occurred in the western regions of Saudi Arabia, with no further details on their nature or cause at this time.",
+    "by": "n8n"
+  },
+  "2026-12-31-5vbh71-16ji5xx-64": {
+    "sourceHash": "37660e43567c6bf667dcf1db7f1fe199d29dcf337a1cf5e35596448dc6d1e447",
+    "english": "Parade of ballistic missiles in Revolution Square in Tehran, Iran",
+    "by": "n8n"
+  },
   "2026-12-31-ay31sz-eq60r1-69": {
     "sourceHash": "49d0c6ef8abcd6e517eb85d14193b800e5f690b7d804b4585cd3ff2dadf663d4",
     "english": "Israeli drones drop explosive boxes east of Jabalia in northern Gaza",
@@ -377,6 +402,11 @@
   "w13306": {
     "sourceHash": "23ef23f4117f00445729f1949fa0cf7d8628d244a950818c675cf71bc4a23b08",
     "english": "Baghdad Operations Command raises alert level to C\n\nThe Baghdad Operations Command announced the elevation of the security alert to level C in the Iraqi capital.",
+    "by": "n8n"
+  },
+  "w13307": {
+    "sourceHash": "9d2db9dd6fd626263c834d3eb413c930e20e2ff05d064297ffde2d0c20974a8c",
+    "english": "Artillery shelling and tank fire from Israel east of Gaza city\n\nThe body of a martyr and the injured were taken to the Shifa Medical Complex after an Israeli strike hit the Halawa camp in northern Gaza.",
     "by": "n8n"
   },
   "2026-12-31-91edpa-euefwc-63": {
@@ -607,11 +637,6 @@
   "2026-12-31-a6dvz2-1d3r5fi-77": {
     "sourceHash": "bf4c787c94465b23c6e4853063b8dbb29da2e66e24330777012fb0e7fbd6022a",
     "english": "Intense gunfire from Israeli army vehicles in the Gaza Valley area north‑east of the central governorate",
-    "by": "n8n"
-  },
-  "w13190": {
-    "sourceHash": "76e962dd259cdd3a250d62a4a240533534e57e72c27bb6d069c56ae0a0d2be3a",
-    "english": "Oil prices and US bond yields rise amid reports that US President Donald Trump is studying new strikes on Iran\n\nThe Financial Times reported that Wall Street markets saw a decline in equity indices, as traders feared escalating military tensions in the Middle East, following reports that US President Donald Trump held meetings with national security advisers to discuss the possibility of a large‑scale attack on Iran.",
     "by": "n8n"
   },
   "2026-12-31-jnzqgn-r0d3ed-165": {
@@ -967,61 +992,6 @@
   "w13034": {
     "sourceHash": "ce4bda9f5dd8ac4c1cb4acbea789a8fccca11c38d5034f1698fd880f416fbbf2",
     "english": "Brazilian President Luiz Inacio Lula da Silva questions the lack of progress in reconstructing the Gaza Strip\n\nBrazilian President Luiz Inacio Lula da Silva criticized the slow pace of reconstruction operations in the Gaza Strip, questioning the fate of the promised housing and stressing that families who lost loved ones remain homeless at a time when settlers continue to kill Palestinians.",
-    "by": "n8n"
-  },
-  "w12987": {
-    "sourceHash": "118983a10ffe3dd0ddfe2212269e261f8ca05f2f106024894c06c1af20c834c4",
-    "english": "Funeral procession held for Al Jazeera cameraman Al-Tayeb Hassan, who was martyred in a drone strike targeting a hotel in the eastern Sudanese city of Gedaref",
-    "by": "n8n"
-  },
-  "2026-12-31-tet99s-47dxqy-406": {
-    "sourceHash": "96246db9e21716757480c71a87e0018fb5a9119a83e4805a83352210eb1cbc68",
-    "english": "A settler sets fire to a Bedouin family's tent in the Negev desert in southern 1948 occupied territories\n\nReports indicated that a settler set fire to a Bedouin family's tent in the Negev desert, after forcing another Palestinian family to evacuate the area by force. This comes amid escalating settler attacks against Palestinians in the West Bank and other areas under the protection of Israeli army and police forces.",
-    "by": "n8n"
-  },
-  "2026-12-31-nz2j1j-1fpvax1-199": {
-    "sourceHash": "b4562a4bb8a9851fadc157094462c2a2b1335291f9a3e77f43a60450038cc699",
-    "english": "Iranian President Masoud Pezeshkian says the temperature in his office ranges between 8 and 9 degrees Celsius\n\nPezeshkian explained that he does not turn on the heating system, but instead wears heavy clothing to cope with the cold.",
-    "by": "n8n"
-  },
-  "2026-12-31-1n0ntkf-9t61m3-231": {
-    "sourceHash": "f4852e008cebe2b52cc72ae86109362a674d8e8700f660c76ee4f3a02b87a801",
-    "english": "The Lebanese army comments on the accusation of a number of its officers in the Beirut port blast case in Lebanon\n\nThe Lebanese army issued a statement responding to the accusation of a number of its officers and referring them to the Judicial Council, as part of the indictment issued earlier by the judicial investigator in the Beirut port explosion case.",
-    "by": "n8n"
-  },
-  "w13032": {
-    "sourceHash": "7c2a56fbe4e1639de35d082cb01fd19ebe36ae2d83dc9fd740d5288149c10bbc",
-    "english": "Brent crude prices jumped to $90.04 per barrel.",
-    "by": "n8n"
-  },
-  "w13031": {
-    "sourceHash": "8414523be670cb171e3c3a2bc4f0068cbc1721bd1dd09eaef44be747de191ae7",
-    "english": "At least four refueling planes left Al Udeid Air Base in Qatar.",
-    "by": "n8n"
-  },
-  "w13022": {
-    "sourceHash": "df7f992726780f3adc3cbd8d96a1bd6213ddbed17fcf53ef0e451ed01f51314b",
-    "english": "The Lebanese parliament grants the government political cover to implement decisions on monopolizing weapons and prosecuting riots\n\nHalf of the members of the Lebanese parliament backed the executive authorities in their measures regarding imposing the state's monopoly on weapons, implementing government decisions aimed at controlling security, and prosecuting those who violate it.",
-    "by": "n8n"
-  },
-  "w13018": {
-    "sourceHash": "87dea49464cb0a40a644ad79a34e3b797844988d3a51a339400a67c99b91aad8",
-    "english": "British MP Rupa Huq met Palestinian Ambassador to the UK Husam Zomlot to discuss the situation in Gaza and the West Bank\n\nThe British MP explained that developments in the Palestinian territories continue to top the list of concerns raised by her constituency base as the year ends.",
-    "by": "n8n"
-  },
-  "w12935": {
-    "sourceHash": "e92d40a146b18bdc6c558da496735448f8b4d6e602e9997692829184dd56e722",
-    "english": "Democrats in the United States call for the impeachment of US President Donald Trump over the attack on Cuba\n\nReports stated that Democratic members of the US Congress demanded the impeachment of President Donald Trump, while US intelligence agencies questioned the justifications put forward by the administration to carry out the attack on Cuba.",
-    "by": "n8n"
-  },
-  "w13029": {
-    "sourceHash": "97a1eb9bcbea92ca767d028c116fccbb718be1524b6453801e792eeaf7e00085",
-    "english": "Refueling planes take off from Qatar towards Riyadh\n\nReports monitored the takeoff of refueling aircraft from the State of Qatar heading to the Saudi capital, Riyadh.",
-    "by": "n8n"
-  },
-  "2026-12-31-r0vzvk-1lrejg8-2214": {
-    "sourceHash": "c8279349d5c8ff00785b297ba29404d6840d0edceaa903476ed42978843d1775",
-    "english": "The Israeli army resumes assassination operations in the Gaza Strip after a 70-hour halt\n\nTwo Al-Qassam Brigades activists were martyred in a raid targeting an apartment in the Bureij camp in the central Gaza Strip. Israeli forces also launched other raids on the Sheikh Radwan neighborhood and the Al-Shati camp in Gaza City, resulting in injuries. Reports indicated that two Palestinians were wounded by Israeli forces' gunfire south of Khan Younis and east of Jabalia, amid the return of reconnaissance aircraft flying in the skies of the Strip. For his part, Israeli Defense Minister Avigdor Lieberman stated that his government will grant a chance until mid-April before resuming wide-scale military operations, while the Hamas movement demands mediators take action to stop ongoing violations of the ceasefire agreement.",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
