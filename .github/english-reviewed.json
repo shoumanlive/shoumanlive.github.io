@@ -309,6 +309,11 @@
     "english": "A scene that sums up what is happening behind bars: the red execution jumpsuit of prisoner Qadura Samara\n\nQadura Samara becomes the first Palestinian to wear a special execution jumpsuit.\n\nThe Israeli army has killed 100 Palestinian prisoners under torture inside detention camps since October 7.\n\nThere are still 9,100 Palestinian prisoners and abductees inside Israeli detention camps.",
     "by": "n8n"
   },
+  "2026-12-31-bsf319-11w8cqh-444": {
+    "sourceHash": "a0ce6b8a7e223c8c07f3ce568b84d578c1d98687a7683f055057eea6964ca583",
+    "english": "US President Donald Trump faces growing political and legislative pressure regarding military decisions against Iran\n\nReports indicated that Democratic control of both houses of the US Congress following the midterm elections could impose stricter oversight and restrictions on the funding of military operations starting January 3.",
+    "by": "n8n"
+  },
   "2026-12-31-hoqxm4-7sgv6m-58": {
     "sourceHash": "a971c81cbeec15066f8d5afa12f2f8a8a4b8440a34a1475c0cf52b0e13c7a0cc",
     "english": "Airstrikes by the Saudi-led coalition target areas in Yemen\n\nReports indicated that three airstrikes launched by the Saudi-led coalition targeted Mount Sabr, while two other strikes occurred in Cairo district in Yemen.",
@@ -317,6 +322,31 @@
   "2026-12-31-th7cf9-isk0df-62": {
     "sourceHash": "317c479e69c6a665b1fabd4db1bddd108b0a8ac81bfe683b55bf08d53325e0b8",
     "english": "Shelters opened in most cities in Israel\n\nMedia reports stated that settler websites are talking about opening shelters in most cities across central Israel.",
+    "by": "n8n"
+  },
+  "w13098": {
+    "sourceHash": "3189c07b5b282fad860430be747f19ed9df639e9ff7f422348b96409394d5298",
+    "english": "The Israeli army supports battalion commanders and the independent military investigation into suspicions\n\n静岡 The Israeli army stated that the chief of staff and the military stand behind battalion commanders and fighters while supporting the independent investigation by the military prosecution and hoping to clear the suspicions, whereas the army banned the use of a specific combat procedure, tightened guidelines, and developed new tools to reduce risks to soldiers.",
+    "by": "n8n"
+  },
+  "w13090": {
+    "sourceHash": "b88d37fe39060be3f5b91f3994212a260c84db75d85fbb3a1012e7ac91c072ac",
+    "english": "Gaza faces a humanitarian crisis as the new year begins with 1.4 million displaced people remaining inside dilapidated tents\n\nSpokesperson for the Gaza Strip Winter Emergency Committee Hassan Al-Najjar reported that hundreds of thousands of children, women, the elderly, the sick, and patients live in cloth tents that neither protect against the winter cold nor howling winds, amid restrictions imposed on the entry of alternative tents and building materials. He demanded that the international community and UN organizations take immediate action to secure winter shelter needs and accelerate the entry of mobile homes, spare parts, and fuel to operate vital facilities.",
+    "by": "n8n"
+  },
+  "w13091": {
+    "sourceHash": "39d87a7c69841c8aa46fcff64018e0678afcdc7c8a8e40c1b64a3120b99c231f",
+    "english": "The Pakistani army announces the killing of 28 militants and five soldiers in clashes and security operations near the border with Afghanistan\n\n蜿 The Pakistani army reported that its forces launched intelligence-based operations in and around the Nushki area on the border with Afghanistan, which resulted in the killing of 10 militants, in addition to the killing of 13 other militants who attacked a security checkpoint in a border area with Afghanistan. The army noted the killing of five soldiers during an intense exchange of fire with militants in the South Waziristan area.",
+    "by": "n8n"
+  },
+  "w13093": {
+    "sourceHash": "3b4adcb855aa1dbdbaacf4e89d2cba88df057a878f2e9298f39f665b8a1b2d89",
+    "english": "The Gaza Winter Emergency Committee affirms creating safe conditions for the return of displaced persons to their areas and the start of the reconstruction process",
+    "by": "n8n"
+  },
+  "w13094": {
+    "sourceHash": "a7c1cf7a618669c1d130198039f5b79dc7435076817f4a587ccfbb1aa685eaa0",
+    "english": "The Winter Emergency Committee in the Gaza Strip demands the international community act to bring in mobile homes\n\nSpokesperson for the Gaza Strip Winter Emergency Committee Hassan Al-Najjar stated that about 1.4 million displaced persons in the Gaza Strip are welcoming the year 2027 inside dilapidated tents and shelter centers lacking the basics of life amid worsening health and humanitarian risks, demanding that the international community take urgent action to bring in tens of thousands of mobile homes and winter shelter supplies, provide an emergency health and relief response for the most affected groups, as well as bring in fuel and equipment necessary to operate vital facilities and create safe conditions for the return of the displaced and the immediate start of reconstruction.",
     "by": "n8n"
   },
   "2026-12-31-1rwgj2h-xd260r-100": {
@@ -987,36 +1017,6 @@
   "w12831": {
     "sourceHash": "207912417ff974744d39e9868c28746c1a5182e85752d099b87d668b2752f27f",
     "english": "Israeli authorities release Palestinian prisoner Ahmed Oweis from Jenin camp\n\nIsraeli authorities released prisoner Ahmed Oweis from Jenin camp in the West Bank, after he spent 38 months in administrative detention.",
-    "by": "n8n"
-  },
-  "w12832": {
-    "sourceHash": "ee5df45b0025ad82a6017e6207044b1a60c58ee9aaa3e54983305906a32bbdb6",
-    "english": "Israeli forces demolish Palestinian homes south of Hebron and west of Bethlehem.\n\nIsraeli forces have demolished several Palestinian homes in areas south of Hebron and west of Bethlehem in the West Bank.",
-    "by": "n8n"
-  },
-  "w12833": {
-    "sourceHash": "b1e0b5220dfbe8bc17bb52c0cf89ef2ac6f6786d246d5dc5327508f9ed2b9fd6",
-    "english": "Israeli forces besiege a house in the town of Al-Sila al-Harithiya west of Jenin in the West Bank.\n\nField reports stated that a special force from the Israeli army infiltrated the town, followed by the besieging of a house in the area.",
-    "by": "n8n"
-  },
-  "w12843": {
-    "sourceHash": "5efafcd2e8b413630ed72bbbfedeb00f8a0a0b9a61780b848f9af5c4d3fa9f9f",
-    "english": "US President Donald Trump holds a meeting with top national security advisers to discuss response options to Iranian strikes\n\nCNN reported that the meeting, held in the United States, comes amid escalating regional tensions as US President Donald Trump and his team examine potential response options to strikes attributed to Iran.",
-    "by": "n8n"
-  },
-  "2026-12-31-1ji2xg2-1r49v1e-110": {
-    "sourceHash": "85d18f0653a57e1199d1a26dad539022d91307c540aa9fe8b5af1d5ace953902",
-    "english": "An American plane carrying a delegation lands at Mezzeh Airport in Damascus and departs accompanied by a second plane toward Israel",
-    "by": "n8n"
-  },
-  "2026-12-31-1roffmr-65a6kn-69": {
-    "sourceHash": "2ff7bb23eda77fc5ed0e732d7581cf7ed62dd2a5bb9856ed87e73c2344d49758",
-    "english": "Chinese president: The historic meeting with Trump and Putin is positive for global stability",
-    "by": "n8n"
-  },
-  "2026-12-31-fjuyb-13bun9f-86": {
-    "sourceHash": "6989f7053546d13d5e2f233467afeb1ae4fcc0036089197a1c8a8d4af6118f76",
-    "english": "3 Palestinians martyred and 21 others injured in the Gaza Strip over the past twenty-four hours\n\nThe Ministry of Health in Gaza announced the arrival of the martyrs and the wounded to the strip's hospitals during the past day.",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
