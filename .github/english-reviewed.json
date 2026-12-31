@@ -299,9 +299,34 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
+  "2026-12-31-nohtwm-114asm8-21": {
+    "sourceHash": "20cfc015b805c48cd72579b69dd99c5404675f3fdc0486eb6a0643de8bd00e88",
+    "english": "Iran's Sirik Island hit by strikes\n\nReports said strikes targeted Sirik Island in Iran.",
+    "by": "n8n"
+  },
+  "2026-12-31-1fga6qr-pxyb2h-133": {
+    "sourceHash": "22cfc5645f95775dbf86e4083da6a9b6333b2dc555bae142e2a43e0e1b2b4ad1",
+    "english": "Two Palestinians injured by Israeli artillery shelling in eastern Gaza\n\nThe two wounded were taken to the Shifa Medical Complex after artillery shells hit civilian homes west of Salah al-Din Street.",
+    "by": "n8n"
+  },
+  "2026-12-31-1ff3jv9-10qmhot-45": {
+    "sourceHash": "25dac1603c6653896c27c58f45b6dda3f5c00cc7720e12b979f55f97bdae70b6",
+    "english": "Hebrew media report US attacks in southern Iran",
+    "by": "n8n"
+  },
+  "2026-12-31-1rvlbsl-1ediylx-60": {
+    "sourceHash": "3f3f9b8a987d0342fefb35260cc734994ddabe770a3be69b470c942a27e11a7a",
+    "english": "Violent explosions heard in Iran's Bandar Abbas\n\nReports said loud explosion sounds were heard in Bandar Abbas, coinciding with the circulation of video clips documenting the moments of the blasts.",
+    "by": "n8n"
+  },
   "2026-12-31-uky8hd-w07csz-102": {
     "sourceHash": "51f26a1e1f55396c4645825ac5d4e3f3f8d6bddf997ad12b3be7696bd52a30a7",
     "english": "Revolutionary Guard airbase in Bandar Abbas targeted",
+    "by": "n8n"
+  },
+  "2026-12-31-o9i0v9-o8waqb-108": {
+    "sourceHash": "f8a072c5efb114e823d1bf19b0191e67722a0a60d616903ce028d2fb16d3bc73",
+    "english": "US air raids target two sites in Iran\n\nPreliminary reports said US air raids hit two Iranian locations.",
     "by": "n8n"
   },
   "2026-12-31-12kbs5v-1xfbhgx-39": {
@@ -819,11 +844,6 @@
     "english": "Baghdad Operations Command raises alert level to C\n\nThe Baghdad Operations Command announced the elevation of the security alert to level C in the Iraqi capital.",
     "by": "n8n"
   },
-  "w13307": {
-    "sourceHash": "9d2db9dd6fd626263c834d3eb413c930e20e2ff05d064297ffde2d0c20974a8c",
-    "english": "Artillery shelling and tank fire from Israel east of Gaza city\n\nThe body of a martyr and the injured were taken to the Shifa Medical Complex after an Israeli strike hit the Halawa camp in northern Gaza.",
-    "by": "n8n"
-  },
   "2026-12-31-91edpa-euefwc-63": {
     "sourceHash": "3adcf896c7fdb72962735cc01b7dc6d205e23d8eb557aa3be9cc9b21282713d2",
     "english": "Clashes resume between security forces and protesters near Venice area in Beirut\n\nThe area is witnessing renewed clashes between security forces and demonstrators around the Venice Hotel in Beirut.",
@@ -977,36 +997,6 @@
   "w13238": {
     "sourceHash": "08443ed558af1406770b284bcbaf873512cc052179be28739968310fbcbf62e6",
     "english": "Hamas chief Khalil al-Hayya urges President Mahmoud Abbas to restore national unity\n\nIn a New Year greeting marking the anniversary of Fatah’s founding, al‑Hayya said the current challenges require prioritizing the supreme national interest and arranging the Palestinian home on the basis of partnership and consensus. He stressed that unity of the front is a national necessity and a historic responsibility of leaders and factions to confront challenges and achieve the Palestinian people’s aspirations for freedom, independence, a state and its capital, Jerusalem.",
-    "by": "n8n"
-  },
-  "w13239": {
-    "sourceHash": "01d3dafb3647fd9cb5d139c51ca1629965ebc045f1e8c627795841d30c3a7d0a",
-    "english": "U.S. President Donald Trump downplays threat from Cuban drones\n\nTrump said Cuban drones do not pose a danger as long as U.S. authorities are aware of them, noting the risk would have materialized if Washington had not known of their existence.",
-    "by": "n8n"
-  },
-  "w13252": {
-    "sourceHash": "7f61df6c005325b845a5c22ee9b1eb65ff64a585e2a45f9f4266661626aea500",
-    "english": "Saudi Chief of Staff receives Yemeni Defense Minister at Joint Forces Command headquarters\n\nSaudi Chief of Staff welcomed the acting commander of the Joint Forces, Lieutenant General Fayyad bin Hamid al-Ruwaili, at the Joint Forces Command headquarters, along with Yemeni Defense Minister Lieutenant General Taher bin Ali al-Aqili.",
-    "by": "n8n"
-  },
-  "2026-12-31-1qclo6h-14l01hh-47": {
-    "sourceHash": "65fdd9d050388df924648c09abed9d040428c39bc3acc9c932043ac992ea1133",
-    "english": "A Palestinian woman was martyred and others were injured after a drone strike by the Israeli army in Jabalia camp in northern Gaza",
-    "by": "n8n"
-  },
-  "2026-12-31-1jzjw4u-9ltqfa-47": {
-    "sourceHash": "6956a785b27fbbbc169f65d0248dec2025a039fd8b199e8981fcf4cd941417f7",
-    "english": "US President Donald Trump says work is under way to evacuate Americans stranded in Cuba",
-    "by": "n8n"
-  },
-  "w13217": {
-    "sourceHash": "d605019b8991ec55b4380fbf7312fb22c2240e952c7664756b8400456249b2c2",
-    "english": "Hezbollah supporters block roads in Beirut and its surroundings in protest against Lebanese authorities' decisions.\n\nSenior Hezbollah supporters on Thursday blocked roads in the capital Beirut and its surroundings, part of a month‑long series of actions protesting Lebanese authorities' decisions to strip the group of its weapons.",
-    "by": "n8n"
-  },
-  "w13208": {
-    "sourceHash": "276802a99d434774d38d7805b59482b9fd20d8fba6f4249a9062b0a397a45709",
-    "english": "Egypt and Turkey condemn Israel's attacks on the Syrian provinces of Daraa and Quneitra.\n\nThe Egyptian and Turkish foreign ministries issued separate statements condemning Israel's recent attacks on the southern Syrian provinces of Daraa and Quneitra, calling them a flagrant violation of Syria's sovereignty, territorial integrity and international law. The two countries demanded an immediate halt to the attacks and compliance with the 1974 Disengagement Agreement, warning of the attacks' repercussions for regional security and stability.",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
