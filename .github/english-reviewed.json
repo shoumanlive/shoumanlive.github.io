@@ -299,6 +299,11 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
+  "2026-12-31-wtmy1r-15knyhh-73": {
+    "sourceHash": "6f20e974ff87d60319980480fdc6d9c2edd26206dd192eef7bbd40bfb27fc9f3",
+    "english": "18 Pakistani soldiers killed during clashes in the border area of Noshki with Afghanistan\n\nThe Pakistani army reported that the servicemen were killed during fierce fighting in the border area of Noshki, while reports indicated that 23 gunmen were eliminated during military operations north of the area.",
+    "by": "n8n"
+  },
   "2026-12-31-cmb4p4-176wj5y-54": {
     "sourceHash": "55d5303dd06c0be388b8f2c49c50e9af006f033a9130d0e9c8f8048e8d23ce35",
     "english": "Pakistani army begins military operations on the border with Afghanistan\n\nThe Pakistani army reported that its forces have begun intelligence-based operations in the Nushki area on the border with Afghanistan.",
@@ -312,6 +317,11 @@
   "2026-12-31-6vgfp3-ew61bn-523": {
     "sourceHash": "ab8217bea116a70052988ea37ae615c35468917c24f18909af6cfc2c7e455898",
     "english": "Shooting at an Israeli driver who tried to breach Ben Gurion Airport security near Tel Aviv\n\nIsraeli authorities said security personnel shot a man who did not stop at a checkpoint at the entrance to Ben Gurion International Airport near Tel Aviv, attempting to run over security personnel with his vehicle, which resulted in a leg injury. The Israeli Airports Authority added that the security concerns were addressed and the airport returned to normal operation.",
+    "by": "n8n"
+  },
+  "w13051": {
+    "sourceHash": "e0a6ad55bfc899524e0247aac03463515654178133ebfd7b914b5a374245fefe",
+    "english": "US President Donald Trump discusses the prisoner exchange file and the truce between Russia and Ukraine with his Russian counterpart Vladimir Putin\n\nThe article stated that the two sides also discussed the possibility of resuming negotiations during next January.",
     "by": "n8n"
   },
   "2026-12-31-1usll8q-1hpklzg-50": {
@@ -1017,26 +1027,6 @@
   "w12807": {
     "sourceHash": "ff8cb1b85f4b8ba4d8f159786687dc985cb12b6eb29c54f62fb10e60a5d0241a",
     "english": "Indictment in Israel against Palestinians on charges of planning an attack in Jerusalem\n\nIsraeli authorities filed an indictment against Abdullah Jamjoum (24) and Mohammed Shalabi, alleging that the former helped manufacture explosive devices and purchase chemical materials, and planned to carry out an attack at the Al-Aqsa Mosque.",
-    "by": "n8n"
-  },
-  "w12804": {
-    "sourceHash": "b2408888b822b52dfa71f0863ae72d9556826216ea8fee0ca4bf4080a5f26ea2",
-    "english": "In violation of the Iraqi constitution, portraits of the Barzani family were raised inside the Zakho Academy affiliated with the Iraqi Ministry of Defense in Dohuk Governorate, northern Iraq",
-    "by": "n8n"
-  },
-  "w12803": {
-    "sourceHash": "19bb531a49693c3f62166c8349eda7c6d82a35b10349e23319eba7b7d7cee655",
-    "english": "Israel opens numerous shelters in anticipation of an imminent US strike on Iran",
-    "by": "n8n"
-  },
-  "w12794": {
-    "sourceHash": "3096772b982f9da5f491fb6b871ba0694c45bf093018842eff55914a1d3b1002",
-    "english": "US President Donald Trump signs legislation banning Chinese cars in the United States until 2042\n\nUS President Donald Trump signed legislation granting the Department of Commerce the authority to ban Chinese cars, while extending restrictions on Chinese trucks and buses until 2032, under the pretext of concerns related to data security and industrial competition. For its part, the Chinese Foreign Ministry vowed to defend its rights and interests, considering the measure to violate market economy rules and harm consumers, while legal experts suggested that Beijing would respond by restricting exports of vital materials necessary for the automotive industry.",
-    "by": "n8n"
-  },
-  "w12795": {
-    "sourceHash": "9c985f061e92a6284fab10f4f7015af8072b7758ab07108ed400b24325440e2f",
-    "english": "Palestinian ambassador in London warns of Israeli attempts to whitewash its image internationally\n\nHead of the Palestinian Mission to the United Kingdom, Husam Zomlot, warned of Israel's endeavors to whitewash its image and restore its standing on the international arena, during a seminar organized by the Palestinian Think Tank to discuss prospects for international Palestinian action, with the participation of academics and activists.",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
