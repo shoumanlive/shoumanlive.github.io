@@ -359,6 +359,21 @@
     "english": "Diesel and gasoline (90 and 95) prices cut, kerosene and gas prices frozen",
     "by": "n8n"
   },
+  "w13121": {
+    "sourceHash": "a0948be814e3bf3f7dac15e2306aac553776fbed31ee573786dabcda6a8de308",
+    "english": "Israeli media reports initial gunfire on suspect in Ben Gurion Airport parking lot\n\nIsraeli media: preliminary reports of gunfire on a suspect in a parking area at Ben Gurion Airport",
+    "by": "n8n"
+  },
+  "w13110": {
+    "sourceHash": "ebdeca9bcfd78a22d4fc2babd111026fb614b2532c89fc90422289651631ea55",
+    "english": "Hezbollah supporters block key roads and bridges in Beirut\n\nHezbollah supporters have blocked several roads and bridges in Beirut, including Airport Road, the Ring Bridge and the Venice Tunnel, amid reports of a partial closure of the Beirut Airport road.\n\nThe Sudanese army has launched air raids on Rapid Support Forces positions in Nyala, Darfur.",
+    "by": "n8n"
+  },
+  "w13111": {
+    "sourceHash": "3b5125f511ee49b19dcf5bf3c61b03715c5634ccc28f84081c4d30ec8cb15639",
+    "english": "Palestinians hold protest in Deir al-Balah demanding Rafah crossing to open\n\nPalestinians, including children, staged a protest in front of Al‑Aqsa Martyrs Hospital in Deir al-Balah, Gaza Strip, calling for the Rafah crossing to be opened and for residents to be allowed to leave the enclave for medical treatment.",
+    "by": "n8n"
+  },
   "w13138": {
     "sourceHash": "0fc4313d31175cd1c8dcea66c36d3ddb507f5db9fe3b7e29687e42d355cb3781",
     "english": "Ships targeted off the coast of Oman\n\nFootage circulating shows ships being targeted off the coast of Oman.",
@@ -992,46 +1007,6 @@
   "w12896": {
     "sourceHash": "8b31129e1f668a011fefaf26ff5c7167c996e6f4855fb94d19ffa8107ae1b926",
     "english": "Russia-Ukraine truce holds amid ongoing power outages across wide areas\n\nThe two-day US-brokered truce remains in place, at a time when many Ukrainians are facing difficult living conditions as they welcome the New Year without electricity, as a result of heavy Russian strikes that preceded the start of the truce.",
-    "by": "n8n"
-  },
-  "2026-12-31-1p457a9-1i2ptnj-46": {
-    "sourceHash": "ebe50329f59d12a785814e0c4f6c391397b5dc84afb02deb28cff64e2ab6837d",
-    "english": "US refueling aircraft land in Tel Aviv",
-    "by": "n8n"
-  },
-  "w12863": {
-    "sourceHash": "c274e38c4221fc53adb1aaa5fca0ec152651de428af60df23b6d45aba1914bab",
-    "english": "Outgoing Israeli cabinet secretary Yossi Fuchs accuses Washington of leaking information to Hamas\n\nIn statements to Makor Rishon newspaper, Fuchs accused the US administration of leaking information to Hamas leadership regarding an Israeli attack in Qatar, claiming the goal was to enable them to flee.",
-    "by": "n8n"
-  },
-  "w12892": {
-    "sourceHash": "df55d2fd917b05ee4994bcfcfde58f36e680143ff955253033bebce15f35da0f",
-    "english": "Recovery of more than 16 billion Iraqi dinars for the state treasury in Iraq\n\nThe Supreme Judicial Council in Iraq reported that the Misdemeanors Court of Integrity issued a decision to recover the aforementioned amount and deposit it in the state treasury.",
-    "by": "n8n"
-  },
-  "w12876": {
-    "sourceHash": "322ff16a3a07d7015218395b25fbda406b53168179214aa9696692fc261948ec",
-    "english": "Intense airstrikes target Houthi sites and reinforcements in Taiz\n\nIntense airstrikes are targeting Houthi positions and reinforcements in Taiz.",
-    "by": "n8n"
-  },
-  "2026-12-31-10xc4zt-ney3kd-1863": {
-    "sourceHash": "752c497f2aeae369507ac55f92fe7b6232e3ed27f4f5d634bb857fdbf0875a4f",
-    "english": "Reports reveal new details about the killing of Iranian Supreme Leader Ali Khamenei in a strike targeting his compound in Tehran\n\nReports indicated that the \"Beit\" compound in central Tehran was subjected to an attack on February 28, 2026, which resulted in the killing of Supreme Leader Ali Khamenei and four members of his family, along with a number of senior military commanders who were under the rubble. The reports quoted Iranian Foreign Minister Abbas Araghchi describing the moment of the attack while briefing on nuclear negotiations, pointing out that the strike revealed security failures in Tehran's preparations for war, while US President Donald Trump is currently considering directing new military strikes against Iran.",
-    "by": "n8n"
-  },
-  "2026-12-31-ujdu6i-n00rzi-45": {
-    "sourceHash": "d491ccec165c02c315444b7e706c48b7885e6e92c850678c4feae7b356b4c24f",
-    "english": "US helicopters fly over Syrian airspace\n\nReports indicated that US army helicopters flew over areas in Syria.",
-    "by": "n8n"
-  },
-  "2026-12-31-1umvj8-1b83wp2-117": {
-    "sourceHash": "cfb2468dba0abcf7ef4b0cd2ee36b062252af44cfe01dc8b14568c4d2d6ed1ac",
-    "english": "A US military aircraft changes its course and avoids landing at Jeddah airport in Saudi Arabia\n\nReports stated that a US Navy C-40A Clipper aircraft altered its course and avoided landing at Jeddah airport in the Kingdom of Saudi Arabia, amid ongoing attacks launched by the Houthis.",
-    "by": "n8n"
-  },
-  "w12857": {
-    "sourceHash": "321de1cee241c23ea97c0e7780aaacb3b3814ac5f05abe5180730919431b37f9",
-    "english": "CIA rejects US President Donald Trump's claims regarding a drone threat in Cuba\n\nThe agency announced its rejection of the claims made by US President Donald Trump about the existence of a threat linked to drones in Cuba.",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
