@@ -15,7 +15,8 @@ catch (e) { say(T.fail); return; }
 map.dragRotate.disable(); map.touchZoomRotate.disableRotation();
 // One language on the map (no mixed scripts), and the channel's wording.
 var field = en ? ['match',['coalesce',['get','name:en'],['get','name_en'],''], 'Israel','Palestine', ['coalesce',['get','name:en'],['get','name_en'],'']]
-               : ['match',['coalesce',['get','name:ar'],''], ['إسرائيل','اسرائيل','دولة إسرائيل'],'فلسطين', ['coalesce',['get','name:ar'],'']];
+               : ['case', ['match', ['coalesce',['get','name:en'],['get','name_en'],''], ['Israel','State of Israel'], true, false], 'فلسطين',
+                  ['match',['coalesce',['get','name:ar'],''], ['إسرائيل','اسرائيل','دولة إسرائيل','الكيان'],'فلسطين', ['coalesce',['get','name:ar'],'']]];
 map.on('style.load', function(){
   map.getStyle().layers.forEach(function(l){
     if (l.type !== 'symbol' || !l.layout || !l.layout['text-field']) return;
