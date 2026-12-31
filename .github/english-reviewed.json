@@ -299,9 +299,24 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
+  "2026-12-31-9un1gi-qjzflm-216": {
+    "sourceHash": "bb74ac58c57b7b059d7ca0399771e09adb89a6a8589f4464f8ae604228db47ac",
+    "english": "US intelligence assessments do not support US President Donald Trump's claim regarding Cuba developing missiles capable of striking the United States\n\nThree sources familiar with the findings reported that US intelligence assessments do not support US President Donald Trump's claims about Cuba developing missiles capable of hitting US territory.",
+    "by": "n8n"
+  },
+  "w12746": {
+    "sourceHash": "123c5c7295a973a5ae38addc1f8da69b6e88b4603d5652136f6bbad896992539",
+    "english": "Remains of Algerian martyrs who died in a cave during the French colonial period are recovered\n\nAlgerian authorities have recovered the remains of a number of martyrs who died inside the Oulhadj cave in the Aures region in the east of the country, where they had remained trapped under the rubble for seven decades. This step sheds light once again on what is known as the \"cave war,\" during which French colonialism committed mass killings against Algerians.",
+    "by": "n8n"
+  },
   "2026-12-31-19dr90l-1az2287-31": {
     "sourceHash": "910e8f690eaccc1741da1413ed8710506f8171b8deb1b33f99f401fc1b766747",
     "english": "A fire broke out on a ship inside the Strait of Hormuz",
+    "by": "n8n"
+  },
+  "w12757": {
+    "sourceHash": "920c845a9c02e66bf2f63c41edad8efd5e5d9dd4ff1f1f96069c7d65cee19389",
+    "english": "The municipalities of Ramat Gan and Herzliya in Israel decide to keep public shelters open throughout the weekend\n\nThis decision came amid Israel raising its state of alert in anticipation of the possibility of renewed fighting with Iran.",
     "by": "n8n"
   },
   "2026-12-31-1xaju1c-1vsnjdk-77": {
@@ -314,9 +329,19 @@
     "english": "Russia accuses Ukraine of violating the New Year truce with drone attacks and artillery shelling",
     "by": "n8n"
   },
+  "w12756": {
+    "sourceHash": "f666dd57e9159940c888a9e06180a9a363c280a61ed26976ad0ef00b9d613dc4",
+    "english": "Israel's ministry of defense announces the completion of a new test for the Iron Dome system\n\nIsrael's ministry of defense reported that the test included updates to counter missiles, cruise missiles, and drones, based on lessons learned from recent combat. The ministry explained that the test was conducted in cooperation between the Missile Defense Organization and Rafael Advanced Defense Systems.",
+    "by": "n8n"
+  },
   "2026-12-31-1o9elu6-u8ihp8-71": {
     "sourceHash": "ccc3e80c3ecde3a7b77ea360fee389889ebf29f53e5daed67297bc77f1c0c741",
     "english": "British enemy media: Trump is considering \"more destructive\" American strikes on Iran.",
+    "by": "n8n"
+  },
+  "w12732": {
+    "sourceHash": "9fe39af40029c35cf4c5dc89ae7caa920d2df916ae5a847b32ebbab3f6d3316b",
+    "english": "Reports of security loopholes on the border between Israel and Egypt allowing the smuggling of weapons and drugs\n\nReports stated that Israeli security agencies monitored smuggled shipments this week that reached the Mitzpe Ramon area and the vicinity of the Gaza Strip, pointing out that many other smuggling operations successfully reached their destination without interception. The reports also mentioned that a scheduled meeting for the Israeli army's chief of staff to discuss these security challenges has been postponed.",
     "by": "n8n"
   },
   "w12741": {
@@ -1002,31 +1027,6 @@
   "2026-12-31-1qx6pfx-6zznd7-61": {
     "sourceHash": "bfafb9e7109762396c57646c170d2906627575eacef50d096fe4419b57d30b91",
     "english": "Saudi authorities confirm Riyadh hit by Yemeni missiles\n\nReports say Saudi authorities confirmed that the capital Riyadh was attacked by missiles launched from Yemen, noting that the designated targets were hit.",
-    "by": "n8n"
-  },
-  "2026-12-31-1q3hnxj-12mdbxh-102": {
-    "sourceHash": "44834d204454a921447e8809c81d26c4d39befebb6263e220970f6b9a606baf3",
-    "english": "Two martyrs and injured after Israeli army strikes house in Al‑Bureij camp, Gaza\n\nThe Israeli army's strike on a house in Al‑Bureij refugee camp in central Gaza resulted in two martyrs and several wounded.",
-    "by": "n8n"
-  },
-  "w12508": {
-    "sourceHash": "c1e72c704c01f0f8239bb4fef481152b422f239f2ba68264395c4b4813ffaeff",
-    "english": "Al Jazeera cameraman Al‑Tayeb Hassan martyred in Al‑Qadarif, Sudan\n\nAl‑Tayeb Hassan, an Al Jazeera cameraman, was martyred after a drone struck a hotel in Al‑Qadarif, southeast Sudan.",
-    "by": "n8n"
-  },
-  "2026-12-31-103r9rk-u2o418-126": {
-    "sourceHash": "07f4141883cdbe62d31de16178c8139c4f827c81800edf50d71fe4b0fc84edc8",
-    "english": "Israeli army helicopter targets area north of Shati camp in Gaza\n\nAn Israeli army helicopter carried out an air strike in the vicinity of Abu Asi school north of Shati camp west of Gaza City.",
-    "by": "n8n"
-  },
-  "2026-12-30-lvbejc-1im1zxw-134": {
-    "sourceHash": "fd7a83fba6aff103a84fbf23627d40479ee103a7f752aaeadcb88daaa44e4e36",
-    "english": "Israeli army conducts raids in Dora, West Bank\n\nThe Israeli army carried out raids in the city of Dora southwest of Hebron in the West Bank, where clashes erupted between Palestinian youths and army forces that stormed homes.",
-    "by": "n8n"
-  },
-  "2026-12-30-19m9m6f-3hnxod-614": {
-    "sourceHash": "86f5e83c136c7faea95ff3874da6d7a982dc7379f70fef65dc51f5b255b291dd",
-    "english": "Syrian foreign ministry condemns Israeli army attacks in Daraa and Quneitra countryside\n\nThe Syrian Ministry of Foreign Affairs condemned the direct attacks by the Israeli army in the Daraa and Quneitra countryside of southern Syria, describing them as a flagrant violation of Syrian sovereignty and a breach of the 1974 Ceasefire Agreement. The ministry said in a statement that the operations included incursions and bombings in the villages of Saida al-Golan, Ma'arieh, Abdin and surrounding areas, resulting in civilian injuries and the arrest of others, holding Israel fully responsible for the consequences of this aggression.",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
