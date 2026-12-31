@@ -304,9 +304,34 @@
     "english": "An American plane carrying a delegation lands at Mezzeh Airport in Damascus and departs accompanied by a second plane toward Israel",
     "by": "n8n"
   },
+  "2026-12-31-1roffmr-65a6kn-69": {
+    "sourceHash": "2ff7bb23eda77fc5ed0e732d7581cf7ed62dd2a5bb9856ed87e73c2344d49758",
+    "english": "Chinese president: The historic meeting with Trump and Putin is positive for global stability",
+    "by": "n8n"
+  },
   "2026-12-31-fjuyb-13bun9f-86": {
     "sourceHash": "6989f7053546d13d5e2f233467afeb1ae4fcc0036089197a1c8a8d4af6118f76",
     "english": "3 Palestinians martyred and 21 others injured in the Gaza Strip over the past twenty-four hours\n\nThe Ministry of Health in Gaza announced the arrival of the martyrs and the wounded to the strip's hospitals during the past day.",
+    "by": "n8n"
+  },
+  "w12829": {
+    "sourceHash": "a351a5cc985ddba68660e7a3a470d062e753bc8692e5efd868788c2b48116fa2",
+    "english": "The United States accelerates the transfer of air defense systems to the UAE and Jordan\n\nUS military cargo planes landed in the two countries in recent hours as part of these operations.",
+    "by": "n8n"
+  },
+  "w12825": {
+    "sourceHash": "ca1768313623cdbcee49fdf1c909e3f6befaf86e435588ec5430ca4f33dd2183",
+    "english": "Intensive flights by Israeli warplanes over the West Bank.",
+    "by": "n8n"
+  },
+  "w12813": {
+    "sourceHash": "39eb9065a22ae87737c1742f7606482f1a04a93d23d71ebd65e1da4170781eac",
+    "english": "Conflicting official accounts inside Israel regarding who is responsible for dismissing the military secretary to the prime minister\n\nThe government claimed in its response to a legal petition that the Israeli army chief of staff, Lieutenant General Herzi Halevi, decided to terminate the duties of military secretary Major General Guy Markizano, despite a previous announcement by the Israeli army spokesman that the decision was issued by the prime minister, and his subsequent confirmation that the chief of staff did not recommend any changes in the positions of military secretaries. The human rights organization \"Lavi\" is demanding the cancellation of the dismissal decision and the appointment of Brigadier General Amir Farhi, citing violations in the chain of command procedures.",
+    "by": "n8n"
+  },
+  "w12814": {
+    "sourceHash": "d45e2e7ef687d51c1205b42e5c0a3bf33965af99f4fc75f0136410693736907b",
+    "english": "The Palestinian keffiyeh is hung on the historic Galata Tower in Istanbul, Turkey, in preparation for a solidarity march with Gaza.",
     "by": "n8n"
   },
   "2026-12-31-16g46ia-vfbu5k-41": {
@@ -1017,11 +1042,6 @@
   "w12560": {
     "sourceHash": "fa2520a1c44afeffbbff700c265a62c8750ba219d45b0680db7791e59ef06020",
     "english": "Russia and Ukraine exchange 700 military prisoners via the border with Belarus\n\nA new phase of the prisoner exchange agreement between Russia and Ukraine included the return of 700 military prisoners, with 350 prisoners from each side, according to the Russian Ministry of Defense and the Ukrainian president.",
-    "by": "n8n"
-  },
-  "2026-12-31-28p5tt-1yoj695-459": {
-    "sourceHash": "c38edf3ef89d7fa4a46992d623ab74db7b7872872d86e7975401dc5cf946fce8",
-    "english": "Democrats call for impeachment of US President Donald Trump over attack on Cuba\n\nAn increasing number of Democratic lawmakers and other figures have called for the impeachment of US President Donald Trump, following an attack they described as unauthorized on Cuba. Al-Quds Al-Arabi newspaper reported that international law experts and United Nations officials condemned the attack, considering it an illegal act of aggression.",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
