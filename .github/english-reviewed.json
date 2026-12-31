@@ -299,6 +299,11 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
+  "2026-12-31-ggwihs-1at3dvu-402": {
+    "sourceHash": "4d6d0b890e586336eb7e367220279caf4bb2acef735d117f02abc551905232c3",
+    "english": "Palestinian child martyred by Israeli sniper fire in Muwasi Khan Younis, southern Gaza Strip\n\nThe Ministry of Education and Higher Education in the Gaza Strip described the child Imad Abdul Hadi Farhan Ayash (6 years old), a first‑grade student at \"Basmat Amal\" school in Rafah, confirming his martyrdom after being hit by Israeli sniper fire in the Muwasi Khan Younis area.",
+    "by": "n8n"
+  },
   "2026-12-31-10dwsvm-16pnlw2-90": {
     "sourceHash": "0a7e5d8d8f9fe5a0c8594d4bfc660ab283237010db1fe8abcff2247b7f74d6f2",
     "english": "Israeli broadcasting authority says US President Donald Trump may strike Iranian nuclear targets",
@@ -997,51 +1002,6 @@
   "w12917": {
     "sourceHash": "4a68a6369a4d688f08614d19c13afec6f650f214f04e97f6ebd5f58bfe86dd35",
     "english": "Israeli army vehicles station northeast of the city of Khan Younis and open heavy machine gun fire toward areas in the center and west of the city\n\nThis intense bombardment comes in light of the presence of tents for displaced persons and dilapidated homes in the targeted areas.",
-    "by": "n8n"
-  },
-  "w12933": {
-    "sourceHash": "ca7c6465fe464f01ce3e7000a32bd2ac6e4cea378103ec867e826a4be52cb6df",
-    "english": "An Iraqi security source reports the handover of released detainees to the Popular Mobilization Forces security\n\nA security source reported that the detainees who were released were handed over completely to the Popular Mobilization Forces security along with their personal belongings, pointing out that the release operation came as a result of a political deal between the Secretary-General of Kataib Hezbollah, Hajj Al-Humaidawi, and Iraqi Prime Minister Ali Al-Zaidi, at the office of Hajj Hadi Al-Amiri in the Green Zone in Baghdad.",
-    "by": "n8n"
-  },
-  "w12908": {
-    "sourceHash": "9921bd3706cc6796cfccf3715d932db8a4d681666c273c4d4ac466b5a65967ed",
-    "english": "Ukraine welcomes the New Year amidst widespread power outages and threats of Russian attacks\n\nThis comes as a 48-hour truce ended, with the Ukrainian state electricity company Ukrenergo reporting major outages resulting from Russian attacks targeting the energy system, while Ukrainian Deputy Energy Minister Artem Nekrasov confirmed the continuation of efforts by thousands of workers to repair the damage. In a related context, Ukrainian President Volodymyr Zelensky responded to statements by US President Donald Trump regarding Russian President Vladimir Putin's desire to end the war, considering that the suffering of millions of Ukrainians is Putin's real goal.",
-    "by": "n8n"
-  },
-  "w12906": {
-    "sourceHash": "b3985ae849ebdcc5dfeb866e07602cab9f8a84274a1172506045477bf150b7ef",
-    "english": "Controversy in the municipality of Netanya in Israel regarding a ban on expressing political views for municipal employees\n\nMotti Rotsaby, head of the Likud bloc in the Netanya city council, sent a letter to council member Tali Molner, criticizing her demand to impose an absolute ban on employees expressing their political views via social networks. Rotsaby confirmed that these demands lack a legal basis and constitute a violation of freedom of expression, warning that pursuing employees based on their views creates an atmosphere of pressure and intimidation in the work environment.",
-    "by": "n8n"
-  },
-  "w12907": {
-    "sourceHash": "2b4a6731bc2506becedc337a8fee8d5f913427c5d914e3b13507f1271cf19092",
-    "english": "Iranian Foreign Ministry spokesperson criticizes Washington's use of Saadi Shirazi's poetry\n\nIranian Foreign Ministry spokesperson Esmaeil Baghaei accused the US State Department in a statement of \"hypocrisy\" in using Persian literature, considering that this behavior contradicts US policies towards Iran and Gaza.",
-    "by": "n8n"
-  },
-  "w12930": {
-    "sourceHash": "316183576beff1702f02c632a05924efe503238b5b20b67bd1d3e178ad45fa43",
-    "english": "Iraqi National Security Service announces intelligence operations to combat oil smuggling\n\nThe Iraqi National Security Service reported the arrest of 10 suspects involved in oil smuggling during operations carried out in 5 provinces.",
-    "by": "n8n"
-  },
-  "w12931": {
-    "sourceHash": "66c3f5fb0088af002be7dd9b88b42302990a2d09279723c072c2d2f9f665e082",
-    "english": "Ukrainian city of Kharkiv subjected to drone attacks\n\nThe mayor of the Ukrainian city of Kharkiv reported that the city was subjected to drone attacks today, noting that they occurred despite the presence of a truce.",
-    "by": "n8n"
-  },
-  "2026-12-31-1juillc-drnzr2-203": {
-    "sourceHash": "07738b024e21eb93604f789a618bfcdde9b765b1fc8ef8b444e909bd6381ea30",
-    "english": "Israeli cabinet secretary accuses the United States of responsibility for the failure of the assassination operation against Hamas leaders in Qatar\n\nOutging Israeli cabinet secretary Yossi Fuchs accused the American side of responsibility for the failure of the assassination operation against Hamas leadership figures in Qatar, claiming the operation failed because of them and that the leak came from their side.",
-    "by": "n8n"
-  },
-  "2026-12-31-m1d7og-1ejeq4m-78": {
-    "sourceHash": "9b4098225b139245087f2fba73b2af4d2c2f94bbbbf27f02eabcb3fc90ec314a",
-    "english": "Second American military cargo plane coming from Europe lands in Jordan\n\nThe second plane landed in Jordan in less than two hours.",
-    "by": "n8n"
-  },
-  "2026-12-31-1apb3mi-1prikp8-208": {
-    "sourceHash": "fff2d58fdb68279a4d322dd43fc0d2557dea54db3caa9e79b4a30f095a7ab7a7",
-    "english": "Iranian President Masoud Pezeshkian announces Iran's inability to sell oil or import gasoline\n\nThis comes amid the deterioration of the value of the Iranian currency to exceed the barrier of 3 million riyals per US dollar, and escalating fears of renewed American military strikes.",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
