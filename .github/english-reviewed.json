@@ -299,6 +299,26 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
+  "2026-12-31-1f1ur8r-19740xx-171": {
+    "sourceHash": "865c0c52183867a8cc0c688d25b76a26684f3cc366511c6e2457c491f3980710",
+    "english": "Israeli army detonates drone‑dropped explosive device in Jabalia, northern Gaza\nVideo footage showed Israeli forces blowing up an explosive box that had been dropped by one of its drones in the Jabalia area of northern Gaza.",
+    "by": "n8n"
+  },
+  "x-2138718638878204229": {
+    "sourceHash": "5578fe2266b757ec8b5b4ffa3a39df2bb6e74d301e72847a08d3c38ad9fce039",
+    "english": "Israeli army kidnaps parents in Jenin, children left without parents\nDo you hear that crying? Do you know why?\n\nBecause the Israeli army kidnapped their mother, and they want to hand over the father himself, to torture and imprison him for years.\n\nThe children are now without a father or mother, in their home in Jenin in the West Bank.\n\nThis is Israel's policy toward the Palestinians.",
+    "by": "n8n"
+  },
+  "x-2138741921149575536": {
+    "sourceHash": "25804dbfeddb823350309df9d7757e452b2e454cb625e2bb54d38c0b42afc588",
+    "english": "Philippines treats New Year celebrations with high seriousness\nThe atmosphere resembles a war zone.",
+    "by": "n8n"
+  },
+  "x-2138729886894436735": {
+    "sourceHash": "e7ebb22eb9b87d3201ded7c5c395df31b54933121b5b17df9ef08651ff34e67f",
+    "english": "Israel behind US strike on Cuba, Trump says\nTrump: Israel gave us information about Cuban drones that could target our residence in Mar-a-Lago, Florida.\n\n——\nA recent assessment by the US Central Intelligence Agency concluded that Cuba did not pose a direct threat to the United States via long‑range drones. The report said locally produced Cuban drones cannot reach the US mainland, and some Cuban officials expressed reservations about attempts to develop long‑range drone capabilities, according to three sources familiar with the intelligence.",
+    "by": "n8n"
+  },
   "2026-12-31-1dh9vgt-1fo0ysr-86": {
     "sourceHash": "3638fd457376f471bc01f38e16c4a50ea7bd5994db55987ba5eaac74a5370536",
     "english": "Oil prices rise 7% amid reports that former US President Donald Trump is studying a resumption of strikes against Iran.",
@@ -354,6 +374,11 @@
     "english": "Twenty‑something man dies after being hit by a vehicle in Madaba Governorate, Jordan\n\nA security source said the man died after being struck by a vehicle, and his body was taken to Al‑Nadim Government Hospital.",
     "by": "n8n"
   },
+  "w13279": {
+    "sourceHash": "4a24dd23829ea2a37d817692401c1076499cd999815ee5f8aadeaea62b0340be",
+    "english": "Media reports in Israel indicate heightened alert ahead of possible two‑front war\nMedia reports in Israel said the current alert level resembles the days preceding previous attacks, with estimates that a war on at least two fronts could break out.",
+    "by": "n8n"
+  },
   "2026-12-31-1soqoxs-apo0hm-32": {
     "sourceHash": "f2590658806711e90a52c9ea0bf06bbd772c6ed3a6cafc700a00310489e8b26a",
     "english": "Sounds of explosions heard in western Saudi Arabia\n\nPreliminary reports say explosions occurred in the western regions of Saudi Arabia, with no further details on their nature or cause at this time.",
@@ -362,6 +387,16 @@
   "2026-12-31-5vbh71-16ji5xx-64": {
     "sourceHash": "37660e43567c6bf667dcf1db7f1fe199d29dcf337a1cf5e35596448dc6d1e447",
     "english": "Parade of ballistic missiles in Revolution Square in Tehran, Iran",
+    "by": "n8n"
+  },
+  "2026-12-31-k9wzw0-1v6vyoa-46": {
+    "sourceHash": "2bc27728533d2435768e7add2593a1770543363f7c9fc995bdbacecf5e819a00",
+    "english": "Yemeni armed forces announce missile strike on Riyadh",
+    "by": "n8n"
+  },
+  "2026-12-31-i781y-1w9k7qg-243": {
+    "sourceHash": "3c540fcc46a1640d64290688bbb567913a29f4c506211f874015ecf42884a9bb",
+    "english": "Israeli security forces evacuate illegal settlement outpost in the West Bank\nThe Israeli army said the evacuation in the Samaria Brigade sector led hundreds of protesters to block roads and attack vehicles, noting that security forces dispersed the crowd and arrested a number of suspects.",
     "by": "n8n"
   },
   "2026-12-31-ay31sz-eq60r1-69": {
@@ -972,41 +1007,6 @@
   "w13062": {
     "sourceHash": "af1dff1642eb8a5abae33d3dfd31313863aaf27129786d95bcdf9b11ea2aed12",
     "english": "A German minister confirms seeing tons of humanitarian aid rotting in Jordan due to being blocked from entering Gaza.\n\nGerman Minister for Economic Cooperation and Development Reem Alabali-Radovan revealed that she saw with her own eyes in Jordan tons of humanitarian aid rotting due to being blocked from entering the Gaza Strip, noting that she did not personally obtain permission to enter the Strip and was forced to rely on the United Nations to view the situation there remotely.",
-    "by": "n8n"
-  },
-  "w13064": {
-    "sourceHash": "1e400d8daea1ad6022d2b0cb8c906d6af36463341c94b528ca9d147e7df386ea",
-    "english": "Israeli Defense Minister and Deputy Prime Minister Avigdor Lieberman reviews the results of his first three weeks in office.\n\nDuring his review, Lieberman revealed data concerning security operations, settlement expansion, and the conscription of Haredi ultra-Orthodox Jews, in addition to moving to pass a law limiting the prime minister's term, speaking about what he described as \"zero surprises,\" thwarting plots, and demolishing homes.",
-    "by": "n8n"
-  },
-  "2026-12-31-cmb4p4-176wj5y-54": {
-    "sourceHash": "55d5303dd06c0be388b8f2c49c50e9af006f033a9130d0e9c8f8048e8d23ce35",
-    "english": "Pakistani army begins military operations on the border with Afghanistan\n\nThe Pakistani army reported that its forces have begun intelligence-based operations in the Nushki area on the border with Afghanistan.",
-    "by": "n8n"
-  },
-  "2026-12-31-ffu2f1-1jc2pkj-324": {
-    "sourceHash": "53819aadc2d84572b45bb3d4d30fdefaa707c8691a59c25d03f02488e80aae16",
-    "english": "Suspension of operations at the \"France Titres\" website in France following potential cyberattacks\n\nAuthorities in France announced the temporary suspension of operations of the \"France Titres\" website following a cyberattack that may have caused a leak of personal data, while the competent authorities continue to investigate the breach and secure the systems. The website in question is managed to provide online services specific to passports, national identity cards, and driver's licenses.",
-    "by": "n8n"
-  },
-  "2026-12-31-6vgfp3-ew61bn-523": {
-    "sourceHash": "ab8217bea116a70052988ea37ae615c35468917c24f18909af6cfc2c7e455898",
-    "english": "Shooting at an Israeli driver who tried to breach Ben Gurion Airport security near Tel Aviv\n\nIsraeli authorities said security personnel shot a man who did not stop at a checkpoint at the entrance to Ben Gurion International Airport near Tel Aviv, attempting to run over security personnel with his vehicle, which resulted in a leg injury. The Israeli Airports Authority added that the security concerns were addressed and the airport returned to normal operation.",
-    "by": "n8n"
-  },
-  "w13051": {
-    "sourceHash": "e0a6ad55bfc899524e0247aac03463515654178133ebfd7b914b5a374245fefe",
-    "english": "US President Donald Trump discusses the prisoner exchange file and the truce between Russia and Ukraine with his Russian counterpart Vladimir Putin\n\nThe article stated that the two sides also discussed the possibility of resuming negotiations during next January.",
-    "by": "n8n"
-  },
-  "2026-12-31-1usll8q-1hpklzg-50": {
-    "sourceHash": "b679f04a2138c3ca2042a2c2c547fe2de81e722b9061d07528b9d05dfab3eb98",
-    "english": "Missiles launched from Iranian coasts toward the Strait of Hormuz",
-    "by": "n8n"
-  },
-  "w13042": {
-    "sourceHash": "6b1fa7279879f19d00b0cbf26f168f0e227af74b2564c55994bbfca83dd505c2",
-    "english": "Tehran is ready for more war through 2027 amid reports Washington is studying new strikes\nReports stated that Iranian Foreign Minister Abbas Araghchi warned that his country has reached maximum readiness to engage in war, coinciding with press reports that US President Donald Trump is studying a new wave of military strikes against Iran after ten months of conflict.",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
