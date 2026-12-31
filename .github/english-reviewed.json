@@ -299,6 +299,11 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
+  "2026-12-31-1toj8fb-1walxs5-245": {
+    "sourceHash": "e78dadc7fc41ca958c7d45929447a35e50d8ee36be21fde92c91a70f41900f9b",
+    "english": "Clashes break out between Chilean citizens and Cuban migrants in Chile.\n\nPhysical clashes broke out between Chilean citizens and a group of Cuban migrants who took part in a march supporting US President Donald Trump in Chile.",
+    "by": "n8n"
+  },
   "2026-12-31-1b3sw3m-1bxbvt8-124": {
     "sourceHash": "175d257a324eb6481ede69f6c7031b28174438b6e2ab005f89af935ecefdea34",
     "english": "Iranian Foreign Minister Abbas Araghchi warns that Iran is ready to respond firmly to any attack\n\nIranian Foreign Minister Abbas Araghchi has affirmed his country's readiness to respond decisively to any aggression it may face.",
@@ -337,6 +342,46 @@
   "w12924": {
     "sourceHash": "266ccf4ac4ca423a43295a759d14b9bcac3325a86bce6048649ff8de08c71601",
     "english": "Jordanian Nablus/13 field hospital crews arrive at their mission site",
+    "by": "n8n"
+  },
+  "w12912": {
+    "sourceHash": "6b9597ba4b703693f570161eaf85b09d8a5c6f3ce5f7a8dd652df6a5ec6fdc5f",
+    "english": "Benjamin Netanyahu refuses to evacuate his residence in Jerusalem for current Israeli Prime Minister Gadi Eisenkot\n\nReports indicated that Israeli opposition leader Benjamin Netanyahu refuses to leave his residence, while current Prime Minister Gadi Eisenkot is staying at a hotel.",
+    "by": "n8n"
+  },
+  "w12913": {
+    "sourceHash": "13a5f20d9e1760d0ba7ee8fd0d211284543adf27d5e4b68f9ec097852d394562",
+    "english": "The medical referrals committee at the Ministry of Health in the Gaza Strip announces a reduction in the number of patients allowed to travel for treatment\n\nThe committee reported that only 10 patients were allowed to leave today, amidst the presence of thousands of patients and wounded individuals waiting for their opportunity for treatment, including critical cases, children, and cancer patients. The committee appealed to international and humanitarian bodies to urgently intervene to pressure for the opening of crossings and an increase in the number of daily departures to ensure saving the lives of patients.",
+    "by": "n8n"
+  },
+  "w12914": {
+    "sourceHash": "d9dddbe94342cec547cad0ccab38a938f694adfd2302f0a7355aa02d2438c3bb",
+    "english": "The New York Times reported that Iran targets about 30 ships weekly in the Strait of Hormuz",
+    "by": "n8n"
+  },
+  "w12916": {
+    "sourceHash": "1e3b1eaf8ea3d920de7a9bb6733b1cc00411d8df9a6f5e23134a4e8ad8f5311e",
+    "english": "Gaza Winter Emergency Committee: Displaced persons welcome the year 2027 without shelter or electricity\n\nSpokesperson for the Gaza Winter Emergency Committee Hassan Al-Najjar confirmed that 120,000 citizens were affected by the depressions, with 160,000 tents destroyed, warning of an increase in the number of martyrs due to the bitter cold.",
+    "by": "n8n"
+  },
+  "w12917": {
+    "sourceHash": "4a68a6369a4d688f08614d19c13afec6f650f214f04e97f6ebd5f58bfe86dd35",
+    "english": "Israeli army vehicles station northeast of the city of Khan Younis and open heavy machine gun fire toward areas in the center and west of the city\n\nThis intense bombardment comes in light of the presence of tents for displaced persons and dilapidated homes in the targeted areas.",
+    "by": "n8n"
+  },
+  "w12933": {
+    "sourceHash": "ca7c6465fe464f01ce3e7000a32bd2ac6e4cea378103ec867e826a4be52cb6df",
+    "english": "An Iraqi security source reports the handover of released detainees to the Popular Mobilization Forces security\n\nA security source reported that the detainees who were released were handed over completely to the Popular Mobilization Forces security along with their personal belongings, pointing out that the release operation came as a result of a political deal between the Secretary-General of Kataib Hezbollah, Hajj Al-Humaidawi, and Iraqi Prime Minister Ali Al-Zaidi, at the office of Hajj Hadi Al-Amiri in the Green Zone in Baghdad.",
+    "by": "n8n"
+  },
+  "w12908": {
+    "sourceHash": "9921bd3706cc6796cfccf3715d932db8a4d681666c273c4d4ac466b5a65967ed",
+    "english": "Ukraine welcomes the New Year amidst widespread power outages and threats of Russian attacks\n\nThis comes as a 48-hour truce ended, with the Ukrainian state electricity company Ukrenergo reporting major outages resulting from Russian attacks targeting the energy system, while Ukrainian Deputy Energy Minister Artem Nekrasov confirmed the continuation of efforts by thousands of workers to repair the damage. In a related context, Ukrainian President Volodymyr Zelensky responded to statements by US President Donald Trump regarding Russian President Vladimir Putin's desire to end the war, considering that the suffering of millions of Ukrainians is Putin's real goal.",
+    "by": "n8n"
+  },
+  "w12906": {
+    "sourceHash": "b3985ae849ebdcc5dfeb866e07602cab9f8a84274a1172506045477bf150b7ef",
+    "english": "Controversy in the municipality of Netanya in Israel regarding a ban on expressing political views for municipal employees\n\nMotti Rotsaby, head of the Likud bloc in the Netanya city council, sent a letter to council member Tali Molner, criticizing her demand to impose an absolute ban on employees expressing their political views via social networks. Rotsaby confirmed that these demands lack a legal basis and constitute a violation of freedom of expression, warning that pursuing employees based on their views creates an atmosphere of pressure and intimidation in the work environment.",
     "by": "n8n"
   },
   "w12930": {
@@ -952,31 +997,6 @@
   "w12697": {
     "sourceHash": "4099cae09c0dae5d30f1bc889c62b30fba4ab2a11cce0db052b1b44cd3c867fe",
     "english": "Tensions escalate in the Strait of Hormuz as Iran announces 13 oil tankers on fire\n\nThe Iranian army naval forces announced that 7 additional oil tankers caught fire after colliding with sea mines east of the Strait of Hormuz, bringing the total number of damaged tankers to 13 over the past forty-eight hours. In a related context, Iranian state media accused the Israeli intelligence agency (Mossad) of assassinating two engineers in a car explosion west of Tehran on December 20, revealing the identity of the second victim as Ali Asghar Abhari, whom it described as a scientist affiliated with the Basij, while reports indicated that the other victim, Reza Shahrabi Farahani, was leading Iran's chemical weapons project. For his part, Iranian army spokesperson Mohammad Akrami Nia vowed a crushing response to any American adventure in the strait, stressing that control over it is entirely in the hands of the Iranian armed forces, while US President Donald Trump is studying military options to respond to the Iranian attacks.",
-    "by": "n8n"
-  },
-  "w12691": {
-    "sourceHash": "84cf7877e5c5e2824f06f78381e00c6d424a38519675b6bc6cb3f7de2b126803",
-    "english": "Lebanese parliament member Hassan Fadlallah criticizes the political stance of the Lebanese authority\n\nLoyalty to the Resistance bloc member MP Hassan Fadlallah said that the political stance of the authority in Lebanon has become aligned with Israeli objectives, pointing out that the popular movement in the country has causes created by government decisions. He added that the assassination of leaders has not broken the will of the resistance since 1982, affirming that the resistance is not weakened by the targeting of its leadership.",
-    "by": "n8n"
-  },
-  "w12695": {
-    "sourceHash": "1c67571193785546fbb134cb4e07c19318835a292223f9b7b6d851e8ac9ce2e1",
-    "english": "Iraqi security authorities warn against firing live bullets during New Year celebrations\n\nSecurity forces confirmed that anyone who violates the instructions and fires shots will expose themselves to legal accountability and penalties reaching up to imprisonment and financial fines.",
-    "by": "n8n"
-  },
-  "w12694": {
-    "sourceHash": "0fbdd02d7f4253da5b35507e4904aeb188c2b98c4193b1e05a0a2ac2e16c994f",
-    "english": "Remnants of an unidentified drone found in agricultural land in Iraq's Dhi Qar governorate\n\nCitizens found the remnants of an unidentified drone inside agricultural land in one of the villages of Al-Islah district in Dhi Qar governorate, Iraq.",
-    "by": "n8n"
-  },
-  "2026-12-31-153bve7-1ru3k3r-54": {
-    "sourceHash": "c57e205d4f776a7dab20aabdd0f2f9c3425f2a8ec3d7491dcda746128f19bff0",
-    "english": "Several Palestinians wounded in an Israeli army airstrike targeting a house in Al-Shati camp, west of Gaza City.",
-    "by": "n8n"
-  },
-  "w12682": {
-    "sourceHash": "c245ef279f336d6ec37eb135ad481c05ab6b7fced84f151c828e8400e68e3723",
-    "english": "Al-Barakat clans in Iraq issue a statement regarding the arrest of Sheikh Fahem al-Khazal\n\nThe Al-Barakat clans issued a statement regarding the circumstances of the arrest of Sheikh Fahem al-Khazal, without providing further details on the reasons for the arrest or the party that carried it out.",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
