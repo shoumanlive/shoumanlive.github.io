@@ -299,6 +299,11 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
+  "2026-12-31-17cb98y-13nrka8-153": {
+    "sourceHash": "6ac9536c7da2eef6cd678aee418b027ef133656adde4de214f0c9ebf91303999",
+    "english": "Two Palestinians are martyred and seven others injured in an Israeli army bombing of Al-Bureij camp in the central Gaza Strip",
+    "by": "n8n"
+  },
   "2026-12-31-fvo44f-kpxuph-178": {
     "sourceHash": "84aed97d94c7f825721b6373f6987f22c4e4afb01bdae10fa4445492639a6c58",
     "english": "Oil prices surge 6 percent following reports that US President Donald Trump is considering major strikes against Iran\n\nThis development has put Brent and West Texas Intermediate crude on track for their biggest annual gains in five years.",
@@ -1022,21 +1027,6 @@
   "w12523": {
     "sourceHash": "bd90dc1034258d823b75d218610b0ee9ae575b74a7628c2a1c341f15bfb3931b",
     "english": "Jordanian initiative to distribute heaters to children in Gaza Strip\n\nThe Jordanian initiative includes distributing heaters to provide warmth to children in the Gaza Strip.",
-    "by": "n8n"
-  },
-  "w12519": {
-    "sourceHash": "acd009b93e88cfdb55c427ca98c9bc7dd6fb605b426551bc93d27585cfc3c564",
-    "english": "22 human‑rights groups condemn referral of suspects to Egypt's terrorism court\n\nTwenty‑two human‑rights organisations condemned the referral of 12 defendants, including Khaled Abu al‑Naja, Amr Wakad and Bilal Fadl, to trial before a terrorism division of the Cairo criminal court. The referral concerns case No. 4529 of 2025, a high‑security state case known in the media as the “Republic Eagles film” case, and the organisations said the move represents an escalation of repressive practices in response to artistic and creative activities.",
-    "by": "n8n"
-  },
-  "w12520": {
-    "sourceHash": "91152f1c046e59a74d2bc285148a9e4068e62df40ff3c5d8aafa006ec44355f0",
-    "english": "New York tightens anti‑terror measures in Times Square for New Year’s Eve\n\nOfficials in New York City announced stricter anti‑terrorism procedures coinciding with New Year’s Eve celebrations in Times Square, amid the U.S. military campaign in Iran and expectations of hundreds of thousands gathering in Midtown Manhattan.",
-    "by": "n8n"
-  },
-  "w12521": {
-    "sourceHash": "b0f174f81f197da08e58e22a671a4a9d1adca453944d0ee6fe9e6608007873a0",
-    "english": "UN Secretary‑General Antonio Guterres bids farewell to the UN on his last day\n\nUN Secretary‑General Antonio Guterres said farewell to the United Nations on his final day in office, placing a wreath of flowers at the memorial wall near the prayer and reflection room in tribute to UN staff who were martyred while performing their duties, including peacekeepers and humanitarian mission workers.",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
