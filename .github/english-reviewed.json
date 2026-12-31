@@ -299,6 +299,16 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
+  "2026-12-31-1q52q3-tnmm81-168": {
+    "sourceHash": "c22b0e01168ea294351335d0f80d57be5ab1777aadf6e3ab05b5d0212e7b6a60",
+    "english": "Official Iranian media publish a video simulating an assassination attempt on US President Donald Trump\n\nThe publication of this AI-generated clip coincides with the anniversary of the killing of former Quds Force commander Qasem Soleimani.",
+    "by": "n8n"
+  },
+  "2026-12-31-dbz674-1xqk0fy-239": {
+    "sourceHash": "ea104acd35c04c4d83754daa353caba5190a5c6a8237c848688b5f8fd0dbc9d9",
+    "english": "Israeli Prime Minister Gadi Eisenkot discusses efforts to release captives with Argentine President Javier Milei\n\nThe Israeli Prime Minister's office reported that Gadi Eisenkot held a conversation with Argentine President Javier Milei, during which he thanked him for his efforts in securing the release of captives and for designating the Iranian Revolutionary Guard Corps as a terrorist organization.",
+    "by": "n8n"
+  },
   "2026-12-31-1r29h39-vbzt7x-96": {
     "sourceHash": "a9b1af54d3f5d913a6e7f73d89f827792ddf2d84a2aec6e985ca10a18de82eb3",
     "english": "Israeli army intends to reduce its forces on the border with Lebanon next year\n\nIsraeli media reported that the Israeli army plans to reduce the size of its forces deployed on the border with Lebanon next year, with the aim of easing the burden on reserve soldiers.",
@@ -324,6 +334,11 @@
     "english": "A ship targeted in the Strait of Hormuz this morning",
     "by": "n8n"
   },
+  "w13002": {
+    "sourceHash": "d55eddbd0b2eb78d0b5b536946a591afcf925cc889cd07b4aab514d61bf96a0c",
+    "english": "The United Nations warns that escalation on the border between Sudan and Ethiopia could trigger a regional war",
+    "by": "n8n"
+  },
   "2026-12-31-js526e-1q9nzam-365": {
     "sourceHash": "88a0da62c6370a81a9bf2ebde8538a953790fdd3d74f85cafb2a2c9eb79236d9",
     "english": "A number of Palestinians martyred and injured in an Israeli strike on a house in the central Gaza Strip\n\nThe strike resulted in widespread destruction in the targeted house, while Israeli forces continue their operations in the Strip, as the Ministry of Health in Gaza announced the martyrdom of 1,794 Palestinians since the ceasefire agreement came into effect in October 2025, including women and children.",
@@ -332,6 +347,16 @@
   "2026-12-31-1p41arp-fueqah-132": {
     "sourceHash": "7a4af43f3b7dc60e9ffae11eefd892a9a0341b98ea6e35f6cf29d0a035c5d387",
     "english": "Resumption of takeoff movement at Ben Gurion Airport in Israel\n\nAir navigation data showed an Air France flight taking off from the airport.",
+    "by": "n8n"
+  },
+  "w12978": {
+    "sourceHash": "384382b988466c93c50b78408051126f7bf89f2ba892dcdc9dd84981f7c99413",
+    "english": "A group of public figures demand the British government allow mobile medical clinics into Gaza\n\nA group of mothers and public figures, including Annie Lennox and Juliet Stevenson, sent a letter to the UK Prime Minister and Foreign Secretary demanding that eight charity-funded mobile health clinics, including six units dedicated to maternity care, be allowed to enter the Gaza Strip.",
+    "by": "n8n"
+  },
+  "w12904": {
+    "sourceHash": "106f830973837b548ba6ef19dcd433eff1eafa525e9570c4dbbeb3c8f44bfc11",
+    "english": "Palestinians wounded in Israeli army airstrikes on Al-Shati camp and Khan Younis in the Gaza Strip\n\nPalestinians also mourned the bodies of two martyrs who were killed as a result of Israeli warplanes bombing a house in Al-Bureij camp in the central Gaza Strip.",
     "by": "n8n"
   },
   "w12990": {
@@ -977,41 +1002,6 @@
   "w12756": {
     "sourceHash": "f666dd57e9159940c888a9e06180a9a363c280a61ed26976ad0ef00b9d613dc4",
     "english": "Israel's ministry of defense announces the completion of a new test for the Iron Dome system\n\nIsrael's ministry of defense reported that the test included updates to counter missiles, cruise missiles, and drones, based on lessons learned from recent combat. The ministry explained that the test was conducted in cooperation between the Missile Defense Organization and Rafael Advanced Defense Systems.",
-    "by": "n8n"
-  },
-  "2026-12-31-1o9elu6-u8ihp8-71": {
-    "sourceHash": "ccc3e80c3ecde3a7b77ea360fee389889ebf29f53e5daed67297bc77f1c0c741",
-    "english": "British enemy media: Trump is considering \"more destructive\" American strikes on Iran.",
-    "by": "n8n"
-  },
-  "w12732": {
-    "sourceHash": "9fe39af40029c35cf4c5dc89ae7caa920d2df916ae5a847b32ebbab3f6d3316b",
-    "english": "Reports of security loopholes on the border between Israel and Egypt allowing the smuggling of weapons and drugs\n\nReports stated that Israeli security agencies monitored smuggled shipments this week that reached the Mitzpe Ramon area and the vicinity of the Gaza Strip, pointing out that many other smuggling operations successfully reached their destination without interception. The reports also mentioned that a scheduled meeting for the Israeli army's chief of staff to discuss these security challenges has been postponed.",
-    "by": "n8n"
-  },
-  "w12741": {
-    "sourceHash": "6c4e7b56b45b335773482a1b364b8caa1d6e3c4e5b2ff8e67959b02573ed87c2",
-    "english": "Israeli opposition figure Gadi Eisenkot and Israeli President Isaac Herzog met for a briefing on Iran.",
-    "by": "n8n"
-  },
-  "2026-12-31-930ngs-rl2z2m-84": {
-    "sourceHash": "abea5a604c4fa3c963936a2cd5c33e35157d5c3dacc7692fe37c31d34cbe0c41",
-    "english": "Several Palestinians wounded by Israeli army vehicle gunfire in Khan Younis city\n\nField sources reported several injuries in the Abu Humaid roundabout area in central Khan Younis in the Gaza Strip, resulting from direct gunfire by Israeli army vehicles.",
-    "by": "n8n"
-  },
-  "2026-12-31-5a60zo-1w92we2-57": {
-    "sourceHash": "8403f115869ee41f67e5eff7542dc32a4db6d68a5fd486919bc62ef792912906",
-    "english": "The Israeli defense minister affirms his army's readiness for any potential development or scenario\n\nThe Israeli defense minister made these statements amid current security tensions.",
-    "by": "n8n"
-  },
-  "w12729": {
-    "sourceHash": "0e21b6da2de7d3b3523230a2764c8e1b321b7a29e7e0160555d81d3688b19a3c",
-    "english": "Brent crude oil price rises to 89 dollars per barrel",
-    "by": "n8n"
-  },
-  "2026-12-31-w55sfu-7buy3i-88": {
-    "sourceHash": "7a1a0f8c08a24a34fb6dd09588a27d4a3122fd75efc7470d015400c6f18cb0c1",
-    "english": "Saudi-led coalition warplanes launch 3 airstrikes targeting communications networks in Sahar district of Yemen's Saada province\n\nThe airstrikes targeted the areas of Allaf, Al-Mahather, and Bani Owair in the district.",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
