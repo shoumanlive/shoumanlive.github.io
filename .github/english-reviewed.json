@@ -299,6 +299,16 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
+  "2026-12-31-mdpn22-csk3uc-1631": {
+    "sourceHash": "85e8583f0f12e0a264cbbe56f51778e35c696b818dc6f08bc3578c06c6b2a2dd",
+    "english": "The Israeli government accused Iran of supplying Hezbollah with missiles to destroy civilian aircraft\n\nReports stated that Tel Aviv claimed in the latest escalation that Iran is supplying Hezbollah with missiles to target Israeli civilian aircraft, speaking of crossing previous American red lines regarding expanding operations in Lebanon. In this context, Israeli Defense Minister Avigdor Lieberman stated that current policy is based on preparing for all scenarios and avoiding a new surprise like what happened on October 7, 2023.",
+    "by": "n8n"
+  },
+  "2026-12-31-3sef7r-x58t3d-105": {
+    "sourceHash": "9a87b64f68c5b9838ae8467a6c41c098a4086b6c1189e399fb672e3926b2fe68",
+    "english": "Journalists are targeted and an attempt is made to run them over in the town of Silat al-Harithiya in Jenin in the West Bank\n\nAn Israeli army vehicle attacked a number of journalists and attempted to run them over during a raid on the town of Silat al-Harithiya west of the city of Jenin.",
+    "by": "n8n"
+  },
   "2026-12-31-147hh3h-wms0a5-95": {
     "sourceHash": "6a56dbb345d429806f19ea714788023ba71bd2a4574eb97c5852423edefce6ae",
     "english": "US Central Command: More than 4,500 service members aboard the aircraft carrier George H.W. Bush in the Arabian Sea",
@@ -362,6 +372,11 @@
   "2026-12-31-16wtw11-5kfpwd-255": {
     "sourceHash": "9562c70293c470bb6967fd20e52db15934e48aea222b36b6b8aba0d18a88522e",
     "english": "US President Donald Trump is considering resuming military operations against Iran\n\nThe Israeli Home Front Command is working to enhance its measures in preparation for a potential missile attack, without changing instructions directed to the public.",
+    "by": "n8n"
+  },
+  "w12983": {
+    "sourceHash": "29b544591ad0099e193ada8e287504bb01b40ae6e8fb5654de62c2ca139678a1",
+    "english": "Mysterious profits are tracked on the Polymarket platform ahead of an attack in Cuba\n\nReports indicated that there were unexplained financial movements on the Polymarket prediction platform that preceded an attack in Cuba, raising questions about the possibility that some traders had prior information.",
     "by": "n8n"
   },
   "2026-12-31-1mhr3bs-smrquw-75": {
@@ -487,11 +502,6 @@
   "w12947": {
     "sourceHash": "4f390a00e15fe319c6bf7853440676674ef387301203fa0c395240466e069a4b",
     "english": "Kurdish Gorran Movement warns of the consequences of bringing the Iraqi army into the Kurdistan Region\n\nThe movement considered that bringing the Iraqi army into the region under any pretext is illogical, warning that this will lead to dire consequences for the fate and stability of all of Iraq.",
-    "by": "n8n"
-  },
-  "w12939": {
-    "sourceHash": "b38f2dcac778874f5cc2c46bfac66955b91fc8af2eda30c52f017c7a6e74aee8",
-    "english": "Helicopter flights take place in the skies of the Iraqi capital, Baghdad",
     "by": "n8n"
   },
   "w12921": {
@@ -997,31 +1007,6 @@
   "2026-12-31-18dfsz5-oy8qu3-64": {
     "sourceHash": "9f21249676c43d146bfb6b38d5e2da90553288cf733525540246b49e3cc4f75b",
     "english": "Bomb shelters opened in Israeli cities amid fears of war with Iran\n\nMedia outlets in Israel reported that authorities have issued instructions to open bomb shelters in several cities amid escalating fears of the outbreak of war with Iran.",
-    "by": "n8n"
-  },
-  "2026-12-31-kiny3y-x0rvpw-58": {
-    "sourceHash": "88e6e446ffc466d2ab6ca9f3fd1cc8c89e9a598f93ee736cd3b268f235ed0eba",
-    "english": "Bomb shelters opened in Kiryat Gat and Kiryat Shmona in Israel",
-    "by": "n8n"
-  },
-  "2026-12-31-y7x9z5-248bb5-340": {
-    "sourceHash": "51266d4428b9135890798a3ad492643959bea4ab1a9777811d40ff2eea5777e5",
-    "english": "Iran extends a GPS aeronautical navigation warning for Shiraz\n\nIranian authorities announced the extension of the warning regarding the unreliability of the Global Positioning System (GPS) in the airspace surrounding the city of Shiraz until March 31, 2027, noting the possibility of service disruptions at altitudes of up to 24,500 feet. This measure comes as a renewal of the previous warning that was scheduled to expire at the beginning of next January, noting that similar warnings remain in effect in the airspace of Tehran, Mashhad, and Ahvaz.",
-    "by": "n8n"
-  },
-  "2026-12-31-1lkfoql-1srha3n-181": {
-    "sourceHash": "f3cf09d6a19ba8967c2dd7b4018a8e4193db46eb909aefbc0e38bcb39b26ed06",
-    "english": "Najran, Jizan, and Sharurah airports in Saudi Arabia continue to suspend incoming flights\n\nReports indicated that Najran Airport and Jizan Airport have been suspended from receiving flights for more than 2,063 hours, and Sharurah Airport for more than 1,598 hours, while one aircraft is hovering in the airspace of Riyadh Airport and four aircraft in the airspace of Dammam Airport awaiting landing.",
-    "by": "n8n"
-  },
-  "2026-12-31-9un1gi-qjzflm-216": {
-    "sourceHash": "bb74ac58c57b7b059d7ca0399771e09adb89a6a8589f4464f8ae604228db47ac",
-    "english": "US intelligence assessments do not support US President Donald Trump's claim regarding Cuba developing missiles capable of striking the United States\n\nThree sources familiar with the findings reported that US intelligence assessments do not support US President Donald Trump's claims about Cuba developing missiles capable of hitting US territory.",
-    "by": "n8n"
-  },
-  "w12746": {
-    "sourceHash": "123c5c7295a973a5ae38addc1f8da69b6e88b4603d5652136f6bbad896992539",
-    "english": "Remains of Algerian martyrs who died in a cave during the French colonial period are recovered\n\nAlgerian authorities have recovered the remains of a number of martyrs who died inside the Oulhadj cave in the Aures region in the east of the country, where they had remained trapped under the rubble for seven decades. This step sheds light once again on what is known as the \"cave war,\" during which French colonialism committed mass killings against Algerians.",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
