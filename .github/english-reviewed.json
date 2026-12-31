@@ -299,9 +299,44 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
-  "2026-12-31-1mhr3bs-smrquw-75": {
-    "sourceHash": "6171ab3f7f0df66050d9fc90d54d0131ff4199163f4c627f623f182420818945",
-    "english": "US KC-46 Pegasus aerial refuelling aircraft arrives in Tel Aviv in Israel",
+  "w12930": {
+    "sourceHash": "316183576beff1702f02c632a05924efe503238b5b20b67bd1d3e178ad45fa43",
+    "english": "Iraqi National Security Service announces intelligence operations to combat oil smuggling\n\nThe Iraqi National Security Service reported the arrest of 10 suspects involved in oil smuggling during operations carried out in 5 provinces.",
+    "by": "n8n"
+  },
+  "w12931": {
+    "sourceHash": "66c3f5fb0088af002be7dd9b88b42302990a2d09279723c072c2d2f9f665e082",
+    "english": "Ukrainian city of Kharkiv subjected to drone attacks\n\nThe mayor of the Ukrainian city of Kharkiv reported that the city was subjected to drone attacks today, noting that they occurred despite the presence of a truce.",
+    "by": "n8n"
+  },
+  "2026-12-31-1juillc-drnzr2-203": {
+    "sourceHash": "07738b024e21eb93604f789a618bfcdde9b765b1fc8ef8b444e909bd6381ea30",
+    "english": "Israeli cabinet secretary accuses the United States of responsibility for the failure of the assassination operation against Hamas leaders in Qatar\n\nOutging Israeli cabinet secretary Yossi Fuchs accused the American side of responsibility for the failure of the assassination operation against Hamas leadership figures in Qatar, claiming the operation failed because of them and that the leak came from their side.",
+    "by": "n8n"
+  },
+  "2026-12-31-m1d7og-1ejeq4m-78": {
+    "sourceHash": "9b4098225b139245087f2fba73b2af4d2c2f94bbbbf27f02eabcb3fc90ec314a",
+    "english": "Second American military cargo plane coming from Europe lands in Jordan\n\nThe second plane landed in Jordan in less than two hours.",
+    "by": "n8n"
+  },
+  "2026-12-31-1apb3mi-1prikp8-208": {
+    "sourceHash": "fff2d58fdb68279a4d322dd43fc0d2557dea54db3caa9e79b4a30f095a7ab7a7",
+    "english": "Iranian President Masoud Pezeshkian announces Iran's inability to sell oil or import gasoline\n\nThis comes amid the deterioration of the value of the Iranian currency to exceed the barrier of 3 million riyals per US dollar, and escalating fears of renewed American military strikes.",
+    "by": "n8n"
+  },
+  "2026-12-31-87ymiz-tzbb4l-771": {
+    "sourceHash": "d8369da4b3b3ff3ad6ce5d9b0ce485ca4db2a64e60ceef078597aea81e823b62",
+    "english": "Armed clashes between Israeli army soldiers and gunmen in the village of Abdin in southern Syria\n\nHebrew reports stated that soldiers from the Israeli army's 7020th Battalion came under fire from a building during an arrest operation in the village of Abdin in southern Syria yesterday, prompting intervention from a combat helicopter, claiming one gunman was killed and two others were injured. The reports also mentioned that a force from the 6555th Battalion arrested a person this morning in the village of Jubata al-Khashab and transferred him to Israeli territory for interrogation, with no casualties among the forces.",
+    "by": "n8n"
+  },
+  "w12901": {
+    "sourceHash": "b49585c6162878ed93be2a74fb06d11020bad1e155ea863650c89d324d39ed2d",
+    "english": "Israeli Defense Minister Israel Katz calls for a large-scale attack on Iran and targeting its strategic sites\n\nIsraeli Defense Minister Israel Katz called for carrying out the attack as soon as possible, claiming that this would deal a severe blow to the Iranian authorities.",
+    "by": "n8n"
+  },
+  "w12860": {
+    "sourceHash": "817ae801e4ffa8140b028f5e5dd1815350931169c13ea1d47192e2ce6aaef54e",
+    "english": "Palestinians in the Gaza Strip bid farewell to 2026 amid harsh humanitarian conditions\n\nThe population suffers from the absence of reconstruction operations and the ongoing gap between truce agreements and the reality on the ground, amid continuous anticipation for reaching a comprehensive halt to the war.",
     "by": "n8n"
   },
   "w12890": {
@@ -359,11 +394,6 @@
     "english": "Reports reveal new details about the killing of Iranian Supreme Leader Ali Khamenei in a strike targeting his compound in Tehran\n\nReports indicated that the \"Beit\" compound in central Tehran was subjected to an attack on February 28, 2026, which resulted in the killing of Supreme Leader Ali Khamenei and four members of his family, along with a number of senior military commanders who were under the rubble. The reports quoted Iranian Foreign Minister Abbas Araghchi describing the moment of the attack while briefing on nuclear negotiations, pointing out that the strike revealed security failures in Tehran's preparations for war, while US President Donald Trump is currently considering directing new military strikes against Iran.",
     "by": "n8n"
   },
-  "x-2138584678860816802": {
-    "sourceHash": "5a4578e775dc033c6ecac59fe082593f90379da40c9cf138a9443c78781dd52c",
-    "english": "What Lieberman boasts about just 3 weeks after taking office as Israel's minister of war\n\nLieberman says he killed 43 people in Lebanon and Gaza during his tenure, but medical sources documented the martyrdom of 121 Palestinians and Lebanese.\n\nDoes this mean, according to Lieberman's own admission if taken credibly, that he killed 78 Palestinians and Lebanese, including children.\n\nLieberman also boasts that he worked on developing settlements, and 3,455 new housing units were approved for construction in the West Bank in recent weeks alone, while at the same time, 53 Palestinian buildings were demolished.",
-    "by": "n8n"
-  },
   "2026-12-31-ujdu6i-n00rzi-45": {
     "sourceHash": "d491ccec165c02c315444b7e706c48b7885e6e92c850678c4feae7b356b4c24f",
     "english": "US helicopters fly over Syrian airspace\n\nReports indicated that US army helicopters flew over areas in Syria.",
@@ -392,11 +422,6 @@
   "2026-12-31-800wup-1drjfsl-135": {
     "sourceHash": "dab7189270f73f34d8a5ffba784a87b56717f24e4c7994f69a16ba46e70ad41e",
     "english": "Israeli forces open fire on shepherds in the southern countryside of Quneitra in Syria\n\nReports stated that Israeli forces advanced with two military vehicles west of the Saida al-Hanout farm in the southern countryside of Quneitra, Syria, and opened fire on shepherds in the area.",
-    "by": "n8n"
-  },
-  "2026-12-31-1toj8fb-1walxs5-245": {
-    "sourceHash": "e78dadc7fc41ca958c7d45929447a35e50d8ee36be21fde92c91a70f41900f9b",
-    "english": "Clashes break out between Chilean citizens and Cuban migrants in Chile.\n\nPhysical clashes broke out between Chilean citizens and a group of Cuban migrants who took part in a march supporting US President Donald Trump in Chile.",
     "by": "n8n"
   },
   "w12856": {
@@ -957,11 +982,6 @@
   "w12644": {
     "sourceHash": "0f9e42c547af69ebd1aa7732d96fadecd1d230d300da0a20044aaa420770da5b",
     "english": "US Turning Point organization cuts ties with Australian branch and denies interest in the country\n\nThe US-based Turning Point organization, founded by the late Charlie Kirk, announced it has cut ties with its branch in Australia. Through official Tyler Bower, it asserted that the branch was never an official part of the organization and that it has no interest in activities in Australia. Conversely, Joel Jamal, leader of the Sydney-based Australian branch, denied these claims, describing them as \"false,\" and announced the renaming of his group to \"Voice of the Right Australia\" after five years of operating under the US organization's name.",
-    "by": "n8n"
-  },
-  "w12636": {
-    "sourceHash": "cd2b42210eee78690d53123027e2870ba77581a6bbfebbb81079cfd5abb289e2",
-    "english": "Israeli soldiers protest outside former army spokesperson Ronen Manelis's home in Mazkeret Batya\n\nProtesting soldiers returning from fighting in the Gaza Strip and Lebanon reported that they organized a vigil this morning in front of the home of former Israeli army spokesperson Ronen Manelis, declaring their rejection of what they described as undermining the achievements of the war.",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
