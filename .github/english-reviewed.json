@@ -299,9 +299,19 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
+  "w13506": {
+    "sourceHash": "c4cec966750c17759684d2e70b4e2576b9ecba38839381795a1df82f169b74ab",
+    "english": "Warplane flies over northern Iraqi cities",
+    "by": "n8n"
+  },
   "2026-12-31-nohtwm-114asm8-21": {
     "sourceHash": "20cfc015b805c48cd72579b69dd99c5404675f3fdc0486eb6a0643de8bd00e88",
     "english": "Iran's Sirik Island hit by strikes\n\nReports said strikes targeted Sirik Island in Iran.",
+    "by": "n8n"
+  },
+  "2026-12-31-5j2a4-1dwtqx0-44": {
+    "sourceHash": "9c1a494aee39487435aaea60614163eca7039d8a5dc1226d0e2d0da0e8b36c4a",
+    "english": "Iranian source denies any attack on Bandar Abbas airport",
     "by": "n8n"
   },
   "2026-12-31-1fga6qr-pxyb2h-133": {
@@ -314,6 +324,16 @@
     "english": "Hebrew media report US attacks in southern Iran",
     "by": "n8n"
   },
+  "w13488": {
+    "sourceHash": "e3f7eed88b9424b81d668e9dca72f03dc233061690181d666607bfebd9614491",
+    "english": "Israeli army radio says no unusual developments",
+    "by": "n8n"
+  },
+  "w13485": {
+    "sourceHash": "9c481878c6bce55164466dbfce62dfd685145098abaa1e30f08daa051196b29d",
+    "english": "Preliminary reports of possible strikes near Bandar Abbas and Qeshm Island in the Strait of Hormuz",
+    "by": "n8n"
+  },
   "2026-12-31-1rvlbsl-1ediylx-60": {
     "sourceHash": "3f3f9b8a987d0342fefb35260cc734994ddabe770a3be69b470c942a27e11a7a",
     "english": "Violent explosions heard in Iran's Bandar Abbas\n\nReports said loud explosion sounds were heard in Bandar Abbas, coinciding with the circulation of video clips documenting the moments of the blasts.",
@@ -324,9 +344,29 @@
     "english": "Revolutionary Guard airbase in Bandar Abbas targeted",
     "by": "n8n"
   },
+  "w13489": {
+    "sourceHash": "2287324b8406d33053558dc92a14fdca32dd897bd2f08dfb1c27ae240fe32073",
+    "english": "Unconfirmed reports of an attack on an air base in Isfahan, Iran\n\nInitial information indicated the possibility of an attack on an air base in the Iranian city of Isfahan, but no official confirmation has been provided yet regarding the nature of the incident or the extent of damage.",
+    "by": "n8n"
+  },
   "2026-12-31-o9i0v9-o8waqb-108": {
     "sourceHash": "f8a072c5efb114e823d1bf19b0191e67722a0a60d616903ce028d2fb16d3bc73",
     "english": "US air raids target two sites in Iran\n\nPreliminary reports said US air raids hit two Iranian locations.",
+    "by": "n8n"
+  },
+  "w13459": {
+    "sourceHash": "c6736f870d4a539a2e7abe94a980cf679fd18308a503bd30dfc0f6d5c31c78f6",
+    "english": "French President Emmanuel Macron calls for continued military and financial support to Ukraine\n\nIn his New Year address, French President Emmanuel Macron urged the continuation of military and financial assistance to Ukraine.",
+    "by": "n8n"
+  },
+  "w13452": {
+    "sourceHash": "51fe6bfece2de6897ef9f6bee39f3f14ccc744fcf451fa4b88b3588ef65c8ac9",
+    "english": "US President Donald Trump says he received an Israeli warning about Cuban drones\n\nPresident Donald Trump said he was briefed on Israeli intelligence indicating that his residence in Mar-a-Lago, Florida, could be targeted by Cuban drones.",
+    "by": "n8n"
+  },
+  "w13445": {
+    "sourceHash": "b3e669e52c7fd0e5c7fd147d85d7c571aeb21bfe0c5a53943d185e07f30c67d8",
+    "english": "Israeli army arrests young man Rida Adnan al-Qat in Madma village south of Nablus in the West Bank",
     "by": "n8n"
   },
   "2026-12-31-12kbs5v-1xfbhgx-39": {
@@ -992,11 +1032,6 @@
   "w13233": {
     "sourceHash": "c6a3da04d4dbb0487dbd5f80acd0d807c961ae49a8436cf4adc82254cfe8d357",
     "english": "Israel’s Channel 14 aired footage documenting the activities of the “Al-Mustaribeen” unit during military operations in Gaza",
-    "by": "n8n"
-  },
-  "w13238": {
-    "sourceHash": "08443ed558af1406770b284bcbaf873512cc052179be28739968310fbcbf62e6",
-    "english": "Hamas chief Khalil al-Hayya urges President Mahmoud Abbas to restore national unity\n\nIn a New Year greeting marking the anniversary of Fatah’s founding, al‑Hayya said the current challenges require prioritizing the supreme national interest and arranging the Palestinian home on the basis of partnership and consensus. He stressed that unity of the front is a national necessity and a historic responsibility of leaders and factions to confront challenges and achieve the Palestinian people’s aspirations for freedom, independence, a state and its capital, Jerusalem.",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
