@@ -374,6 +374,46 @@
     "english": "Jordanian customs seizes large quantities of unauthorized goods in two warehouses in the Ain Al-Basha area",
     "by": "n8n"
   },
+  "w12879": {
+    "sourceHash": "9383a307d8f068c988bec5608cf0a642fa97e2236a455188e101199126a5d7db",
+    "english": "UNIFIL officially ends its mission in Lebanon today with the expiration of its UN mandate\n\nLebanon",
+    "by": "n8n"
+  },
+  "w12867": {
+    "sourceHash": "23b28aed37e6e7532dc3f66c886c014452f8d2208a6c16a83e797f4b7747754d",
+    "english": "Iranian security official threatens a wide and painful war in the Middle East if Iran is subjected to a US attack\n\nA high-ranking Iranian security official told CNN that Iran will respond by launching a large-scale war across the Middle East if the United States launches a new attack against it.",
+    "by": "n8n"
+  },
+  "w12870": {
+    "sourceHash": "824ebcf3be17c3ccccf41feb4f49098cb652603f1881d655331c36852152f2b9",
+    "english": "Israeli opposition leader Benjamin Netanyahu obstructs the entry of housing units into the Gaza Strip\n\nHaaretz revealed that Netanyahu prevented the entry of housing units into the Strip for fear of facing criticism from the far-right in Israel. The United Nations and international bodies are pressing the Israeli government to approve the entry of 10,000 pre-purchased temporary housing units, amid the catastrophic humanitarian conditions experienced by displaced Palestinians in tents amid widespread destruction.",
+    "by": "n8n"
+  },
+  "w12871": {
+    "sourceHash": "794f7a72e9751705521dce973f4ddf86f397cda1d3a3511a2baed8341d46753e",
+    "english": "UN Human Rights Chief condemns attack on a hotel in the city of Gedaref in Sudan\n\nThe attack resulted in the martyrdom of Al Jazeera cameraman Al-Tayeb Hassan.",
+    "by": "n8n"
+  },
+  "w12866": {
+    "sourceHash": "9c37cdb04fefd28599cefd3c2944be66e58905b9e4d32bda4eb6d30cafc797c1",
+    "english": "Israeli Defense Minister threatens action to disarm Hamas after April 16\n\nThe Israeli Defense Minister announced that he will take what he deems appropriate action to disarm the Hamas movement after the date of April 16.",
+    "by": "n8n"
+  },
+  "w12900": {
+    "sourceHash": "ca52915fb772a94033f04f82c96040a39fa62a5ff7f1ac7af01b7940d6ed9e82",
+    "english": "Lebanese army announces the arrest of 37 people in security operations in various areas of Lebanon\n\nThe Lebanese army reported that it arrested 13 Lebanese citizens and 24 Syrians during raids and security checkpoints carried out by its units across the country, noting that weapons, ammunition, drugs, and smuggled goods were seized in their possession.",
+    "by": "n8n"
+  },
+  "w12902": {
+    "sourceHash": "005ef1042f88084603ed7e835fc436f91dce1df88d0d0f280bad89f29f70982a",
+    "english": "IAEA Director General announces that Ukraine's Zaporizhzhia nuclear power plant lost off-site power twice in one day\n\nThe IAEA Director General reported that grid disturbances led to reduced generation at other Ukrainian nuclear plants, and the Chernobyl plant also temporarily lost off-site power.",
+    "by": "n8n"
+  },
+  "w12896": {
+    "sourceHash": "8b31129e1f668a011fefaf26ff5c7167c996e6f4855fb94d19ffa8107ae1b926",
+    "english": "Russia-Ukraine truce holds amid ongoing power outages across wide areas\n\nThe two-day US-brokered truce remains in place, at a time when many Ukrainians are facing difficult living conditions as they welcome the New Year without electricity, as a result of heavy Russian strikes that preceded the start of the truce.",
+    "by": "n8n"
+  },
   "2026-12-31-1p457a9-1i2ptnj-46": {
     "sourceHash": "ebe50329f59d12a785814e0c4f6c391397b5dc84afb02deb28cff64e2ab6837d",
     "english": "US refueling aircraft land in Tel Aviv",
@@ -917,71 +957,6 @@
   "w12672": {
     "sourceHash": "861b202c6694381eccd85702b37df826f3593abbb54ab9f7c74b491cc8dc142e",
     "english": "Palestinian displaced persons in Khan Younis face harsh humanitarian conditions as the New Year approaches\n\nAl-Quds Al-Arabi newspaper reported that Palestinian displaced persons in the city of Khan Younis in the southern Gaza Strip are living in worn-out tents surrounded by sea water and sewage, amid demands to provide shelter to protect them from the cold, rain, and expected weather depressions.",
-    "by": "n8n"
-  },
-  "w12661": {
-    "sourceHash": "0ec96d8640fefa33fc6215eb7a9ca95fc92002e2e8801ff6111d3515149a14d3",
-    "english": "Iranian authorities announce the dismantling of four cells in Sistan and Baluchestan province in the southeast of the country\n\nThe security operation resulted in the martyrdom of two foreign elements and the arrest of ten others, according to what the Iranian authorities announced.",
-    "by": "n8n"
-  },
-  "w12664": {
-    "sourceHash": "4c975fdbe17d0306a0946b033f3d54890b39b826b4fc0f89c0a6b4eec49ca63b",
-    "english": "A political science professor questions the seriousness of reports about the return of residents of northern West Bank camps\n\nProfessor of Political Science at the Arab American University, Ayman Youssef, affirmed that the destruction of homes and infrastructure and the security restrictions imposed by the Israeli army will hinder the return of residents to the camps of the northern West Bank, describing the circulating reports about this as \"merely propaganda and diplomatic whitewashing\".",
-    "by": "n8n"
-  },
-  "w12669": {
-    "sourceHash": "4b99dd7a88d9def090ebb7aebcab49b758be5b0ea8c929a2686ccfd437ca8f9f",
-    "english": "US President Donald Trump discusses options for strikes against Iran with his national security team\n\nUS President Donald Trump discussed proposals for strikes aimed at pushing Tehran to resume negotiations with his national security team, according to the Axios website.",
-    "by": "n8n"
-  },
-  "2026-12-31-175hvjy-1iyu9q4-773": {
-    "sourceHash": "31c25023828d6129de9149db88885d7e79ae8ddd1b9de7ded1b69179252df522",
-    "english": "Hamas announces the martyrdom of more than 263 journalists in Gaza and the arrest of 40 others over 3 years\n\nThe movement affirmed in a statement on the occasion of Palestinian Journalist Loyalty Day that Israel's crimes against journalists will not succeed in obscuring the truth, demanding that human rights institutions work to prosecute the perpetrators of these violations before international courts.",
-    "by": "n8n"
-  },
-  "2026-12-31-1rr18p9-3d4hd9-44": {
-    "sourceHash": "df134763cc7f7e1db2a2a9aad4f7b363c8a0674b20d49e914dff14ff40028844",
-    "english": "Iranian Foreign Minister Abbas Araghchi affirms that Iran is more ready for war than ever before\n\nIranian Foreign Minister Abbas Araghchi called on other parties to avoid threatening his country.",
-    "by": "n8n"
-  },
-  "2026-12-31-3c1ud1-13z7gtx-146": {
-    "sourceHash": "786589ea9a2213cce417c4ec2d033eec903599339d19df3103648d0ef6d04597",
-    "english": "Russian Foreign Ministry affirms that its activities in outer space are strictly peaceful\n\nThe ministry stressed that Moscow's activities do not pose a threat to any party, in response to US allegations that Russia is developing space weapons.",
-    "by": "n8n"
-  },
-  "2026-12-31-kbhye0-hfjdr4-94": {
-    "sourceHash": "9fb8798fd1fe4292ce1256f661df7cb123e16a8902dd780d895d07b659e5da33",
-    "english": "Fires continue aboard a ship off Fujairah anchorage in the UAE following an attack\n\nA crew member of another ship reported that the vessel attacked by Iran yesterday near the Fujairah anchorage is still on fire.",
-    "by": "n8n"
-  },
-  "2026-12-31-1ln2cz5-hngos5-212": {
-    "sourceHash": "3b74c37e8fbf9912184328f82dd6a0b690851ff08a16b68a94e5ead64c670452",
-    "english": "Intelligence assessment reveals Iran has retained more than 70% of its missile stockpile\n\nThe Washington Post reported, citing knowledgeable officials, that the intelligence assessment indicates Iran has retained more than 70% of its missile stockpile and mobile launchers, alongside its work to rehabilitate underground facilities producing hundreds of Shahed drones monthly.",
-    "by": "n8n"
-  },
-  "2026-12-31-1qrioea-1pz7oqq-74": {
-    "sourceHash": "8f98faabb9624e1e9a6deddb59439b59febee3e2f90c9fbca497ae2bf668bc1e",
-    "english": "Israeli air force carries out raid on the town of Kfar Tabnit in the Nabatieh district, southern Lebanon",
-    "by": "n8n"
-  },
-  "2026-12-31-7vucdp-1f74px5-282": {
-    "sourceHash": "06f3fe94cc1ffe297a3a899fc8470208f80ca834938be810a5e8c1aa5ac04ec7",
-    "english": "US embassy in Cuba advises its citizens to consider leaving the island.\n\nThe US embassy in Cuba urged its citizens to think about leaving the country, while the Cuban president rejected in his statements what he described as his country's subordination to the United States empire, days after Al Jazeera was hit by bombing raids.",
-    "by": "n8n"
-  },
-  "2026-12-31-tx263k-brbaa4-83": {
-    "sourceHash": "8a6a83c18ae45211784a210e529671a16cf9077ec17b304d40f12637042039e5",
-    "english": "Saudi-led coalition air force carries out three raids on a poultry farm in Yemen\n\nThe raids targeted a poultry farm in the Al‑Suwadiyah district of Al‑Bayda governorate.",
-    "by": "n8n"
-  },
-  "w12643": {
-    "sourceHash": "c178bc8f695b412af0afa0f6386a0e0a9a5cf84c28f2792375fce995c44f3831",
-    "english": "Jordanian journalist Fahd Al-Khaitan responds to criticism following article on Umma Party parliamentary bloc performance\n\nAl-Khaitan emphasized in his response that the press's right to criticize both the opposition and the authority is at the heart of political and media debate, stressing the importance of accepting criticism in public work.",
-    "by": "n8n"
-  },
-  "w12644": {
-    "sourceHash": "0f9e42c547af69ebd1aa7732d96fadecd1d230d300da0a20044aaa420770da5b",
-    "english": "US Turning Point organization cuts ties with Australian branch and denies interest in the country\n\nThe US-based Turning Point organization, founded by the late Charlie Kirk, announced it has cut ties with its branch in Australia. Through official Tyler Bower, it asserted that the branch was never an official part of the organization and that it has no interest in activities in Australia. Conversely, Joel Jamal, leader of the Sydney-based Australian branch, denied these claims, describing them as \"false,\" and announced the renaming of his group to \"Voice of the Right Australia\" after five years of operating under the US organization's name.",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
