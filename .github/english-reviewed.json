@@ -299,6 +299,36 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
+  "2026-12-31-uky8hd-w07csz-102": {
+    "sourceHash": "51f26a1e1f55396c4645825ac5d4e3f3f8d6bddf997ad12b3be7696bd52a30a7",
+    "english": "Revolutionary Guard airbase in Bandar Abbas targeted",
+    "by": "n8n"
+  },
+  "2026-12-31-12kbs5v-1xfbhgx-39": {
+    "sourceHash": "d739af6330c70c4a2aaa053bff297300d1bc3c2832588e1d112faa10b8b9bef8",
+    "english": "Iranian source denies explosions in Isfahan",
+    "by": "n8n"
+  },
+  "2026-12-31-6tij47-zzpzqd-45": {
+    "sourceHash": "f50b4b36dcfabd2f2183cc8a738e15928af8bd617405e5347b87c6282c59bae4",
+    "english": "Preliminary reports of an explosion sound in Isfahan, central Iran",
+    "by": "n8n"
+  },
+  "2026-12-31-llpxon-5imebp-269": {
+    "sourceHash": "c9c217ff4af4cc09d08c455db5fabe8a446bcb732e37d3a4a072885a5e58baab",
+    "english": "6-year-old Emad Abdulhadi Ayash martyred by Israeli fire in Gaza\n\nThe 6-year-old child was killed by Israeli army fire in the Mawasi area of Khan Younis in the Gaza Strip.",
+    "by": "n8n"
+  },
+  "w13441": {
+    "sourceHash": "af8a41f8e02cebdb02495ca0379b6fd096159ce3cd9c884b1336a02743226d02",
+    "english": "Warring parties in eastern DR Congo agree to one‑month humanitarian ceasefire\n\nThe parties to the conflict in eastern Democratic Republic of Congo agreed on Thursday to start a one‑month humanitarian ceasefire, renewable, that includes a halt to combat operations and facilitation of humanitarian aid to affected areas.",
+    "by": "n8n"
+  },
+  "w13442": {
+    "sourceHash": "bf921c1e76de29aca163190a90c3e81e735760e4f5c2e53f99deff7f947e10e3",
+    "english": "Syrian President Ahmad al‑Shar‘ requests assessment of ‘Damascus Gate’ reconstruction project\n\nPresident Ahmad al‑Shar‘ asked for an evaluation of how the proposed “Damascus Gate” project matches residents’ needs and capacities, during a government meeting that reviewed the project’s details and requirements for rebuilding the Jubar, Qaboun, Sharqi Bab Sharqi and part of Harasta areas, amid objections over the compensation mechanism.",
+    "by": "n8n"
+  },
   "2026-12-31-17d2un1-n21gz1-129": {
     "sourceHash": "354b6f7a13137c47f8024e44ca0268f300dfb92f479c82d06d841b6e1140dd8c",
     "english": "Explosion in Iran's Bandar Abbas cuts internet services",
@@ -352,6 +382,11 @@
   "w13431": {
     "sourceHash": "31731789c1cc3a551faf4b39a1161bd1edf8b84379ef2bd63e1c428cef80999a",
     "english": "Ukrainian President Volodymyr Zelensky says Ukraine has become a global phenomenon\n\nPresident Volodymyr Zelensky said Ukraine has undergone massive changes and has become a genuine phenomenon for many people worldwide, describing Ukraine during the war as a country with real resistance, strength and a new kind of speed.",
+    "by": "n8n"
+  },
+  "w13286": {
+    "sourceHash": "a289bdc99aa15884b71ce7307bff8153f38d2ab437fc09f6599c63427e9f8076",
+    "english": "Israeli National Security Minister Itamar Ben‑Gvir posts photo of Palestinian prisoner in red uniform\n\nBen‑Gvir posted a picture of Palestinian detainee Qadri Samara wearing a red uniform, claiming the attire is for prisoners for whom the prosecutor is seeking death sentences. He said the move is part of his policy and expressed hope to move forward with issuing and carrying out death sentences.",
     "by": "n8n"
   },
   "w13425": {
@@ -972,46 +1007,6 @@
   "w13208": {
     "sourceHash": "276802a99d434774d38d7805b59482b9fd20d8fba6f4249a9062b0a397a45709",
     "english": "Egypt and Turkey condemn Israel's attacks on the Syrian provinces of Daraa and Quneitra.\n\nThe Egyptian and Turkish foreign ministries issued separate statements condemning Israel's recent attacks on the southern Syrian provinces of Daraa and Quneitra, calling them a flagrant violation of Syria's sovereignty, territorial integrity and international law. The two countries demanded an immediate halt to the attacks and compliance with the 1974 Disengagement Agreement, warning of the attacks' repercussions for regional security and stability.",
-    "by": "n8n"
-  },
-  "w13210": {
-    "sourceHash": "c0415683bd5803a58f092d221c5e2ff4425d9a8a733e644d6922f4f590eaf9d8",
-    "english": "Protests against the government in Jerusalem and closure of the city's entrances and exits.\n\nIsraeli police are deployed around the Metarim Bridge in Jerusalem, where the area is seeing anti‑government protests amid a shutdown of the city's entry and exit points.",
-    "by": "n8n"
-  },
-  "w13212": {
-    "sourceHash": "9ffd40a2ddc22e091c6afbd4c0577013c71a43d2ea7d687abb432ebc75a66d26",
-    "english": "Accusations that the Orthodox Patriarchate sold land and property in the West Bank and Jerusalem to the occupation.\n\nPalestinian journalist and activist Alice Kessia revealed the involvement of the Greek Orthodox Patriarchate and its head Theophilos III in selling land and property to settlers and Israel‑linked organisations in the West Bank, Jerusalem and the 1948‑occupied territories. Reports also indicated ongoing attempts to sell land and assets in the Deir Hajla area of Jericho.",
-    "by": "n8n"
-  },
-  "w13213": {
-    "sourceHash": "dd6b3294cfb898048b6243577c76ba8e632e33edbd572faebf71b74219bacc07",
-    "english": "Protests against the Israeli government at the Rope Bridge in Jerusalem",
-    "by": "n8n"
-  },
-  "w13214": {
-    "sourceHash": "65a3f9028260455341ba7e20b55a4b8ab2da98c267c5fcaac544fc264e880663",
-    "english": "Right‑wing demonstrators protest at multiple locations in Israel against Gadi Eisenkot's government.\n\nThe protests took place at several sites in Jerusalem, Tel Aviv, Haifa and Beersheba, where hundreds of demonstrators gathered to voice their opposition to the policies of Israeli Prime Minister Gadi Eisenkot.",
-    "by": "n8n"
-  },
-  "w13215": {
-    "sourceHash": "6878ae5158ab2837ad95df1230b05dd8ea019bc5d3fcba1a566b8a3490fe75c4",
-    "english": "Lawyer Khaled Mahajna: Forcing Palestinian detainee Qadri Samara to wear a death‑row outfit before a verdict is a form of torture and humiliation.",
-    "by": "n8n"
-  },
-  "w13216": {
-    "sourceHash": "205483b0bf0960b2bf2305d30358572055f93f561793183ef0793968860403b7",
-    "english": "Israeli police change procedures and lift blanket ban on raising PLO flag\n\nChannel 14 Hebrew reported that Israeli police have made a sweeping change to their procedures, and the raising of the PLO flag is no longer subject to a blanket ban.",
-    "by": "n8n"
-  },
-  "2026-12-31-ggwihs-1at3dvu-402": {
-    "sourceHash": "4d6d0b890e586336eb7e367220279caf4bb2acef735d117f02abc551905232c3",
-    "english": "Palestinian child martyred by Israeli sniper fire in Muwasi Khan Younis, southern Gaza Strip\n\nThe Ministry of Education and Higher Education in the Gaza Strip described the child Imad Abdul Hadi Farhan Ayash (6 years old), a first‑grade student at \"Basmat Amal\" school in Rafah, confirming his martyrdom after being hit by Israeli sniper fire in the Muwasi Khan Younis area.",
-    "by": "n8n"
-  },
-  "2026-12-31-10dwsvm-16pnlw2-90": {
-    "sourceHash": "0a7e5d8d8f9fe5a0c8594d4bfc660ab283237010db1fe8abcff2247b7f74d6f2",
-    "english": "Israeli broadcasting authority says US President Donald Trump may strike Iranian nuclear targets",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
