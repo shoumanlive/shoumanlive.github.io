@@ -400,7 +400,7 @@
     if(loadingVideos)return;loadingVideos=true;const controller=new AbortController(),timer=setTimeout(()=>controller.abort(),6000);
     try {
       const response=await fetch(API+'site-videos',{cache:'no-store',signal:controller.signal});if(!response.ok)return;const d=await response.json();
-      const list = (d && Array.isArray(d.facebook) ? d.facebook : []).filter(v => v && /^https:\/\/(www\.)?facebook\.com\//.test(v.url));
+      const list = (d && Array.isArray(d.facebook) ? d.facebook : []).filter(v => v && /^https:\/\/(www\.)?facebook\.com\//.test(v.url) && String(v.at) > '2026-12-24'); // older ones went down with the suspended page
       const changed = JSON.stringify(list.map(v => v.id)) !== JSON.stringify(fbList.map(v => v.id));
       fbList = list;
       if (changed) {

@@ -1,7 +1,7 @@
 /* Dec 22, 2026 (owner: "Shouman's latest interview on the big screen after the live"): when Mustafa is not live, the
    big screen on shoumanlive.com (Arabic and English) shows his newest TV interview (from interviews.json, YouTube
    copies from Mekameleen/Gaweesh), and it plays right there, filling the whole screen. A TikTok/Facebook/TV live
-   always takes the screen back. If there's no interview from the last 7 days, the latest Facebook video stays. Free. */
+   always takes the screen back. The newest interview stays up until there is a newer one. Free. */
 (function () {
   'use strict';
   var en = (document.documentElement.lang || '').slice(0, 2) === 'en';
@@ -87,7 +87,7 @@
     var items = (d && Array.isArray(d.items) ? d.items : []).filter(function (it) { return it && typeof it.yt === 'string' && /^[A-Za-z0-9_-]{11}$/.test(it.yt); });
     items.sort(function (a, b) { return (Date.parse(b.at) || 0) - (Date.parse(a.at) || 0); });
     var top = items[0];
-    if (!top || !(Date.now() - (Date.parse(top.at) || 0) < 7 * 86400000)) return;
+    if (!top) return;
     iv = top;
     setTimeout(mount, 1500);
   }).catch(function () {});

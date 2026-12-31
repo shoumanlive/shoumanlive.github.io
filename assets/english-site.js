@@ -135,7 +135,7 @@ function setupBroadcast(){
  const stage=$("stage");if(!stage)return;
  const api="https://n8n-150-136-33-164.sslip.io/webhook/site-";
  const hosts={facebook:["facebook.com","fb.watch"],youtube:["youtube.com","youtu.be"],telegram:["t.me","telegram.me"],tiktok:["tiktok.com"],x:["x.com","twitter.com"]};
- let replay={url:$("fb-source").href,platform:"facebook",title:"Social Security"},live=null,current="",playing=false,stamp=0,pendingLive=false,lastRelay=null,relaySource="",relaySeen=0;
+ let replay={url:"https://www.tiktok.com/@mustafa.shouman8",platform:"tiktok",title:""},live=null,current="",playing=false,stamp=0,pendingLive=false,lastRelay=null,relaySource="",relaySeen=0;
  function valid(v){try{const u=new URL(safePhoto(v.url));return hosts[v.platform]?.some(h=>u.hostname===h||u.hostname.endsWith("."+h))}catch{return false}}
  function draw(){
   const v=live||replay;
@@ -150,7 +150,7 @@ function setupBroadcast(){
   const label=live?"Live now":"Latest video",headline=live?"Mustafa Shouman live":"Mustafa Shouman";
   const name=v.url.includes("/4566931676888116/")?"Social Security":/^[\x20-\x7e]{2,95}$/.test(v.title||"")?v.title:"";
   $("feature-title").textContent=headline+(name?" · "+name:"");
-  $("fb-source").href=replay.url;
+  if(replay.platform==="facebook")$("fb-source").href=replay.url;
   const b=make("button"),img=make("img"),src=safePhoto(v.photo);
   b.type="button";b.setAttribute("aria-label","Watch "+headline);
   if(src){img.alt="";img.referrerPolicy="no-referrer";img.onerror=()=>img.remove();img.src=src;b.append(img)}
@@ -189,7 +189,7 @@ function setupBroadcast(){
     const data=await response.json();
     d=Array.isArray(data)?data[0]:data;
    }
-   if(recorded){const v=d.facebook?.find(x=>valid({...x,platform:"facebook"}));if(v)replay={...v,platform:"facebook"}}
+   if(recorded){const v=d.facebook?.find(x=>String(x.at)>"2026-12-24"&&valid({...x,platform:"facebook"}));if(v)replay={...v,platform:"facebook"}}
    else{stamp=Date.now();window.ShoumanLiveRelay?.viewers(d?.viewers);live=d?.live===true&&valid(d)?d:null}
   }catch{if(!recorded&&Date.now()-stamp>120000)live=null}
   finally{if(!recorded){clearTimeout(timeout);pendingLive=false}}
