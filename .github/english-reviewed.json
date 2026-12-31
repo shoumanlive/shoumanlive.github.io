@@ -299,6 +299,11 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
+  "2026-12-31-1gig0qs-459xtc-134": {
+    "sourceHash": "9e7293bb410ea355e4d5b9d4ecebe01a0614f2d5a44ce854427c9b552562a3c6",
+    "english": "Axius on Arab officials:\n\nForeign ministers of Qatar, Saudi Arabia, Egypt, Turkey and Pakistan plan to visit Tehran on Sunday for talks with Iranian officials.",
+    "by": "n8n"
+  },
   "2026-12-31-12z42k9-1sx778p-140": {
     "sourceHash": "8a525fa79d72c5ede89cd510e1e5ed15f2acf60f0320ef0964c3a4306d55b00e",
     "english": "Palestinian child martyred by Israeli army fire in Khan Younis, southern Gaza\n\nSix‑year‑old Imad Abdulhadi Ayash, a displaced person, was martyred after being hit by Israeli army fire near Well 19 in the Al‑Mawasi area of Khan Younis.",
@@ -314,6 +319,16 @@
     "english": "Report of proposal for Israel to halt assassinations in Gaza for two weeks\n\nReports say the proposal emerged after a meeting between two Israeli envoys and representatives of the Gaza Peace Council, and includes a phased disarmament of Hamas according to a timeline agreed for Jan. 15.",
     "by": "n8n"
   },
+  "w13399": {
+    "sourceHash": "9ef8056f3d44808ed4560aa3c0d6599cf6ce1b0116bcb58190484fe05e9521d5",
+    "english": "Netanyahu:\n\nTrump told me: \"You must withdraw from Ahmad al-Sharia's lands\"\n\nDo you know what I said to him? I will say it in English:\n\n\"IT WON'T HAPPEN!\"\n\"It will not happen!\"",
+    "by": "n8n"
+  },
+  "w13368": {
+    "sourceHash": "86f24cac7fa3d4c4196dae32cba3300da4037eab0c05e03d1354b1a4a16f31ae",
+    "english": "Israel raises alert level\n\nPublic shelters were opened in several cities.",
+    "by": "n8n"
+  },
   "2026-12-31-1bfqw95-i9s2x7-259": {
     "sourceHash": "95a1b0811381b317cf472a7994ecccc7339be6816d1f7381957ba2371c7ef693",
     "english": "Qatar emir and US President Donald Trump discuss regional de‑escalation\n\nThe Qatari royal court said the emir of Qatar and US President Donald Trump discussed, in a phone call, developments in Gaza and Syria, as well as ways to achieve security and stability in the region.",
@@ -322,6 +337,31 @@
   "2026-12-31-105nfkp-ze909v-61": {
     "sourceHash": "882a02efa9f15309aaf6732ecd500a1ac478b0617facf902ac1cee77545392e5",
     "english": "Injuries reported in Israeli army shelling that hit a house east of Al‑Shuwaa Square in Gaza City",
+    "by": "n8n"
+  },
+  "w13395": {
+    "sourceHash": "acfc59ecc48ceca36600a415a1a6599c95dd08f0aec1484c4c3e84777baae847",
+    "english": "Police halt rally in Dhaka\n\nThe police in Bangladesh's capital Dhaka stopped a march by supporters of an Islamic party who were planning to besiege the Indian embassy.\n\nThe action came amid accusations by protesters that New Delhi was interfering in Bangladesh's internal affairs and sheltering former prime minister Sheikha Hasina.",
+    "by": "n8n"
+  },
+  "w13387": {
+    "sourceHash": "250429af4f832580b1df58c54fa0fbebf0b29db6b58b8769b8dfa25b4e16c2bb",
+    "english": "Popular Movement in Lebanon vows to expand protests early next year\n\nThe Popular Movement group said it will continue its peaceful actions in rejection of the Lebanese authorities' decisions regarding the resistance, holding them responsible for any escalation. The group announced its intention to broaden the scope of protests across various venues and not to withdraw until the rejected decisions are reversed and demands related to national sovereignty, liberation of the land, and the return of residents and prisoners are met.",
+    "by": "n8n"
+  },
+  "w13388": {
+    "sourceHash": "7fc9737f5434eb199f16ef0d2d3924f35b498582f9dece9aa25f47a07bad8e92",
+    "english": "Trump appoints Lee Zeldin as acting US ambassador to UN\n\nPresident Donald Trump announced the immediate appointment of Lee Zeldin to the new post, alongside his current role as head of the Environmental Protection Agency, noting that Zeldin will work to promote global peace and stability.",
+    "by": "n8n"
+  },
+  "w13389": {
+    "sourceHash": "e2069d500df62e09210fcbdb522d68b166d9d296545a4f9cdacc0fccc9e69e4e",
+    "english": "Palestinian vehicle catches fire after Israeli army drops acoustic bomb in Qabatiya\n\nReports said the vehicle was set ablaze during the Israeli army's raid on the West Bank town of Qabatiya in southern Jenin.",
+    "by": "n8n"
+  },
+  "w13390": {
+    "sourceHash": "f33c5e591b31afdee39d700e523adfcb6c6983f2108008d666def975cacb764a",
+    "english": "1535 Palestinians martyred and 33 settlements displaced in 2026\n\nStatistics on the 2026 harvest in the Palestinian territories showed that 1,535 Palestinians were martyred, along with the displacement of 33 population settlements as a result of ongoing military operations.",
     "by": "n8n"
   },
   "w13398": {
@@ -992,11 +1032,6 @@
   "2026-12-31-x0nrvr-bcozv7-161": {
     "sourceHash": "20b6c91ca376b5466ecfb8d59ec407ef6d1061afcf88d3519244621dad6cb7fb",
     "english": "18‑metre statue of Hanzala erected in Istanbul ahead of calls for solidarity marches with the Palestinian people in early 2027",
-    "by": "n8n"
-  },
-  "w13128": {
-    "sourceHash": "f7cb80c6d57380558265b264cc33ebb531e820f169b9f66d97723596761cf0ef",
-    "english": "US intelligence doubts Trump’s claims of Cuban drone threat\n\nA CIA report and media outlets said Cuban drones could not reach the US mainland, contradicting President Donald Trump’s assertion of an imminent threat used to justify strikes on military facilities in Havana port. Cuba called the justifications false and ordered US diplomats to leave its territory.",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
