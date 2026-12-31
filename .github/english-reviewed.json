@@ -299,6 +299,21 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
+  "2026-12-31-19787kq-1i6tnak-33": {
+    "sourceHash": "9e9bb27e40a786f082b13df497642e6bfe031999384efc399b0d63817c8aea9b",
+    "english": "Reports of explosion sound near Bandar Abbas, Iran\n\nReports say an explosion was heard in the vicinity of Bandar Abbas in southern Iran, with no further details on the nature of the incident or its cause so far.",
+    "by": "n8n"
+  },
+  "2026-12-31-npavrc-ks385s-30": {
+    "sourceHash": "322dd047a95ceafbc000582b9fde8270ebb9964413095865542689c49bbbe7b5",
+    "english": "Explosion sounds heard near Iranian coasts",
+    "by": "n8n"
+  },
+  "x-2138741921149575536": {
+    "sourceHash": "25804dbfeddb823350309df9d7757e452b2e454cb625e2bb54d38c0b42afc588",
+    "english": "Philippines treats New Year celebrations with high seriousness\nThe atmosphere resembles a war zone.",
+    "by": "n8n"
+  },
   "w13425": {
     "sourceHash": "25c25ee79d1fa3825fd080a4c5fd4e591eae03d9882cef05724fb181fc7bc5ad",
     "english": "Cuban army bolsters its presence in Havana streets after U.S. strikes\n\nThe Cuban army strengthened its presence on the streets of the capital Havana on Thursday, deploying guard patrols and positioning tanks at key sites such as Revolution Square. The move comes days after U.S. President Donald Trump issued an order to carry out strikes on Al Jazeera, and follows an escalation of the U.S. campaign to pressure Cuba last Monday.",
@@ -987,36 +1002,6 @@
   "w13177": {
     "sourceHash": "a9bd9d167d69284502bbc8d9ffd5204d3e32f69367be4d1c9eef4132559ccde5",
     "english": "Jordanian Health Minister Firas al-Hawari decides to add 120 new beds at Amman Field Hospital\n\nThe decision was made during an inspection visit by the minister to the emergency department of Prince Hamza Hospital in the capital Amman, coinciding with New Year's Eve.",
-    "by": "n8n"
-  },
-  "w13178": {
-    "sourceHash": "5616f132c8af038ce8fb26f466eb2b0155a955d8575e04100f0adc318a47fa60",
-    "english": "Israeli army announces arrest of 3,500 Palestinians in West Bank during 2026\n\nChannel 15 Hebrew reported that the Israeli army's West Bank unit summarized its activities for the past year, noting the seizure of more than 3,000 weapons, while confirming continued operations against Palestinian factions in 2027.",
-    "by": "n8n"
-  },
-  "2026-12-31-wtmy1r-15knyhh-73": {
-    "sourceHash": "6f20e974ff87d60319980480fdc6d9c2edd26206dd192eef7bbd40bfb27fc9f3",
-    "english": "18 Pakistani soldiers killed during clashes in the border area of Noshki with Afghanistan\n\nThe Pakistani army reported that the servicemen were killed during fierce fighting in the border area of Noshki, while reports indicated that 23 gunmen were eliminated during military operations north of the area.",
-    "by": "n8n"
-  },
-  "w13060": {
-    "sourceHash": "d152b6445bbfc28c611a4e007d1774a9cd733ffe2603d15440d8965cabe6bc1a",
-    "english": "Israeli Defense Minister Avigdor Lieberman says Israel will be free to act militarily to disarm Hamas in Gaza if the issue is not resolved by April 15\n\nLieberman stated that Israel would have the freedom to move militarily to disarm Hamas in the Gaza Strip if the matter is not completed before 15 April.",
-    "by": "n8n"
-  },
-  "2026-12-31-12b2g4x-1f5eg49-81": {
-    "sourceHash": "3e8677760330ba78aee8147b07e6dc9a861a6b2fd57182054da64ca6a10e8432",
-    "english": "Palestinian woman martyred after Israeli drones hit Halawa camp in northern Gaza\n\nPalestinian Samira al-Nader was martyred after a strike by Israeli drones targeted the Halawa displacement camp in northern Gaza.",
-    "by": "n8n"
-  },
-  "w13186": {
-    "sourceHash": "4218990c721bd27eb72be79123bc482e52bb6eb5089da7e7bb808ad96117af6c",
-    "english": "Trump tells Hebrew Channel 12: I have not yet decided on resuming wide strikes on Iran",
-    "by": "n8n"
-  },
-  "2026-12-31-1l3bynp-jl4ua5-128": {
-    "sourceHash": "09a7fd31202236c4d4b216318ef7a9e8a12a9a94229ecf1254e9c628b2b01648",
-    "english": "Settlers attack Palestinian vehicles with stones near Jorish and Qasra southeast of Nablus in the West Bank",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
