@@ -299,9 +299,29 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
+  "2026-12-31-16g46ia-vfbu5k-41": {
+    "sourceHash": "b9af39679145251970d5b23804e7822cd6a21cdef79e54071f6d442d65939af8",
+    "english": "Military censorship activated in Israel",
+    "by": "n8n"
+  },
+  "2026-12-31-1o7w34s-ykmv6a-56": {
+    "sourceHash": "82cf961288091b3686ff9690f430f03f729d0224ce01c50ee3ffdb8d421c9132",
+    "english": "Three US C-17 military transport aircraft are heading towards the Middle East",
+    "by": "n8n"
+  },
+  "w12810": {
+    "sourceHash": "a0bcc985642370802e24082874ada40a8344a70c16b331c433ea660cc95a13ce",
+    "english": "Customs seize a laser device that can be used to tamper with vehicle chassis numbers at Baghdad International Airport",
+    "by": "n8n"
+  },
   "2026-12-31-1ciwzes-1rkylhw-68": {
     "sourceHash": "e9510bcb798244137bc5d1f8b7e4dc69ebd664a004f54a7c8686d97e90b415f7",
     "english": "The Israeli security cabinet is holding a meeting today at 16:00 to discuss the Iran file.",
+    "by": "n8n"
+  },
+  "w12802": {
+    "sourceHash": "6f6f911183d45d9c1e4794ba6515fbe0f10bc4f8f37957480eb01ea4d36e567d",
+    "english": "Investigations continue in Finland regarding a missile impact in the Pyhajärvi area\n\nThe National Bureau of Investigation and the Border Guard in Finland are continuing to examine the missile parts found at the impact site and analyze information related to the incident that occurred on December 23, 2026",
     "by": "n8n"
   },
   "2026-12-31-1cpmegs-qzvofa-255": {
@@ -349,9 +369,24 @@
     "english": "US President Donald Trump's policy toward Somalia may open the door for deportations based on nationality\n\nThe Washington Post reported that a lawsuit alleges that the US administration's efforts may allow federal officials to use nationality to broadly target refugees.",
     "by": "n8n"
   },
+  "w12792": {
+    "sourceHash": "45eb08e055ae7d3a6b3400710ec8aafce942f62ff248c070ce2a5ed5534a0bff",
+    "english": "UN Human Rights Office documents the martyrdom of 16 Palestinians and the wounding of others in 2,650 attacks launched by settlers in the West Bank during 2026",
+    "by": "n8n"
+  },
   "2026-12-31-1h1bqnm-oxhtni-149": {
     "sourceHash": "307f083f4cc0cebe1caa4a87108da8d157de16ae2a866a3245af9045c9c5e942",
     "english": "An Israeli air force official claims there are 48 US aerial refueling aircraft in Israel\n\nThe official reported that these aircraft are ready to assist in carrying out a large-scale military attack on Iran.",
+    "by": "n8n"
+  },
+  "w12784": {
+    "sourceHash": "87219dde6bfe26c68b74f315127581dc682b52976ad98b1df42ddc6b315901d4",
+    "english": "Russia and Ukraine exchange 350 prisoners of war as the New Year truce comes into effect\n\nRussian Ministry of Defense announced the completion of an exchange operation involving 350 prisoners from each side as part of a large-scale operation mediated by the United States. According to the United States, which sponsored the talks in Abu Dhabi last November, the total number of fighters included in this operation is 3,404, making it the largest of its kind",
+    "by": "n8n"
+  },
+  "w12783": {
+    "sourceHash": "8f4ae20af40c8ec8e450ef01b6d387f1a90226e509511afb9a8357a2cb3331cd",
+    "english": "Israel announces plans to acquire one million drones and thousands of robots and naval vessels by 2028\n\nIsrael announced these plans as part of expanding automated warfare, amid estimates indicating a military manpower shortage of 12,000 soldiers. This step comes after documenting attacks launched by Israeli drones targeting Palestinians, including children and aid seekers in the Gaza Strip",
     "by": "n8n"
   },
   "2026-12-31-15e9alb-5ozlw1-51": {
@@ -492,11 +527,6 @@
   "2026-12-31-930ngs-rl2z2m-84": {
     "sourceHash": "abea5a604c4fa3c963936a2cd5c33e35157d5c3dacc7692fe37c31d34cbe0c41",
     "english": "Several Palestinians wounded by Israeli army vehicle gunfire in Khan Younis city\n\nField sources reported several injuries in the Abu Humaid roundabout area in central Khan Younis in the Gaza Strip, resulting from direct gunfire by Israeli army vehicles.",
-    "by": "n8n"
-  },
-  "w12722": {
-    "sourceHash": "3998e8d645569337f3d81a2c5747576d556870164705f78b7695dd68037745b9",
-    "english": "Internal criticism in Israel over military investigations into the \"mosquito procedure\"\n\nWriter Tamir Morag criticized investigations conducted by the Israeli army with battalion commanders following the use of the so-called \"mosquito procedure,\" warning that these measures could affect the lives of soldiers in the future. The writer demanded that the scope of the investigations be expanded to include all officials who were aware of the matter up to the Chief of Staff, considering that limiting accountability to field commanders is a search for a scapegoat. He also directed sharp criticism at Israeli government minister Yair Golan, accusing him of silence and duplicity, and claiming that he previously violated High Court rulings when he was division commander by issuing orders to implement the \"neighbor procedure\" in the West Bank.",
     "by": "n8n"
   },
   "2026-12-31-5a60zo-1w92we2-57": {
@@ -1007,11 +1037,6 @@
   "2026-12-31-mlk91j-1mvrhz3-230": {
     "sourceHash": "bfa80379142b477218009c68bad06f646889487f8509c75e07ac69258211dfe6",
     "english": "Israeli military coordinates operationally and intelligence-wise with its US counterpart\n\nThe Israeli military is conducting operational and intelligence coordination with its US counterpart amid escalating tensions with Iran and fears of renewed military confrontations, while senior national security officials in US President Donald Trump's administration meet to discuss the Iranian file.",
-    "by": "n8n"
-  },
-  "w12555": {
-    "sourceHash": "94409ffd5de5a142d5cc5266075d5e2e214382e905aa38c057c30644497cb49b",
-    "english": "Democratic pressure on Eisenkot to change Gaza policy\n\nThe Israeli government faces pressure from Democrats to change its Gaza policy ahead of the transfer of control of Congress.",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
