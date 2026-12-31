@@ -299,14 +299,34 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
+  "w13126": {
+    "sourceHash": "74bf1f0dbf36372d8c4f8af9fa871cf61acd91572b6b7981dc79fdc2c375ff1c",
+    "english": "US reports evacuation of Al Manya Air Base in Qatar\n\nSources said the move came amid ongoing developments and field monitoring in the region.",
+    "by": "n8n"
+  },
+  "w13162": {
+    "sourceHash": "f272b6eb61073bd40bf8a09845c5844493e672fb9c178d4a7c57c5bcdfc30589",
+    "english": "Three refueling aircraft take off from Ben Gurion Airport in Tel Aviv",
+    "by": "n8n"
+  },
   "2026-12-31-1924tkc-udcly-115": {
     "sourceHash": "19e8345a8d66addb85107b18c925db56ec550f6f19857314a0c80806b2f20333",
     "english": "Injuries in Gaza from shelling and gunfire as patient evacuations remain restricted\n\nField reports said Palestinians were injured as a result of shelling and gunfire by Israeli forces in scattered locations across the Gaza Strip, while restrictions on evacuating patients from the enclave continued.",
     "by": "n8n"
   },
+  "w13139": {
+    "sourceHash": "fabf0bbb06d7e754ddfa77a2df897647deb3b1742b356162b19616e30ceb0345",
+    "english": "Israel's Channel 11 withdraws from audience measurement committee\n\nThe channel said it was pulling out because the approved measurement system does not provide modern, comprehensive metrics, questioning the accuracy of the data released.",
+    "by": "n8n"
+  },
   "2026-12-31-6h1rgo-lh0ade-142": {
     "sourceHash": "a924e903dfde751c1e1ee3b8a3c8277fa8ca3f74b57a48b046a7044b6008f1a7",
     "english": "Reports say US strikes against Iran could resume within days\n\nReports said Israel raised its security alert level, and some cities began opening public shelters.",
+    "by": "n8n"
+  },
+  "w13142": {
+    "sourceHash": "83669f26b19309817b0af02e5deb11b1d535174625a30bf6aae449313c6da453",
+    "english": "Iraqi Prime Minister Ali al-Zaydi arrives in Jeddah for Umrah\n\nHe was received by the deputy governor of the Mecca region.",
     "by": "n8n"
   },
   "2026-12-31-sdc3b8-njxztq-39": {
@@ -317,6 +337,26 @@
   "2026-12-31-x0nrvr-bcozv7-161": {
     "sourceHash": "20b6c91ca376b5466ecfb8d59ec407ef6d1061afcf88d3519244621dad6cb7fb",
     "english": "18‑metre statue of Hanzala erected in Istanbul ahead of calls for solidarity marches with the Palestinian people in early 2027",
+    "by": "n8n"
+  },
+  "w13128": {
+    "sourceHash": "f7cb80c6d57380558265b264cc33ebb531e820f169b9f66d97723596761cf0ef",
+    "english": "US intelligence doubts Trump’s claims of Cuban drone threat\n\nA CIA report and media outlets said Cuban drones could not reach the US mainland, contradicting President Donald Trump’s assertion of an imminent threat used to justify strikes on military facilities in Havana port. Cuba called the justifications false and ordered US diplomats to leave its territory.",
+    "by": "n8n"
+  },
+  "w13129": {
+    "sourceHash": "c4cae34a0c5d18c949e43812f94113c410e89eca6985a8d4686aaa60316f3d1e",
+    "english": "Algeria and Niger sign two agreements to fund paving of last unpaved stretch of Trans‑Sahara Highway\n\nAlgerian state news agency said the agreements were signed on Wednesday in Niamey, attended by Algerian ambassador Ahmed Saadi, Nigerien foreign minister Bakari Yao Sangari and the minister of equipment and infrastructure, to fund the road linking Algiers with Nigeria’s Lagos via Niger.",
+    "by": "n8n"
+  },
+  "w13119": {
+    "sourceHash": "da664754860e9514a3b889b3d3c0811cdbb79b4041ee9ddc3d56ff57237147cd",
+    "english": "Jordanian earthquake observatory records 3.4‑magnitude tremor south of Dead Sea\n\nThe quake was recorded on Thursday at 5:59 p.m.",
+    "by": "n8n"
+  },
+  "w13120": {
+    "sourceHash": "6cc6c179bca549396c28458b7758a74b1b3becd835421bebbf45c523244efde6",
+    "english": "Diesel and gasoline (90 and 95) prices cut, kerosene and gas prices frozen",
     "by": "n8n"
   },
   "w13138": {
