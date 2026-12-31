@@ -299,6 +299,11 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
+  "2026-12-31-feqcn6-cpo7h2-88": {
+    "sourceHash": "08e56c2dcb352b2fbc6afe0e7dae5bb9887159daabcbb54500412041ccb02138",
+    "english": "Drone sounds heard over Yemen's capital Sana'a as air defenses are activated\n\nDrone sounds were heard in the airspace over Sana'a, coinciding with the activation of air defenses.",
+    "by": "n8n"
+  },
   "w13369": {
     "sourceHash": "f91090cc5acbd607c17e6527b842f623b921068c5062f45bd2726c887242ee4e",
     "english": "Trump may decide to strike Iran at any moment\n\n—N12",
@@ -339,6 +344,31 @@
     "english": "Jordanian army foils 362 infiltration and smuggling attempts this year\n\nThe Jordanian armed forces reported thwarting 362 infiltration and smuggling attempts during the current year, including 63 drones and 299 directed balloons.",
     "by": "n8n"
   },
+  "w13354": {
+    "sourceHash": "95a1b0811381b317cf472a7994ecccc7339be6816d1f7381957ba2371c7ef693",
+    "english": "Qatar emir and US President Trump discuss regional de‑escalation\n\nThe Qatari Amiri Diwan said the emir of Qatar and US President Donald Trump discussed developments in Gaza and Syria in a phone call, as well as ways to achieve security and stability in the region.",
+    "by": "n8n"
+  },
+  "w13358": {
+    "sourceHash": "7c468c64fa0d4c4e292dcec47aca256f5edd3fb722c9af17127b8818699a9e82",
+    "english": "Israeli army forces enter eastern Nablus area via Huwara checkpoint\n\nIsraeli army forces entered the eastern area of Nablus in the West Bank through the Huwara checkpoint.",
+    "by": "n8n"
+  },
+  "w13359": {
+    "sourceHash": "5315bc6199a0985403205ecafd817e76c327929ac3d984429fec95318ec9f2d9",
+    "english": "Right‑wing supporters close Jerusalem entrance in protest against Eisenkot government\n\nRight‑wing protesters shut the main entrance to the city, expressing their rejection of the policies of the government led by Gadi Eisenkot.",
+    "by": "n8n"
+  },
+  "w13360": {
+    "sourceHash": "3bd9c76afc7ebbed406a6b36268ace127e32e2d87e9214b214b954923f88a4ff",
+    "english": "Democratic lawmakers urge Israel to free Palestinian‑American citizen\n\nDemocratic lawmakers in the United States have asked the Israeli government to release a Palestinian‑American citizen, whose wife accused Israeli authorities of detaining him illegally and preventing him from contacting a lawyer.",
+    "by": "n8n"
+  },
+  "w13352": {
+    "sourceHash": "4cb5699bc57f17cc116c6e2d5cb650d14d8b58e86ae63971ec8e6155db2bf5af",
+    "english": "Former Israeli official accused of embezzling aid for Syria's As‑Suwayda governorate\n\nThe As‑Suwayda Information Directorate reported that former Israeli minister Ayoub al‑Qara and others are accused of siphoning donations earmarked for the governorate, opening private bank accounts to deposit the misappropriated funds.",
+    "by": "n8n"
+  },
   "2026-12-31-ycjkbw-1315lmq-123": {
     "sourceHash": "464ab170ece220ba4190ad1a7f1d6836ca3bbaab06000ba95e74ca2b3a060296",
     "english": "Hezbollah political council member Mahmoud Qamati says party does not target any Lebanese component\n\nHezbollah political council member Mahmoud Qamati said, while at Bashara Al-Khoury Square in Beirut, that the party does not target any Lebanese component, noting that the target is only the authority.",
@@ -372,11 +402,6 @@
   "w13211": {
     "sourceHash": "b92d2aadbcac24336639cb60f5ec28517f30bbc280b9e5c6cf677fba84785f7d",
     "english": "Settlers assault Palestinian vehicles near Zaatara checkpoint south of Nablus, West Bank\n\nLocal sources reported that a group of settlers attacked passing Palestinian vehicles near the checkpoint, causing material damage to them.",
-    "by": "n8n"
-  },
-  "x-2138741921149575536": {
-    "sourceHash": "25804dbfeddb823350309df9d7757e452b2e454cb625e2bb54d38c0b42afc588",
-    "english": "Philippines treats New Year celebrations with high seriousness\nThe atmosphere resembles a war zone.",
     "by": "n8n"
   },
   "x-2138729886894436735": {
@@ -1012,11 +1037,6 @@
   "x-2138663570023837908": {
     "sourceHash": "ae824a3917316ef433536abb56a13c7f80a7423284b1563ae983f4fccf4ab0a9",
     "english": "A scene that sums up what is happening behind bars: the red execution jumpsuit of prisoner Qadura Samara\n\nQadura Samara becomes the first Palestinian to wear a special execution jumpsuit.\n\nThe Israeli army has killed 100 Palestinian prisoners under torture inside detention camps since October 7.\n\nThere are still 9,100 Palestinian prisoners and abductees inside Israeli detention camps.",
-    "by": "n8n"
-  },
-  "2026-12-31-bsf319-11w8cqh-444": {
-    "sourceHash": "a0ce6b8a7e223c8c07f3ce568b84d578c1d98687a7683f055057eea6964ca583",
-    "english": "US President Donald Trump faces growing political and legislative pressure regarding military decisions against Iran\n\nReports indicated that Democratic control of both houses of the US Congress following the midterm elections could impose stricter oversight and restrictions on the funding of military operations starting January 3.",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
