@@ -299,6 +299,21 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
+  "w12522": {
+    "sourceHash": "d5218375ca4a490d71690eef30c8f809fa4ab396f3b8d591f1df057679b467ae",
+    "english": "Saudi-led coalition says Riyadh was hit by a ballistic missile launched by the Houthis",
+    "by": "n8n"
+  },
+  "w12514": {
+    "sourceHash": "cb8057502e65ca703d5b192581b3242ae215ef81570f4dc09281e1dbb4638137",
+    "english": "Saudi-led coalition intercepts ballistic missile headed for Riyadh\n\nThe coalition announced it intercepted a ballistic missile launched by the Houthi group toward the Riyadh area.",
+    "by": "n8n"
+  },
+  "2026-12-31-ci5gte-cduzbi-163": {
+    "sourceHash": "b666625768e01049678e0013c19ac954bdeec2d49202cc1b26e380bd67005e72",
+    "english": "Israeli army storms Al-Quds Street in Nablus, West Bank\n\nIsraeli army forces entered Al-Quds Street from the Hawara checkpoint south of Nablus in the West Bank.",
+    "by": "n8n"
+  },
   "2026-12-31-1qx6pfx-6zznd7-61": {
     "sourceHash": "bfafb9e7109762396c57646c170d2906627575eacef50d096fe4419b57d30b91",
     "english": "Saudi authorities confirm Riyadh hit by Yemeni missiles\n\nReports say Saudi authorities confirmed that the capital Riyadh was attacked by missiles launched from Yemen, noting that the designated targets were hit.",
@@ -1012,26 +1027,6 @@
   "2026-12-30-147xaxg-sw18om-41": {
     "sourceHash": "45b6e8577c4293faee35a1a1ab91950b293eb02a219dfafdef89f3352c731a85",
     "english": "Iranian army says ship targeted in Strait of Hormuz\n\nThe Iranian army reported that a ship was targeted inside the Strait of Hormuz, without providing further details about the vessel's identity or the nature of the targeting.",
-    "by": "n8n"
-  },
-  "2026-12-30-1fwg979-1qkhngh-59": {
-    "sourceHash": "c05e62dcbf2296f2ce79be02f9fcb6441608ef6f046b5b4b6f047d0e0dc74b9a",
-    "english": "Video shows gunfire aimed at Israeli forces\n\nCirculating footage shows the initial moments of a gunfire incident that targeted Israeli forces.",
-    "by": "n8n"
-  },
-  "2026-12-30-opleg8-1h5m372-300": {
-    "sourceHash": "9182c9c4aec5307cd6925aeca8254822b9a624764fcfac3448d88fcc10daa0ad",
-    "english": "Two Palestinians were martyred and 11 others wounded in the Gaza Strip over the past 24 hours\n\nThe Ministry of Health in the Gaza Strip announced that the death toll since the ceasefire on October 11, 2025 has risen to 1,853 martyrs and 6,676 injured, in addition to 862 recovered bodies, while the cumulative toll since the beginning of the aggression on the Strip reached 75,004 martyrs and 176,828 injured.",
-    "by": "n8n"
-  },
-  "w12251": {
-    "sourceHash": "f62c8498978a8de7e3fd9cb0015f0b5cc8e63424c8aeb3bd094f15052bd2527b",
-    "english": "Security forces cut several bridges in Iraq's Muthanna province\n\nLocal reports said security forces have cut a number of bridges in Muthanna province, without explaining the reasons behind the actions.",
-    "by": "n8n"
-  },
-  "2026-12-30-qeow31-1feh1s1-472": {
-    "sourceHash": "248d3017a00a8788e5e4e79acbd7fa064b56000059444f0c148651971ccd521b",
-    "english": "Conflicting accounts over the source of the strike on Yemen's Taiz city\n\nThe Yemeni government under the Presidential Leadership Council and Al Jazeera earlier said the Houthi group targeted Taiz with a ballistic missile. In contrast, Shabab TV aired a video it said showed missile debris, indicating it was a U.S.-made Paveway II bomb supplied to Saudi Arabia and launched from a Saudi Air Force F-15 fighter.",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
