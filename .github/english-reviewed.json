@@ -299,6 +299,11 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
+  "w12843": {
+    "sourceHash": "5efafcd2e8b413630ed72bbbfedeb00f8a0a0b9a61780b848f9af5c4d3fa9f9f",
+    "english": "US President Donald Trump holds a meeting with top national security advisers to discuss response options to Iranian strikes\n\nCNN reported that the meeting, held in the United States, comes amid escalating regional tensions as US President Donald Trump and his team examine potential response options to strikes attributed to Iran.",
+    "by": "n8n"
+  },
   "2026-12-31-1ji2xg2-1r49v1e-110": {
     "sourceHash": "85d18f0653a57e1199d1a26dad539022d91307c540aa9fe8b5af1d5ace953902",
     "english": "An American plane carrying a delegation lands at Mezzeh Airport in Damascus and departs accompanied by a second plane toward Israel",
@@ -997,51 +1002,6 @@
   "2026-12-31-c5zz3u-k3dq2o-95": {
     "sourceHash": "8416038b5a98613a6b2df43eac7bac3b1db4771adf14f12dbd9123d8d95d5dfe",
     "english": "Airstrike targets sites in Yemen's Taiz\n\nThe airstrike hit Houthi‑affiliated sites on the summit of Jabal Sabir in the Mshri‘ah and Hadnan districts of Taiz Governorate, Yemen.",
-    "by": "n8n"
-  },
-  "w12575": {
-    "sourceHash": "00a6d49a76e8d6d9640bea620e994f26cfaa8c57946fbec8943ef352cfe07994",
-    "english": "US President Donald Trump gauges world reaction to plan to attack Cuba\n\nThe Russian newspaper Nezavisimaya Gazeta reported that US President Donald Trump gauged the world's pulse regarding the decision to attack Cuba, despite the potential political and military risks that could result from this step.",
-    "by": "n8n"
-  },
-  "2026-12-31-1r0ul41-u4hnov-203": {
-    "sourceHash": "979bb2adb7c6d1f051e75d42dcd020fbdc72d773c5d70b69d9b07dacef182d90",
-    "english": "Israeli army carries out raids and arrests in occupied Jerusalem and Bethlehem\n\nThe Israeli army carried out a campaign of raids and arrests in the town of Hizma, northeast of occupied Jerusalem, and continued to carry out incursions, raids, and arrests in the Aida and Dheisheh camps in Bethlehem Governorate.",
-    "by": "n8n"
-  },
-  "w12574": {
-    "sourceHash": "3d741fdf25e74700e499e21fc20e34b26a8255ac23717f8559f550ffd47ee192",
-    "english": "Cuba refuses to submit to United States after Havana bombing\n\nCuba announced its refusal to submit to the United States following the bombing of the capital, Havana.",
-    "by": "n8n"
-  },
-  "w12568": {
-    "sourceHash": "d1b2e536a41807a1bc260a36b0731228b671ae780294c2053897824e0739829f",
-    "english": "Antonio Guterres leaves UN headquarters in New York\n\nUN Secretary‑General Antonio Guterres left the organization’s headquarters in New York, United States, after ten years in office.",
-    "by": "n8n"
-  },
-  "w12565": {
-    "sourceHash": "bf7b01d9c2238750e5e1fed57117d4a1a54432ee96ddf473a30bdea315957ec9",
-    "english": "White House: ban exempts some humanitarian aid and commercial activities",
-    "by": "n8n"
-  },
-  "w12570": {
-    "sourceHash": "33836b132db49499552d4d035502434e5c0ef054eeb92c2bfa577491c163f948",
-    "english": "UN force in southern Lebanon begins phased withdrawal\n\nThe mission of the United Nations Interim Force in Lebanon (UNIFIL) in southern Lebanon ends at midnight between Wednesday and Thursday, after which the force will begin implementing a plan to reduce its size and withdraw gradually over the course of one year. UN Secretary‑General Antonio Guterres called on Israel to withdraw from all areas north of the Blue Line, demanding the disarmament of all armed groups in Lebanon.",
-    "by": "n8n"
-  },
-  "2026-12-31-1ujmxan-xevjnr-86": {
-    "sourceHash": "79d8caba18758199a971897e52b103947b38d723b68d7b5d69da77ea56212074",
-    "english": "US President Donald Trump seriously considers targeting Jabal al-Fas sites in Iran",
-    "by": "n8n"
-  },
-  "w12562": {
-    "sourceHash": "c89c000e161a4a46d6c09b69f11575c31447821189121287fdfeae0bb67e3b11",
-    "english": "Australian company Woolworths announces $1 billion loss due to cyberattacks\n\nAustralian company Woolworths announced that two recent cyberattacks cost the company estimated sales of about $1 billion between December 8 and 30, in an update to its data on the Australian Securities Exchange. In a related context, retailer David Jones confirmed the temporary suspension of gift card and reward point redemptions after detecting suspicious fraudulent activity.",
-    "by": "n8n"
-  },
-  "w12560": {
-    "sourceHash": "fa2520a1c44afeffbbff700c265a62c8750ba219d45b0680db7791e59ef06020",
-    "english": "Russia and Ukraine exchange 700 military prisoners via the border with Belarus\n\nA new phase of the prisoner exchange agreement between Russia and Ukraine included the return of 700 military prisoners, with 350 prisoners from each side, according to the Russian Ministry of Defense and the Ukrainian president.",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
