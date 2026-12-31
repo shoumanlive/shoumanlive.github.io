@@ -304,6 +304,46 @@
     "english": "US ambassador to Ankara announces Washington's welcome of Turkey abandoning the Russian S-400 air defense systems",
     "by": "n8n"
   },
+  "w12845": {
+    "sourceHash": "b5663cfb000ce21c7f58c5c5211a59e8dcda2a298f069479e7b423472801b14a",
+    "english": "The Arab League, the Arab Parliament and Qatar condemn ongoing Israeli attacks on Syria\n\nThe Arab League condemned Israeli attacks in the rural areas of Daraa and Quneitra, considering them a violation of Syrian sovereignty and a breach of the 1974 Disengagement Agreement, and demanded that the Security Council intervene to stop them and withdraw from the Syrian territory occupied by Israeli forces after December 8, 2024. The Arab Parliament also condemned the continuation of these attacks, while Qatar expressed its categorical rejection of the targeting of civilians, noting that the Israeli operations resulted in the injury of a number of civilians and the detention of others.",
+    "by": "n8n"
+  },
+  "w12841": {
+    "sourceHash": "c6d54b1dcc4d2f2f2d6ec006cb3a643967fb8af3341bfb7636dfecd80cc52a33",
+    "english": "Jordan condemns Israeli attacks on Daraa and Quneitra and demands an end to the violation of Syrian sovereignty\n\nThe Jordanian Ministry of Foreign Affairs and Expatriates condemned the attacks launched by the Israeli army on the provinces of Daraa and Quneitra in Syria, affirming its rejection of these violations that affect Syrian sovereignty, and demanding they be stopped immediately.",
+    "by": "n8n"
+  },
+  "w12834": {
+    "sourceHash": "96eebd6f02d87d1e9aadc1f0216297d335626697ee8b2a9e6d7c313866adb90a",
+    "english": "Zain Jordan allows subscribers outside the kingdom to browse banking applications and electronic wallets for free\n\nThe company announced the provision of a dedicated free package enabling subscribers to access their banking applications and electronic wallets while outside Jordan without any additional cost, starting today.",
+    "by": "n8n"
+  },
+  "w12837": {
+    "sourceHash": "7dd863fc45b9f38e35a32c57d0e739f8252d2cac487d16bdc5cfc519d4064041",
+    "english": "Death of 14 people in Jordan during 2026 due to incidents related to gas heaters\n\nAmmon news agency reported that suffocation and gas inhalation incidents resulting from unsafe gas heaters, popularly known as \"Al-Shamousa,\" resulted in 14 deaths in Jordan from the beginning of 2026 until its end, noting that the circulation of these heaters continues despite the official ban imposed on them.",
+    "by": "n8n"
+  },
+  "w12838": {
+    "sourceHash": "17b65aababe1aceb438020850de994ff613970764babe89bd8ecf0be6cc7debf",
+    "english": "US court allows a federal planning committee to meet to rule on construction projects for President Donald Trump\n\nThe New York Times reported that the National Capital Planning Commission is scheduled to hold an extraordinary meeting today, Tuesday, on the eve of New Year's Eve, to vote on a number of construction projects of special interest to US President Donald Trump, days before control of Congress transfers to the Democratic Party.",
+    "by": "n8n"
+  },
+  "w12839": {
+    "sourceHash": "0f3549d355da0bdecab50280e2f1aa45659222c054d46f5ab9ee8d3482320944",
+    "english": "US airlines demand President Trump not to impose tariffs on Brazilian aircraft\n\nThe New York Times reported that a number of airlines and industrial groups warned that proposed 10 percent tariffs on aircraft imported from Brazil could lead to operational disruption and higher air ticket prices.",
+    "by": "n8n"
+  },
+  "w12840": {
+    "sourceHash": "b4bac54b097b6a725272187261549865f5e6c92ffffe70754261d46d7239554b",
+    "english": "China expresses strong displeasure with a US law banning the sale of Chinese cars\n\nChina announced on Thursday its rejection of the law published by US President Donald Trump, which provides for banning the sale of Chinese cars in the United States until at least 2042.",
+    "by": "n8n"
+  },
+  "w12831": {
+    "sourceHash": "207912417ff974744d39e9868c28746c1a5182e85752d099b87d668b2752f27f",
+    "english": "Israeli authorities release Palestinian prisoner Ahmed Oweis from Jenin camp\n\nIsraeli authorities released prisoner Ahmed Oweis from Jenin camp in the West Bank, after he spent 38 months in administrative detention.",
+    "by": "n8n"
+  },
   "w12843": {
     "sourceHash": "5efafcd2e8b413630ed72bbbfedeb00f8a0a0b9a61780b848f9af5c4d3fa9f9f",
     "english": "US President Donald Trump holds a meeting with top national security advisers to discuss response options to Iranian strikes\n\nCNN reported that the meeting, held in the United States, comes amid escalating regional tensions as US President Donald Trump and his team examine potential response options to strikes attributed to Iran.",
@@ -992,11 +1032,6 @@
   "2026-12-31-12pgni9-ee5ppt-253": {
     "sourceHash": "30aa34bce6f4a7da688d48abda0b2da6847c3550a91e35df70a6df6f59c898d3",
     "english": "US intelligence estimates rule out Cuban drones' ability to reach US territory\n\nCNN reported, citing CIA estimates, that locally manufactured drones in Cuba do not have the capability to reach US territory, while Cuban government officials expressed reservations regarding attempts to develop long-range drone capabilities.",
-    "by": "n8n"
-  },
-  "w12579": {
-    "sourceHash": "55b3484c4c3aecbb9b302dd55e8fa495702c1ef69ee29fcf60f1eb177583ace3",
-    "english": "US President Donald Trump signs executive order banning money transfers to Somalia\n\nPresident Donald Trump signed a decree that prohibits the transfer of money from the United States or through it to Somalia.",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
