@@ -299,9 +299,24 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
+  "2026-12-31-1ji2xg2-1r49v1e-110": {
+    "sourceHash": "85d18f0653a57e1199d1a26dad539022d91307c540aa9fe8b5af1d5ace953902",
+    "english": "An American plane carrying a delegation lands at Mezzeh Airport in Damascus and departs accompanied by a second plane toward Israel",
+    "by": "n8n"
+  },
+  "2026-12-31-fjuyb-13bun9f-86": {
+    "sourceHash": "6989f7053546d13d5e2f233467afeb1ae4fcc0036089197a1c8a8d4af6118f76",
+    "english": "3 Palestinians martyred and 21 others injured in the Gaza Strip over the past twenty-four hours\n\nThe Ministry of Health in Gaza announced the arrival of the martyrs and the wounded to the strip's hospitals during the past day.",
+    "by": "n8n"
+  },
   "2026-12-31-16g46ia-vfbu5k-41": {
     "sourceHash": "b9af39679145251970d5b23804e7822cd6a21cdef79e54071f6d442d65939af8",
     "english": "Military censorship activated in Israel",
+    "by": "n8n"
+  },
+  "w12808": {
+    "sourceHash": "760ed34a65711bf12809d80ba2ad09d28a25d35a60ee8148f7b3e2b1fc543868",
+    "english": "Russian Defense Ministry announces recording 420 truce violations by Kiev regime forces\n\nThe Russian Defense Ministry reported that the intensity of fire generally decreased after the truce entered into force, noting the downing of 407 Ukrainian drones during this period.",
     "by": "n8n"
   },
   "2026-12-31-1o7w34s-ykmv6a-56": {
@@ -312,6 +327,11 @@
   "w12810": {
     "sourceHash": "a0bcc985642370802e24082874ada40a8344a70c16b331c433ea660cc95a13ce",
     "english": "Customs seize a laser device that can be used to tamper with vehicle chassis numbers at Baghdad International Airport",
+    "by": "n8n"
+  },
+  "w12809": {
+    "sourceHash": "a1023391620851841e1d339be036087880304d1dab249e0377c2f112e83c1a3c",
+    "english": "23 people killed and 25 others injured in a bus accident in northeastern Turkey\n\nThe Turkish Interior Minister announced the accident, without providing additional details about its causes.",
     "by": "n8n"
   },
   "2026-12-31-1ciwzes-1rkylhw-68": {
@@ -1002,41 +1022,6 @@
   "2026-12-31-28p5tt-1yoj695-459": {
     "sourceHash": "c38edf3ef89d7fa4a46992d623ab74db7b7872872d86e7975401dc5cf946fce8",
     "english": "Democrats call for impeachment of US President Donald Trump over attack on Cuba\n\nAn increasing number of Democratic lawmakers and other figures have called for the impeachment of US President Donald Trump, following an attack they described as unauthorized on Cuba. Al-Quds Al-Arabi newspaper reported that international law experts and United Nations officials condemned the attack, considering it an illegal act of aggression.",
-    "by": "n8n"
-  },
-  "w12557": {
-    "sourceHash": "26425302374de1382b9c88f0b3a823d8c94c44f072620e6150e7844cb13d98f0",
-    "english": "Washington announces 48-hour truce between Russia and Ukraine\n\nThe US military command announced the start of a new 48-hour truce between Russia and Ukraine.",
-    "by": "n8n"
-  },
-  "w12554": {
-    "sourceHash": "b1a1e460216fd39a0009bd1a7eae4cef6db6d6fe36deba2655e1563b7ee22bb4",
-    "english": "US intelligence assesses Cuban regime's resilience against Trump administration pressure\n\nUS intelligence assesses that the Cuban regime remains strongly entrenched, showing no signs of imminent collapse, despite more than a year of intensified pressure from the administration of US President Donald Trump.",
-    "by": "n8n"
-  },
-  "w12552": {
-    "sourceHash": "3fe88b9bd3ad656f3a1db5e165236e6479ac0b646c02cf55897b4999636f4476",
-    "english": "Protesters set fires in Beirut protesting Lebanese government decisions\n\nProtesters set fire to trash bins and tires and blocked Salim Salam Road in the Lebanese capital, Beirut, in protest against Lebanese government decisions.",
-    "by": "n8n"
-  },
-  "w12553": {
-    "sourceHash": "2da402aa6ec178267686bcf013ddf993235c2788b0e3f3f288ada19e36b073a1",
-    "english": "Driver charged with murder in Australian state of New South Wales\n\nAustralian police charged a \"Ute\" driver with murder following a hit-and-run accident in the Greta area of the Hunter Valley in New South Wales. The accident occurred Wednesday evening on High Street, leading to the martyrdom of a 28-year-old motorcyclist at the scene. The defendant, 24-year-old Brody Trembath, did not apply for bail during his court appearance.",
-    "by": "n8n"
-  },
-  "w12549": {
-    "sourceHash": "51b1b135306dcf4d212130af7e7ecf9267c9df14ea95a5cffd033f8260b9c4b3",
-    "english": "State of alert in Israel anticipating US decision to launch new strikes on Iran\n\nReports indicate that Israel is on high alert amid the possibility of orders from US President Donald Trump to carry out a new round of US strikes on Iran.",
-    "by": "n8n"
-  },
-  "w12550": {
-    "sourceHash": "50e52cf0795f668691cc49c68edf241e1b14953d90a2d3eb9b247795d66c03f7",
-    "english": "Russian soldiers arrive in Moscow as part of prisoner exchange with Ukraine",
-    "by": "n8n"
-  },
-  "2026-12-31-mlk91j-1mvrhz3-230": {
-    "sourceHash": "bfa80379142b477218009c68bad06f646889487f8509c75e07ac69258211dfe6",
-    "english": "Israeli military coordinates operationally and intelligence-wise with its US counterpart\n\nThe Israeli military is conducting operational and intelligence coordination with its US counterpart amid escalating tensions with Iran and fears of renewed military confrontations, while senior national security officials in US President Donald Trump's administration meet to discuss the Iranian file.",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
