@@ -299,6 +299,31 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
+  "2026-12-31-1p41arp-fueqah-132": {
+    "sourceHash": "7a4af43f3b7dc60e9ffae11eefd892a9a0341b98ea6e35f6cf29d0a035c5d387",
+    "english": "Resumption of takeoff movement at Ben Gurion Airport in Israel\n\nAir navigation data showed an Air France flight taking off from the airport.",
+    "by": "n8n"
+  },
+  "w12990": {
+    "sourceHash": "610a5e5f37eeb764b4c21cf85cbd71542246c601ed549ba3495c59bf65da8f77",
+    "english": "The death toll of mosques targeted by Saudi bombardment in Yemen rises to 107\n\nThe Yemeni General Authority for Endowments and Guidance announced that the toll of mosques subjected to targeting during the recent escalation has risen to 107 mosques, holding the Saudi-led coalition fully responsible for that.",
+    "by": "n8n"
+  },
+  "2026-12-31-gnbs2e-h26c8q-158": {
+    "sourceHash": "67843205ee6c75dded80b4305d3c947d0c9a0baec4490228148b416bbb6e2f74",
+    "english": "The New York Times reports that Iran targets 30 ships weekly in the Strait of Hormuz",
+    "by": "n8n"
+  },
+  "w12968": {
+    "sourceHash": "2e2f5a8e0f5f94d33e24d432172b385170202b605a1dd464f5f1b48c293f5626",
+    "english": "The Israeli army claims the entry of over 2.7 million tons of food supplies into Gaza since October 2025\n\nThe Israeli army and the Coordinator of Government Activities in the Territories reported that these quantities constitute between 70% to 80% of the total aid that entered the Strip, claiming that their data shows a decrease in food prices in Gaza markets by about 83% during the mentioned period.",
+    "by": "n8n"
+  },
+  "w12964": {
+    "sourceHash": "a9fef31ebc8f1be5f523df89b59407e6166aac4d3446f47bba973ad4951e8185",
+    "english": "Security warnings over the escalation of far-right violence in Israel and its repercussions on internal stability\n\nSecurity experts warned that the mounting wave of attacks against Palestinians inside Israel, since Gadi Eisenkot assumed the premiership, are troubling indicators that recall the climate preceding the assassination of Yitzhak Rabin in 1995. Israeli police reported that 149 police officers and 197 civilians have been injured since the protests began three weeks ago, with dozens of suspects detained, including Israelis accused of threatening leaders and plotting assassinations.",
+    "by": "n8n"
+  },
   "2026-12-31-jmusn4-hzdisi-165": {
     "sourceHash": "b7ca7636ce26fcae4adb3edff042b8e47318c752e395462e66738d1f354a5221",
     "english": "A suspect was shot and injured by Israeli security personnel in a Ben Gurion Airport parking lot\n\nReports indicated that security personnel opened fire on a suspect in a parking lot at Israel's Ben Gurion Airport, while the circumstances of the incident are under investigation.",
@@ -419,6 +444,11 @@
     "english": "Controversy in the municipality of Netanya in Israel regarding a ban on expressing political views for municipal employees\n\nMotti Rotsaby, head of the Likud bloc in the Netanya city council, sent a letter to council member Tali Molner, criticizing her demand to impose an absolute ban on employees expressing their political views via social networks. Rotsaby confirmed that these demands lack a legal basis and constitute a violation of freedom of expression, warning that pursuing employees based on their views creates an atmosphere of pressure and intimidation in the work environment.",
     "by": "n8n"
   },
+  "w12907": {
+    "sourceHash": "2b4a6731bc2506becedc337a8fee8d5f913427c5d914e3b13507f1271cf19092",
+    "english": "Iranian Foreign Ministry spokesperson criticizes Washington's use of Saadi Shirazi's poetry\n\nIranian Foreign Ministry spokesperson Esmaeil Baghaei accused the US State Department in a statement of \"hypocrisy\" in using Persian literature, considering that this behavior contradicts US policies towards Iran and Gaza.",
+    "by": "n8n"
+  },
   "w12930": {
     "sourceHash": "316183576beff1702f02c632a05924efe503238b5b20b67bd1d3e178ad45fa43",
     "english": "Iraqi National Security Service announces intelligence operations to combat oil smuggling\n\nThe Iraqi National Security Service reported the arrest of 10 suspects involved in oil smuggling during operations carried out in 5 provinces.",
@@ -537,6 +567,11 @@
   "2026-12-31-1p457a9-1i2ptnj-46": {
     "sourceHash": "ebe50329f59d12a785814e0c4f6c391397b5dc84afb02deb28cff64e2ab6837d",
     "english": "US refueling aircraft land in Tel Aviv",
+    "by": "n8n"
+  },
+  "w12863": {
+    "sourceHash": "c274e38c4221fc53adb1aaa5fca0ec152651de428af60df23b6d45aba1914bab",
+    "english": "Outgoing Israeli cabinet secretary Yossi Fuchs accuses Washington of leaking information to Hamas\n\nIn statements to Makor Rishon newspaper, Fuchs accused the US administration of leaking information to Hamas leadership regarding an Israeli attack in Qatar, claiming the goal was to enable them to flee.",
     "by": "n8n"
   },
   "w12892": {
@@ -987,36 +1022,6 @@
   "w12703": {
     "sourceHash": "4091182f7eea66a22e4c02764d760b2cbd2ee45948d6dede9fa353e7ee1ac4eb",
     "english": "Turkish Anadolu Agency buries copies of a book documenting Israeli crimes in Gaza in secret locations\n\n(The agency announced that it has placed copies of its book \"Evidence\" in time capsules at 15 locations around the world, with the aim of preserving images and legal documents from damage or historical erasure for up to 1,000 years. Agency General Manager Serdar Karagöz stated that preserving the evidence of crimes committed against Palestinians is a moral and humanitarian responsibility toward the victims and future generations.",
-    "by": "n8n"
-  },
-  "w12706": {
-    "sourceHash": "c64393a3bee3060597646d700c27b1a6a4631b3a61dc6e20e8f7d68d8353c117",
-    "english": "US President Donald Trump pushes toward resuming hostilities in Iran in the coming days\n\n(The New York Times reported that Trump is pressing for this direction despite warnings from his advisors, at a time when Israel remains on high alert.",
-    "by": "n8n"
-  },
-  "w12708": {
-    "sourceHash": "e0a3d44a6afec0846d83b49ba57731942848de70d2ef7b5510767ee880922c55",
-    "english": "Sudanese Ministry of Information condemns the Rapid Support Forces targeting of Al-Rabwah Hotel in the city of Gedaref\n\nThe ministry affirmed in a statement that the targeting struck a civilian facility.",
-    "by": "n8n"
-  },
-  "w12698": {
-    "sourceHash": "91d5046150084030056acc20f97749ecf7730c5589b5ac06cbaeb28a4b39253d",
-    "english": "Political source: Jared Kushner to discuss the Gaza and Syria files in Israel next week",
-    "by": "n8n"
-  },
-  "w12699": {
-    "sourceHash": "7e454d2c399648bf7cc71c83719710240f135eb602c2644f321229a5a5e24ec7",
-    "english": "Berlin police arrest a pro-Palestinian demonstrator during a solidarity protest with civilians in Gaza\n\nFootage showed German police dealing with a participant during his arrest process during the demonstration organized in the capital Berlin in solidarity with the Gaza Strip.",
-    "by": "n8n"
-  },
-  "2026-12-31-1qm7d6y-15r417y-1203": {
-    "sourceHash": "ba2f3002d666fa2fff95460e4203fb20497e51393db7e413952833446a53fec7",
-    "english": "Israeli army targets a bus in northern Lebanon's Tripoli over alleged Hezbollah weapons transfer\n\nAn Israeli army drone launched a three-missile strike targeting a civilian passenger bus bearing Syrian license plates on the Badawi highway in the northern Lebanese city of Tripoli, with no casualties reported. The Israeli army announced that the strike targeted a shipment of combat means intended for Hezbollah, while the Lebanese army confirmed that a field inspection of the bus proved it was free of any weapons.",
-    "by": "n8n"
-  },
-  "w12715": {
-    "sourceHash": "8bcc7321de70ae9769408a38cc4d6bab207e9b6e197c6140afe4fe96eb303f9b",
-    "english": "Al-Barakat clan leader Fahem Al-Khazal Al-Khashan and other tribal leaders released in Iraq\n\nReports indicated the release of Al-Barakat clan leader Fahem Al-Khazal Al-Khashan and a number of detained tribal leaders, following intervention by Fatah Alliance leader Hadi al-Amiri.",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
