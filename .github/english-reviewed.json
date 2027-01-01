@@ -299,6 +299,16 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
+  "2027-01-01-5cyo7z-1vb1m29-64": {
+    "sourceHash": "c4eb5f61c6485b3f573753d223ba837ff2a0cf78dc38e3ab78e2d2ad5b96173f",
+    "english": "The Saudi-led coalition launches airstrikes targeting Mount Han west of the city of Taiz in Yemen\n\nThese airstrikes came amid fears of Yemeni government forces advancing in the area.",
+    "by": "n8n"
+  },
+  "2027-01-01-c91l5q-1r9aapu-70": {
+    "sourceHash": "c598ec9fe8903cb5294dff2b8dded8290c7724805ec27f2cb08af2196f9e637a",
+    "english": "Explosions heard in the Strait of Hormuz\n\nReports indicated that explosions occurred in the Strait of Hormuz as a result of measures taken by the Iranian authorities against ships they described as violating regulations.",
+    "by": "n8n"
+  },
   "w14055": {
     "sourceHash": "746c321b74238dc6cc57c3ace575d4133173187bdca2e1d63edd8b2d3b081a72",
     "english": "Iraqi Justice Ministry announces the release of 7,523 inmates during 2026\n\nThe ministry explained that among those released were 2,423 inmates covered by the general amnesty law.",
@@ -382,6 +392,21 @@
   "w14014": {
     "sourceHash": "d55e1abebe998bb7260034a357ca9148828f24668482fccc0409ddfc03a010d3",
     "english": "Palestinian confronts a settler's attempt to storm lands in the town of Beit Furik, east of Nablus in the West Bank",
+    "by": "n8n"
+  },
+  "w14015": {
+    "sourceHash": "40f9b6b8b2e3bb28f3ee7bfdf0e9f18c6913158d876b5f3e1bb0372b754cbc40",
+    "english": "UN: 1.4 million people in Gaza live in temporary housing and 950,000 displaced persons are in flood-prone areas.",
+    "by": "n8n"
+  },
+  "w14008": {
+    "sourceHash": "8d914f0201d43d321da6cea7041e6014d96b346e19b1f2010ea44e9947c2f291",
+    "english": "Israel prepares to assume membership in the UNICEF Executive Board\n\nThis comes amid reports indicating that 387 Palestinian children have been martyred in the Gaza Strip as a result of the Israeli army's attacks since the announcement of the ceasefire.",
+    "by": "n8n"
+  },
+  "w14006": {
+    "sourceHash": "3d0721787cd2424cd84f10e2ad403da8d382c03619bef2aef78c1ba1fe94c2bd",
+    "english": "Widespread disruptions in UDP internet traffic in Iran since Thursday evening\n\nNetwork measurements showed that data traffic relying on this protocol, which is used by many VPN networks and online games, has been affected.",
     "by": "n8n"
   },
   "w14021": {
@@ -972,26 +997,6 @@
   "w13821": {
     "sourceHash": "2e7f362430f57d57e42c976d2666cd1bb2e77002eeb612657b15b8feb696248b",
     "english": "Russian Defense Ministry announces the destruction of 217,000 Ukrainian drones during 2026\n\nThe Russian Defense Ministry reported that its forces succeeded in destroying this number of Ukrainian drones over the course of the current year.",
-    "by": "n8n"
-  },
-  "2027-01-01-1rwxti7-unmop1-951": {
-    "sourceHash": "d0d9f588a785667797d03b87289d96b2cb8cfe0b1fb59d10b046887ed50bbec2",
-    "english": "10 Palestinians martyred in attacks launched by the Israeli army on the Gaza Strip on New Year's Eve\n\nSeven members of the al-Khalili family, including four children, were martyred as a result of Israeli army bombardment on their home in the Tuffah neighborhood of Gaza City. In addition, Zuhdi Nimr al-Shamali and Yasmin Abdel Razzaq al-Shawa were martyred in an attack on Deir al-Balah, and Mahmoud al-Najjar was wounded by Israeli army gunfire east of Deir al-Balah in the central Gaza Strip.",
-    "by": "n8n"
-  },
-  "w13805": {
-    "sourceHash": "1344be1f0de188c8071e6c27df0381abe5f29071ecf85c06c87366f9b7169040",
-    "english": "Turkish demonstrators gather on the Galata Bridge in the Turkish city of Istanbul in solidarity with Gaza\n\nThe Galata Bridge in the Turkish city of Istanbul witnessed a mass gathering of demonstrators at the dawn of the new year, for the fourth consecutive year, to express their support for the Gaza Strip.",
-    "by": "n8n"
-  },
-  "2027-01-01-lhuzen-152yw15-162": {
-    "sourceHash": "67c3ba3aabaa45c22768a77d6c5492c8892deef189bbce209f236744e15c33a2",
-    "english": "14 Palestinians martyred in raids launched by the Israeli army on the Gaza Strip\n\nThe martyrs include two children and seven members of a single family.",
-    "by": "n8n"
-  },
-  "2027-01-01-4max8t-fbqsk3-90": {
-    "sourceHash": "b241d8117b1187f9302e0df1862a000d41356fab6d59a20ceda520b7960f1f55",
-    "english": "Son of Deir al-Balah mayor martyred in an Israeli strike on a vehicle in the Gaza Strip\n\nAhmad Khalil Abu Samra, the son of the mayor of Deir al-Balah, was martyred after Israeli aircraft targeted a vehicle he was riding in inside the Strip.",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
