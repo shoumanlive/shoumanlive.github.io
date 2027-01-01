@@ -299,6 +299,21 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
+  "2027-01-01-1es2vri-24ov70-52": {
+    "sourceHash": "3ba923d55ed36325b7df38e43be81cd3fa6e96b9b1c5e5a5d6031e00b869da11",
+    "english": "Airstrike hits Tel al-Hash in Nawa, Syria\n\nField reports say an explosion occurred in the town of Nawa in western Daraa countryside, coinciding with the flight of Israeli aircraft over the governorate.",
+    "by": "n8n"
+  },
+  "2027-01-01-1wmezv1-1fzdohn-45": {
+    "sourceHash": "cd03b36cd868c3fe5f397dc6d3d28a46c977f53368bb139dc8432a49a070dade",
+    "english": "Rocket fragments fall in Nawa, Daraa, Syria",
+    "by": "n8n"
+  },
+  "2027-01-01-5ewl4a-555v4e-62": {
+    "sourceHash": "cafecf840c3aef1d9be1337d42ef54353830e7800e046e8f68e2cef2ba03675c",
+    "english": "Fires continue to burn at explosion site in Daraa governorate",
+    "by": "n8n"
+  },
   "x-2139086036894646748": {
     "sourceHash": "f73d3f6135e88946ec748bce40690da9283cf73594bcde7604c28bb2d89355b3",
     "english": "One of the world's largest fireworks detonated over Nagasaki, Japan\n\nOne of the world's largest fireworks (a single‑burst bomb) was launched over Nagasaki in Japan.",
@@ -957,76 +972,6 @@
   "2027-01-01-1n3ojxb-zhvgg5-227": {
     "sourceHash": "9fbf97632c20e0e1112863a586c2bc8fb0d8259d026c41b269c49594e5578bb6",
     "english": "A 7-year-old Palestinian child martyred as a result of gunfire in the city of Khan Younis in the southern Gaza Strip.\n\nThis came during the farewell of the child in scenes that documented moments of his emotional farewell in the city.",
-    "by": "n8n"
-  },
-  "2027-01-01-z2z6lx-t92vz7-96": {
-    "sourceHash": "748ebcd6fb1cb7e0de52c8537f10c5055b9e12d658db68192c36b7087fa24703",
-    "english": "One Palestinian was martyred and another injured in an Israeli airstrike in the central Gaza Strip.\n\nOne Palestinian was martyred and another person was injured in a strike carriedhed by the occupation air force targeting the area south of the Al-Mashaala bridge, south of Deir al-Balah in the central Gaza Strip.",
-    "by": "n8n"
-  },
-  "w14136": {
-    "sourceHash": "ba9ddc3408147dfcdb87eb6bffcda13dc0c17ee9d8439053607e22298d2c586b",
-    "english": "24 Lebanese security personnel injured in Hezbollah-linked protests\n\nThe Lebanese army in Beirut announced that military and security personnel were attacked, coinciding with the escalation of a month-long confrontation between the government and the Iran-backed Hezbollah.",
-    "by": "n8n"
-  },
-  "2027-01-01-1d32p7b-uoc5z9-77": {
-    "sourceHash": "c10c4e6dc363dbc40b7d206aa9183b8e8dea610a09382bd6341d169869ef88ee",
-    "english": "Iranian president: Countries refused to sell us gas\n\nIranian president: Countries refused to sell us gas",
-    "by": "n8n"
-  },
-  "w14129": {
-    "sourceHash": "fe599a81a8e857b3f24c8e61c972397644b5c63ea35acaceb6b63e268ffd3517",
-    "english": "US Congress opens its proceedings amid an anticipated showdown with President Donald Trump's administration\nThe US Congress opens its proceedings with a Democratic majority in both the Senate and the House of Representatives, amid plans to implement an agenda that includes investigations into the dealings of President Donald Trump and his family, alongside efforts to restrict military operations in Cuba and Iran and to summon Secretary of State Marco Rubio to testify.",
-    "by": "n8n"
-  },
-  "w14125": {
-    "sourceHash": "d7cc5e7678e5490b9eb8361e4a70825e8ee941308136d6df795d3a6009f49353",
-    "english": "Tens of thousands gather in the Turkish city of Istanbul in support of Palestine on New Year's\nThe Turkish city witnessed its fourth New Year's gathering demanding an end to the war waged by the Israeli army in the Gaza Strip.",
-    "by": "n8n"
-  },
-  "w14127": {
-    "sourceHash": "78f8af395d1b074f04c9b181f8006df432b574434290f9a5ad22e7260e3112bb",
-    "english": "An anticipated visit by the prospective Spanish prime minister to Morocco\nThe foreign policy agenda of Spanish People's Party leader Alberto Núñez Feijóo for 2027, upon assuming the office of prime minister, includes an anticipated visit to Morocco, amid anticipation over his stance on the autonomy initiative in the Sahara, according to the Spanish newspaper La Razón.",
-    "by": "n8n"
-  },
-  "w14128": {
-    "sourceHash": "a7f43e4a9ddd8c8df584ae67f0f5ad1c344d152864887d9dad10e9134006520e",
-    "english": "An Israeli deadline for disarming Hamas complicates the mediators and truce track in Gaza\nAsharq Al-Awsat newspaper reported that a deadline set by Israeli Defense Minister Avigdor Lieberman until mid-April next year to disarm Hamas is linked to governmental coalition requirements and disputes over the Rafah brigade, amid Egyptian warnings against circumventing previous understandings and expectations that US envoy Jared Kushner will arrive in Israel next week to discuss the implementation of US President Donald Trump's plan.",
-    "by": "n8n"
-  },
-  "w14122": {
-    "sourceHash": "3361c7ae09f2f25e1731d18ce021b159ed9c86a859d8ebf406e3345068196dd0",
-    "english": "UN Human Rights Rapporteur in the Palestinian Territories Francesca Albanese said that Israel is blocking the entry of aid and continuing the genocide in the Gaza Strip\n\nThe UN official added that there is no indication of any halt to Israel's policy in the Gaza Strip in the absence of accountability and international support.",
-    "by": "n8n"
-  },
-  "w14117": {
-    "sourceHash": "988e1cc198067ad5fffef25f30be66ebda55b5b0eaabb9a1fcdf3f41bd1f51a6",
-    "english": "Yair Netanyahu claims that Israeli Prime Minister Gadi Eisenkot is run by Ehud Barak\n\nYair Netanyahu, the son of Israeli opposition leader Benjamin Netanyahu, said that Israeli Prime Minister Gadi Eisenkot \"is run by Ehud Barak,\" considering the latter to be the real prime minister and that Eisenkot has a \"scabby dog\" death. This comes days after statements by MK Moshe Feiglin calling on the public to demonstrate against the Israeli government by saying that Eisenkot is run by Barak.",
-    "by": "n8n"
-  },
-  "w14118": {
-    "sourceHash": "9a49410c1ba17107c2d93ed6f025d74b306854e48a034bb34b11199500347251",
-    "english": "The US Congress receives a letter from the heads of 4 intelligence agencies regarding Cuba's military capabilities\n\nReports indicated that the heads of four US intelligence agencies sent a letter to Congress stating that Cuba is working on developing its military capabilities in the field of drones.",
-    "by": "n8n"
-  },
-  "w14119": {
-    "sourceHash": "09a1fd4d0b144e7e857601cf2c00aa6009c059cc8631a03c5e38e7ff4b97a9a9",
-    "english": "Settlers attack a number of residents in the Old City of Jerusalem\nReports indicated that settlers attacked a number of residents and harassed them inside the Old City of the occupied city of Jerusalem.",
-    "by": "n8n"
-  },
-  "w14139": {
-    "sourceHash": "440cad3cb74f4289305fd990cffc83ce042c7f3af5ed5b191b237b8bf63cee6f",
-    "english": "Three ISIS leaders recovered in Iraq in an intelligence operation\nIraq's National Intelligence Service announced the recovery of three dangerous ISIS leaders in a qualitative intelligence operation carried out under judicial supervision.",
-    "by": "n8n"
-  },
-  "2027-01-01-14a01ii-1xki2w8-77": {
-    "sourceHash": "f44eae932432e108830ae8a03241aa92fde39a4c695788ea7a21bb959cf2050f",
-    "english": "A drone is launched towards an oil tanker in Iran\n\nReports stated that footage showed a drone being launched towards an oil tanker involved in violations in southern Iran.",
-    "by": "n8n"
-  },
-  "2027-01-01-1htfgtt-1seq3dp-118": {
-    "sourceHash": "d731ebac55cd7779cb536a7728eeffd9e25f16bb976fdb08790afdd40b46326d",
-    "english": "A Palestinian house in the village of Deir Qaddis west of the West Bank city of Ramallah is vandalized in a settler attack.",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
