@@ -19,6 +19,16 @@
     "english": "Moment of an explosion in the sky over the city of Mashhad, northeastern Iran",
     "by": "n8n"
   },
+  "14707": {
+    "sourceHash": "1295571cab7484598c864a431e0a9517a12c1f6a3f29697a4d89bb7b6e78fce6",
+    "english": "Air raid sirens now sounding in central Israel and Jerusalem",
+    "by": "n8n"
+  },
+  "14718": {
+    "sourceHash": "f5e1af0a6464bb94c7dbd29ffee7ba6022e18400857c1d2daca7e62e14681d78",
+    "english": "Air raid sirens sounded from south of Tel Aviv",
+    "by": "n8n"
+  },
   "zFE5HR_W2-E": {
     "sourceHash": "c162036feb11f2f1f5cd4457ff8e42e09bfc7f67f86e02126083b13ad79d07b3",
     "english": "Mustafa Shouman live on Mekameleen TV"
@@ -318,6 +328,41 @@
   "m165845": {
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
+  },
+  "2027-01-01-15660t5-1uugmab-262": {
+    "sourceHash": "da9ecf25bd97549a67d40e6b42983e3fedcaf6d28af78c65648a8650205dcdc4",
+    "english": "Iranian system official Mohsen Rezaei warns any new aggression will meet unprecedented force",
+    "by": "n8n"
+  },
+  "2027-01-01-va5ef3-q6uuz-91": {
+    "sourceHash": "4d51be02fce9cc9c9e48ac6f087524d196a1589156fc93dec9939fa4ae493079",
+    "english": "Trump: Iran escalates attacks on global navigation and trade to cause worldwide oil and energy shortage",
+    "by": "n8n"
+  },
+  "2027-01-01-qg679k-1avgeae-74": {
+    "sourceHash": "35cde37584bb0052e55c0104720a8a337d2e91f1f133d2a527715ffbe45c7b2d",
+    "english": "Power outage hits Natanz and Kashan; Israeli army announces joint US operation targeting Iran's nuclear program\n🔴 Power outage in the Iranian cities of Natanz and Kashan.\n🔴 Israeli army announces the start of a joint military operation with the United States targeting Iran's nuclear program.",
+    "by": "n8n"
+  },
+  "2027-01-01-5rwq9y-pyqu9k-99": {
+    "sourceHash": "b20b44e71ce1fef13686a3688316b962f1492fe4fd37e2e5940084ff37d1364c",
+    "english": "Trump: If Iran attacks regional energy sources, its own energy, infrastructure and economy will be destroyed",
+    "by": "n8n"
+  },
+  "2027-01-01-5dtgng-9skwds-67": {
+    "sourceHash": "d9ba6c8c36030eaf09cddfd0cf8ca34a2701d480ef762c718e0933c1b07c1461",
+    "english": "Israeli official says operation hit senior Iranian commander; sirens activated in West Bank, Ghor and Jerusalem; hostile missiles over Iraq\n🔴 Israeli official announces execution of an operation that targeted a senior Iranian commander.\n🔴 Sirens activated in areas of the West Bank.\n🔴 Sirens activated in the Ghor area.\n🔴 Sirens activated in Jerusalem and its surroundings.\n🔴 Hostile missiles flying over Iraq.",
+    "by": "n8n"
+  },
+  "2027-01-01-142vc1c-q5xuw4-95": {
+    "sourceHash": "1e4bb74c78738b521b726455803ef5fe75c50fe8019bd4059c054c3dd3dee8c8",
+    "english": "Trump: If Tehran attacks the regional energy sector, Iran's infrastructure and economy will be completely destroyed",
+    "by": "n8n"
+  },
+  "w14658": {
+    "sourceHash": "a884cdf781a818d977d4f092ed40b2216ed1468c356731dd15e6b7b7ea2c48d4",
+    "english": "Israeli authorities announce closure of airspace\nReports say Israeli authorities have decided to close the airspace, without providing additional details on the reasons or the time frame of the decision.",
+    "by": "n8n"
   },
   "2027-01-01-tfrtcs-20sbc4-378": {
     "sourceHash": "10288e96792597945ff399e37f7687bd205f31fe36b11a6bba33611f01c2169d",
@@ -787,66 +832,6 @@
   "2027-01-01-qh5l66-1m092d4-217": {
     "sourceHash": "03d9829746c64a71c3c6e5ea9a23ed926ef6cff23def5a92e420b681ee159243",
     "english": "Reports say US President Donald Trump intends to issue orders for new airstrikes against Iran\n\nThe New York Post reported that US President Donald Trump has decided to resume military operations, noting that the timing remains unclear.",
-    "by": "n8n"
-  },
-  "w14388": {
-    "sourceHash": "450704b7b42599e9666e04ce4e64dfcf81f8323428316535cba764df02b132d8",
-    "english": "Solidarity march in Amasya, Turkey supporting Gaza and East Turkestan\n\nParticipants in the Turkish city of Amasya organized a solidarity march to express their support for the Gaza Strip and the Muslim minority in East Turkestan.",
-    "by": "n8n"
-  },
-  "w14384": {
-    "sourceHash": "5d5c3d2f11d153f6e489b2ed637ed4e02b612eb62c9d4831cb9dfe5299f59e4c",
-    "english": "Intense US Air Force activity observed over the Gulf\n\nReports noted movements of six US military aircraft, including five KC-46 aerial refueling planes operating between Saudi Arabia, Qatar and the United Arab Emirates, and a P-8 surveillance aircraft conducting patrols in the eastern Gulf off the UAE coast.",
-    "by": "n8n"
-  },
-  "w14385": {
-    "sourceHash": "c4533cf9c2a603797bb360c5a53f48b46aa31073578ee479c61f5fcc3c104405",
-    "english": "Around 670,000 people demonstrated in Istanbul supporting Gaza\n\nProtesters raised the Turkish and Palestinian flags and chanted slogans in support of the Gaza residents, according to organizers.",
-    "by": "n8n"
-  },
-  "2027-01-01-1vh3a1d-p7vmud-805": {
-    "sourceHash": "92287522db2c9f26f9b91dc8a68f324f070a3ed4c1a6d1bf6b2ef4210cb9e3ed",
-    "english": "Former Mossad chief reveals details of Ismail Hania's assassination in Tehran\n\nDavid Barnea, former head of Israel's Mossad, disclosed that all former heads of the agency had entered Iran covertly at least once. He explained in statements to the program \"Afda\" on Israel's Channel 12 that the assassination of Ismail Hania in Tehran was carried out by planting a small bomb in the bed he was to sleep in, noting that the agency had identified his sleeping location weeks earlier and detonated the device remotely from Tel Aviv.",
-    "by": "n8n"
-  },
-  "w14391": {
-    "sourceHash": "8244b46af74d72bb80a0ce6d160ba00e4db9d33c4e47677a322b48d26de915c5",
-    "english": "Rescue teams continue their search for the missing helicopter",
-    "by": "n8n"
-  },
-  "w14381": {
-    "sourceHash": "0307942ec5389d63b7d4ca9d6982bca0e15c0830d9f6f26d118c019a943c92cb",
-    "english": "White House expects resumption of strikes against Iran today\n\nWhite House expects resumption of strikes against Iran today.",
-    "by": "n8n"
-  },
-  "2027-01-01-mrhcfu-pkr796-48": {
-    "sourceHash": "d3d460bbcf0b96bed0648444a32a940abe481f42a9a0a83cc310f8dc09ad488a",
-    "english": "Warplanes spotted over cities in Iraq's Kurdistan region",
-    "by": "n8n"
-  },
-  "w14398": {
-    "sourceHash": "2ee72c438a1617d40af87865ffaacdc113d5e46476b03879ea6839f538e01cb7",
-    "english": "Israeli air force carries out raid on southern Lebanon\n\nIsraeli air force carries out raid on southern Lebanon.",
-    "by": "n8n"
-  },
-  "2027-01-01-1qymj61-e3zpdv-21": {
-    "sourceHash": "4b7bdd5c6e635b31e168a6671581d0605e54ca7f1934de185d13ed48c499a605",
-    "english": "Intensive US air activity over Erbil, Iraq",
-    "by": "n8n"
-  },
-  "w14372": {
-    "sourceHash": "0c36e4d3978c0b5ac80fa98663531f8c6f88fb930e6e12483ad5b5e0ea9982b0",
-    "english": "US intelligence reveals Chinese support for drone programs in Cuba and Nicaragua\n\nAmerican intelligence reports say Cuba and Nicaragua rely on support from Beijing to develop drone programs, amid rising military and diplomatic tensions.",
-    "by": "n8n"
-  },
-  "2027-01-01-jf1wfz-1kpybuv-75": {
-    "sourceHash": "5422243c32f1c30e4c9c741c55a44f6b5b8d2cfcf022f46fc2f9c04a9cc75186",
-    "english": "Large number of aircraft leave eastern airspace ahead of possible Yemeni attack",
-    "by": "n8n"
-  },
-  "2027-01-01-1zgspx-c03za7-100": {
-    "sourceHash": "0c4b4f1fe6fe425fbbd57e917e7fce99238ccf5b150988acb98099d6aa45c20c",
-    "english": "Prisoner Club and Prisoners' Affairs Authority say prisoner Shadi Hassasna, from Al-Ubaidiya northeast of Bethlehem in the West Bank, was martyred",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
