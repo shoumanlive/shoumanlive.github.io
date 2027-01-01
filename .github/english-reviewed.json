@@ -1,4 +1,9 @@
 {
+  "14640": {
+    "sourceHash": "d8bc273aa9c5c5a43c07ae963b9c36abe4a32a782b7afeb6f04c68f2bb00e70a",
+    "english": "Iranian local media: More than 10 strikes target Payam Airport in Karaj and violent strikes target Mehrabad Airport in Tehran",
+    "by": "n8n"
+  },
   "zFE5HR_W2-E": {
     "sourceHash": "c162036feb11f2f1f5cd4457ff8e42e09bfc7f67f86e02126083b13ad79d07b3",
     "english": "Mustafa Shouman live on Mekameleen TV"
@@ -299,6 +304,36 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
+  "2027-01-01-8j8j25-hxa6oh-68": {
+    "sourceHash": "922987041f3af76d04c3823e3f832cd3585f71b18058ae9f0c6ba1539486dffa",
+    "english": "Plumes of smoke rise in the Iranian capital Tehran",
+    "by": "n8n"
+  },
+  "w14633": {
+    "sourceHash": "fc406931b6c61d99dad68506cba236978d3b6751b86716d92a0b944013154a5a",
+    "english": "A large-scale attack by the United States and Israel targets multiple Iranian cities tonight\n\nLarge-scale strikes by the United States and Israel target various cities and regions in Iran, including Tehran, Mashhad, Isfahan, Qom, Karaj, Sanandaj, Tabriz, Kermanshah, Tel Abyad, Khorramshahr, Qazvin, Kangavar, Bandar Abbas, Rasht, Ilam, and Ahvaz.",
+    "by": "n8n"
+  },
+  "2027-01-01-kcg012-b0syfm-754": {
+    "sourceHash": "d61a45601a1ab65aa53aa3b32976835ed8141be00321723c14e3eace5d1a56c3",
+    "english": "Announcement No. 1 from the Red Crescent Society",
+    "by": "n8n"
+  },
+  "2027-01-01-121dfr1-h3eglx-96": {
+    "sourceHash": "6afffd34c294bb8c22b1666a98dd73c2f3a8c932f82065125de733980ee27d9a",
+    "english": "Latest developments\n\n🔴 Explosions heard in the city of Ahvaz, Iran.\n\n🔴 Heavy aircraft activity over Israel and southern Syria.\n\n🔴 Black smoke rises from the Imam Reza Shrine in the Iranian city of Mashhad.",
+    "by": "n8n"
+  },
+  "2027-01-01-1sd9mbv-kzz5kr-50": {
+    "sourceHash": "33ea986a16d89b726b6c1ed460f5d38cc09bc1c2bb234fe99dace189f0ec32e7",
+    "english": "Dimona municipality in Israel opens public shelters following reports of explosions in Iran\n\nThe Dimona municipality announced the opening of shelters to the public following reports of explosions inside Iran.",
+    "by": "n8n"
+  },
+  "2027-01-01-48nv1p-1wo27bj-39": {
+    "sourceHash": "fc02fc9983d2976cc89277d26509a49c2e120e98d780e4cc7f562f5d6b6e6ff7",
+    "english": "Latest developments\n\n🔴 Strikes hit the Iranian city of Kermanshah.\n\n🔴 US President Donald Trump is considering additional military action against Cuba and Iran.\n\n🔴 Air defenses activated in the Iranian capital, Tehran.\n\n🔴 Trump: It seems we will launch strikes against Iran at some point because they lack proper leadership\n\n🔴 Channel 14 correspondent in Israel claims Mojtaba Khamenei is the target.\n\n🔴 Additional US aerial refueling tankers take off from Ben Gurion Airport in Israel.\n\n🔴 Israeli media report the start of gradual US strikes against Iran.",
+    "by": "n8n"
+  },
   "2027-01-01-1jzbk95-1foxzjb-216": {
     "sourceHash": "f931449e9b6cacdb7aa6de604962953b7e2cac60a30ea427c2e7076045d3d335",
     "english": "Five explosions heard in Khorramabad, Iran",
@@ -357,11 +392,6 @@
   "2027-01-01-36geyp-10l9ush-54": {
     "sourceHash": "219bb136007fe525308e3e08f189574e214d68efd63c9991af37c2f00858e29b",
     "english": "Interceptor missile spotted in the sky over Atarot area in Jerusalem",
-    "by": "n8n"
-  },
-  "w14557": {
-    "sourceHash": "10288e96792597945ff399e37f7687bd205f31fe36b11a6bba33611f01c2169d",
-    "english": "Settlers attack Palestinian man and his son in Bidya town, west of Salfit in the West Bank\n\nA Palestinian man and his son were attacked by settlers while they were on their land in the town of Bidya, amid ongoing settler attacks on Palestinian landowners near settlement outposts.",
     "by": "n8n"
   },
   "w14550": {
@@ -934,36 +964,6 @@
     "english": "Palestinian confronts armed settler in Beit Furik east of Nablus, West Bank",
     "by": "n8n"
   },
-  "2027-01-01-xb0vo2-1pvodbc-67": {
-    "sourceHash": "ab651e17bbfaa31937693339a63bde7af2a39b7c1bd064b61d4833235c31167c",
-    "english": "🚨 Urgent: Massive rally in Istanbul, Turkey in solidarity with Gaza Strip.\n\nThe rally featured balloons bearing the colors of the Palestinian flag, expressing solidarity with the Palestinians in the strip.",
-    "by": "n8n"
-  },
-  "w14301": {
-    "sourceHash": "be9c519144888dbaab1a144ed056c27d2fa1cd49f52b45cf16db5b7e8927f130",
-    "english": "🚨 Urgent | The Hashemite Jordanian Charity Organization distributes thousands of winter packages to displaced families in the Gaza Strip.",
-    "by": "n8n"
-  },
-  "w14293": {
-    "sourceHash": "af4a66866d416fcf85ea46ebcc37eb84b55bb3b88bfc39be2acfa0e44142c20a",
-    "english": "🚨 Urgent | Lebanese army personnel injured during protests by Hezbollah supporters in Lebanon.\n\nThe Lebanese army announced injuries among its ranks during protests organized by Hezbollah supporters, amid mounting pressure on Lebanese authorities to implement decisions on disarming the party, which rejects the move.",
-    "by": "n8n"
-  },
-  "w14294": {
-    "sourceHash": "d649c822fc0f6a8a1ab483d977b09cb29f1eb26887c9c36a3f91c5a386eaf0b4",
-    "english": "🚨 Urgent | Hussein al‑Sheikh: Ongoing killings in Gaza undermine prospects for peace and stability in the region.\n\nPalestinian Vice President Hussein al‑Sheikh said in a post that the continued military operations in the Gaza Strip undermine chances for peace and security, calling on the Israeli government to honor the ceasefire agreement.",
-    "by": "n8n"
-  },
-  "w14295": {
-    "sourceHash": "9ed815bf815535bb622419aebf32be00576ab58c2172db58361bdd1a77e4a2ce",
-    "english": "🚨 Urgent | Official data show a divergence in Morocco's economic indicators for December 2026.\n\nData from the Moroccan Ministry of Economy and Finance showed a simultaneous surge in foreign and Moroccan overseas investment flows and foreign exchange reserves, alongside economic pressures from a widening trade deficit, a return of inflation to higher levels, and rising youth unemployment.",
-    "by": "n8n"
-  },
-  "w14296": {
-    "sourceHash": "cb62b918e972be1d0e0d1fc6d82c72a370e7970b492354cfa784c67ce6e8fe94",
-    "english": "🚨 Urgent | Growing controversy in Libya over unifying the military institution and appointing army leadership.\n\nPolitical and military moves continue in Libya at the start of the new year, amid disputes over the legal authorities for the transitional phase and debate over appointing Saddam Haftar as his father's successor in army command.",
-    "by": "n8n"
-  },
   "r1PShlJ4JEE": {
     "sourceHash": "b7fc1b3f774af5d4aa70650a93dbd10cce4abd3ac6021443c59c04bc2c3ef4b3",
     "english": "Mustafa Shouman reveals behind‑the‑scenes of the dispute between Syrian and Saudi officers!!",
@@ -982,6 +982,11 @@
   "hzHITYHvfLQ": {
     "sourceHash": "49e5b26b9e2e71da9e39ecdd6297443c1862c35c9a19f3544ad1b5d3a5406593",
     "english": "🎙️ Interview with Mustafa Shouman on Mekameleen TV",
+    "by": "n8n"
+  },
+  "ofLI26yji5A": {
+    "sourceHash": "6bde809fff0be46edb861b13e06e61ea454845367ce74d4cb90de3929cad0fbe",
+    "english": "Mustafa Shouman: Osama Gaweesh has no ceiling and no red lines, and this is the weapon that governments suffer from",
     "by": "n8n"
   }
 }
