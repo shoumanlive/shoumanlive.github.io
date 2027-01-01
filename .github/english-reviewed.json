@@ -299,6 +299,21 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
+  "2027-01-01-13x74bp-1jp3pox-52": {
+    "sourceHash": "ce83ed4e045def8b3a71ec6a131129062ffa8e954f2114a57b9b9992614e4142",
+    "english": "Artillery shelling targets areas east of Jabalia camp in the northern Gaza Strip.",
+    "by": "n8n"
+  },
+  "2027-01-01-aq2ohv-1vgy46f-257": {
+    "sourceHash": "4c707dec7c373803d81d095c26ea4399222525da1b01c4af3aa23b3fcdd9d832",
+    "english": "Cuba affirms that the drones targeted by US strikes were designed for purely defensive purposes\nReports stated that Cuban officials confirmed the destruction of at least one building housing a drone manufacturing facility as a result of US raids carried out by warplanes on a military industrial complex in Cuba.",
+    "by": "n8n"
+  },
+  "2027-01-01-1n3ojxb-zhvgg5-227": {
+    "sourceHash": "9fbf97632c20e0e1112863a586c2bc8fb0d8259d026c41b269c49594e5578bb6",
+    "english": "A 7-year-old Palestinian child martyred as a result of gunfire in the city of Khan Younis in the southern Gaza Strip.\n\nThis came during the farewell of the child in scenes that documented moments of his emotional farewell in the city.",
+    "by": "n8n"
+  },
   "2027-01-01-1d32p7b-uoc5z9-77": {
     "sourceHash": "c10c4e6dc363dbc40b7d206aa9183b8e8dea610a09382bd6341d169869ef88ee",
     "english": "Iranian president: Countries refused to sell us gas\n\nIranian president: Countries refused to sell us gas",
@@ -337,6 +352,16 @@
   "w14118": {
     "sourceHash": "9a49410c1ba17107c2d93ed6f025d74b306854e48a034bb34b11199500347251",
     "english": "The US Congress receives a letter from the heads of 4 intelligence agencies regarding Cuba's military capabilities\n\nReports indicated that the heads of four US intelligence agencies sent a letter to Congress stating that Cuba is working on developing its military capabilities in the field of drones.",
+    "by": "n8n"
+  },
+  "w14119": {
+    "sourceHash": "09a1fd4d0b144e7e857601cf2c00aa6009c059cc8631a03c5e38e7ff4b97a9a9",
+    "english": "Settlers attack a number of residents in the Old City of Jerusalem\nReports indicated that settlers attacked a number of residents and harassed them inside the Old City of the occupied city of Jerusalem.",
+    "by": "n8n"
+  },
+  "w14139": {
+    "sourceHash": "440cad3cb74f4289305fd990cffc83ce042c7f3af5ed5b191b237b8bf63cee6f",
+    "english": "Three ISIS leaders recovered in Iraq in an intelligence operation\nIraq's National Intelligence Service announced the recovery of three dangerous ISIS leaders in a qualitative intelligence operation carried out under judicial supervision.",
     "by": "n8n"
   },
   "2027-01-01-14a01ii-1xki2w8-77": {
@@ -1012,11 +1037,6 @@
   "w13900": {
     "sourceHash": "900ddcc905e9bc5044018050cc69b4469c3627c3b4201a0f8a6eb0de6bbb8b24",
     "english": "Palestinian displaced people in the city of Khan Younis, south of the Gaza Strip, are living in harsh humanitarian conditions among graves and piles of garbage.",
-    "by": "n8n"
-  },
-  "w13901": {
-    "sourceHash": "569f3597cfbc5ba4f64a743e3bb17b9286e34f2d35e43b72b3231f468c1c77b5",
-    "english": "Displaced people in the Gaza Strip resort to cemeteries, dumpsites, beaches, and dilapidated buildings\n\nThis comes as tents flood due to weather depressions, and health and environmental conditions severely deteriorate in the Strip.",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
