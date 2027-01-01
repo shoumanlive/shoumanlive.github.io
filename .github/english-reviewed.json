@@ -299,6 +299,21 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
+  "2027-01-01-zge3g7-byxf6b-240": {
+    "sourceHash": "b449fe8634f352effff031f005b55157d6f32edceed310fb9840d3d264e1ea35",
+    "english": "Video footage shows an Iranian drone colliding with a US early warning aircraft in Saudi Arabia\n\nVideo footage showed an Iranian Shahed-136 drone colliding with a US E-3 Sentry aircraft at Prince Sultan Air Base in the Kingdom of Saudi Arabia, during March of last year.",
+    "by": "n8n"
+  },
+  "w14060": {
+    "sourceHash": "8ddc8fd6ba7f61aecd0c4f385ea7fba7f3b6f14a7d00b55336b73d91a6e3d9a0",
+    "english": "Houthi forces announce an escalation of military operations against the Houthi group in several governorates\n\nHouthi forces announced the execution of 2,101 targeting operations over the past few hours as part of Operation \"Dawn of Yemen\", resulting in the martyrdom and injury of 593 members of the Houthi group and the destruction of 72 combat vehicles and equipment. The official spokesperson for the armed forces, Brigadier General Majed Al-Nuzeili, explained that the operations included airstrikes, artillery and missile strikes targeting the group's positions and gatherings, particularly in Taiz governorate, which witnessed an intensification of airstrikes and counter-attacks, amid reports of government forces and popular resistance advancing on strategic fronts around the city of Al-Rahada.",
+    "by": "n8n"
+  },
+  "w14058": {
+    "sourceHash": "2576afe1cb18c7fb15063ad7dab7679555f21d86d8b92c4dcb0521518d3a3fa8",
+    "english": "Large crowds demonstrate in Amsterdam, Netherlands, in solidarity with Palestinians and demanding a ceasefire in Gaza\n\nLarge crowds took to the streets of the Dutch capital, Amsterdam, on New Year's Eve, waving Palestinian flags amid fireworks, demanding a ceasefire in the Gaza Strip and expressing solidarity with the Palestinian people and their aspirations for freedom and peace.",
+    "by": "n8n"
+  },
   "2027-01-01-1a9xq31-1joigq9-92": {
     "sourceHash": "1e6372a9daa1859464c473210ecc2e7161d6e7250c4c15350671ec87f922b2b4",
     "english": "Russian Defense Ministry: The Ukrainian armed forces committed 4,007 ceasefire violations until January 1.",
@@ -347,6 +362,16 @@
   "w14040": {
     "sourceHash": "5c4124519117c8d0f4f488cd9c380d1a76df541ef088feb9b5c89ce3ad272c0b",
     "english": "Iran issues a direct warning to the US president regarding any military action against it\n\nAn Iranian official told Tasnim news agency that Tehran has issued a direct warning to US President Donald Trump, following a call made to him by the Emir of Qatar, affirming that it will take strong preemptive action against all US assets in the region and abroad if it detects preparations for military action against it.",
+    "by": "n8n"
+  },
+  "w14041": {
+    "sourceHash": "f1f5ae57462489cd3a6fc5e45f7c64fc78c0d717d78011c4dd8d40ea39bf2bfb",
+    "english": "An opinion poll in Israel shows a split in support for Gadi Eisenkot's government and fears of internal violence\n\nA poll conducted by the Maariv newspaper showed that 42% of respondents support the government of Israeli Prime Minister Gadi Eisenkot, compared to 41% who oppose it, while 48% expressed confidence in Eisenkot and US Secretary of War Avigdor Lieberman. The poll also indicated that 70% of Israelis fear the outbreak of widespread violence between the coalition and the opposition.",
+    "by": "n8n"
+  },
+  "w14042": {
+    "sourceHash": "fb6346e259e23e832bf639ccd2fb7ec9faa62f889ec9b30a24cce120daf45824",
+    "english": "The Iranian Islamic Revolutionary Guard Corps announces the implementation of security plans in Tehran in anticipation of potential unrest\n\nThe commander of the Mohammad Rasoulullah Corps of the Revolutionary Guard in Tehran, Brigadier General Hassan Hassanzadeh, announced the start of implementation of two defense and security plans in the squares and main roads of the capital starting tomorrow. He explained that the Basij mobilization forces and the Revolutionary Guard will step up their round-the-clock security patrols, pointing to expectations that citizens' nighttime gatherings will continue.",
     "by": "n8n"
   },
   "w14055": {
@@ -997,31 +1022,6 @@
   "2027-01-01-1m7tl6a-ngpblg-180": {
     "sourceHash": "eaa88eaeade46c45a29b18ae55a1f08967b71a948cd1cae21b1406b8fdc853ba",
     "english": "Three Palestinians were martyred in a strike on a vehicle belonging to the Coastal Municipalities Water Utility in Gaza\n\nBassem Fathi Darwish, Al-Farooq Talal Zaqout, and Mohammed Bakr Ismail Shahin (24 years old) were martyred as a result of their vehicle being targeted in the Al-Suwaireha area west of the town of Al-Zawaida in the central Gaza Strip.",
-    "by": "n8n"
-  },
-  "w13829": {
-    "sourceHash": "cd070f480f6809268164c8b6ff1bf59d42d65cbc60c941e8768b3fadd26edec1",
-    "english": "Flights were suspended at Bandar Abbas airport after a sound was heard.",
-    "by": "n8n"
-  },
-  "w13823": {
-    "sourceHash": "1e18029d09d6d99c29bba904bb068eb4131834655d1c6facd2a454c33986df44",
-    "english": "Thousands of demonstrators take part in a solidarity march for Palestine on the Galata Bridge in the Turkish city of Istanbul\n\nThe march, held under the slogan \"Even if everyone remains silent, we will not remain silent,\" witnessed the release of balloons in the colors of the Palestinian flag on the first day of the year 2027.",
-    "by": "n8n"
-  },
-  "w13812": {
-    "sourceHash": "2358c016242ff47021760a8ad79463c4fa84d84df4521d18f28e0ea00c1a3e26",
-    "english": "An analysis reveals a shrinking of the space available for life in the Gaza Strip during 2026 as a result of Israel's military expansion\n\nAn analysis conducted by Al Jazeera's open-source unit showed that the military expansion of the Israeli army led to a reduction of the spaces available for life in various areas of the Gaza Strip, starting from Beit Lahiya in the north all the way to Rafah in the south, during the year 2026.",
-    "by": "n8n"
-  },
-  "w13810": {
-    "sourceHash": "4d8f651938dcbd574ae4ca0edd249cf43e4ba2416b48f289c425fd5ca7119d6f",
-    "english": "An Arab bus driver was assaulted by demonstrators in Israel\n\nReports indicated that an Arab bus driver was assaulted by demonstrators who hurled insults and pelted him with stones, in a new incident targeting Arab bus drivers inside Israel.",
-    "by": "n8n"
-  },
-  "2027-01-01-1ayo1gt-19g1xzb-116": {
-    "sourceHash": "dc5fb3733a74ea3e557aea326767d855dc276c0ec9a8f97a2a0210b698bb61d8",
-    "english": "Palestinian youth Walid al-Khalili martyred in Israeli army bombardment in the Tuffah neighborhood of Gaza City\n\nBefore his martyrdom, al-Khalili published a post expressing that he was facing \"the ends of the week, month, and year\".",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
