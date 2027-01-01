@@ -299,6 +299,46 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
+  "w14471": {
+    "sourceHash": "4eba13969e2ca80be47b3fdde940d296ad1c17851c9b3330a2d5aa4a013d2450",
+    "english": "Fighter jets conduct aerial refueling over Iraq",
+    "by": "n8n"
+  },
+  "2027-01-01-cbx6kk-1cqurje-155": {
+    "sourceHash": "0df5ba8f371c7679c1cf1f0d2de3d24bec02529d5580aea8880e5ba91a1bbdd6",
+    "english": "Israeli airstrike hits the outskirts of Kfar Tebnit in southern Lebanon",
+    "by": "n8n"
+  },
+  "2027-01-01-1oqfh95-futcvv-39": {
+    "sourceHash": "bf9b6898902888d7656341d0d63cd94064a5b0615409b47ca1fecc4447af18d8",
+    "english": "Warplane flies over occupied Palestinian territories",
+    "by": "n8n"
+  },
+  "w14463": {
+    "sourceHash": "3eebe4dbef430f133641c0926a634fc946e1212021d6f808c519eb113c0f9224",
+    "english": "Ukraine declares alert in Kyiv and northern and central regions\nThe move came after the New Year ceasefire with Russia expired.",
+    "by": "n8n"
+  },
+  "w14473": {
+    "sourceHash": "a7dde406efe558adcdcce3ae2ddf779c38c0e84f057a7ea45e7ae64f7c995d99",
+    "english": "Israeli helicopter flies over southern Syria",
+    "by": "n8n"
+  },
+  "w14472": {
+    "sourceHash": "78e228358c59a367473fe47d0d05ca400e29210251cfa089d6ccea2c41b72dd6",
+    "english": "Turkey's foreign ministry condemns Israeli attacks on Gaza\nThe ministry condemned the Israeli attacks that killed civilians, including women and children, saying that leaving Palestinians under daily threat of death is unacceptable.",
+    "by": "n8n"
+  },
+  "w14470": {
+    "sourceHash": "0b5bcd17161ca53aa748e76054eda98b694b19efaa30eb7a1a36c969436e3f8f",
+    "english": "US military cargo plane lands in Abu Dhabi, UAE",
+    "by": "n8n"
+  },
+  "w14467": {
+    "sourceHash": "dd8536764f30ef5fa8799bb67947d152338bd4a5c0e0251b9df49fb900862b9b",
+    "english": "Lugov, Russia, holds funeral for 23 killed in Ukrainian attack\nHundreds of residents gathered in an Orthodox cathedral to mourn the victims of a Ukrainian strike that hit the city hours before the ceasefire for the holidays began.",
+    "by": "n8n"
+  },
   "w14457": {
     "sourceHash": "1069b17d28cff6f14ab0b820e1a23702b993be4fbde04e1b77bb03a5c7199d5a",
     "english": "Warplane flies over cities in Iraq's Kurdistan region",
@@ -922,46 +962,6 @@
   "x-2139021393836839365": {
     "sourceHash": "13a25511efe00322f942253b111bad250c8068a80fc0c1c0215b47edab2785e7",
     "english": "Houthi militia bombs Aqba bin Nafeh mosque in Taiz during Friday prayers\n\nNo sanctity for a mosque or for Friday...\nThe Houthis bombed the Aqba bin Nafeh mosque in the city of Taiz while worshippers were performing Friday prayers, causing dozens of casualties.",
-    "by": "n8n"
-  },
-  "x-2138991928733581556": {
-    "sourceHash": "3ef8395d6a8b8fd1077788e6849198962164cccf60a96b4d54d0147239b831fc",
-    "english": "Right-wing Israeli media claims drive latest escalation and massacres\n\nDo you want to know the reason for today's escalation?\nRight-wing Hebrew media spoke about a decrease in bombing in recent days, and that the Israeli government is making secret agreements and submitting to Arabs. So the government wanted to justify its position directly, and has committed massacres since last night.\nIn the video, the Israeli army attacked the vehicle of the mayor of Deir al-Balah, and Hebrew media spoke about his assassination. But he was not in it at all. The one who was martyred inside it was his eldest son, and the father appeared at his funeral.\nA man who has headed the municipality for years, working before the eyes of everyone, and after three years suddenly becomes a \"Hamas commander\" and it is decided to assassinate him! At the same time, another municipal vehicle is bombed, killing two young men.\nIsrael attacks the system to create chaos, and whenever it wants to execute a plan, it raises the Hamas card, without examination or accountability.\n18 martyrs since morning, including 7 from one family.",
-    "by": "n8n"
-  },
-  "x-2139017635643928832": {
-    "sourceHash": "803fb6535204ed3b2b1cfab1c9cc09adb8f4e23dc341e81e74ecf5bc1c7eefe4",
-    "english": "Hong Kong last night\n\nHong Kong last night",
-    "by": "n8n"
-  },
-  "2027-01-01-19lhcu3-reb691-328": {
-    "sourceHash": "d1b2f8a0847d5ade58340ff0ddbac59422b3f371e4deffe42f82943d443d2772",
-    "english": "The US Federal Aviation Administration extends the ban on flights over eastern Cuba until Sunday\n\nThe administration extended a ban imposed on US airlines and pilots flying over the far eastern part of Cuba, including Guantanamo and Santiago, until Sunday at 2:00 PM Eastern Time, according to a notice issued by the agency noting that the decision was based on ongoing military activity. The measure was scheduled to end today, while the rest of Cuban airspace was reopened to US carriers on December 29.",
-    "by": "n8n"
-  },
-  "w14161": {
-    "sourceHash": "116865774f794e86594a4bb5c48baf19cd2ae16f533a13f56a26dd69782c554d",
-    "english": "Israeli Prime Minister Gadi Eisenkot receives Democratic warnings over the repercussions of any war against Iran\n\nAsharq Al-Awsat newspaper reported that members of the US Democratic Party warned Israeli Prime Minister Gadi Eisenkot, during talks with Senate Democratic Leader Chuck Schumer and Hakeem Jeffries, that Israel's participation in a potential war against Iran would harm relations with the United States and could lead to congressional decisions against financial and military support. Sources in Tel Aviv reported that Eisenkot hinted during his meeting with US President Donald Trump in Mar-a-Lago at the need to first agree on strategic objectives that prevent the confrontation from turning into an open war, at a time when the Israeli army is confirming a state of alert and readiness amid inconclusive estimates regarding the renewal of a wide military confrontation.",
-    "by": "n8n"
-  },
-  "w14171": {
-    "sourceHash": "0e8a8f25202ca760c40ef30e1cd282d2cd52d74ee62ca8495761625b61f56ac9",
-    "english": "Binance suspends cryptocurrency transfer wallet services following a security incident\n\nBinance reported the suspension of cryptocurrency transfer services via its wallet following a security incident under investigation.",
-    "by": "n8n"
-  },
-  "2027-01-01-177x2j2-68kiuc-68": {
-    "sourceHash": "8ab0cf8a5c3ee6c83589c4f54bef70f615b0c99cd5f8989d0f3612442f333605",
-    "english": "A helicopter disappeared in rugged areas in Iran's Yazd province",
-    "by": "n8n"
-  },
-  "2027-01-01-1n2pn1g-r7vuqk-254": {
-    "sourceHash": "30ca8f90c6e3b24fc487c2a66449b4a0b18bb1e519df496d00c1865a5a75af83",
-    "english": "A Palestinian was martyred in a strike targeting a motorcycle in Deir al-Balah in the central Gaza Strip.\n\nPalestinian Abdullah Abu Labda was martyred and another person was seriously injured when a motorcycle was targeted with two missiles in the Al-Mashaala area of Deir al-Balah in the central Gaza Strip, bringing the death toll from Israeli army fire in the Strip since this morning to 20 martyrs.",
-    "by": "n8n"
-  },
-  "w14167": {
-    "sourceHash": "bf1d5519b207cbc3a7bc6b60ec6d037dc6cd79879659b2ae1959c3bf31f47513",
-    "english": "Explosion heard north of the city of Shinas in Oman amid expectations that a new tanker has been targeted\n\nLocal reports stated that the sound of an explosion was heard about an hour ago in the northern areas of the Omani wilayat of Shinas, amid expectations that it resulted from a new maritime tanker being hit in the area.",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
