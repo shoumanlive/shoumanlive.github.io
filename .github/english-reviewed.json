@@ -299,6 +299,36 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
+  "2027-01-01-5w6fdr-1qpg7et-55": {
+    "sourceHash": "63912f81b76f7b91d6454f279180481a7e47d415d2a0d3554e9f6118f82a75e0",
+    "english": "Damage observed on ship in the Strait of Hormuz after it was targeted",
+    "by": "n8n"
+  },
+  "2027-01-01-1kxoewc-u4xle0-159": {
+    "sourceHash": "edc2af404fe45653b633c096a81b096b64690ad78788454d5f092eaf3e17a029",
+    "english": "Before speaking with Gadi Eisenkot, Trump held a call with Qatar's Emir Sheikh Tamim bin Hamad Al Thani\nQatar and Washington were urged to continue dialogue and avoid military escalation with Iran, the emir's office said.",
+    "by": "n8n"
+  },
+  "w14226": {
+    "sourceHash": "b0e5f7ec454ce0c33528f9e60e079f0bf04a05a098957a4b4c27833a1a479a69",
+    "english": "Axios\n\nTrump and Gadi Eisenkot held talks on Iran on Thursday.",
+    "by": "n8n"
+  },
+  "2027-01-01-1tmyrkt-11ua63h-192": {
+    "sourceHash": "eb8763fb7c88292f59c860b49efc27efc5b2fd7f5fae492364f7c1578bb9c388",
+    "english": "Two Palestinian children injured in settler attack in the West Bank\nThe Palestinian Red Crescent reported that two young boys were injured after being sprayed with pepper spray by settlers in the West Bank.",
+    "by": "n8n"
+  },
+  "w14207": {
+    "sourceHash": "c2d8faae88b047dab0c66baf7b9e438dc5fec7a133c2dd6e8b78d4db42d3a37d",
+    "english": "Hundreds of thousands join rally in Istanbul supporting Gaza\nFootball star Mesut Ozil took part in the march held on the Galata Bridge in Istanbul, with estimates of about 670,000 participants. Protesters expressed solidarity with the Palestinian people and called for an end to the Israeli army's military operations in Gaza.",
+    "by": "n8n"
+  },
+  "w14206": {
+    "sourceHash": "77d3509bf852c65ec3f4cb850992a5a4fff47beed473f0252b7b6c9217a88038",
+    "english": "Palestinian death toll in Gaza exceeds 75,000 since the attack began\nManir al-Barsh, director general of Gaza's Ministry of Health, said the casualty figure has passed that number amid ongoing operations.",
+    "by": "n8n"
+  },
   "2027-01-01-xhs1ox-3qzi65-81": {
     "sourceHash": "cc4d715272811a006ef3799ce5798d80f7f494e25779f8a22ac7670e7b54cbcc",
     "english": "US President Donald Trump discusses the Iranian file with Israeli Prime Minister Gadi Eisenkot\n\nAxios reported that US President Donald Trump held a phone call with Israeli Prime Minister Gadi Eisenkot on Thursday, during which the two sides discussed the Iranian file.",
@@ -352,6 +382,16 @@
   "w14191": {
     "sourceHash": "247df35c92345363728425a1ddc814afcbd494497d1c589ad773dddfcbf4da42",
     "english": "Syrian interior ministry says terrorist plot to target New Year celebrations in Tartus foiled\n\nSyria",
+    "by": "n8n"
+  },
+  "w14192": {
+    "sourceHash": "d5727635678cb95857cd0e1426c455656cd77142d48a3bf552b1e33d15a1c3ca",
+    "english": "24 Lebanese soldiers injured after weapons used during Hezbollah supporters' protests\n\nLebanon",
+    "by": "n8n"
+  },
+  "w14194": {
+    "sourceHash": "05a9af9764f350b5b89a8d42b7fa5fd69536a4b8bcbf9f5459ac2900109d8304",
+    "english": "U.S. intelligence: Cuba and Nicaragua rely on China for drone systems",
     "by": "n8n"
   },
   "2027-01-01-1cfh8m3-5l60ex-88": {
@@ -927,61 +967,6 @@
   "w13970": {
     "sourceHash": "37771949e0b9d47e2b17ea63f41f83e29d6030f3ef5a0ff7f8852481706e4a49",
     "english": "A US military CMV-22B Osprey aircraft squawks a general emergency code over the Sultanate of Oman\n\nFlight tracking data showed that the US Navy aircraft squawked the \"7700\" emergency code while flying over Omani airspace, with no additional information available regarding the reasons.",
-    "by": "n8n"
-  },
-  "w13975": {
-    "sourceHash": "8ce469eb335ce34f039299d0e650377336025829f360d33da71d9b5eaf25986c",
-    "english": "A Palestinian pushes a child away from Israeli soldiers in the West Bank to save him from arrest\n\nA circulating video sparked widespread engagement showing a Palestinian pushing a child away from Israeli army soldiers in an attempt to prevent his arrest.",
-    "by": "n8n"
-  },
-  "w13976": {
-    "sourceHash": "67a9d9dbdc4a74bf2618ebe442e6838617a874e2f82affb8b643e889274770a1",
-    "english": "Tens of thousands perform the first Friday prayer of 2027 at the blessed Al-Aqsa Mosque in Jerusalem\n\nTens of thousands of worshippers performed the Friday prayer in the courtyards of the blessed Al-Aqsa Mosque, amid strict security measures and restrictions imposed by Israeli forces in the vicinity of the mosque and the Old City.",
-    "by": "n8n"
-  },
-  "w13962": {
-    "sourceHash": "e904e5ed3e52b063b88defb0f05a85b220da166453511031129a845a3bc291a0",
-    "english": "Gaza health ministry tells Al-Mamlaka: Death toll since dawn rises to 17 from Israeli bombing across several areas in the Strip",
-    "by": "n8n"
-  },
-  "w13964": {
-    "sourceHash": "98c06c808ce0e0e609f08f51226998302aa6f423153f53589e838da1e77e13a8",
-    "english": "Yemeni forces approach Al-Rahedah on the outskirts of Taiz",
-    "by": "n8n"
-  },
-  "w13965": {
-    "sourceHash": "e7e47b2d4f437b71ec2d42aec4d512b567b4c4db1065c566e3ea85732ca0c433",
-    "english": "Gaza health ministry tells Al-Mamlaka: Hospitals in the Strip are threatened with halting operations due to fuel shortages and we will face a health catastrophe",
-    "by": "n8n"
-  },
-  "w13966": {
-    "sourceHash": "58f6fe070d48cdc392be10d93e084e05d79144b72267434f41ecdc11ed5c4575",
-    "english": "Foreign minister and his Syrian counterpart discuss over the phone efforts to end escalation in the region\n\nJordan Syria",
-    "by": "n8n"
-  },
-  "w13956": {
-    "sourceHash": "bf07b3306654ba15f77df67d52095f9373013121b77f75a8b4dbc81e51fcce6d",
-    "english": "Yemeni government forces advance towards the strategic Al-Ajouz mountain southeast of Taiz\n\nMilitary sources reported that Yemeni government forces are continuing their field advance towards the strategic Al-Ajouz mountain located in the southeastern countryside of Taiz governorate.",
-    "by": "n8n"
-  },
-  "2027-01-01-173z5i8-1ugudrs-156": {
-    "sourceHash": "e786210b69b15bb88091f72ecec266274955a24459ea18818f5b0562150a7af3",
-    "english": "Israeli army launches a missile to intercept a suspicious target in southern Lebanon",
-    "by": "n8n"
-  },
-  "2027-01-01-1a234xi-2w7y48-249": {
-    "sourceHash": "98e5c5ed7a7d2b4c4984b7b8fb68f714515c5a0751205ab2136ee0c7fb0afbb7",
-    "english": "17 Palestinians martyred in Israeli airstrikes on the Gaza Strip at the start of the new year\n\nIsraeli attacks continued across various areas of the Gaza Strip, resulting in the martyrdom of at least 17 Palestinians, including two children, as the year 2027 began.",
-    "by": "n8n"
-  },
-  "2027-01-01-17s66v2-17bw4f2-99": {
-    "sourceHash": "41cde0786b68e73223097ab45417160bc1d2d82cfe1425382a3d2e9c21ac0b2c",
-    "english": "Houthi group announces targeting of pro-Yemeni government troop build-ups in Taiz and Lahij\n\nThe Houthi group announced the execution of attacks using \"Shawaz\" suicide drones targeting positions and gatherings belonging to forces loyal to the Yemeni government in the governorates of Taiz and Lahij, on January 1, 2027.",
-    "by": "n8n"
-  },
-  "w13972": {
-    "sourceHash": "e20365fedbb91c29aa93582d2762af4e85256b5ff011bf61a37f48238136d949",
-    "english": "Explosion heard in Iraq's Kirkuk governorate amid reports of an airstrike\n\nReports indicated that an explosion was heard in Iraq's Kirkuk governorate, with circulating news that Iraqi warplanes carried out an airstrike targeting ISIS positions in the area.",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
