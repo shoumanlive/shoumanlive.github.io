@@ -299,6 +299,36 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
+  "2027-01-01-1nxajrb-nsto5h-1191": {
+    "sourceHash": "062bd9e06f1b36a22caf8667a09c33ef8bf014382d1b63e2435e8d5b3a8da750",
+    "english": "Around 670,000 people gather in a mass march in the Turkish city of Istanbul in support of the Gaza Strip\n\nThe march, held under the slogan \"Even if everyone is silent, we will not be silent,\" set off from the Galata Bridge after participants performed the dawn prayer in five historic mosques in the city, including Hagia Sophia and Suleymaniye. A number of Turkish ministers participated in the event, with demonstrators waving Palestinian and Turkish flags and carrying a large picture of the Palestinian character \"Handala\".",
+    "by": "n8n"
+  },
+  "2027-01-01-jsua2t-ld489x-189": {
+    "sourceHash": "6cca891ef685773104a635efeabd49ed723fbcc9437c17a11f41714b612a9668",
+    "english": "Two Palestinians martyred in a strike launched by the Israeli army on a house east of Deir al-Balah in the central Gaza Strip\n\nAl-Aqsa Martyrs Hospital reported that the two Palestinians were martyred as a result of the strike targeting the house.",
+    "by": "n8n"
+  },
+  "2027-01-01-1fup2u8-1iy0xzo-64": {
+    "sourceHash": "968cf1d3fa5c0019292c1fe4a930ba326b202cc86d005b40a9a2573c6731fa27",
+    "english": "Kuwaiti authorities sound sirens across the country to verify their readiness\n\nKuwaiti authorities announced a test of the siren systems in various regions of the country, as part of a periodic plan to verify their efficiency and operational readiness in anticipation of any emergencies.",
+    "by": "n8n"
+  },
+  "2027-01-01-1d9n1i0-1umotqy-270": {
+    "sourceHash": "b4c6c265afbbd9d9ccd66a3ef023f809e7a02ca6ed8013d6b202637da00f5be6",
+    "english": "Fifteen Palestinians are martyred in strikes launched by the Israeli army on the Gaza Strip at the beginning of the new year\n\nThe Palestinian news agency reported that 15 Palestinians, including 8 from one family, were martyred as a result of an airstrike targeting a house belonging to the Al-Khalili family in the Tuffah neighborhood of Gaza City.",
+    "by": "n8n"
+  },
+  "w13926": {
+    "sourceHash": "c8422181478d075ffae47a2c46c03100a8502f7dfba66e826443d90c8b67711d",
+    "english": "China vows countermeasures in response to US law banning vehicles linked to it\n\nThe Chinese Ministry of Commerce vowed to take measures to protect its sovereignty, security and development interests after US President Donald Trump signed a law banning the import, manufacture and sale of vehicles linked to China in the United States until 2042. The ministry described the law as a unilateral and protectionist measure that violates World Trade Organization principles, affirming that it will announce the details of its response in due course. The new law grants the US Department of Commerce the authority to extend the ban indefinitely amid US concerns over the use of technologies linked to China in collecting driver data.",
+    "by": "n8n"
+  },
+  "w13927": {
+    "sourceHash": "e1f1b80ab47552e8c6fd51c1515a61b61314e9aaab6c0dd63fcdad0fc8727706",
+    "english": "Iraqi ambassador to Libya announces recovery of state property and return of 421 migrants during 2026\n\nThe Iraqi ambassador to Libya announced that the diplomatic mission succeeded in recovering property belonging to the Iraqi state, in addition to securing the return of 421 Iraqi migrants from Libyan territory to their country during the current year.",
+    "by": "n8n"
+  },
   "2027-01-01-1rtwy7r-121gaep-45": {
     "sourceHash": "b9ab4822fee6e87174f7676938310114ef7aae5511b1bbd5588479b700e64a3a",
     "english": "Continuous artillery shelling targets the town of Haddatha in southern Lebanon",
@@ -332,11 +362,6 @@
   "2027-01-01-i7q1l7-1el68ud-191": {
     "sourceHash": "78ceabb2fc3fedb52e5d705fedaac8439c719d4bdf2c9a0285c07e1a70543837",
     "english": "Gaza solidarity activists hold a protest in Stockholm instead of New Year celebrations\n\nA number of solidarity activists with the Gaza Strip organized a protest in the Swedish capital, Stockholm, replacing participation in New Year celebrations by taking part in a march to denounce the aggression against the Strip.",
-    "by": "n8n"
-  },
-  "2027-01-01-i676vn-h19lc5-259": {
-    "sourceHash": "321e9d174d635d1d9c3d883538943cc9090c6638f721d3f7581843bfe6d996c4",
-    "english": "The European Union ban on imports of Russian liquefied gas enters into force\n\nThis step comes at a time when Albania is witnessing calls to organize protests, while the city of Istanbul in Turkey witnessed a mass march in solidarity with the Gaza Strip.",
     "by": "n8n"
   },
   "w13913": {
@@ -724,11 +749,6 @@
     "english": "A Chinese court declares the bankruptcy of Hengda Real Estate, a subsidiary of the Evergrande Group\n\nA Chinese court announced the bankruptcy of the Evergrande Group's main real estate development arm in mainland China after concluding that the company was unable to pay its debts.",
     "by": "n8n"
   },
-  "w13763": {
-    "sourceHash": "92b8a67a0a4665540962ee077106d17f89f618393c98e345ca86107fd3793003",
-    "english": "Around 670,000 people gather in Istanbul, Turkey, in solidarity with Palestinians in the Gaza Strip\n\nOn the first day of 2027, Istanbul's Galata Bridge witnessed a gathering of about 670,000 people in a solidarity event with Palestinians to demand an end to the war waged by the Israeli army on the Gaza Strip.",
-    "by": "n8n"
-  },
   "w13765": {
     "sourceHash": "522568c125dd8b4acbda42dcaf0d8e7d06e6ddcac38142abc8f0aff1b87589e9",
     "english": "Turkish Minister of Culture and Tourism announces that landmarks in Istanbul are decorated with the Palestinian keffiyeh in solidarity with Palestinians\n\nTurkish Minister of Culture and Tourism Mehmet Nuri Ersoy affirmed that this step comes as an expression of solidarity with the Palestinians, stressing his country's continued defense of the Palestinian cause in all international forums.",
@@ -747,11 +767,6 @@
   "w13755": {
     "sourceHash": "c21694994a2451dbb9bdec463b6f13cbe44436e2d353925f634d1e257a31fec5",
     "english": "Iran opens secret investigation into former Supreme Leader advisor Ali Shamkhani over suspicion of cooperating with foreign intelligence\n\n The New York Times reported that Iranian authorities are investigating the contacts of Ali Shamkhani and his inner circle over suspicions of potential work for a foreign intelligence agency, American or Israeli. Suspicions focus on Shamkhani's insistence on holding an in-person meeting at the Supreme Leader's compound at 9:00 AM on the day of the attack, despite warnings against targeting the site, a meeting that ended with the death of Supreme Leader Ali Khamenei and a number of senior military commanders in a US-Israeli strike. Authorities also arrested elements of the unit tasked with protecting the Supreme Leader and subjected its commander to investigation, while it remains uncertain whether Shamkhani was exploited without knowledge of the strike or whether he was part of a security breach, with the emphasis that there is no evidence proving his espionage for any intelligence agency so far.",
-    "by": "n8n"
-  },
-  "w13759": {
-    "sourceHash": "73578747daad0b79612e75682fb6b0256e18cc5b7672573fe5923992ee367796",
-    "english": "More than half a million people participate in a massive march in the Turkish city of Istanbul rejecting international silence and demanding an end to the genocide in the Gaza Strip",
     "by": "n8n"
   },
   "w13760": {
@@ -1012,31 +1027,6 @@
   "2027-01-01-1q6crqe-egr8cq-108": {
     "sourceHash": "0c7de8145f9b787b99316b5f2ba845dcedbaea8bfe32c41dd99913b9e705270f",
     "english": "Five Palestinians, including a child, martyred in strike on home in eastern Gaza's Al‑Tuffah neighborhood\n\nA source in the ambulance and emergency services reported the retrieval of the bodies of five martyrs, including a child, after a strike carried out by the Israeli army targeted a house in the Al‑Tuffah neighborhood east of Gaza City early this morning.",
-    "by": "n8n"
-  },
-  "w13667": {
-    "sourceHash": "f77ddbe87be5c7c31a34e9bf1f204972259d18c8b9425332e786fdb19cfc2d3c",
-    "english": "Donald Trump rejects ruling out sending ground troops to Cuba\n\nPresident Donald Trump rejected, on Thursday evening, the idea of ruling out sending ground troops to Cuba, as part of his efforts to increase pressure on the country's political leaders.",
-    "by": "n8n"
-  },
-  "w13665": {
-    "sourceHash": "f0eac209b0faca4ccdc59bda22ad94cabb4500df01a781a63bf837038db5c820",
-    "english": "Taiwan leader says ties with United States remain strong despite Washington concerns\n\nPresident Lai Ching‑te said relations with the United States remain \"strong,\" noting that the law signed by President Donald Trump that eases arms sales to Taiwan demonstrates the strength of those links. Lai expressed hope for swift approval of Taiwan's weapons purchases, referring to a $14 billion deal that was frozen in May, and described Trump's remarks on the semiconductor industry as \"inaccurate in substance\".",
-    "by": "n8n"
-  },
-  "w13664": {
-    "sourceHash": "1999c294e8194939fc002d9d43d74d9568930713b4fbf194f33ef9f467c72d54",
-    "english": "Cuban president sees dialogue as way to resolve differences with Washington\n\nThe Cuban president said the existing differences with Washington could be settled through dialogue.",
-    "by": "n8n"
-  },
-  "w13663": {
-    "sourceHash": "2bf28f8df1f6fe9210d7b06955ab39e76426b402a1d3d523847c2f9a535ba7fd",
-    "english": "Oil jumps 7% as Trump studies resuming strikes against Iran",
-    "by": "n8n"
-  },
-  "w13661": {
-    "sourceHash": "ecdbf252dbd36a499be6b77fb860a0084ed6996ce1cd3c4017a6de3457e6fd19",
-    "english": "Trump rings in the new year his way in Iran!! • Bright\n\nTrump rings in the new year his way in Iran!! • Bright",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
