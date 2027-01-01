@@ -299,6 +299,21 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
+  "2027-01-01-144ntep-1l8z2lh-254": {
+    "sourceHash": "f72cc7164184b4548ed7682e918e663f1bf8a644c1426457c155d1fbfccb148e",
+    "english": "13 Palestinians, including two children and two women, martyred as a result of Israeli forces' bombardment on the Gaza Strip at dawn today\n\nThe bombardment operations continued on the strip on the first day of the year 2027, as Palestinian families bid farewell to the bodies of their children who were martyred as a result of the strikes carried out by the Israeli army at dawn on Friday.",
+    "by": "n8n"
+  },
+  "2027-01-01-70tusk-euqyhs-157": {
+    "sourceHash": "4b6f2147e7bd755089c0344f074497e38965b8dde7d17dd44b415490c2043c3b",
+    "english": "Three Palestinians martyred in an Israeli army strike on Nuseirat camp in the central Gaza Strip\n\nThe death toll of Palestinians from ongoing Israeli army bombardment across the Gaza Strip has risen to 13 martyrs since dawn on Friday.",
+    "by": "n8n"
+  },
+  "2027-01-01-18h45dj-1vmlait-267": {
+    "sourceHash": "14c6504d8fa51b1814042a3abaebe9e5c477c2bc26466924b974edba08233d13",
+    "english": "Three Palestinians martyred in an Israeli strike targeting a civilian car in Nuseirat camp in the central Gaza Strip\n\nThe bodies of the three martyrs arrived at Al-Aqsa Martyrs Hospital following the strike launched by the Israeli army on the camp.",
+    "by": "n8n"
+  },
   "2027-01-01-2ibvgj-i4po05-339": {
     "sourceHash": "07590cfaaf7a783c86735fc04d7747407d22f2854e1fa084bb3c88c1a8fa13ab",
     "english": "Palestinian paramedic martyred in Israeli forces attack in the Gaza Strip\n\nThe director of medical relief in the Gaza Strip announced the martyrdom of paramedic Waleed al-Khalili, who worked in the ambulance service for about 20 years, affirming that Israeli forces do not distinguish in their targets between a child, a woman or a paramedic.",
@@ -312,6 +327,11 @@
   "2027-01-01-8c00pp-fsy10l-67": {
     "sourceHash": "0faf01816e37bd240f9fd51ad63450b40fde8d548ecc2dbdad11e8a08acb5841",
     "english": "Three Palestinians martyred in Israeli airstrike on civilian car in Gaza\n\nThe strike hit a vehicle in the Suwarra area of the Nuseirat camp in the strip, killing those inside.",
+    "by": "n8n"
+  },
+  "w13748": {
+    "sourceHash": "e2b81f459110a9332e36a8a6429dc7171fe776820263ba8a22a2e8bd8044ce2a",
+    "english": "The Israeli army announces carrying out thousands of air strikes and military operations in Gaza, Lebanon and Iran during 2026\n\nThe Israeli army announced carrying out more than 14,000 operational sorties and targeting 1,200 targets in Gaza, and about 10,800 strikes on Iran, in addition to targeting more than 11,700 targets in Lebanon during the current year. The Israeli army radio also reported opening an investigation into 3 officers on suspicion of allowing the use of Palestinian civilians in military tasks, while Haaretz newspaper indicated the opening of 16 investigations into similar files without any soldier being brought to trial so far.",
     "by": "n8n"
   },
   "2027-01-01-lm5qh2-16kfcwc-135": {
@@ -1027,11 +1047,6 @@
   "x-2138741921149575536": {
     "sourceHash": "25804dbfeddb823350309df9d7757e452b2e454cb625e2bb54d38c0b42afc588",
     "english": "Philippines treats New Year celebrations with high seriousness\nThe atmosphere resembles a war zone.",
-    "by": "n8n"
-  },
-  "w13434": {
-    "sourceHash": "2cf1d24842b6a07f9a310b4b1b6400ebfa1ce3ee512f961bf644c29827b987f0",
-    "english": "Ukrainian President Volodymyr Zelensky urges citizens to be proud of the country's achievements during the war\n\nUkrainian President Volodymyr Zelensky sent a New Year message to the nation's citizens, urging them to feel pride in the achievements Ukraine has made during the war.",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
