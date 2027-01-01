@@ -299,6 +299,31 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
+  "w14055": {
+    "sourceHash": "746c321b74238dc6cc57c3ace575d4133173187bdca2e1d63edd8b2d3b081a72",
+    "english": "Iraqi Justice Ministry announces the release of 7,523 inmates during 2026\n\nThe ministry explained that among those released were 2,423 inmates covered by the general amnesty law.",
+    "by": "n8n"
+  },
+  "w14051": {
+    "sourceHash": "e5a90b64d78bdfe36c57005b54aefaa80f1c79084c3bed45b6628139aa0bab71",
+    "english": "Baghdad International Airport expects traffic congestion on the road leading to the airport terminals on Saturday, January 2, 2027, coinciding with the central event to mark the seventh anniversary of the martyrdom of the victory commanders.",
+    "by": "n8n"
+  },
+  "2027-01-01-sz683u-24fok-151": {
+    "sourceHash": "2317a2644c884f585f2587ea3886f4cac762cdfefe99e6a31e08a11ac6312e35",
+    "english": "Palestinian martyred of wounds sustained in Israeli army bombardment in the al-Mawasi area of al-Qarara in Khan Younis\n\nThe death toll from this bombardment has risen to two martyrs.",
+    "by": "n8n"
+  },
+  "w14034": {
+    "sourceHash": "0edc629a8b2ba0608ff3194d00014f6cdc452a7f1d27051039faf7cafd1050da",
+    "english": "Ukraine accuses Russia of violating the New Year truce, resulting in the martyrdom of 6 people and the injury of 15 others\n\nReports stated that the Ukrainian authorities accused Russian forces of violating the declared New Year truce, noting that civilian casualties and injuries occurred as a result.",
+    "by": "n8n"
+  },
+  "w14032": {
+    "sourceHash": "b8e5192bca4c19dfa59ec065488855f9a5cf6ab8e5583c570c12e1c097d2de48",
+    "english": "US Central Command announces rerouting 323 commercial vessels and disrupting 17 others during 2026\n\nThe US Central Command stated that these measures come within the framework of implementing blockade operations against Iran, affirming that the mission continues in the Arabian Sea.",
+    "by": "n8n"
+  },
   "2027-01-01-426mzr-12blnib-248": {
     "sourceHash": "c06bbd65be2a3b5c0c0a9a52f4e45daa8d98497391a6474283823cbdbac16da9",
     "english": "Israeli Prime Minister Gadi Eisenkot affirms that long-term interests will guide government decisions regarding Iran\n\nIsraeli Prime Minister Gadi Eisenkot pointed to the possibility of the renewal of war with Iran, considering that previous decisions regarding the use of force were based on irrelevant considerations.",
@@ -344,6 +369,21 @@
     "english": "The Lebanese army vows to deal firmly with riots and assaults in Beirut\n\nAssisted by Hezbollah supporters, the Lebanese army announced it will deal firmly with riots and assaults committed by Hezbollah supporters in the capital Beirut, confirming the injury of 24 servicemen, including two in critical condition, as a result of the use of combat weapons and the throwing of a hand grenade in the Hamra area. The Lebanese Internal Security Forces also reported the injury of 3 officers and 13 personnel from its ranks during the ongoing protests since the beginning of December 2026, which come in rejection of a government decision to refer the case of seizing explosives to the Judicial Council.",
     "by": "n8n"
   },
+  "w14020": {
+    "sourceHash": "80b8cf165c2c6e27318a2d8838bcb0f0f2bde17c1bf33ddd173eac5afaf39c5d",
+    "english": "Iran denies supplying Cuba with weapons or drones in response to US accusations\n\nIranian Foreign Ministry spokesperson Esmaeil Baghaei stressed that US allegations regarding Cuba receiving offensive weapons and drones from Tehran are completely baseless. This denial came after US President Donald Trump accused Cuba of producing advanced weapons in a shipyard recently targeted by a US strike, pointing to the possible presence of Iranian technology, while Baghaei emphasized the right of countries to enhance their defense capabilities and cooperate with whomever they see fit.",
+    "by": "n8n"
+  },
+  "w14010": {
+    "sourceHash": "fdddac30acedfe4f441c9d235d5f8cf1059d2f05d0361d24b0743b9ea53520ae",
+    "english": "Palestinian prisoner released from Tulkarm camp after 24 years in Israeli prisons\n\nThe Israeli authorities released prisoner Shadi Matar from Tulkarm camp in the West Bank after he spent 24 years in captivity, as it turned out that his twin brother Fadi died weeks before his scheduled release.",
+    "by": "n8n"
+  },
+  "w14014": {
+    "sourceHash": "d55e1abebe998bb7260034a357ca9148828f24668482fccc0409ddfc03a010d3",
+    "english": "Palestinian confronts a settler's attempt to storm lands in the town of Beit Furik, east of Nablus in the West Bank",
+    "by": "n8n"
+  },
   "w14021": {
     "sourceHash": "a9f5cf8894f788135dce84b77fdff6ae4b231e9af1eb929449d70a8f1e685374",
     "english": "Another refuelling plane departs from Al Udeid Air Base in Qatar.",
@@ -372,11 +412,6 @@
   "w13999": {
     "sourceHash": "c38891d6725d8a5d2c57098bc3432db072138c983d4017e1f197b42e08909b87",
     "english": "Gaza Civil Defense spokesman accuses Israel of practicing \"death engineering\" in the Strip\n\nThe Gaza Civil Defense spokesman stated that Israel is practicing \"death engineering\" in the Strip, pointing to the existence of families completely wiped out as a result of targeting carried out by the Israeli army.",
-    "by": "n8n"
-  },
-  "w13997": {
-    "sourceHash": "0628b1617dee025caa5b50714dbf5a4514d63f045fe2b2018c6ea4bfd9fb546b",
-    "english": "Iran announces new oil tankers catching fire after hitting mines in the Strait of Hormuz\n\nIranian army naval forces and the Islamic Revolutionary Guard Corps naval unit announced that oil tankers suffered explosions and fires at dawn on Friday, claiming they collided with naval mines in areas east of the strait and north of Ghanem Island. Iranian authorities accused the tankers of violating regulations and carrying out smuggling operations, while the United Kingdom Maritime Trade Operations reported receiving a report of an explosion caused by an unknown projectile that hit a tanker north of Sohar in the Sultanate of Oman, without confirming its connection to the Iranian narrative, whose similar claims had been previously denied by the US Central Command.",
     "by": "n8n"
   },
   "2027-01-01-1c9qwlm-14fhldg-51": {
@@ -854,16 +889,6 @@
     "english": "Public invitation\n\nThe Popular Mobilization Forces call for a million-strong turnout to mark the seventh anniversary of the martyrdom of the victory commanders and their companions.\n\n📍 Location | The site of the US targeting – Martyr Abu Mahdi al-Muhandis Street (the Airport).\n\n🕰 Time | Saturday, January 2, 2027, from after the Maghrib prayer until the hour of ascension after midnight",
     "by": "n8n"
   },
-  "w13858": {
-    "sourceHash": "8b9bc744507ffa838317c7b4d180d8631be472d06818dca21e5da426f609e6d1",
-    "english": "Authorities in Iran's Hormozgan province announce that the explosion sound in Bandar Abbas is due to military exercises\n\nAuthorities in Iran's Hormozgan province reported that the sound heard this afternoon in the city of Bandar Abbas resulted from local forces opening fire toward the Strait of Hormuz, confirming that no injuries occurred in the city.",
-    "by": "n8n"
-  },
-  "w13856": {
-    "sourceHash": "18aaa922a3966cbe0c0e8a9d7fab55e6e29e82e74dc1a20e0e0bd42000520cc5",
-    "english": "Iranian source clarifies that the explosion sounds result from Islamic Revolutionary Guard Corps naval exercises near the Strait of Hormuz\n\nAn Iranian source reported that the explosion sounds that were heard resulted from gunfire carried out by the naval forces of the Islamic Revolutionary Guard Corps toward the Strait of Hormuz area.",
-    "by": "n8n"
-  },
   "w13851": {
     "sourceHash": "75b9fbd3d261c4c868bf4358361dcc494edeeee10b585bdf173de17994e90e52",
     "english": "Assessments in Iran indicate the possibility of US President Donald Trump resuming military strikes soon",
@@ -967,31 +992,6 @@
   "2027-01-01-4max8t-fbqsk3-90": {
     "sourceHash": "b241d8117b1187f9302e0df1862a000d41356fab6d59a20ceda520b7960f1f55",
     "english": "Son of Deir al-Balah mayor martyred in an Israeli strike on a vehicle in the Gaza Strip\n\nAhmad Khalil Abu Samra, the son of the mayor of Deir al-Balah, was martyred after Israeli aircraft targeted a vehicle he was riding in inside the Strip.",
-    "by": "n8n"
-  },
-  "2027-01-01-1xkt3yz-15552r-75": {
-    "sourceHash": "cae62d2b96d83272ca30fadd482ab22bcafbb0035eaf198082f4217e6930a449",
-    "english": "Explosions occur in the Iranian city of Bandar Abbas\n\nReports indicated that explosions occurred in the Iranian city of Bandar Abbas, likely caused by the detonation of war remnants.",
-    "by": "n8n"
-  },
-  "2027-01-01-mas7et-z1yv7t-106": {
-    "sourceHash": "57430743647c65927a277fecb64314b08d67184cd68f313dd2027fd19f1939d0",
-    "english": "Palestinians welcome the New Year inside Gaza hospitals amid ongoing Israeli bombardment\n\nResidents of the Gaza Strip are spending the beginning of the New Year inside hospitals in light of the continuous bombardment launched by the Israeli army, amid difficult humanitarian conditions.",
-    "by": "n8n"
-  },
-  "2027-01-01-16ttne1-1w9b2d7-115": {
-    "sourceHash": "6f8aa11a972a07bf13fdf260bbeeb1ca43fa163ad88e8556b44232793fc284d9",
-    "english": "Toys are recovered from under the rubble in a Gaza Strip park repeatedly targeted during the war\n\nChildren in the Gaza Strip reused toys recovered from under the rubble in a park that was repeatedly shelled during the ongoing war.",
-    "by": "n8n"
-  },
-  "w13791": {
-    "sourceHash": "6aa7d0277eed86bcda223bf8980b880aff1b4687b40a55d89a2830c606e9a078",
-    "english": "Massive march held in Turkey's Istanbul in support of the Gaza Strip\n\nThe Turkish city witnessed crowds turning out in a solidarity march with Palestinians in the Gaza Strip.",
-    "by": "n8n"
-  },
-  "w13792": {
-    "sourceHash": "e512d416d8993cb1cb718e4e41423cb5852d32d27acca26218dab288ac4bebda",
-    "english": "Prosecutor's statement filed against a suspect in an assault in the Old City of Jerusalem\n\nIsraeli prosecutors filed a prosecutor's statement against a suspect in the severe beating of a person in the Old City of Jerusalem, in preparation for filing a formal indictment against him.",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
