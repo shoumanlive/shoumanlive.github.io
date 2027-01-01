@@ -64,6 +64,21 @@
     "english": "Raids on Wasit in southern Iraq",
     "by": "n8n"
   },
+  "14772": {
+    "sourceHash": "d79874f906469ef20efad8aa611f964ea0612ff8970e42a96e2f7d33afcb35f1",
+    "english": "Iran launches rocket salvo toward Israel\n🔴 Observed launch of a rocket salvo from Iran toward Israel.",
+    "by": "n8n"
+  },
+  "14779": {
+    "sourceHash": "bdb32e7e3bd7d8b67aae09a7cb56ba2f143d009a56639c435ebd517e654a1f51",
+    "english": "Video from Jordan circulates\n🔴 Circulating video from Jordan",
+    "by": "n8n"
+  },
+  "14780": {
+    "sourceHash": "9f7b14205f46f8992901005e09879de6b0077760115426730507b5a8173bbe44",
+    "english": "Missile launches reported\n📍 Upper Galilee, Yarkon, Tel Aviv area, Sharon, Interior Plain, Lakhish",
+    "by": "n8n"
+  },
   "zFE5HR_W2-E": {
     "sourceHash": "c162036feb11f2f1f5cd4457ff8e42e09bfc7f67f86e02126083b13ad79d07b3",
     "english": "Mustafa Shouman live on Mekameleen TV"
@@ -364,6 +379,51 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
+  "2027-01-01-1b8en3v-185zpfl-141": {
+    "sourceHash": "80a48c0f47fd83f3f74cba12c96775ceb9188f077ccd5dd29f1dfcd004f3558f",
+    "english": "Israeli army targets building in town of Tibnin, southern Lebanon\n\nThe Israeli army announced that it bombed and destroyed a building in the town of Tibnin in Lebanon's Nabatieh province, claiming that Hezbollah was using it to threaten its soldiers.",
+    "by": "n8n"
+  },
+  "2027-01-01-cbx6kk-1cqurje-155": {
+    "sourceHash": "0df5ba8f371c7679c1cf1f0d2de3d24bec02529d5580aea8880e5ba91a1bbdd6",
+    "english": "Israeli airstrike hits the outskirts of Kfar Tebnit in southern Lebanon",
+    "by": "n8n"
+  },
+  "2027-01-01-1oqfh95-futcvv-39": {
+    "sourceHash": "bf9b6898902888d7656341d0d63cd94064a5b0615409b47ca1fecc4447af18d8",
+    "english": "Warplane flies over occupied Palestinian territories",
+    "by": "n8n"
+  },
+  "2027-01-01-dfv8gt-qw7b0l-237": {
+    "sourceHash": "8c76c99c299e1c40f6015e40e9cd20e28232c480b2afdc9fe57dfd082c4b389d",
+    "english": "48 military aircraft observed in the region in the past 24 hours\n\nThe air activity included 19 refueling aircraft, 13 military transport planes, 10 spy planes, and 4 transport aircraft that arrived from outside the region (including three American), as well as one fighter jet and a military helicopter.",
+    "by": "n8n"
+  },
+  "2027-01-01-wutj6v-1u22nq1-63": {
+    "sourceHash": "739c59e64e187add43496f1038ab91c1f2f2d9877a45690779c4ba8331034239",
+    "english": "Trump accuses Iran of developing chemical weapons and planning fentanyl attacks\n🔴 President Donald Trump accuses Iran of developing chemical weapons and planning to use fentanyl against densely populated areas.",
+    "by": "n8n"
+  },
+  "2027-01-01-w9ot7u-1ip9wqc-421": {
+    "sourceHash": "2e9a4f7fc222e84b2e385680775f7056cfce77ecaffb06779aec655b48785532",
+    "english": "Missiles launched from Iran's Isfahan province toward central Israel\n🔴 Observed missile launches from Isfahan province in Iran toward central Israel.",
+    "by": "n8n"
+  },
+  "2027-01-01-15bsv09-14qm1hz-171": {
+    "sourceHash": "b29b11ddb8f1602ac4a7b9aa61f7e07c3ad6569c1b7d12ac089c437a34cc2f6c",
+    "english": "Airstrike targets Iraq's Salah al-Din province\n🔴 Airstrike targeting Salah al-Din province in Iraq.",
+    "by": "n8n"
+  },
+  "2027-01-01-19q9md8-1ssj2vk-120": {
+    "sourceHash": "5fad74e44914ce381c03d002b2fb0e85f6ff2f0498460ec4d592087cbfec31be",
+    "english": "Iranian MP Ibrahim Azizi says others ignited fire with limitless flames\n🔴 Ibrahim Azizi, head of the National Security and Foreign Policy Committee in the Iranian parliament, said: You are the ones who ignited this fire, and its flames know no limits.",
+    "by": "n8n"
+  },
+  "2027-01-01-pfht8l-s6a8w7-295": {
+    "sourceHash": "8a059491336d56433b44483bdceccba0a806b075983459522e3c6d0f55ab18be",
+    "english": "Democratic leader Hakeem Jeffries to introduce bill to end costly war in Iran\n🔴 Hakeem Jeffries, leader of the Democrats in the House of Representatives, said Democrats will introduce a binding bill aimed at ending the reckless and costly war in Iran.",
+    "by": "n8n"
+  },
   "w14443": {
     "sourceHash": "03da1bedb352dee53e1a24f215811516d61e3525df137d9f3fdec3e5d45b2b4d",
     "english": "Iranian National Security Chief Mohsen Rezaei says\n\nHe said the responsibility for the unprecedented global economic crisis will fall on the enemy.",
@@ -554,11 +614,6 @@
     "english": "Plumes of smoke rise in the Iranian capital Tehran",
     "by": "n8n"
   },
-  "w14633": {
-    "sourceHash": "fc406931b6c61d99dad68506cba236978d3b6751b86716d92a0b944013154a5a",
-    "english": "A large-scale attack by the United States and Israel targets multiple Iranian cities tonight\n\nLarge-scale strikes by the United States and Israel target various cities and regions in Iran, including Tehran, Mashhad, Isfahan, Qom, Karaj, Sanandaj, Tabriz, Kermanshah, Tel Abyad, Khorramshahr, Qazvin, Kangavar, Bandar Abbas, Rasht, Ilam, and Ahvaz.",
-    "by": "n8n"
-  },
   "2027-01-01-kcg012-b0syfm-754": {
     "sourceHash": "d61a45601a1ab65aa53aa3b32976835ed8141be00321723c14e3eace5d1a56c3",
     "english": "Announcement No. 1 from the Red Crescent Society",
@@ -587,206 +642,6 @@
   "2027-01-01-1jzbk95-1foxzjb-216": {
     "sourceHash": "f931449e9b6cacdb7aa6de604962953b7e2cac60a30ea427c2e7076045d3d335",
     "english": "Five explosions heard in Khorramabad, Iran",
-    "by": "n8n"
-  },
-  "2027-01-01-1in0f36-1v7dw0i-173": {
-    "sourceHash": "b0b2b2dbf9d1b3fb9c737029cd907793ad90150c2b1a5e5d259efb980817b1a5",
-    "english": "Palestinian in northern Khan Younis uses car wreckage to shield his tent from bullets\n\nIt comes after his son was martyred by an Israeli army drone missile, and his infant daughter died of malnutrition amid harsh humanitarian conditions in the southern Gaza Strip.",
-    "by": "n8n"
-  },
-  "2027-01-01-hmk57-btg83p-70": {
-    "sourceHash": "68a8a0d62cb2a6477047f2ada33a2f673f6aa5bd8e168f24bfd9130b52881146",
-    "english": "Israeli media report explosion targeting a senior official",
-    "by": "n8n"
-  },
-  "w14578": {
-    "sourceHash": "49df9c8eb5911b15341144c867eacc39b9ff554e57b46818a281d610283c3592",
-    "english": "Reports say strikes hit Mashhad, Iran\n\nY Maherdad Khalili says Mashhad was struck, describing the attacks as American‑Israeli.",
-    "by": "n8n"
-  },
-  "w14594": {
-    "sourceHash": "22db42fade30c7f4d501a9a3fc4fe4e9215c406189bbdeaf37ef1710477d71ca",
-    "english": "Explosions in the Iranian city of Mashhad are suspected to be an assassination operation\n\nHebrew Channel 12 reported that there are assessments indicating that the explosions witnessed in the city of Mashhad in Iran were the result of an assassination operation.",
-    "by": "n8n"
-  },
-  "w14570": {
-    "sourceHash": "36fcd6ba4e56a239a44502808ad4d3712465ada660badd189aa28458b5dc583e",
-    "english": "Iran threatens a global economic crisis if subjected to a military attack\n\nReports indicated that Iranian authorities warned of widespread global economic repercussions if the country is subjected to any attack, pointing to the possibility that energy markets and the international economy could be directly affected.",
-    "by": "n8n"
-  },
-  "w14562": {
-    "sourceHash": "fed1ca1178fca82859753bcd36da4fe02a334a7edc6b080d025e0ebd5e451e93",
-    "english": "Air defenses activated in the Iranian city of Mashhad",
-    "by": "n8n"
-  },
-  "w14565": {
-    "sourceHash": "748dd745067cc415d5b0140e21c06c7913984ff323837f1e272f928e29c9c86e",
-    "english": "Alert level in Israel raised to maximum following movements of Revolutionary Guard forces inside Iran\n\nMedia outlets in Israel reported that the maximum state of alert came as a result of monitoring military movements of Iranian Revolutionary Guard forces inside Iranian territory.",
-    "by": "n8n"
-  },
-  "w14356": {
-    "sourceHash": "fc550f25a44405ae44fab49a786e78b14bcc3ce42c3900a3f8373cdb28e2d258",
-    "english": "US President Donald Trump holds a meeting with senior security officials at Mar-a-Lago resort\n\nUS President Donald Trump left his golf course and headed to the Mar-a-Lago resort in the United States to hold the meeting.",
-    "by": "n8n"
-  },
-  "2027-01-01-11ljn0z-180n6uz-25": {
-    "sourceHash": "c03579ef6085276d25e14208b06dcbea2b165acb5917b6caa8741bc430744158",
-    "english": "Explosion heard in Iranian city of Mashhad\n\nReports indicate that an explosion was heard in the Iranian city of Mashhad, with no further details regarding the nature of the incident or its causes reported so far.",
-    "by": "n8n"
-  },
-  "2027-01-01-81qbke-ca1wia-117": {
-    "sourceHash": "b9a1f512f5ccc0c6bf41ab093b342e9c481a3772d6ad73d7ec86ff1220d9c32e",
-    "english": "Three explosions heard in Iranian city of Mashhad\n\nA report stated that explosions were heard in the Iranian city of Mashhad between 1:20 AM and 1:35 AM on Saturday.",
-    "by": "n8n"
-  },
-  "2027-01-01-36geyp-10l9ush-54": {
-    "sourceHash": "219bb136007fe525308e3e08f189574e214d68efd63c9991af37c2f00858e29b",
-    "english": "Interceptor missile spotted in the sky over Atarot area in Jerusalem",
-    "by": "n8n"
-  },
-  "w14550": {
-    "sourceHash": "cc1118a7093c32111e8480a3e7ef8a088e1ae04e5b589ba8f84f89a2f10fb139",
-    "english": "Warplane sounds heard in the skies of Jordan, Iraq, and Qatar",
-    "by": "n8n"
-  },
-  "w14556": {
-    "sourceHash": "f9cf9ce0e69726b44ea4d62420bf9d9b4bdefb2be403613e8b6ab14663c34b4d",
-    "english": "Two US Air Force refueling aircraft take off from Florida toward the region\n\nThe two aircraft took off from a base in the city of Tampa, Florida, amid expectations that they are accompanying fighters or strategic bombers.",
-    "by": "n8n"
-  },
-  "w14548": {
-    "sourceHash": "9fe74e45e7098c8d77201fcd4d3be1fa7587ddd0096f6273cb8dbbf78b4d6e63",
-    "english": "United States prepares for a second round of strikes in Cuba, not limited to Iran",
-    "by": "n8n"
-  },
-  "x-2139055947787932125": {
-    "sourceHash": "577ae0a38b78295fa55a6d32d9ee992c03dd5bdadeaaee1e905b84dc660420cf",
-    "english": "Israel claims five \"fighters\" among twenty martyred today\n\nAmong the twenty who were martyred today at the hands of Israel, Israel claims that five are \"fighters\".\n\nAn entire family of 7 members—a grandfather, three sons, two grandsons, and their mother—none of whom were mentioned; why were they martyred?!\n\n15 civilians, by Israel's own admission, were martyred without cause.",
-    "by": "n8n"
-  },
-  "x-2139086036894646748": {
-    "sourceHash": "f73d3f6135e88946ec748bce40690da9283cf73594bcde7604c28bb2d89355b3",
-    "english": "One of the world's largest fireworks detonated over Nagasaki, Japan\n\nOne of the world's largest fireworks (a single‑burst bomb) was launched over Nagasaki in Japan.",
-    "by": "n8n"
-  },
-  "2027-01-01-n1p02t-2un7gt-33": {
-    "sourceHash": "ff81096a70022d64bfe5fae42df40524ba53e6f3ad7fbb1ade0f2da71fdfc1fa",
-    "english": "Air traffic suspended at King Khalid International Airport in Riyadh, Saudi Arabia\n\nInitial reports indicated that operations at the airport stopped without clarification of the reasons so far.",
-    "by": "n8n"
-  },
-  "2027-01-01-9ffsco-1adaekw-151": {
-    "sourceHash": "26dd1f72e12ff5b5829d4915516effb89a4857396d264948bf15a4e1980c4a44",
-    "english": "Sounds of explosions heard in the Iranian city of Mashhad\n\nThe nature of the explosions was not clear, nor whether they resulted from strikes targeting the city or from the firing of Iranian air defense systems.",
-    "by": "n8n"
-  },
-  "w14525": {
-    "sourceHash": "f34d6b173c7eea7fe4d0c363d64fb5befd9f2c12c3d5ee4c8805642c3fd6c7ef",
-    "english": "🇮🇶🫡 Your presence tomorrow on Airport Street in the capital Baghdad is the highest form of loyalty to the leaders of victory",
-    "by": "n8n"
-  },
-  "w14545": {
-    "sourceHash": "f21c380235737077613e24fd51f2eae74dbd63ac1bf211e151d7b0a329d4a59c",
-    "english": "Iranian MP Ibrahim Rezaei threatens harsh response to Israel\n\nMP Ibrahim Rezaei said Iran's armed forces are at the highest level of readiness to deliver a devastating response against Israel and its infrastructure, claiming Iran is stronger and more prepared than a year ago.",
-    "by": "n8n"
-  },
-  "w14543": {
-    "sourceHash": "6dfc515ecd29875c008823f42a460435a3ca8518e4d1eb5520c486d618abba6a",
-    "english": "Israeli army declares maximum alert",
-    "by": "n8n"
-  },
-  "w14325": {
-    "sourceHash": "5ccc5df0e1a1ab98faa6ef305ad1834f2ba50f0af3044c4f2794b4c10d797c92",
-    "english": "US President Donald Trump discusses Iran file with Israeli Prime Minister Gadi Eisenkot\n\nThe US president is expected to hold a National Security Council meeting today to review developments related to Iran.",
-    "by": "n8n"
-  },
-  "w14516": {
-    "sourceHash": "2ed0bd95c0f01ca706fb640265e2e775bc37324da5bff5e6a9670e87ce591f6f",
-    "english": "British president holds meeting regarding developments concerning Iran",
-    "by": "n8n"
-  },
-  "2027-01-01-1dffg98-1hkbnok-98": {
-    "sourceHash": "a5b43ece612d7523701ffab7e8d35bd4b27cf684e42acccad9c27502ae9da4ec",
-    "english": "Unidentified drone shot down near Nawa city in Daraa countryside in Syria\n\nReports indicated that aircraft belonging to the Israeli army shot down an unidentified drone in the area located west of Nawa city in Syria's Daraa governorate.",
-    "by": "n8n"
-  },
-  "2027-01-01-1mevg9w-49uznq-43": {
-    "sourceHash": "836f7470a5152c3772c1c0b73b4532fe01177fd401c82ae9b5f437bc89d12dc5",
-    "english": "Intense flight of warplanes in the skies of Jerusalem city",
-    "by": "n8n"
-  },
-  "w14540": {
-    "sourceHash": "1ab6e8dec093f918a53ca6b37988f62e554d19576c65af908dfc28f03c130a69",
-    "english": "Warplane movements spotted over Kirkuk governorate in northern Iraq",
-    "by": "n8n"
-  },
-  "w14541": {
-    "sourceHash": "976b4a4af7d4bf4274b652376ff818c105363069eca14ff96d9290037d80101b",
-    "english": "Saudi early warning aircraft fly over skies of northern Riyadh",
-    "by": "n8n"
-  },
-  "w14531": {
-    "sourceHash": "0d90dfdf45d1529b33d02fdc6206aff949a6a4d40857d272a101b0a313efa78e",
-    "english": "Low-altitude flight of warplanes in skies of northern regions of Iraq",
-    "by": "n8n"
-  },
-  "w14534": {
-    "sourceHash": "d7536ae95effbf92fb43f8bc90cf3ef944844cf6c91dc78675b62fb7fd63b123",
-    "english": "Hostile aircraft enter airspace of northern Jordan\n\nReports indicated that hostile warplanes entered the airspace over northern Jordan, prompting the activation of the Jordanian air defense system and the issuance of warnings to civil aviation. An official statement has not yet been issued by the Jordanian Armed Forces regarding the incident.",
-    "by": "n8n"
-  },
-  "2027-01-01-zh9txd-1o8y7hl-56": {
-    "sourceHash": "9a2d93b15eb119604a73ed606f95fc0989b0b6928a3f0f8e69471a0b35c317da",
-    "english": "US warplanes fly over Aqaba, Jordan",
-    "by": "n8n"
-  },
-  "w14493": {
-    "sourceHash": "a969b808d5e419aa865b490cc33913612d6b2a1d6d2e394c2392c1a4005cf320",
-    "english": "Israeli warplanes violate Syrian airspace",
-    "by": "n8n"
-  },
-  "w14546": {
-    "sourceHash": "298cf51af8e881c5816be6aa2ea17385909bdb8ac0637b9f702522abfb709d91",
-    "english": "Saudi-led coalition airstrikes target Yemeni capital Sanaa",
-    "by": "n8n"
-  },
-  "2027-01-01-8jy7ri-efz7li-48": {
-    "sourceHash": "c450e03f95e1a459a21d9f4c556738d959a509483c563211568410379d151c2a",
-    "english": "Israeli aircraft shoot down drone in southern Syria\n\nReports indicate that Israeli aircraft shot down a drone in the southern region of Syria.",
-    "by": "n8n"
-  },
-  "w14526": {
-    "sourceHash": "64761d6da0f46705646db09b2a19d4b6d3211bb139fd8673f23e3b2d4dba542b",
-    "english": "Private plane from Ben Gurion Airport makes emergency landing after lower door detaches\n\nReports indicate that the plane returned for an emergency landing at the airport following a technical failure involving the detachment of the lower door during flight.",
-    "by": "n8n"
-  },
-  "w14518": {
-    "sourceHash": "bbde19a28c37b1818e42f5e137a3de3228f63a4ff93c71453c14433114297999",
-    "english": "Warplane flies at low altitude over southern Lebanon\n\nLebanese media reports indicate a warplane was spotted flying at a low altitude over areas in southern Lebanon.",
-    "by": "n8n"
-  },
-  "w14521": {
-    "sourceHash": "ab21ad97617272818555f4ce209bfc00cc7e1ccbb409eb01ad95fe233d8fe8cf",
-    "english": "White House senior official Stephen Miller and US Secretary of State Marco Rubio support military strikes\n\nThe New York Post reported that the timing of these strikes remains unclear.",
-    "by": "n8n"
-  },
-  "w14512": {
-    "sourceHash": "a48034a0431da299e6fa4320faceb12ff9e63f1845ee61e95339be9e4fccb881",
-    "english": "Iranian National Security Council warns of unprecedented offensive response to any new aggression\n\nReports indicate that the Secretary of the Iranian National Security Council stated that any new aggression would be countered with unprecedented offensive capabilities, noting that this could threaten the global economy. The spokesperson did not provide additional details regarding the nature of the response or the circumstances that might trigger it.",
-    "by": "n8n"
-  },
-  "w14506": {
-    "sourceHash": "d97dbf9a81818825f8db41f126e4d3635af16b76d6a07f17ed182617cf83c3d7",
-    "english": "Report raises questions about contradictions in US and Israeli policies toward regional countries\n\nAl-Quds Al-Arabi newspaper indicated a paradox in US and Israeli policies toward the Middle East, as both countries demand that weapons be restricted to the Lebanese state, the end of militias in Iraq, and the prevention of armed groups in Yemen, while their policies raise questions about the future of Syria's unity, the possibility of establishing an independent Palestinian state, and the limits of military power permitted for regional countries.",
-    "by": "n8n"
-  },
-  "w14509": {
-    "sourceHash": "5b3db99a8465206f765ea82ca97f80068d925e9921361605c477d1299be69415",
-    "english": "Israeli UN envoy gifts US counterpart Hanukkah menorah and promises to make organization \"great again\"\n\nIsrael's Permanent Representative to the United Nations, Danny Danon, praised his departing US counterpart Mike Waltz, coinciding with the latter assuming his new position as White House spokesperson.",
-    "by": "n8n"
-  },
-  "w14510": {
-    "sourceHash": "2b078326b7118e91ad3db585418bf313cb9a0cadcce5e66b4d3f5432edf38e33",
-    "english": "US President Donald Trump escalates trade war with Canada by increasing tariffs on cars\n\nThe New York Times reported that the White House administration decided to raise customs tariffs on Canadian cars, a move that comes amid indications of a Canadian trend to refuse to yield to US pressure.",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
