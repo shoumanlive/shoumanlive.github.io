@@ -64,7 +64,10 @@
     img.decoding = 'async';
     img.fetchPriority = 'low';
     img.referrerPolicy = 'no-referrer';
-    img.onload = () => { parent.classList.add('has-photo'); parent.closest('.cards article')?.classList.remove('np'); parent.closest('a[data-news-post]')?.classList.remove('np'); };
+    img.onload = () => {
+      // An outlet's red 'عاجل' strip is not a picture: drop it and keep the headline card.
+      if(img.naturalWidth>img.naturalHeight*2.6){parent.closest('.cards article')?.classList.add('np');parent.closest('a[data-news-post]')?.classList.add('np');img.remove();if(parent.classList.contains('reader-source-media')||parent.dataset.hideBroken==='1')parent.remove();return;}
+      parent.classList.add('has-photo'); parent.closest('.cards article')?.classList.remove('np'); parent.closest('a[data-news-post]')?.classList.remove('np'); };
     img.onerror = () => { if(!img.dataset.retry&&!img.src.includes('/webhook/site-photo?')&&/^\d+$/.test(String(p.msg||''))){img.dataset.retry='1';img.src='https://n8n-150-136-33-164.sslip.io/webhook/site-photo?m='+p.msg;return;} img.remove(); if(parent.classList.contains('reader-source-media')||parent.dataset.hideBroken==='1'){parent.closest('.cards article')?.classList.add('np');parent.closest('a[data-news-post]')?.classList.add('np');parent.remove();} };
     img.src = p.photo;
     parent.append(img);

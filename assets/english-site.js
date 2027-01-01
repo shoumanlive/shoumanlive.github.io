@@ -21,7 +21,7 @@ function category(p){return topicOf(clean(p.text).split(/\n+/)[0])||topicOf(clea
 function topicOf(text){const t=text.toLowerCase();if(/\b(jordan|amman|jordanian)\b/.test(t))return"jo";if(/\b(palestine|gaza|west bank|jerusalem|palestinian)\b/.test(t))return"ps";if(/\b(iran|iraq|syria|lebanon|lebanese|yemen|yemeni|iranian|iranians|iraqi|syrian|egyptian|hormuz|oman|sudan|saudi|egypt|middle east)\b/.test(t))return"region";return""}
 function link(label,url){const a=make("a",label);a.href=url;if(url.startsWith("https:")){a.target="_blank";a.rel="noopener noreferrer"}return a}
 function date(p){if(!p.at)return"";const d=new Date(p.at);return Number.isNaN(+d)?"":new Intl.DateTimeFormat("en-US",{dateStyle:"medium",timeStyle:"short",timeZone:"Asia/Amman"}).format(d)+" (Amman)"}
-function img(p){const url=photo(p);if(!url)return null;const i=make("img");i.src=url;i.alt="";i.loading="lazy";i.onerror=()=>i.remove();return i}
+function img(p){const url=photo(p);if(!url)return null;const i=make("img");i.src=url;i.alt="";i.loading="lazy";i.onerror=()=>i.remove();i.onload=()=>{if(i.naturalWidth>i.naturalHeight*2.6)i.remove()};return i}
 // Match a recording by its exact ID or a reviewed archive key. Never infer from a title.
 function recordings(){
  const matches=new Map(), seen=new Set(), clips=[];
