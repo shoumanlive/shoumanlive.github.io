@@ -299,6 +299,16 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
+  "2027-01-01-177x2j2-68kiuc-68": {
+    "sourceHash": "8ab0cf8a5c3ee6c83589c4f54bef70f615b0c99cd5f8989d0f3612442f333605",
+    "english": "A helicopter disappeared in rugged areas in Iran's Yazd province",
+    "by": "n8n"
+  },
+  "2027-01-01-1n2pn1g-r7vuqk-254": {
+    "sourceHash": "30ca8f90c6e3b24fc487c2a66449b4a0b18bb1e519df496d00c1865a5a75af83",
+    "english": "A Palestinian was martyred in a strike targeting a motorcycle in Deir al-Balah in the central Gaza Strip.\n\nPalestinian Abdullah Abu Labda was martyred and another person was seriously injured when a motorcycle was targeted with two missiles in the Al-Mashaala area of Deir al-Balah in the central Gaza Strip, bringing the death toll from Israeli army fire in the Strip since this morning to 20 martyrs.",
+    "by": "n8n"
+  },
   "2027-01-01-13x74bp-1jp3pox-52": {
     "sourceHash": "ce83ed4e045def8b3a71ec6a131129062ffa8e954f2114a57b9b9992614e4142",
     "english": "Artillery shelling targets areas east of Jabalia camp in the northern Gaza Strip.",
@@ -312,6 +322,11 @@
   "2027-01-01-1n3ojxb-zhvgg5-227": {
     "sourceHash": "9fbf97632c20e0e1112863a586c2bc8fb0d8259d026c41b269c49594e5578bb6",
     "english": "A 7-year-old Palestinian child martyred as a result of gunfire in the city of Khan Younis in the southern Gaza Strip.\n\nThis came during the farewell of the child in scenes that documented moments of his emotional farewell in the city.",
+    "by": "n8n"
+  },
+  "2027-01-01-z2z6lx-t92vz7-96": {
+    "sourceHash": "748ebcd6fb1cb7e0de52c8537f10c5055b9e12d658db68192c36b7087fa24703",
+    "english": "One Palestinian was martyred and another injured in an Israeli airstrike in the central Gaza Strip.\n\nOne Palestinian was martyred and another person was injured in a strike carriedhed by the occupation air force targeting the area south of the Al-Mashaala bridge, south of Deir al-Balah in the central Gaza Strip.",
     "by": "n8n"
   },
   "2027-01-01-1d32p7b-uoc5z9-77": {
@@ -987,56 +1002,6 @@
   "2027-01-01-18z016p-yki283-116": {
     "sourceHash": "d2fd564dc838e8ca632eba4477099a56bc827c205321f2c953c76706358294f1",
     "english": "Yemeni health ministry says more than 49 health facilities damaged by Saudi shelling\n\nThe Yemeni health ministry reported that the shelling carried out by the Saudi-led coalition during the recent escalation led to a number of those facilities going completely out of service.",
-    "by": "n8n"
-  },
-  "2027-01-01-b1xo2e-sinan4-91": {
-    "sourceHash": "740c112e791daa5b890ae190800273ed77edb8ec5e9ada008c6b461d4d1dd776",
-    "english": "Settlers attack Palestinian citizens' vehicles near the town of Qurish in Nablus in the West Bank\n\n-Footage showed moments of a group of settlers attacking Palestinian citizens' vehicles yesterday afternoon in the area located near the town of Qurish in Nablus governorate.",
-    "by": "n8n"
-  },
-  "w13917": {
-    "sourceHash": "0e116d4b4e0b59fdaa0b3ab6ca1bbc1cfe5125140a6384e7c775404a04b0f408",
-    "english": "Iran hosts regional talks with officials from several countries amid US threats of strikes\n\nThe Iranian foreign ministry announced that it will hold meetings in Tehran with officials from Egypt, Pakistan, Qatar, Saudi Arabia and Turkey, at a time when US President Donald Trump is considering the possibility of renewing strikes after months of stalemate, according to the New York Times.",
-    "by": "n8n"
-  },
-  "w13916": {
-    "sourceHash": "0f3b9b2b8faa8a8229a2882579afe0176a78887186a77c38165f4fbe00a28c53",
-    "english": "Huge crowds in the Turkish city of Istanbul in solidarity with the Gaza Strip and denouncing Israel's military operations\n\nAbout 670,000 people participated in the march witnessed at the Galata Bridge and its surroundings, upon the call of more than 400 civil society organizations, for the fourth consecutive year.",
-    "by": "n8n"
-  },
-  "2027-01-01-14gtnby-m4d83s-226": {
-    "sourceHash": "30f8b8687fbc4350804e8cfdc81321e24a53b2b2ec20424b42ad8cdd4b6a54e5",
-    "english": "Settlers and football fans stir unrest and acts of violence in Israel\n\nThe New York Times reported that widespread anti-government protests in Israel have turned into riots over the past three weeks, marked by attacks on Arab citizens and clashes with the police.",
-    "by": "n8n"
-  },
-  "2027-01-01-i7q1l7-1el68ud-191": {
-    "sourceHash": "78ceabb2fc3fedb52e5d705fedaac8439c719d4bdf2c9a0285c07e1a70543837",
-    "english": "Gaza solidarity activists hold a protest in Stockholm instead of New Year celebrations\n\nA number of solidarity activists with the Gaza Strip organized a protest in the Swedish capital, Stockholm, replacing participation in New Year celebrations by taking part in a march to denounce the aggression against the Strip.",
-    "by": "n8n"
-  },
-  "w13913": {
-    "sourceHash": "597e6fbf029da2a043f4ac8d5fb5405eb63a60b86a2d42f87c06e7f03f649144",
-    "english": "Iran closes aircraft landing sites at the fortified Mount Al-Fas complex near the Natanz facility\n\nThe Institute for Science and International Security reported that between December 5 and 21, Iran closed all potential vertical takeoff and landing sites at the Mount Al-Fas complex with piles of dirt, in a move aimed at complicating any potential special forces attack. The institute noted that the roads leading to the western tunnel entrances remain closed with earthen barriers, as part of an ongoing fortification process of the site for months in anticipation of airstrikes or ground raids, according to Asharq Al-Awsat newspaper.",
-    "by": "n8n"
-  },
-  "w13912": {
-    "sourceHash": "3c60f098892cbfa2f6ecc9f25d0b5e7ac6abd0665c37fef8c1da1f6ecdf21693",
-    "english": "Calls for widespread protests tomorrow, Saturday, in Tel Aviv against the policies of the Israeli government\n\nProtest organizers announced the expansion of traffic closures around the Begin-Kaplan junction in Tel Aviv starting at 5:30 PM, calling on participants to flock to the area despite the imposed security restrictions.",
-    "by": "n8n"
-  },
-  "w13915": {
-    "sourceHash": "1fdb6207b0539135fca62ffb1385e49323360445aaae1ed851c5433e735bc8ae",
-    "english": "Popular Mobilization Forces secure the road linking Diyala governorate to the capital, Baghdad\n\nIraq's Popular Mobilization Forces announced the securing of the 30-kilometer road linking Diyala governorate and Baghdad.",
-    "by": "n8n"
-  },
-  "w13907": {
-    "sourceHash": "e4eeb4368d8dce4195806bd693474d960dcde815091c097d3ddad97b7d4572cf",
-    "english": "More than 1.4 million displaced people in the Gaza Strip welcome the New Year amid harsh humanitarian conditions\n\nDisplaced people in the Gaza Strip are facing harsh winter cold inside worn-out tents and temporary shelters, amid the absence of any celebratory displays at the dawn of the year 2027. Wind and rain have caused thousands of tents to flood and hundreds of shelters to be destroyed, amid an outbreak of acute respiratory diseases among the population, especially children, as a result of the acute shortage of heating, clean water, and medicine.",
-    "by": "n8n"
-  },
-  "w13900": {
-    "sourceHash": "900ddcc905e9bc5044018050cc69b4469c3627c3b4201a0f8a6eb0de6bbb8b24",
-    "english": "Palestinian displaced people in the city of Khan Younis, south of the Gaza Strip, are living in harsh humanitarian conditions among graves and piles of garbage.",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
