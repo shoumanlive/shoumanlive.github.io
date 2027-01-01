@@ -299,6 +299,11 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
+  "2027-01-01-6ma7mh-folkk5-450": {
+    "sourceHash": "7e5467652a061e054aa73d24a161dc997de1ed3894d1e3456eba06a3b34772d4",
+    "english": "Oil tanker hit by unknown projectile in Strait of Hormuz\n\nThe British Maritime Trade Operations Authority said it received a delayed report that an oil tanker was struck by an unidentified projectile while sailing through the Strait of Hormuz. The authority added that damage assessments and the crew’s condition remain unconfirmed, urging vessels in the area to exercise caution and report any suspicious activity.",
+    "by": "n8n"
+  },
   "2027-01-01-11m3qky-gq6chk-59": {
     "sourceHash": "0ac34b49434222ca7e37465cbb57514370ce3cb4833ee3036b9d37b5c3167975",
     "english": "British navy says oil tanker targeted in Strait of Hormuz\n\nThe British navy reported that an oil tanker was attacked in the Strait of Hormuz, without providing further details about the vessel's identity or the nature of the targeting.",
@@ -997,21 +1002,6 @@
   "2027-01-01-1aqclg7-15ncgn5-96": {
     "sourceHash": "233823834e8082999d48692685faaeacde1e1f7adc7a8cc9861e8203c2304631",
     "english": "A number of Palestinians are martyred in Israeli airstrikes targeting the Tuffah neighborhood east of Gaza City\n\nA Palestinian woman issued a distress call after losing a number of her relatives in the bombing that targeted the neighborhood.",
-    "by": "n8n"
-  },
-  "2027-01-01-5cyo7z-1vb1m29-64": {
-    "sourceHash": "c4eb5f61c6485b3f573753d223ba837ff2a0cf78dc38e3ab78e2d2ad5b96173f",
-    "english": "The Saudi-led coalition launches airstrikes targeting Mount Han west of the city of Taiz in Yemen\n\nThese airstrikes came amid fears of Yemeni government forces advancing in the area.",
-    "by": "n8n"
-  },
-  "w14009": {
-    "sourceHash": "1dddfae01f5c1542b9f3375488c8b1250801c4434428c371a079e9ae6b2a1281",
-    "english": "Palestinian displaced persons in the Gaza Strip welcome the New Year amid ongoing humanitarian suffering\n\nPalestinian displaced persons in the Gaza Strip are experiencing harsh conditions at the dawn of the New Year, amid continued displacement and the loss of their loved ones, expressing their hopes of returning to their homes and rebuilding.",
-    "by": "n8n"
-  },
-  "2027-01-01-c91l5q-1r9aapu-70": {
-    "sourceHash": "c598ec9fe8903cb5294dff2b8dded8290c7724805ec27f2cb08af2196f9e637a",
-    "english": "Explosions heard in the Strait of Hormuz\n\nReports indicated that explosions occurred in the Strait of Hormuz as a result of measures taken by the Iranian authorities against ships they described as violating regulations.",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
