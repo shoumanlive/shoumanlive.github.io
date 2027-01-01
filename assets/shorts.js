@@ -10,7 +10,12 @@ if(feed){
  const vids=()=>feed.querySelectorAll('video');
  const io=new IntersectionObserver(es=>es.forEach(e=>{const v=e.target;v.parentNode.classList.toggle('on',e.intersectionRatio>.6);if(e.intersectionRatio>.6){v.muted=!sound;v.play().catch(()=>{v.muted=true;v.play().catch(()=>{})})}else v.pause()}),{root:feed,threshold:[0,.6,1]});
  const btn=document.getElementById('sh-sound');
- btn.onclick=()=>{sound=!sound;vids().forEach(v=>v.muted=!sound);btn.textContent=sound?'🔊':'🔇'};
+ // Browsers start clips muted, so the first tap anywhere on a clip turns the sound on.
+ const hint=el('button','',en?'🔊 Tap for sound':'🔊 اضغط لتشغيل الصوت');
+ hint.style.cssText='position:fixed;z-index:3;top:132px;left:50%;transform:translateX(-50%);width:auto;height:auto;padding:10px 20px;border-radius:999px;font:800 16px Tajawal,system-ui,sans-serif;background:#c8102e;white-space:nowrap';
+ document.body.append(hint);
+ const setSound=on=>{sound=on;vids().forEach(v=>{v.muted=!on;v.volume=1});btn.textContent=on?'🔊':'🔇';hint.style.display=on?'none':''};
+ btn.onclick=()=>setSound(!sound);hint.onclick=()=>{setSound(true);vids().forEach(v=>{if(v.parentNode.classList.contains('on'))v.play().catch(()=>{})})};
  // Headline in short stacked pills that wipe in one by one, the last one white.
  const title=text=>{const h=el('h2','sh-title'),lines=[''],max=en?26:24;
   text.split(' ').forEach(w=>{const i=lines.length-1;if(lines[i]&&(lines[i]+' '+w).length>max)lines.push(w);else lines[i]+=(lines[i]?' ':'')+w});
@@ -18,8 +23,8 @@ if(feed){
  const slide=c=>{
   const s=el('section','sh-slide');s.id=c.id;
   const bg=el('div','sh-bg');bg.style.backgroundImage=`url("${src(c,'.jpg')}")`;
-  const v=el('video');v.src=src(c,'.mp4');v.poster=src(c,'.jpg');v.loop=true;v.muted=true;v.playsInline=true;v.preload='metadata';
-  v.onclick=()=>v.paused?v.play():v.pause();
+  const v=el('video');v.src=src(c,'.mp4')+'?a=2';v.poster=src(c,'.jpg');v.loop=true;v.muted=true;v.playsInline=true;v.preload='metadata';
+  v.onclick=()=>{if(!sound){setSound(true);v.play().catch(()=>{});return}v.paused?v.play():v.pause()};
   const share=el('button','sh-share','↗');share.setAttribute('aria-label',en?'Share':'مشاركة');
   share.onclick=()=>{const url=location.origin+page+'#'+c.id;if(navigator.share)navigator.share({title:en?c.en:c.ar,url}).catch(()=>{});else navigator.clipboard?.writeText(url).then(()=>share.textContent='✓')};
   s.append(bg,v,share,title(en?c.en:c.ar));io.observe(v);return s};
