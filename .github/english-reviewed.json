@@ -299,6 +299,36 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
+  "w14261": {
+    "sourceHash": "3d9e7d287167beb4eebcf5fdf8569fd5e2ad6234849e670713d82dd4ac54161a",
+    "english": "Ethiopian Prime Minister Abiy Ahmed Ali says country ready to boost cooperation with Arab world\n\nAbiy Ahmed Ali said Ethiopia is prepared to open broader prospects for cooperation with Arab states in the fields of economy, investment, trade, energy and food security, while criticizing what he described as 'deprivation' from access to the Red Sea.",
+    "by": "n8n"
+  },
+  "w14264": {
+    "sourceHash": "7a98a7b41f61739488419066d5e1b04fa37b5efd379bee61b16bebacf7e81a84",
+    "english": "Contact lost with helicopter in Mahriam area of Yazd province, Iran\n\nReports say Iranian authorities have launched a search for a helicopter that lost contact in a mountainous, rugged area of Yazd province, with no official statement yet identifying the aircraft or its crew.",
+    "by": "n8n"
+  },
+  "w14253": {
+    "sourceHash": "1904567c3a767d4e19815b3d6df840c63ab76140848e45e82f02a9f372b314c6",
+    "english": "UK Foreign Office says its embassy in Iran will operate remotely\n\nThe ministry explained the decision follows the withdrawal of its staff from Tehran as a precautionary measure.",
+    "by": "n8n"
+  },
+  "w14256": {
+    "sourceHash": "b8d62284b5e62e6afe78037e9e54b8b7adb2ee4eccbc1f0285f63071bd1f0135",
+    "english": "Israeli army forces storm Silat al-Harthiya town west of Jenin in the West Bank",
+    "by": "n8n"
+  },
+  "w14257": {
+    "sourceHash": "d2cb32b59004cbce8a5cbd20dd4dee974aa1cc6615b50726561ebdb22db14245",
+    "english": "Protesters gather in Amsterdam at night in solidarity with Gaza\n\nThe gathering was part of popular events coinciding with the New Year celebrations to express solidarity with Palestinians in the enclave.",
+    "by": "n8n"
+  },
+  "w14260": {
+    "sourceHash": "ab651e17bbfaa31937693339a63bde7af2a39b7c1bd064b61d4833235c31167c",
+    "english": "Large march in Istanbul shows solidarity with Gaza\n\nThe march featured balloons bearing the colors of the Palestinian flag, expressing support for Palestinians in the enclave.",
+    "by": "n8n"
+  },
   "2027-01-01-1yjpqa0-1g1nm56-76": {
     "sourceHash": "3e98b3a034b0e82b31586275107b80f8f0c14f91e757d8a585d3d8735e9c1cc5",
     "english": "Israeli security source says Hezbollah may join potential war against Iran\n\nAn Israeli security source announced readiness for the possibility that Hezbollah could become involved in a prospective conflict with Iran.",
@@ -307,6 +337,11 @@
   "2027-01-01-1bjq838-g8eknc-203": {
     "sourceHash": "10bf53ddd01ef34dd5e055ef421d24d31c20254ec375b3f9d45e6a1d86c1d60f",
     "english": "Houthis claim to have shot down Saudi-led coalition reconnaissance drone over Yemen's Hajjah governorate\n\nThe Houthi group said the aircraft was a Coyote model, noting it was the fifth drone downed since the latest escalation began.",
+    "by": "n8n"
+  },
+  "w14268": {
+    "sourceHash": "4d6b61573f9b2a4eeb6684bab5cee8daf0cdf46e67aa1a87ed2def059af2dbf1",
+    "english": "Trump to hold important meeting on Iran tonight\nTrump to hold important meeting on Iran tonight",
     "by": "n8n"
   },
   "x-2139024967685857699": {
@@ -492,11 +527,6 @@
   "w14182": {
     "sourceHash": "679cbc8103b2a18f32423306e746ec7bc70f131c04ab0f9ff45a240302fedc97",
     "english": "Widespread alert in Israel's army in Gaza after call from within the strip\n\nIsrael army radio reported a wide alert among Israel's forces in Gaza following a phone call from a specific number located inside the strip, amid fears of a kidnapping incident, before security doubts were cleared after sweeping operations.",
-    "by": "n8n"
-  },
-  "w14183": {
-    "sourceHash": "cb81f99752256f0460bce67de5a33ce83be9924b74dd74c4aa98fa724310b0ca",
-    "english": "US envoy Jared Kushner says 2026 ended without rockets from Gaza toward Israel for first time in 25 years\n\nKushner said on social media that it is essential to work throughout 2027 to cement this progress, make it permanent and ensure its sustainability, describing the absence of any rocket crossing during the past year as an encouraging milestone.",
     "by": "n8n"
   },
   "w14144": {
@@ -872,11 +902,6 @@
   "w14037": {
     "sourceHash": "4a8940c0a07098b7df7ef592f4680a8f322b6ec336e2ad1f0f8b91c699d5556b",
     "english": "The foreign ministers of Qatar, Egypt, Turkey, Saudi Arabia and Pakistan intend to visit Tehran next Sunday\n\nThe anticipated visit comes to hold talks with Iranian officials in an attempt to break the deadlock in negotiations between the United States and Iran.",
-    "by": "n8n"
-  },
-  "w14038": {
-    "sourceHash": "16510ae739c013f487a047ab91d43077d0c64f7416737813e574528516e33d36",
-    "english": "A split within the Israeli army over using Palestinians to search buildings in the Gaza Strip\n\nReports indicated a split within the ranks of the Israeli army following the exposure of practices known as the \"mosquito protocol,\" which involve forcing Palestinians to enter and search buildings in the Gaza Strip before army forces.",
     "by": "n8n"
   },
   "w14040": {
