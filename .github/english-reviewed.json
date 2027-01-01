@@ -299,6 +299,11 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
+  "w14305": {
+    "sourceHash": "5a452952177782fd7f084b8979242382204b252c908aa7802e3ea8db37459e6e",
+    "english": "Maritime incident reported off Oman's coast\n\nReports say a maritime incident occurred off the coast of the Sultanate of Oman, without additional details on the nature of the incident or the parties affected.",
+    "by": "n8n"
+  },
   "w14261": {
     "sourceHash": "3d9e7d287167beb4eebcf5fdf8569fd5e2ad6234849e670713d82dd4ac54161a",
     "english": "Ethiopian Prime Minister Abiy Ahmed Ali says country ready to boost cooperation with Arab world\n\nAbiy Ahmed Ali said Ethiopia is prepared to open broader prospects for cooperation with Arab states in the fields of economy, investment, trade, energy and food security, while criticizing what he described as 'deprivation' from access to the Red Sea.",
@@ -437,16 +442,6 @@
   "2027-01-01-1tmyrkt-11ua63h-192": {
     "sourceHash": "eb8763fb7c88292f59c860b49efc27efc5b2fd7f5fae492364f7c1578bb9c388",
     "english": "Two Palestinian children injured in settler attack in the West Bank\nThe Palestinian Red Crescent reported that two young boys were injured after being sprayed with pepper spray by settlers in the West Bank.",
-    "by": "n8n"
-  },
-  "w14207": {
-    "sourceHash": "c2d8faae88b047dab0c66baf7b9e438dc5fec7a133c2dd6e8b78d4db42d3a37d",
-    "english": "Hundreds of thousands join rally in Istanbul supporting Gaza\nFootball star Mesut Ozil took part in the march held on the Galata Bridge in Istanbul, with estimates of about 670,000 participants. Protesters expressed solidarity with the Palestinian people and called for an end to the Israeli army's military operations in Gaza.",
-    "by": "n8n"
-  },
-  "w14206": {
-    "sourceHash": "77d3509bf852c65ec3f4cb850992a5a4fff47beed473f0252b7b6c9217a88038",
-    "english": "Palestinian death toll in Gaza exceeds 75,000 since the attack began\nManir al-Barsh, director general of Gaza's Ministry of Health, said the casualty figure has passed that number amid ongoing operations.",
     "by": "n8n"
   },
   "2027-01-01-xhs1ox-3qzi65-81": {
