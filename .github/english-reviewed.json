@@ -299,6 +299,16 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
+  "2027-01-01-13v84do-1jsjbmk-246": {
+    "sourceHash": "c2d8faae88b047dab0c66baf7b9e438dc5fec7a133c2dd6e8b78d4db42d3a37d",
+    "english": "Hundreds of thousands march in Istanbul in support of Gaza\n\nFootball star Mesut Özil took part in the march held on the Galata Bridge in Istanbul, with estimates of about 670,000 participants, as protesters expressed solidarity with the Palestinian people and called for a halt to the Israeli army's operations in Gaza.",
+    "by": "n8n"
+  },
+  "2027-01-01-1erz0r5-2elxet-213": {
+    "sourceHash": "77d3509bf852c65ec3f4cb850992a5a4fff47beed473f0252b7b6c9217a88038",
+    "english": "Palestinian death toll in Gaza exceeds 75,000 since attack began\n\nHealth Ministry director‑general in Gaza, Munir al‑Barsh, said the casualty figure has passed that number amid ongoing operations.",
+    "by": "n8n"
+  },
   "w14305": {
     "sourceHash": "5a452952177782fd7f084b8979242382204b252c908aa7802e3ea8db37459e6e",
     "english": "Maritime incident reported off Oman's coast\n\nReports say a maritime incident occurred off the coast of the Sultanate of Oman, without additional details on the nature of the incident or the parties affected.",
@@ -327,11 +337,6 @@
   "w14257": {
     "sourceHash": "d2cb32b59004cbce8a5cbd20dd4dee974aa1cc6615b50726561ebdb22db14245",
     "english": "Protesters gather in Amsterdam at night in solidarity with Gaza\n\nThe gathering was part of popular events coinciding with the New Year celebrations to express solidarity with Palestinians in the enclave.",
-    "by": "n8n"
-  },
-  "w14260": {
-    "sourceHash": "ab651e17bbfaa31937693339a63bde7af2a39b7c1bd064b61d4833235c31167c",
-    "english": "Large march in Istanbul shows solidarity with Gaza\n\nThe march featured balloons bearing the colors of the Palestinian flag, expressing support for Palestinians in the enclave.",
     "by": "n8n"
   },
   "2027-01-01-1yjpqa0-1g1nm56-76": {
@@ -987,51 +992,6 @@
   "w14020": {
     "sourceHash": "80b8cf165c2c6e27318a2d8838bcb0f0f2bde17c1bf33ddd173eac5afaf39c5d",
     "english": "Iran denies supplying Cuba with weapons or drones in response to US accusations\n\nIranian Foreign Ministry spokesperson Esmaeil Baghaei stressed that US allegations regarding Cuba receiving offensive weapons and drones from Tehran are completely baseless. This denial came after US President Donald Trump accused Cuba of producing advanced weapons in a shipyard recently targeted by a US strike, pointing to the possible presence of Iranian technology, while Baghaei emphasized the right of countries to enhance their defense capabilities and cooperate with whomever they see fit.",
-    "by": "n8n"
-  },
-  "w14010": {
-    "sourceHash": "fdddac30acedfe4f441c9d235d5f8cf1059d2f05d0361d24b0743b9ea53520ae",
-    "english": "Palestinian prisoner released from Tulkarm camp after 24 years in Israeli prisons\n\nThe Israeli authorities released prisoner Shadi Matar from Tulkarm camp in the West Bank after he spent 24 years in captivity, as it turned out that his twin brother Fadi died weeks before his scheduled release.",
-    "by": "n8n"
-  },
-  "w14014": {
-    "sourceHash": "d55e1abebe998bb7260034a357ca9148828f24668482fccc0409ddfc03a010d3",
-    "english": "Palestinian confronts a settler's attempt to storm lands in the town of Beit Furik, east of Nablus in the West Bank",
-    "by": "n8n"
-  },
-  "w14015": {
-    "sourceHash": "40f9b6b8b2e3bb28f3ee7bfdf0e9f18c6913158d876b5f3e1bb0372b754cbc40",
-    "english": "UN: 1.4 million people in Gaza live in temporary housing and 950,000 displaced persons are in flood-prone areas.",
-    "by": "n8n"
-  },
-  "w14008": {
-    "sourceHash": "8d914f0201d43d321da6cea7041e6014d96b346e19b1f2010ea44e9947c2f291",
-    "english": "Israel prepares to assume membership in the UNICEF Executive Board\n\nThis comes amid reports indicating that 387 Palestinian children have been martyred in the Gaza Strip as a result of the Israeli army's attacks since the announcement of the ceasefire.",
-    "by": "n8n"
-  },
-  "w14006": {
-    "sourceHash": "3d0721787cd2424cd84f10e2ad403da8d382c03619bef2aef78c1ba1fe94c2bd",
-    "english": "Widespread disruptions in UDP internet traffic in Iran since Thursday evening\n\nNetwork measurements showed that data traffic relying on this protocol, which is used by many VPN networks and online games, has been affected.",
-    "by": "n8n"
-  },
-  "w14021": {
-    "sourceHash": "a9f5cf8894f788135dce84b77fdff6ae4b231e9af1eb929449d70a8f1e685374",
-    "english": "Another refuelling plane departs from Al Udeid Air Base in Qatar.",
-    "by": "n8n"
-  },
-  "2027-01-01-1asuzm5-1d4g1w3-170": {
-    "sourceHash": "a4c3e0fbdb5f2bcc267b0eefa14e8b0a8939781beb69b74ecd7a8449c52cef54",
-    "english": "Three Israeli drones explode in southern Lebanon as other drones fly over Beirut",
-    "by": "n8n"
-  },
-  "2027-01-01-igyp5l-1uhl7hh-205": {
-    "sourceHash": "6656555f659dc0c150a335e5e8e9443019b1b4ae0e46eea0113dbebd5a23295d",
-    "english": "17 Palestinians martyred in Israeli army bombing of the Gaza Strip\n\nThe Gaza Ministry of Health announced that 17 Palestinians were martyred as a result of Israeli bombardment, noting that more than 21,000 sick and injured people are in urgent need of treatment outside the Strip.",
-    "by": "n8n"
-  },
-  "2027-01-01-1uf3d30-1qqg8fu-108": {
-    "sourceHash": "874a35c26bb5d5fe004ba98eee62c706650592aeb5dc0f7b1d8f2c163ac20300",
-    "english": "A Palestinian is martyred in an Israeli drone strike in the southern Gaza Strip city of Khan Younis\n\n Abdullah Raef al-Abadla was martyred after the Israeli army targeted citizens in the al-Mawasi al-Qarara area in the city of Khan Younis.",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
