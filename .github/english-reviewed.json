@@ -299,9 +299,54 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
+  "x-2139024967685857699": {
+    "sourceHash": "56bbcdbc8667efcd6335d5729a5253e5a4359dedf0069e061160f89a079f0a80",
+    "english": "While enjoying time with his grandchildren\n\nOthers' grandchildren, their grandfather, father and mother were killed in the bombing of their home in the Gaza Strip today.",
+    "by": "n8n"
+  },
   "2027-01-01-udjaeu-jhhu4m-211": {
     "sourceHash": "6c9ef8982bbf527d05ec56e6501f1e80e8cbdf2f0b650030c70dfa881911b929",
     "english": "British Foreign Office temporarily withdraws its staff from Iran due to security conditions\n\nThe ministry announced that this measure is precautionary, noting that the British embassy in Iran continues its work remotely.",
+    "by": "n8n"
+  },
+  "2027-01-01-uixete-pn0oli-46": {
+    "sourceHash": "3650e498995564290096ea44fb3d402ed0ffda7a33bfaea708129966a4a0b0a9",
+    "english": "Landing operations halted at Dammam Airport in eastern Saudi Arabia",
+    "by": "n8n"
+  },
+  "w14262": {
+    "sourceHash": "85e910644c5695da6460b96c7719491bfa8ed4f089081dfefb2edb48c672519a",
+    "english": "40 soldiers injured and a protester killed in clashes between the army and Hezbollah supporters in Beirut\n\nThe Arab Jerusalem newspaper reported that clashes on New Year's Eve in the Lebanese capital Beirut, between elements of the Lebanese army and Hezbollah supporters who deliberately blocked major streets ahead of New Year's celebrations, resulted in 40 soldiers being injured and one protester being martyred.",
+    "by": "n8n"
+  },
+  "w14249": {
+    "sourceHash": "308d1d0da8b7f8dd8c1429cd9f46a745f13e5544b63427ccdddda6b6e350884e",
+    "english": "Intensive helicopter flights by the Israeli army over Syria's Daraa province",
+    "by": "n8n"
+  },
+  "w14248": {
+    "sourceHash": "b877abdf094ac40f974c5850e864ab90835bb9ef66c6eb5eafa5ead63803d976",
+    "english": "Shelters opened in Israel's Ashdod and Ashkelon\n\nIsraeli media reported that authorities have issued instructions to open shelters in the cities of Ashdod and Ashkelon amid the current security developments.",
+    "by": "n8n"
+  },
+  "2027-01-01-uwfy2v-1j3vw19-418": {
+    "sourceHash": "30cda49da280f5ccb7630ce1e5046b47235005c5c9c747937c77124af448bbbd",
+    "english": "Saudi-led coalition air force carries out air raids on Yemen's Sana'a, Taiz, Lahj, Saada, Hodeidah, Amran, Dhamar and Al-Dhaleh\n\nReports said that the raids conducted in the past 24 hours totalled 163 air strikes and missiles, targeting civilian sites, resulting in dozens of martyrs and wounded women and children.",
+    "by": "n8n"
+  },
+  "w14238": {
+    "sourceHash": "15733b68465922a111c0a95efe1c224e4ed8c5e48239d18338a6c6e936e1ee2e",
+    "english": "US President Donald Trump holds new meeting with senior national security advisers on Iran\n\nThe meeting, scheduled for Friday despite the New Year holiday, follows a Wednesday gathering where the president discussed military options with senior officials.",
+    "by": "n8n"
+  },
+  "w14228": {
+    "sourceHash": "dc62a6c2e33d63908ca5983c38016753bd17fbfe4673d1089d49cde994a63e8d",
+    "english": "Hundreds of Peshmerga troops to take part in Iraq's Army Day parade in Baghdad for the first time\n\nOfficials in the federal government and the Kurdistan Region of Iraq announced that hundreds of Peshmerga forces will participate in the Federal Army Day parade scheduled in Baghdad on 6 January. Peshmerga Ministry Secretary General Brigadier General Bakhtiar Mohamed said the Peshmerga will take part in the parade for the first time.",
+    "by": "n8n"
+  },
+  "w14230": {
+    "sourceHash": "027acb6548dd94ee7087f7c16599f1a938a9af83197bffdfcf38687f93d5a622",
+    "english": "Israeli Prime Minister Gadi Eisenkot adopts military pressure strategy to impose political settlements\n\nThe Middle East newspaper reported that Israeli Prime Minister Gadi Eisenkot is pursuing a hardline military approach aimed at closing the fighting fronts in Gaza and Lebanon on Israel's terms, contrasting with the policy of his predecessor Benjamin Netanyahu. The paper noted that since taking office on 10 December, Eisenkot has overseen a series of strikes, including the assassination of Hezbollah military commander Muhammad Ali Sharaf, while at least 104 Palestinians have been martyred by Israeli forces in Gaza during the same period, according to the Health Ministry.",
     "by": "n8n"
   },
   "2027-01-01-5w6fdr-1qpg7et-55": {
@@ -962,26 +1007,6 @@
   "w13988": {
     "sourceHash": "d40e3c2d8c8b78946e3129563b074bdea7bf1db270af43f0827cf0505b1d9c95",
     "english": "Israeli Prime Minister Gadi Eisenkot stresses that security decisions will be made with wisdom and prudence",
-    "by": "n8n"
-  },
-  "w13989": {
-    "sourceHash": "f11642ee981ba8c4cdf8f757e423f6e9be67bdd031847bf80c76670c3dd7291f",
-    "english": "Israeli Prime Minister Gadi Eisenkot briefs President Isaac Herzog on security developments\n\nThis came during a meeting held by the two parties yesterday.",
-    "by": "n8n"
-  },
-  "w13990": {
-    "sourceHash": "f550ed1e24534f562edbef1492e8492cedb21b37928171d868e47c7728fd3e39",
-    "english": "Clashes break out among demonstrators in Chile over support for US President Donald Trump\n\nClashes broke out among demonstrators in Chile, as protesters assaulted Cuban migrants who took part in a march supporting US President Donald Trump and backing strikes against Cuba.",
-    "by": "n8n"
-  },
-  "w13979": {
-    "sourceHash": "90f2eb027e2b7f119cc084f7f9b0d397145565021436b5ab71b3bd370679200d",
-    "english": "Hezbollah supporters block roads and burn tyres in Beirut and its suburbs\n\nOn New Year's Eve, Hezbollah supporters blocked a number of roads in the Lebanese capital Beirut and its suburbs, burning tyres in protest against decisions by the Lebanese authorities.",
-    "by": "n8n"
-  },
-  "w13980": {
-    "sourceHash": "deaa9b9fc68edd3d1ae498f950824cb0862a8e6918832b7391943b1cd054adfb",
-    "english": "Discrepancies in understandings between the Iraqi government and armed factions regarding weapons outside state institutions\n\nPress reports revealed divisions within the Coordination Framework regarding the interpretation of the \"Sovereignty Document,\" following the entry of security forces into the Jurf al-Sakhar area north of Babylon province, which has been controlled by Kataib Hezbollah for years. An informed Iraqi politician reported that Prime Minister Ali Al-Zaidi carried out structural changes in the military and security establishment, including the appointing of new military leaders, the dismissal of intelligence chief Hamid Al-Shatri, and Al-Zaidi assuming the leadership of the agency himself—steps that raised concerns among political parties that Al-Zaidi is seeking to tighten his grip on the security and intelligence apparatuses.",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
