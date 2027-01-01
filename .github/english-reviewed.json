@@ -299,6 +299,31 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
+  "2027-01-01-1v8nlyj-n5evxr-106": {
+    "sourceHash": "25e50609b0aa2de894bb16d7b30d390114268b70a4ddebcef0076c6fbfebdf95",
+    "english": "Iran hosts meeting for foreign ministers of six regional countries overlooking the Gulf and the Sea of Oman\n\nThe spokesperson for the Iranian Foreign Ministry announced the agreement to hold the meeting with the aim of consolidating trust and confronting regional threats.",
+    "by": "n8n"
+  },
+  "2027-01-01-1ljvt12-nwheyu-56": {
+    "sourceHash": "c57a33cf6aa3c24cb4f245074982824d84ba3bf7c6075efe44bf0bcf13ba74c3",
+    "english": "Israeli army drone targets Deir al-Balah in the central Gaza Strip",
+    "by": "n8n"
+  },
+  "w13674": {
+    "sourceHash": "b1e84ac68c55fbf3f20223cdf1f5d902f6f9390bd63be74b2b377b6d6b26e05d",
+    "english": "Small plane crashes into buildings in Cuenca, Ecuador\n\nSurveillance cameras documented the moment a small plane overshot the runway of an airport in the city of Cuenca, Ecuador, leading to its collision with buildings.",
+    "by": "n8n"
+  },
+  "w13673": {
+    "sourceHash": "24e06c9d4d7fe092218325267106caf3fb36da63127c58ff0134c0b862935b6b",
+    "english": "US military official: We have not launched strikes on Iran",
+    "by": "n8n"
+  },
+  "w13669": {
+    "sourceHash": "f99689ff93fc32f9625778d8a4b6cf7e4f9f4299f735296ed1cb4406f54f461a",
+    "english": "China announces intent to respond to US legislation banning sale of Chinese cars\n\nA spokesperson for the Chinese Ministry of Commerce stated that Beijing will respond to the legislation signed by US President Donald Trump this week, which bans the sale of Chinese cars until at least 2042. The spokesperson emphasized China's strong opposition to this legislation, noting that firm countermeasures will be taken to protect national sovereignty, security, and developmental interests, with these measures to be announced in due course.",
+    "by": "n8n"
+  },
   "2027-01-01-1q6crqe-egr8cq-108": {
     "sourceHash": "0c7de8145f9b787b99316b5f2ba845dcedbaea8bfe32c41dd99913b9e705270f",
     "english": "Five Palestinians, including a child, martyred in strike on home in eastern Gaza's Al‑Tuffah neighborhood\n\nA source in the ambulance and emergency services reported the retrieval of the bodies of five martyrs, including a child, after a strike carried out by the Israeli army targeted a house in the Al‑Tuffah neighborhood east of Gaza City early this morning.",
@@ -322,11 +347,6 @@
   "w13663": {
     "sourceHash": "2bf28f8df1f6fe9210d7b06955ab39e76426b402a1d3d523847c2f9a535ba7fd",
     "english": "Oil jumps 7% as Trump studies resuming strikes against Iran",
-    "by": "n8n"
-  },
-  "w13658": {
-    "sourceHash": "ac0531d8d51cc9cd4b3059fde7adba3c2114576b22ab7132c825d337e4dbef20",
-    "english": "Iran hosts foreign ministers of six regional countries in Tehran to discuss security\n\nIran's capital Tehran is hosting a meeting of foreign ministers of six regional countries early this week, aimed at enhancing cooperation and building trust to face shared challenges. The meeting is expected to include foreign ministers from Pakistan, Turkey, Egypt, Saudi Arabia and Qatar, with the discussion focusing on ways to achieve self‑reliant regional security away from external interference.",
     "by": "n8n"
   },
   "w13661": {
@@ -1027,11 +1047,6 @@
   "w13359": {
     "sourceHash": "5315bc6199a0985403205ecafd817e76c327929ac3d984429fec95318ec9f2d9",
     "english": "Right‑wing supporters close Jerusalem entrance in protest against Eisenkot government\n\nRight‑wing protesters shut the main entrance to the city, expressing their rejection of the policies of the government led by Gadi Eisenkot.",
-    "by": "n8n"
-  },
-  "w13360": {
-    "sourceHash": "3bd9c76afc7ebbed406a6b36268ace127e32e2d87e9214b214b954923f88a4ff",
-    "english": "Democratic lawmakers urge Israel to free Palestinian‑American citizen\n\nDemocratic lawmakers in the United States have asked the Israeli government to release a Palestinian‑American citizen, whose wife accused Israeli authorities of detaining him illegally and preventing him from contacting a lawyer.",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
