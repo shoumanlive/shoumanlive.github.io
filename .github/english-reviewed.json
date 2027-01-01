@@ -299,9 +299,24 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
+  "2027-01-01-1xkt3yz-15552r-75": {
+    "sourceHash": "cae62d2b96d83272ca30fadd482ab22bcafbb0035eaf198082f4217e6930a449",
+    "english": "Explosions occur in the Iranian city of Bandar Abbas\n\nReports indicated that explosions occurred in the Iranian city of Bandar Abbas, likely caused by the detonation of war remnants.",
+    "by": "n8n"
+  },
+  "2027-01-01-16ttne1-1w9b2d7-115": {
+    "sourceHash": "6f8aa11a972a07bf13fdf260bbeeb1ca43fa163ad88e8556b44232793fc284d9",
+    "english": "Toys are recovered from under the rubble in a Gaza Strip park repeatedly targeted during the war\n\nChildren in the Gaza Strip reused toys recovered from under the rubble in a park that was repeatedly shelled during the ongoing war.",
+    "by": "n8n"
+  },
   "2027-01-01-122z647-c8s7jt-75": {
     "sourceHash": "80e4eee9c9ffc54c0bfa6238e1417efce244d2012a0dc87a9747729af23b192c",
     "english": "A number of Palestinians wounded in an Israeli army drone strike on a vehicle on Abu Areef street east of the city of Deir al-Balah in the central Gaza Strip\n\nAl-Aqsa Martyrs Hospital reported casualties resulting from the strike that targeted the vehicle, without providing additional details regarding their numbers or health status.",
+    "by": "n8n"
+  },
+  "2027-01-01-10tzp3k-f9srei-326": {
+    "sourceHash": "d8e83147da52d6967aea7b151c9a5f80119f9e9018469ebec064af307fc4bf84",
+    "english": "45 civilians are wounded in a rocket attack targeting the Umm al-Qura neighborhood in Yemen's Taiz city\n\nReports indicated that the residential neighborhood of Umm al-Qura in central Taiz was hit by a ballistic missile strike, resulting in civilian casualties, including children, as well as material damage to the neighborhood. The local authority in Taiz accused the Houthi group of being behind the attack.",
     "by": "n8n"
   },
   "w13774": {
@@ -1007,36 +1022,6 @@
   "2026-12-31-1fga6qr-pxyb2h-133": {
     "sourceHash": "22cfc5645f95775dbf86e4083da6a9b6333b2dc555bae142e2a43e0e1b2b4ad1",
     "english": "Two Palestinians injured by Israeli artillery shelling in eastern Gaza\n\nThe two wounded were taken to the Shifa Medical Complex after artillery shells hit civilian homes west of Salah al-Din Street.",
-    "by": "n8n"
-  },
-  "2026-12-31-1ff3jv9-10qmhot-45": {
-    "sourceHash": "25dac1603c6653896c27c58f45b6dda3f5c00cc7720e12b979f55f97bdae70b6",
-    "english": "Hebrew media report US attacks in southern Iran",
-    "by": "n8n"
-  },
-  "w13488": {
-    "sourceHash": "e3f7eed88b9424b81d668e9dca72f03dc233061690181d666607bfebd9614491",
-    "english": "Israeli army radio says no unusual developments",
-    "by": "n8n"
-  },
-  "w13485": {
-    "sourceHash": "9c481878c6bce55164466dbfce62dfd685145098abaa1e30f08daa051196b29d",
-    "english": "Preliminary reports of possible strikes near Bandar Abbas and Qeshm Island in the Strait of Hormuz",
-    "by": "n8n"
-  },
-  "2026-12-31-1rvlbsl-1ediylx-60": {
-    "sourceHash": "3f3f9b8a987d0342fefb35260cc734994ddabe770a3be69b470c942a27e11a7a",
-    "english": "Violent explosions heard in Iran's Bandar Abbas\n\nReports said loud explosion sounds were heard in Bandar Abbas, coinciding with the circulation of video clips documenting the moments of the blasts.",
-    "by": "n8n"
-  },
-  "2026-12-31-uky8hd-w07csz-102": {
-    "sourceHash": "51f26a1e1f55396c4645825ac5d4e3f3f8d6bddf997ad12b3be7696bd52a30a7",
-    "english": "Revolutionary Guard airbase in Bandar Abbas targeted",
-    "by": "n8n"
-  },
-  "w13489": {
-    "sourceHash": "2287324b8406d33053558dc92a14fdca32dd897bd2f08dfb1c27ae240fe32073",
-    "english": "Unconfirmed reports of an attack on an air base in Isfahan, Iran\n\nInitial information indicated the possibility of an attack on an air base in the Iranian city of Isfahan, but no official confirmation has been provided yet regarding the nature of the incident or the extent of damage.",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
