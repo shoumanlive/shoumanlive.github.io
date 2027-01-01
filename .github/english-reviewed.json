@@ -299,6 +299,36 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
+  "2027-01-01-1ayo1gt-19g1xzb-116": {
+    "sourceHash": "dc5fb3733a74ea3e557aea326767d855dc276c0ec9a8f97a2a0210b698bb61d8",
+    "english": "Palestinian youth Walid al-Khalili martyred in Israeli army bombardment in the Tuffah neighborhood of Gaza City\n\nBefore his martyrdom, al-Khalili published a post expressing that he was facing \"the ends of the week, month, and year\".",
+    "by": "n8n"
+  },
+  "2027-01-01-kol625-1kinn4n-77": {
+    "sourceHash": "f3541966753802ebf6afd1a3349cd47eae4b6915c95134428158300accb4943c",
+    "english": "Son of the mayor of Deir al-Balah martyred in an Israeli bombardment in the central Gaza Strip\n\nThe son of the mayor of Deir al-Balah in the Gaza Strip was martyred following a bombardment carried out by the Israeli army near his home.",
+    "by": "n8n"
+  },
+  "2027-01-01-9tlcrl-1ok5y01-131": {
+    "sourceHash": "9f823c02500b65082557aad1020aa722c5bc8a5eebc80a5d701715a576f0babe",
+    "english": "Former Mossad chief David Barnea confirms the survival of Israeli operatives who were at the site of Hassan Nasrallah's assassination\n\nBarnea stated that the operatives asked not to carry out the bombardment while they were at the site, a request that the Israeli leadership complied with.",
+    "by": "n8n"
+  },
+  "w13821": {
+    "sourceHash": "2e7f362430f57d57e42c976d2666cd1bb2e77002eeb612657b15b8feb696248b",
+    "english": "Russian Defense Ministry announces the destruction of 217,000 Ukrainian drones during 2026\n\nThe Russian Defense Ministry reported that its forces succeeded in destroying this number of Ukrainian drones over the course of the current year.",
+    "by": "n8n"
+  },
+  "2027-01-01-1rwxti7-unmop1-951": {
+    "sourceHash": "d0d9f588a785667797d03b87289d96b2cb8cfe0b1fb59d10b046887ed50bbec2",
+    "english": "10 Palestinians martyred in attacks launched by the Israeli army on the Gaza Strip on New Year's Eve\n\nSeven members of the al-Khalili family, including four children, were martyred as a result of Israeli army bombardment on their home in the Tuffah neighborhood of Gaza City. In addition, Zuhdi Nimr al-Shamali and Yasmin Abdel Razzaq al-Shawa were martyred in an attack on Deir al-Balah, and Mahmoud al-Najjar was wounded by Israeli army gunfire east of Deir al-Balah in the central Gaza Strip.",
+    "by": "n8n"
+  },
+  "w13805": {
+    "sourceHash": "1344be1f0de188c8071e6c27df0381abe5f29071ecf85c06c87366f9b7169040",
+    "english": "Turkish demonstrators gather on the Galata Bridge in the Turkish city of Istanbul in solidarity with Gaza\n\nThe Galata Bridge in the Turkish city of Istanbul witnessed a mass gathering of demonstrators at the dawn of the new year, for the fourth consecutive year, to express their support for the Gaza Strip.",
+    "by": "n8n"
+  },
   "2027-01-01-lhuzen-152yw15-162": {
     "sourceHash": "67c3ba3aabaa45c22768a77d6c5492c8892deef189bbce209f236744e15c33a2",
     "english": "14 Palestinians martyred in raids launched by the Israeli army on the Gaza Strip\n\nThe martyrs include two children and seven members of a single family.",
@@ -332,6 +362,11 @@
   "w13792": {
     "sourceHash": "e512d416d8993cb1cb718e4e41423cb5852d32d27acca26218dab288ac4bebda",
     "english": "Prosecutor's statement filed against a suspect in an assault in the Old City of Jerusalem\n\nIsraeli prosecutors filed a prosecutor's statement against a suspect in the severe beating of a person in the Old City of Jerusalem, in preparation for filing a formal indictment against him.",
+    "by": "n8n"
+  },
+  "2027-01-01-1srn7m0-uu7l4q-420": {
+    "sourceHash": "9d4670dd0594b6ca5d8178380e5fa8b9e3c03872e4c5755c4148bc671195b0b1",
+    "english": "10 people martyred and 15 others injured in an airstrike targeting workers' housing in Yemen's Amran governorate\n\nThe Houthi group announced the death of ten people and the injury of 15 others in an airstrike, which it attributed to the Saudi-led coalition, targeting a residence for workers and their families at the Amran cement factory in northern Yemen.",
     "by": "n8n"
   },
   "2027-01-01-122z647-c8s7jt-75": {
@@ -1002,16 +1037,6 @@
   "2026-12-31-1wdn6ph-15gxcid-34": {
     "sourceHash": "7653a6e91f1590f16080eb780fc1dacbd1d68787d49de4e3cb6e4e6fef49e247",
     "english": "Reports of US raids targeting the Iranian cities of Bushehr and Bandar Abbas",
-    "by": "n8n"
-  },
-  "w13517": {
-    "sourceHash": "1d3d891d396df1d3e97a6d66b94275c81ebb717a137652f27ffc759ccf2fa096",
-    "english": "US conducts air strikes in scattered locations in southern Iran\n\nReports said explosions occurred in Bandar Abbas, Qeshm Island and near Sirik in southern Iran, with unconfirmed claims of a separate strike on an air base north of Isfahan.",
-    "by": "n8n"
-  },
-  "w13511": {
-    "sourceHash": "ab8e61d7f909a0354889f5e14e8daa59ce64aa487e82a006457ba25ba7c39c1d",
-    "english": "Iranian Hormozgan governor denies any strikes on Bandar Abbas airport",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
