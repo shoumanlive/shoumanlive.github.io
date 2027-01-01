@@ -9,6 +9,16 @@
     "english": "Israeli municipalities announce opening shelters after raids on Iran",
     "by": "n8n"
   },
+  "14678": {
+    "sourceHash": "ac539a7998e50df2ef2366dad0a0899ffad436088b8f28d5e3599bed6728fc8c",
+    "english": "Israeli radio: The name of the current operation against Iran is \"True Alliance\"",
+    "by": "n8n"
+  },
+  "14686": {
+    "sourceHash": "fc4fc4f4f023866b3d502c29b56f0e641dbe77f01b7b1f2704aff3e8f632c40e",
+    "english": "Moment of an explosion in the sky over the city of Mashhad, northeastern Iran",
+    "by": "n8n"
+  },
   "zFE5HR_W2-E": {
     "sourceHash": "c162036feb11f2f1f5cd4457ff8e42e09bfc7f67f86e02126083b13ad79d07b3",
     "english": "Mustafa Shouman live on Mekameleen TV"
@@ -312,6 +322,36 @@
   "2027-01-01-tfrtcs-20sbc4-378": {
     "sourceHash": "10288e96792597945ff399e37f7687bd205f31fe36b11a6bba33611f01c2169d",
     "english": "Settlers attack Palestinian civilian and his son in Badiya, west of Salfit in the West Bank\n\nA Palestinian civilian and his son were assaulted by settlers while they were on their land in the town of Badiya, amid ongoing settler attacks on Palestinian property near settlement clusters.",
+    "by": "n8n"
+  },
+  "w14682": {
+    "sourceHash": "93f9fe697bc0fac5ca5c1bfd487a30431349d9a1d93207197751a09629d50a77",
+    "english": "Media reports indicate successful assassination in Israel\n\nReports stated that an assassination operation was successful, without providing additional details regarding the identity of the target or the location of the incident.",
+    "by": "n8n"
+  },
+  "2027-01-01-m6lxw2-10kgf8m-54": {
+    "sourceHash": "ea05cbdb2a23d8b8c1f5a5c0f25cf9d61851a15f51f0bba7052f60b0e46fb6f3",
+    "english": "Latest developments\n\nAn assassination operation took place in the Iranian capital, Tehran.\n\nIraqi authorities announce the closure of Iraqi airspace to air navigation.\n\nAn apartment in the Iranian city of Mashhad was targeted.",
+    "by": "n8n"
+  },
+  "2027-01-01-1pg13zm-15y6cxa-23": {
+    "sourceHash": "604abcb6fd1b3a66ffa8555cb31104feca4308ab1c4e27b95b71579e33907a98",
+    "english": "Latest developments\n\nReports of an Israeli attempt to assassinate Iranian guide Mojtaba Khamenei.\n\nFour ballistic missiles launched from Kermanshah province in Iran.\n\nAn explosion occurred in the Iranian city of Bandar Abbas.",
+    "by": "n8n"
+  },
+  "2027-01-01-1vhvlmu-1bwgcje-136": {
+    "sourceHash": "7346a82b6e1a633d9e1933f3c70c97d25ac8231a7d248a837223c96d0edee4a2",
+    "english": "Dozens of US and Israeli projectiles spotted over Iraqi airspace heading toward Iran\n\nReports stated that dozens of projectiles belonging to the United States and Israel were spotted over Iraqi airspace on their way to Iran.",
+    "by": "n8n"
+  },
+  "2027-01-01-gtn3xb-taa0z1-138": {
+    "sourceHash": "dba766202de2e276c46ed179e5a4ed92dc12d4d1b8f39c3aa1ac18c4161a5cd8",
+    "english": "Israeli attempt to assassinate Iranian guide Mojtaba Khamenei in the city of Mashhad",
+    "by": "n8n"
+  },
+  "w14659": {
+    "sourceHash": "593862e6ec30ae9de90e657a3f5d84486ad48036dfacebe50ebb9ba0d0346d1a",
+    "english": "Missiles in the sky over Iraq's Maysan province",
     "by": "n8n"
   },
   "w14645": {
@@ -807,66 +847,6 @@
   "2027-01-01-1zgspx-c03za7-100": {
     "sourceHash": "0c4b4f1fe6fe425fbbd57e917e7fce99238ccf5b150988acb98099d6aa45c20c",
     "english": "Prisoner Club and Prisoners' Affairs Authority say prisoner Shadi Hassasna, from Al-Ubaidiya northeast of Bethlehem in the West Bank, was martyred",
-    "by": "n8n"
-  },
-  "2027-01-01-15660t5-1uugmab-262": {
-    "sourceHash": "da9ecf25bd97549a67d40e6b42983e3fedcaf6d28af78c65648a8650205dcdc4",
-    "english": "Iranian system official Mohsen Rezaei warns any new aggression will meet unprecedented force",
-    "by": "n8n"
-  },
-  "2027-01-01-165f564-13bc3p8-113": {
-    "sourceHash": "637c7948b62e8da9f2b0e19129d42d050f98555e2c91195c3a0bdd4fa8995c22",
-    "english": "Security alert level raised in Europe as US‑Iran tensions rise",
-    "by": "n8n"
-  },
-  "2027-01-01-n5lvr2-1h8bdq2-92": {
-    "sourceHash": "0b7789611dc158312f4892fd41c0b363923519cc8afa4911cfe3f3b5a7cbd011",
-    "english": "Turkey begins evacuating its embassy in Cuba",
-    "by": "n8n"
-  },
-  "w14370": {
-    "sourceHash": "6bcd38ee4aeb8f33a8760d9236856925b2c78d6b35faefc1508066362488a186",
-    "english": "Eisenkot government continues escalation in Gaza despite promises to change war strategy\n\nPrime Minister Gadi Eisenkot's government continues its military operations in the Gaza Strip, despite earlier pledges to alter the war management approach.",
-    "by": "n8n"
-  },
-  "w14361": {
-    "sourceHash": "95365a5b9fb0aaf3b4815a3de3a1e3af2d642a01d8865be16938f6a1314622b0",
-    "english": "Mahmoud Al-Habash says Egypt and Jordan thwarted 99% of Palestinian displacement plan\n\nPalestinian judges' council member and presidential adviser on religious and Islamic affairs Mahmoud Al-Habash said the Egyptian and Jordanian stance played the leading role in foiling plans to displace Palestinians from their lands.",
-    "by": "n8n"
-  },
-  "w14358": {
-    "sourceHash": "d1a76e32fab18f713d18a6663da87ad55029d388d4168523a0dcb99b0ec76043",
-    "english": "Wall Street Journal: Israel cannot afford to withdraw from Syria\n\nThe paper's analytical report said replacing Israel's army with United Nations peacekeeping forces in Syria would revive the illusion of calm that has cost much in the Gaza Strip.",
-    "by": "n8n"
-  },
-  "w14359": {
-    "sourceHash": "5c0a5204e1b423643f4a407a2db9be06466fb9591252d17a59c712f6eb6cc0a2",
-    "english": "China threatens countermeasures in response to US President Donald Trump's ban on Chinese cars\n\nThe United States enacted legislation barring Chinese automobiles from the U.S. market until at least 2042, a step the Chinese Ministry of Commerce described as an escalation in the bilateral trade dispute, reaffirming its strong opposition to the law.",
-    "by": "n8n"
-  },
-  "w14352": {
-    "sourceHash": "47c0363d22cd7401fcb44e25862c4b30b4f7a46ada9f9b8466bb77cae86158f7",
-    "english": "Palestinian displaced persons use metal scraps and broken car parts to reinforce tents in Khan Younis\n\nThe effort comes amid the harsh humanitarian conditions faced by displaced people in southern Gaza, as they continuously try to protect their tents from severe weather.",
-    "by": "n8n"
-  },
-  "w14353": {
-    "sourceHash": "96b0d85801c248816e8accacc748d44c9f0e66314c72fd2a443fe4e596476ea0",
-    "english": "Reports say organized incitement against Arabs in Israel has risen since May 2021\n\nReports indicate that organized groups have shifted activities from burning villages in the West Bank to inside Israeli cities, amid accusations of political backing for the incitement.",
-    "by": "n8n"
-  },
-  "w14354": {
-    "sourceHash": "b8b53c591150ba07a41d5b3807396af9f42ac5c332691d644fbff880d4ea4fda",
-    "english": "United Kingdom expels its embassy staff from Iran and urges its citizens to leave\n\nThe move comes amid circulating reports that US President Donald Trump may resume strikes against Iran.",
-    "by": "n8n"
-  },
-  "w14355": {
-    "sourceHash": "1faa587d7005d14a965ebdf66ad2bf91477fe25325eba126d7e6f34224c7126a",
-    "english": "Iranian foreign ministry spokesperson condemns martyrdom of Palestinians in Gaza coinciding with start of new year\n\nThe spokesperson for the Iranian Ministry of Foreign Affairs, Ismail Baghi, condemned the attacks launched by the Israeli army in the Gaza Strip at the start of the new year, which resulted in the martyrdom of at least 20 Palestinians and injuries to others. Baghi also criticized what he called the \"ineffective\" United Nations, holding the United States and countries that hinder international action responsible for these crimes, and denounced Israel's membership in the executive board of UNICEF, calling it a \"shameful blow\" to the international system.",
-    "by": "n8n"
-  },
-  "2027-01-01-1deuped-1i2lc0f-86": {
-    "sourceHash": "01d3399ed57b9c111a252aef43f15c5727b105b575b5ce2aca84f273e833defe",
-    "english": "Five fuel‑supply aircraft take off from Al‑Manyat air base in Qatar toward the Gulf airspace and the Strait of Hormuz",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
