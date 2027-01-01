@@ -299,6 +299,11 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
+  "2027-01-01-1hvl6ii-m2ngra-56": {
+    "sourceHash": "8feb5dc23c6ca25d479f409372c5ff68c1234bc335ca3a0bdcfcf7709c595e12",
+    "english": "Russian Defense Ministry: We are committed to the truce despite Ukrainian violations",
+    "by": "n8n"
+  },
   "2027-01-01-1fup2u8-1iy0xzo-64": {
     "sourceHash": "968cf1d3fa5c0019292c1fe4a930ba326b202cc86d005b40a9a2573c6731fa27",
     "english": "Kuwaiti authorities sound sirens across the country to verify their readiness\n\nKuwaiti authorities announced a test of the siren systems in various regions of the country, as part of a periodic plan to verify their efficiency and operational readiness in anticipation of any emergencies.",
@@ -309,14 +314,44 @@
     "english": "Fifteen Palestinians are martyred in strikes launched by the Israeli army on the Gaza Strip at the beginning of the new year\n\nThe Palestinian news agency reported that 15 Palestinians, including 8 from one family, were martyred as a result of an airstrike targeting a house belonging to the Al-Khalili family in the Tuffah neighborhood of Gaza City.",
     "by": "n8n"
   },
+  "w13843": {
+    "sourceHash": "d15a13c62f926e4e00989a5d55bca395706686f95a2a0543e76cab35d4af303a",
+    "english": "Najran and Jizan airports have been suspended from receiving flights for more than 2,078 hours, and Sharurah airport for more than 1,613 hours.",
+    "by": "n8n"
+  },
+  "w13825": {
+    "sourceHash": "ef28c994b5f86d2aebc545b97f8ab67ca62bbd274eae6e01edc01842da1b0e3e",
+    "english": "A former Australian minister questions the official narrative regarding the targeting of the Pentagon in the September 11 attacks\n\nA former Australian minister has questioned the validity of the narrative concerning the September 11 attacks, specifically regarding the targeting of the US Department of Defense (Pentagon) building.",
+    "by": "n8n"
+  },
   "2027-01-01-i0yma8-11cwz52-102": {
     "sourceHash": "0ed4acac1976ca6558f1738ebdace2ab191cb205716fbcc2a30b7c3d03da717c",
     "english": "Hanzala group announces the publication of footage from inside Israeli army military bases\n\nThe group calling itself Hanzala published footage that it said was captured by its operatives from inside secret military bases belonging to the Israeli army.",
     "by": "n8n"
   },
+  "w13834": {
+    "sourceHash": "c191ab5507f4b70d32e130b5932f61a23ea8b56fe6f6c8e941d1bdc87879dcdc",
+    "english": "A Palestinian child was martyred by Israeli forces' gunfire in the al-Mawasi area west of Khan Younis\n\nPalestinians in the Gaza Strip bade farewell to the body of the child who was martyred during an incursion by Israeli forces into the area located in the southern Gaza Strip.",
+    "by": "n8n"
+  },
   "2027-01-01-1m7tl6a-ngpblg-180": {
     "sourceHash": "eaa88eaeade46c45a29b18ae55a1f08967b71a948cd1cae21b1406b8fdc853ba",
     "english": "Three Palestinians were martyred in a strike on a vehicle belonging to the Coastal Municipalities Water Utility in Gaza\n\nBassem Fathi Darwish, Al-Farooq Talal Zaqout, and Mohammed Bakr Ismail Shahin (24 years old) were martyred as a result of their vehicle being targeted in the Al-Suwaireha area west of the town of Al-Zawaida in the central Gaza Strip.",
+    "by": "n8n"
+  },
+  "w13829": {
+    "sourceHash": "cd070f480f6809268164c8b6ff1bf59d42d65cbc60c941e8768b3fadd26edec1",
+    "english": "Flights were suspended at Bandar Abbas airport after a sound was heard.",
+    "by": "n8n"
+  },
+  "w13823": {
+    "sourceHash": "1e18029d09d6d99c29bba904bb068eb4131834655d1c6facd2a454c33986df44",
+    "english": "Thousands of demonstrators take part in a solidarity march for Palestine on the Galata Bridge in the Turkish city of Istanbul\n\nThe march, held under the slogan \"Even if everyone remains silent, we will not remain silent,\" witnessed the release of balloons in the colors of the Palestinian flag on the first day of the year 2027.",
+    "by": "n8n"
+  },
+  "w13812": {
+    "sourceHash": "2358c016242ff47021760a8ad79463c4fa84d84df4521d18f28e0ea00c1a3e26",
+    "english": "An analysis reveals a shrinking of the space available for life in the Gaza Strip during 2026 as a result of Israel's military expansion\n\nAn analysis conducted by Al Jazeera's open-source unit showed that the military expansion of the Israeli army led to a reduction of the spaces available for life in various areas of the Gaza Strip, starting from Beit Lahiya in the north all the way to Rafah in the south, during the year 2026.",
     "by": "n8n"
   },
   "w13819": {
@@ -977,46 +1012,6 @@
   "2027-01-01-1b7ctes-1l9lpzk-119": {
     "sourceHash": "54f5b16b3dde996512de3a56cd3acc4c6ed38262fac4b340affba6db5f8a0726",
     "english": "263 journalists and media workers martyred in Gaza Strip\n\nThe government media office in Gaza announced that 263 journalists and media workers, including 27 women, have been martyred since the war began in the Gaza Strip.",
-    "by": "n8n"
-  },
-  "w13572": {
-    "sourceHash": "7e47e9df8a3b39fcefedf53bd99fe964f5c81797c1177342db705772070bdb99",
-    "english": "US maintains military buildup of about 50,000 soldiers in the Middle East\n\nUS forces in the region include about 50,000 soldiers according to data from Saturday, at a time when US President Donald Trump has not made a final decision regarding directing new strikes against Iran.",
-    "by": "n8n"
-  },
-  "w13573": {
-    "sourceHash": "4b2c2554201315df829db4ed64cf0037b9c782265d61300f1e20998ebbeb55ac",
-    "english": "Tucker Carlson criticizes US Secretary of Defense over potential strikes on Iran\n\nConservative commentator Tucker Carlson attacked US Secretary of Defense Pete Hegseth, following reports that US President Donald Trump is considering launching a new wave of military strikes on Iran, warning that resuming the war will not achieve any gains for the United States.",
-    "by": "n8n"
-  },
-  "w13564": {
-    "sourceHash": "3d75d3f63a960bdec818d45f451b83edb39dcc8da7bc961c03c666ad16cd05d2",
-    "english": "Israeli army raids Bethlehem and carries out raids in Jenin and Ramallah\n\nIsraeli army forces raided the city of Bethlehem, and raided a house during a raid on the town of Birzeit, north of Ramallah, and raided a residential building in the Al-Almaniya neighborhood in the city of Jenin.",
-    "by": "n8n"
-  },
-  "2027-01-01-ipwv77-1fqbpep-84": {
-    "sourceHash": "f16ba29f3dcc7a94492ad04363041cf6d55eb966b7f051a3bc3d135caa8f1841",
-    "english": "Washington Post says Iran's nuclear facility in Isfahan challenges U.S. bombs\n\nThe newspaper reported that the Iranian nuclear facility located deep underground in the city of Isfahan poses a challenge to the capabilities of the United States' largest bombs.",
-    "by": "n8n"
-  },
-  "w13553": {
-    "sourceHash": "b540c4daa21a4dddd39ccf07471a1d4bc1a2e1120a57376f4bfd3f4c6f6911e7",
-    "english": "Iranian news agencies deny strikes in southern Iran\n\nThe official \"IRIB\" news agency and \"Tasnim\" agency, affiliated with the Iranian Revolutionary Guard, denied reports of strikes in southern Iran tonight, following the hearing of unknown explosions earlier near the Strait of Hormuz.",
-    "by": "n8n"
-  },
-  "2027-01-01-1q0sw68-xmvw5y-74": {
-    "sourceHash": "75dc2fc66e978ac7cb0766959805c708900bac82577becd68136a2df3042b6fc",
-    "english": "US refueling aircraft spotted landing in Israel\n\nA Fox News correspondent reported that a number of US refueling aircraft were spotted landing in Israel over the past hours.",
-    "by": "n8n"
-  },
-  "w13560": {
-    "sourceHash": "91d8ea29e4de9f37f0481c6fe10afca17e70324a6f7896a438852fe45a821a65",
-    "english": "Cuban Deputy Foreign Minister Carlos Fernández de Cossío hints at potential dialogue with United States\n\nThe Cuban official confirmed the possibility of opening a structured, serious, and responsible dialogue with the American side following the strikes carried out by Washington.",
-    "by": "n8n"
-  },
-  "w13549": {
-    "sourceHash": "8c6dcee541d6b790910706e2fce9bfa7df55796c8acae00f5d8dabcac11c2592",
-    "english": "US Central Command source says US did not carry out any strikes inside Iran and circulating reports are fake news — NewsNation\n\nUS Central Command source: \"The United States did not carry out any strikes inside Iran.. and what is being circulated about that is fake news.\" — NewsNation",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
