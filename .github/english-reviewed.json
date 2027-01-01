@@ -299,6 +299,21 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
+  "2027-01-01-1nqvgm3-1uyzd9z-111": {
+    "sourceHash": "84572090be44a8e2a90c5caadeef67374290678ce36a6cf557ddb4a5aa6f6c60",
+    "english": "Iranian hacking team claims to uncover a project to produce one million small drones for the Israeli army\n\nIranian Students News Agency reported that a team calling itself \"Handala\" revealed in a message addressed to the Israeli army the existence of a project to produce one million small drones.",
+    "by": "n8n"
+  },
+  "2027-01-01-1ls6ru8-171awp8-233": {
+    "sourceHash": "165fad1570769e3784387b0219dcefc39f7758ffa2b5df0650145e0f86b291a9",
+    "english": "Houthi missile and drone attacks cause deaths and injuries in the Saudi capital, Riyadh\n\nThe New York Times reported that attacks launched by the Houthi group in Yemen targeted the Saudi capital, Riyadh, resulting in dozens of deaths and injuries and causing material damage to a number of towers.",
+    "by": "n8n"
+  },
+  "2027-01-01-3jqsp0-6gjxoa-50": {
+    "sourceHash": "a6e5c6b479c383e6106ef0455ad1af8f11ef31d31e57807aba9f0fe556957abb",
+    "english": "Artillery shelling targets the Zibqin valley in Jabal Amel, southern Lebanon",
+    "by": "n8n"
+  },
   "2027-01-01-pgg2s8-5xa8kq-99": {
     "sourceHash": "732e2fb7ba7a0e19a83802524d0f9bfc17dd2863bb3fdce259841e38a21d0548",
     "english": "Armed settlers storm Wadi Jamal and Jabal al-Baba Bedouin community east of al-Eizariya town southeast of Jerusalem",
@@ -314,9 +329,24 @@
     "english": "15 Palestinians martyred in airstrikes launched by the Israeli army on separate areas in the Gaza Strip\n\n8 Palestinians from the same family were martyred following Israeli army bombardment of the al-Khalili family home in the Tuffah neighborhood of Gaza City, while about 20 others were injured. In addition, 3 Palestinians were martyred in a strike targeting a vehicle in the Nuseirat camp in the central Strip, and a man and a woman were martyred in a strike launched by an Israeli army drone near the Technical College west of Deir al-Balah. Palestinian sources announced the martyrdom of two Palestinians by Israeli army gunfire in the Maghazi and Jabalia camps, in addition to a number of Palestinians being injured by artillery shelling in separate areas.",
     "by": "n8n"
   },
+  "w13874": {
+    "sourceHash": "7fc63173a597bc5214170a38d2588586e1b05fbd0863399639baa03a9cf47921",
+    "english": "US estimates indicate Iran possesses between 1,500 and 2,500 missiles\n\nUS media reports stated that estimates indicate the process of rebuilding Iran's missile arsenal is continuing.",
+    "by": "n8n"
+  },
   "2027-01-01-1mr4mbq-1fmst7u-821": {
     "sourceHash": "5575b8a050c26b24bbe698c639f0a201aafde237e16941190ccd23685a6cdf93",
     "english": "Iranian Revolutionary Guards announce the explosion of two oil tankers east of the Strait of Hormuz and north of Ghanem Island\n\nThe Iranian Revolutionary Guards reported that two giant oil tankers suffered explosions and fires as a result of striking sea mines, noting that the incident occurred in the eastern region of the Strait of Hormuz and in the waters north of Oman's Ghanem Island. The Revolutionary Guards claimed that the two vessels were involved in oil smuggling operations, warning companies against cooperating with the US army in this field.",
+    "by": "n8n"
+  },
+  "w13870": {
+    "sourceHash": "c327df8cd78428f3587cbae2b628eeb27ebbb5d6278e1a181a69542514bfc650",
+    "english": "US analysis indicates difficulty in destroying Iran's Pickaxe nuclear facility with bunker-buster bombs\n\nWashington Post analyses reported that 30,000-pound US GBU-57 bombs may not be capable of destroying the nuclear facility located near Natanz, which is estimated to be between 80 and 100 meters deep under granite rock, while the maximum penetration depth of the bomb is about 60 meters under ideal conditions. Analysts pointed out that striking the entrances, ventilation shafts, or power lines could disrupt work inside the facility without destroying the main halls.",
+    "by": "n8n"
+  },
+  "w13867": {
+    "sourceHash": "59a42b1ce6921b81cd434c20d6c674ea1d2598ff08ee03295856e285207d6a5c",
+    "english": "Israeli warplanes break the sound barrier and fly at low altitude over the Gaza Strip",
     "by": "n8n"
   },
   "2027-01-01-v9c831-182t6mp-343": {
@@ -704,11 +734,6 @@
     "english": "Israeli forces arrest Palestinian youth during raid on Madama village south of Nablus\n\nFootage documented the moment Israeli forces arrested the youth during the raid on the village.",
     "by": "n8n"
   },
-  "w13726": {
-    "sourceHash": "2b49d08fa4f112b0c43d735c9452f9887d5ddda9277233089f1eb3614407ecf5",
-    "english": "Israeli army allowed less than 10% of engine oils needed to operate water and sanitation facility generators in the Gaza Strip during 2026",
-    "by": "n8n"
-  },
   "w13729": {
     "sourceHash": "cb209187ad1b5d06b04a24cb4b5cf5175cdd41bc698e6c98623c09c59a2d9475",
     "english": "Tens of thousands protest in Istanbul in support of Gaza\n\nIstanbul, Turkey, saw massive demonstrations on Thursday, the first day of 2027, with tens of thousands showing solidarity with Gaza, as the historic Galata Tower was draped in a Palestinian keffiyeh.",
@@ -1012,16 +1037,6 @@
   "2027-01-01-q2smkh-10vp5tv-219": {
     "sourceHash": "bf1551e5326b5e90e8834e9ba71dd29a0c52472098d2bec929eda53314cace39",
     "english": "Three crew members of a Liberia-flagged oil tanker missing after an attack in the Strait of Hormuz\n\nThe Indian Consulate in Dubai announced that two Indian sailors are among the missing, noting that search and rescue operations are still ongoing.",
-    "by": "n8n"
-  },
-  "w13609": {
-    "sourceHash": "fa8ebac25e8d837b9629b9f75fac98d5e8c3c4509560fff3dcf6761cc5bfa138",
-    "english": "US Central Command says seized Iranian crypto assets will be distributed to troops\n\nUS Central Command (Centcom) announced the seizure of Iranian cryptocurrency assets worth about $475 million for 2026.",
-    "by": "n8n"
-  },
-  "w13612": {
-    "sourceHash": "2cff1c07076a9b36963f015c172a6b527d4f885a06bb02ea24da43ef817eac79",
-    "english": "US embassy in Cuba urges Americans to limit public appearances and consider leaving",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
