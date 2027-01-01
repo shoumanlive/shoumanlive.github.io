@@ -299,9 +299,39 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
+  "2027-01-01-1qi2vpv-1rbdnph-305": {
+    "sourceHash": "ac2872af666fee10b4a964d3d90b7e0c99d247b2a328384ab1483da8bb3abfd1",
+    "english": "Israeli army says it targeted over five Palestinians in Gaza\n\nThe Israeli army announced it had targeted more than five Palestinians in the Gaza Strip, claiming they belong to Hamas and were planning attacks against its forces and rebuilding the military capabilities of the factions.",
+    "by": "n8n"
+  },
+  "w14351": {
+    "sourceHash": "1ee7d73bad53b17ded20d02683dbfd02243b667e8d243dedccfacde7a3349ef0",
+    "english": "Attack targets Saudi-led coalition ships in the Red Sea\n\nReports say the Houthi group carried out an attack that targeted Saudi-led coalition ships in the Red Sea.",
+    "by": "n8n"
+  },
   "2027-01-01-6ma7mh-folkk5-450": {
     "sourceHash": "7e5467652a061e054aa73d24a161dc997de1ed3894d1e3456eba06a3b34772d4",
     "english": "Oil tanker hit by unknown projectile in Strait of Hormuz\n\nThe British Maritime Trade Operations Authority said it received a delayed report that an oil tanker was struck by an unidentified projectile while sailing through the Strait of Hormuz. The authority added that damage assessments and the crew’s condition remain unconfirmed, urging vessels in the area to exercise caution and report any suspicious activity.",
+    "by": "n8n"
+  },
+  "w14251": {
+    "sourceHash": "64d1ba8e12819357675484b69138b2fae44c550ff2dbd4ab3a1cd98361628a5d",
+    "english": "Foreign ministers of Qatar, Turkey, Saudi Arabia, Egypt and Pakistan travel to Tehran on Sunday for talks\n\nReports say the visit aims to hold discussions with Iranian officials in an effort to revive negotiations with the United States and prevent further escalation.",
+    "by": "n8n"
+  },
+  "w14339": {
+    "sourceHash": "4b3e3ec8fc4a3a0af1a2c5c60e32e11c34ce36bec692e15dd970470034745a46",
+    "english": "Helicopter goes missing near Mahrez in Iran's Yazd province\n\nIranian media reported that a helicopter's trace was lost in the area near Mahrez in Yazd province, Iran.",
+    "by": "n8n"
+  },
+  "w14338": {
+    "sourceHash": "727110e9a6f678f834b44c39b2e267737aafe7056a72d1e5729c7bea3919525d",
+    "english": "Saudi-led coalition says it destroyed Houthi explosive boat and foiled operation in southern Red Sea\n\nThe Saudi-led coalition announced it destroyed an explosive boat belonging to the Houthi group, saying it thwarted what it described as an imminent operation in the southern Red Sea.",
+    "by": "n8n"
+  },
+  "w14340": {
+    "sourceHash": "d35d2fc02757fab51fd35c218204d95af564398926f46a7fac6d1796115f47aa",
+    "english": "Shelters opened in the Triangle area and Wadi Ara inside the 48 occupied territories",
     "by": "n8n"
   },
   "2027-01-01-11m3qky-gq6chk-59": {
@@ -312,6 +342,21 @@
   "2027-01-01-1raisi1-e4wyod-210": {
     "sourceHash": "a2eba72335952ed7828ffae335a413d36de3d05ce0471ef2b43cce50f70709c3",
     "english": "Syrian authorities say plot for attack in Tartus foiled\n\nSyrian authorities said they thwarted a plot for an attack that was to be carried out during the New Year, as part of an anti‑terrorism operation in the western Syrian province of Tartus, which resulted in the killing of two suspects believed to belong to the cell and the arrest of two others.",
+    "by": "n8n"
+  },
+  "w14336": {
+    "sourceHash": "40384e53bc7e91e98704ca0ec7db78f20f2630970fbc4c44fe0a8dd82180d916",
+    "english": "Israeli tanks open heavy fire east of Beit Lahia project, north Gaza",
+    "by": "n8n"
+  },
+  "w14328": {
+    "sourceHash": "f2715ea2c858d1648d5497e8c04669bb048b70f0f201bc49281b19085f25a5f3",
+    "english": "Palestinian Forces Alliance condemns ongoing Israeli army operations in Gaza\n\nThe central command of the Palestinian Forces Alliance condemned the Israeli army's continued military operations in Gaza, stating that changes in Israeli governments, including Gadi Eisenkot becoming prime minister, do not alter policies of killing and destruction. The command called for a unified Palestinian stance and urged the international community and Arab and Islamic states to act to stop what it called a war of extermination and lift the siege on the Strip.",
+    "by": "n8n"
+  },
+  "w14330": {
+    "sourceHash": "836c94d8dcb866c090b9dc7416ce1a1409ffaced953204997cca7e73cfb5ee6a",
+    "english": "Trump administration launches criminal probe into intelligence leaks and communist activities\n\nThe investigation, centered in southern Florida, follows President Trump's directive to enforce the 1954 Communist Control Act. Potential targets include the Democratic Socialists of America and the Communist Party USA, with a senior administration official describing the move as \"a new campaign to hunt communists and leakers\".",
     "by": "n8n"
   },
   "2027-01-01-16jvlaf-b9evo3-60": {
@@ -982,26 +1027,6 @@
   "2027-01-01-zge3g7-byxf6b-240": {
     "sourceHash": "b449fe8634f352effff031f005b55157d6f32edceed310fb9840d3d264e1ea35",
     "english": "Video footage shows an Iranian drone colliding with a US early warning aircraft in Saudi Arabia\n\nVideo footage showed an Iranian Shahed-136 drone colliding with a US E-3 Sentry aircraft at Prince Sultan Air Base in the Kingdom of Saudi Arabia, during March of last year.",
-    "by": "n8n"
-  },
-  "w14060": {
-    "sourceHash": "8ddc8fd6ba7f61aecd0c4f385ea7fba7f3b6f14a7d00b55336b73d91a6e3d9a0",
-    "english": "Houthi forces announce an escalation of military operations against the Houthi group in several governorates\n\nHouthi forces announced the execution of 2,101 targeting operations over the past few hours as part of Operation \"Dawn of Yemen\", resulting in the martyrdom and injury of 593 members of the Houthi group and the destruction of 72 combat vehicles and equipment. The official spokesperson for the armed forces, Brigadier General Majed Al-Nuzeili, explained that the operations included airstrikes, artillery and missile strikes targeting the group's positions and gatherings, particularly in Taiz governorate, which witnessed an intensification of airstrikes and counter-attacks, amid reports of government forces and popular resistance advancing on strategic fronts around the city of Al-Rahada.",
-    "by": "n8n"
-  },
-  "w14058": {
-    "sourceHash": "2576afe1cb18c7fb15063ad7dab7679555f21d86d8b92c4dcb0521518d3a3fa8",
-    "english": "Large crowds demonstrate in Amsterdam, Netherlands, in solidarity with Palestinians and demanding a ceasefire in Gaza\n\nLarge crowds took to the streets of the Dutch capital, Amsterdam, on New Year's Eve, waving Palestinian flags amid fireworks, demanding a ceasefire in the Gaza Strip and expressing solidarity with the Palestinian people and their aspirations for freedom and peace.",
-    "by": "n8n"
-  },
-  "2027-01-01-1a9xq31-1joigq9-92": {
-    "sourceHash": "1e6372a9daa1859464c473210ecc2e7161d6e7250c4c15350671ec87f922b2b4",
-    "english": "Russian Defense Ministry: The Ukrainian armed forces committed 4,007 ceasefire violations until January 1.",
-    "by": "n8n"
-  },
-  "2027-01-01-1aqclg7-15ncgn5-96": {
-    "sourceHash": "233823834e8082999d48692685faaeacde1e1f7adc7a8cc9861e8203c2304631",
-    "english": "A number of Palestinians are martyred in Israeli airstrikes targeting the Tuffah neighborhood east of Gaza City\n\nA Palestinian woman issued a distress call after losing a number of her relatives in the bombing that targeted the neighborhood.",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
