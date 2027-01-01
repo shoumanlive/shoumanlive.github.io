@@ -339,6 +339,21 @@
     "english": "Lugov, Russia, holds funeral for 23 killed in Ukrainian attack\nHundreds of residents gathered in an Orthodox cathedral to mourn the victims of a Ukrainian strike that hit the city hours before the ceasefire for the holidays began.",
     "by": "n8n"
   },
+  "w14466": {
+    "sourceHash": "c41841dcc62606074dad0113a99680f1ace2b5e7b67d3695d2400454eaa10e33",
+    "english": "Ceasefire in Ukraine announced by Russian President Vladimir Putin comes to an end\n\nThe ceasefire period, which extended from 00:01 Moscow time on Thursday until 00:01 Moscow time on Friday, has ended.",
+    "by": "n8n"
+  },
+  "w14464": {
+    "sourceHash": "f33b46ca4adae8bd0b2d4cc48c12178ff8089f424269bea79398e3eff26c5bc7",
+    "english": "Pentagon positions offensive military equipment in preparation for possible new strikes on Cuba\n\nThe Wall Street Journal reported that the US Department of Defense (Pentagon) is preparing offensive military equipment in anticipation of a second round of strikes against Cuba, should US President Donald Trump issue an order to do so.",
+    "by": "n8n"
+  },
+  "w14462": {
+    "sourceHash": "f0ff4f11e5ac4a2f4e65079034eef7583217e16ccb1fe4ef8e2ab648f086f5e4",
+    "english": "Pentagon prepares offensive military equipment for potential second round of strikes on Cuba\n\nThe Wall Street Journal reported that the US Department of Defense (Pentagon) is positioning offensive military equipment in preparation for the possibility of carrying out a second round of strikes on Cuba, should US President Donald Trump issue an order to do so.",
+    "by": "n8n"
+  },
   "w14457": {
     "sourceHash": "1069b17d28cff6f14ab0b820e1a23702b993be4fbde04e1b77bb03a5c7199d5a",
     "english": "Warplane flies over cities in Iraq's Kurdistan region",
@@ -389,9 +404,34 @@
     "english": "Britain announces precautionary withdrawal of its diplomatic staff in Iran",
     "by": "n8n"
   },
+  "w14431": {
+    "sourceHash": "8e6b34dc0b83495f1a8908cc369b0cf913a6ef635f3f029d60cc38914cc550b2",
+    "english": "Maritime agency: Two incidents occur involving two tankers off Sohar in Oman",
+    "by": "n8n"
+  },
+  "w14433": {
+    "sourceHash": "73f8b39f4696d001d74394befb916c84392ffefc72cfafc56fe05414e48c22e5",
+    "english": "Notable increase in Israeli raids on the Gaza Strip and 20 Palestinians martyred since Friday dawn amid collapse of medical system\n\nGaza Palestine",
+    "by": "n8n"
+  },
+  "w14434": {
+    "sourceHash": "3da370bccd010e83fd819b85f2d7903b7581f07909cc3eaf936214e019133a77",
+    "english": "To be completed by end of 2027... UNIFIL announces start of \"safe\" and \"orderly\" withdrawal as mandate ends in Lebanon\n\nLebanon",
+    "by": "n8n"
+  },
+  "w14422": {
+    "sourceHash": "61c4b481f9e185a669ed33a070c98bb76b37a6e344f5a27ecf5b9fdf325466ae",
+    "english": "Israeli forces detain a Palestinian in Jaber neighborhood in the city of Hebron",
+    "by": "n8n"
+  },
   "2027-01-01-5ewl4a-555v4e-62": {
     "sourceHash": "cafecf840c3aef1d9be1337d42ef54353830e7800e046e8f68e2cef2ba03675c",
     "english": "Fires continue to burn at explosion site in Daraa governorate",
+    "by": "n8n"
+  },
+  "2027-01-01-88uh05-od4bl1-98": {
+    "sourceHash": "97aa090422b8f3eaacefd6eda8972fad718c69e6516c6e4bdb2bfacc02a64bcb",
+    "english": "Washington moves offensive military equipment in preparation for possible second round of strikes in Cuba\n\nThe Wall Street Journal reported that US authorities are moving offensive military equipment as part of their preparations for the possibility of carrying out a second round of strikes in Cuba.",
     "by": "n8n"
   },
   "2027-01-01-imwmy9-m8vv3t-47": {
@@ -887,81 +927,6 @@
   "w14205": {
     "sourceHash": "02580f1dd836fb204f8619c643def0aec91848ce0479c2105c2835b3f0eb18f2",
     "english": "UK temporarily withdraws staff from its embassy in Iran over security concerns\n\nThe British Foreign Office in the United Kingdom announced the temporary withdrawal of its staff from Iran due to prevailing security conditions, noting that the embassy will continue its duties and operations remotely.",
-    "by": "n8n"
-  },
-  "w14203": {
-    "sourceHash": "d53dd8642e4ecb3df71aad4540074e7d0339f8658706ff15d8c2e850552f85f7",
-    "english": "Sudan's Sovereign Council head Abdel Fattah al-Burhan promoted to field marshal\n\nSudanese Sovereign Council President Abdel Fattah al‑Burhan signed two decrees promoting him to the rank of field marshal and restoring the name “Armed Forces of the People,” a move that recalled earlier eras.",
-    "by": "n8n"
-  },
-  "https://t.me/skypress24/23871": {
-    "sourceHash": "91fd72d713b29f1d8c0c6fab5943e93b784736fc4661521bfaa4cd4673826df3",
-    "english": "Israeli media outlets reported that the Israeli army carried out an assassination operation targeting the mayor of Deir al-Balah, whom it described as a Hamas leader, but the martyr is his son Ahmed Khalil Abu Samra.",
-    "by": "n8n"
-  },
-  "2027-01-01-1m7vxjj-c3e745-275": {
-    "sourceHash": "014054fb14e12069b26ec4f96dfff292aef367d577ff5aed756b727a0982970f",
-    "english": "20 Palestinians martyred in Israeli army shelling on various areas in the Gaza Strip\n\nMedical sources in the Gaza Strip announced the martyrdom of 20 Palestinians by Israeli army fire, including 7 from one family, in a series of raids that included various areas of the Strip.",
-    "by": "n8n"
-  },
-  "w14196": {
-    "sourceHash": "564cfd94b868f3620fcae423639f0c7a21e5647ec06461f4f4f3e257a5e6fb17",
-    "english": "Burhan warns of military clash with Ethiopia, accuses Addis Ababa of backing RSF\n\nSovereign Council Chairman and Sudanese Armed Forces commander‑in‑chief Field Marshal Abdel Fattah al‑Burhan warned in Khartoum of a possible military confrontation with Ethiopia, accusing the Ethiopian regime of meddling in Sudan’s internal affairs, supporting the Rapid Support Forces and being involved in attacks on Sudan’s borders. Meanwhile, Sudan’s ambassador in Ankara said Israel is engineering attacks on Sudan with the aim of dismantling the country.",
-    "by": "n8n"
-  },
-  "w14197": {
-    "sourceHash": "99ed2e75e0245abf83e5312507240272eedd7134c62d57d918b48c978c4e6be8",
-    "english": "Venezuelans call for presidential election and economic relief a year after Nicolas Maduro’s detention\n\nThe demand comes amid popular anticipation for a date to hold presidential elections, as living and economic conditions continue to deteriorate in the country.",
-    "by": "n8n"
-  },
-  "w14191": {
-    "sourceHash": "247df35c92345363728425a1ddc814afcbd494497d1c589ad773dddfcbf4da42",
-    "english": "Syrian interior ministry says terrorist plot to target New Year celebrations in Tartus foiled\n\nSyria",
-    "by": "n8n"
-  },
-  "w14192": {
-    "sourceHash": "d5727635678cb95857cd0e1426c455656cd77142d48a3bf552b1e33d15a1c3ca",
-    "english": "24 Lebanese soldiers injured after weapons used during Hezbollah supporters' protests\n\nLebanon",
-    "by": "n8n"
-  },
-  "w14194": {
-    "sourceHash": "05a9af9764f350b5b89a8d42b7fa5fd69536a4b8bcbf9f5459ac2900109d8304",
-    "english": "U.S. intelligence: Cuba and Nicaragua rely on China for drone systems",
-    "by": "n8n"
-  },
-  "w14180": {
-    "sourceHash": "79641b25de357e9b2e3f8c8306d72060e69d57131c1c26366b1f0e6e512eb306",
-    "english": "Joint list condemns Israel's army attacks and ongoing bombing in Gaza\n\nChannel 12 Hebrew reported that the joint list affirmed that killing and bombing in Gaza will not bring security to anyone, calling for an immediate halt to the bloodshed and condemning the ongoing crimes against the population in the strip.",
-    "by": "n8n"
-  },
-  "w14181": {
-    "sourceHash": "f5edab20bd4c87d00dbbf875407be7a93e637313236b27bc1dea9ff92a344898",
-    "english": "US provides extensive military support to Central Command in the Middle East with over 20 warships\n\nReports said the US army continues to support Central Command's activity in the Middle East through more than 20 warships, including imposing a naval blockade on Iran.",
-    "by": "n8n"
-  },
-  "w14182": {
-    "sourceHash": "679cbc8103b2a18f32423306e746ec7bc70f131c04ab0f9ff45a240302fedc97",
-    "english": "Widespread alert in Israel's army in Gaza after call from within the strip\n\nIsrael army radio reported a wide alert among Israel's forces in Gaza following a phone call from a specific number located inside the strip, amid fears of a kidnapping incident, before security doubts were cleared after sweeping operations.",
-    "by": "n8n"
-  },
-  "w14144": {
-    "sourceHash": "c17b88dc9ab54d0e1b220b3498236980545aa93d3f8f45ae74c7b37046918215",
-    "english": "Death toll in Gaza rises to 20 martyrs amid ongoing bombing\n\nMedical sources reported that the number of Palestinian martyrs killed by Israeli bombing in Gaza has risen since dawn today.",
-    "by": "n8n"
-  },
-  "2027-01-01-1cfh8m3-5l60ex-88": {
-    "sourceHash": "d5abb13ecb8e092bef4358768abd79753f32a4ca5da255bbb36d99d1b7eaa009",
-    "english": "Saudi-led coalition airstrikes target residential homes in the Yemeni city of Taiz\n\nThe strikes coincide with field movements by Yemeni forces toward the city.",
-    "by": "n8n"
-  },
-  "w14195": {
-    "sourceHash": "026ca36e6e751c1e90714b746d7e9e56c3eeec278f7a9f5b48e182b33fbc0aea",
-    "english": "A Yemeni person speaks from the heart of Sanaa about the fuel crisis under Houthi control\n\n\"For the first time in my life, I hear the sound of birds from the quietness of the cars\"",
-    "by": "n8n"
-  },
-  "x-2139021393836839365": {
-    "sourceHash": "13a25511efe00322f942253b111bad250c8068a80fc0c1c0215b47edab2785e7",
-    "english": "Houthi militia bombs Aqba bin Nafeh mosque in Taiz during Friday prayers\n\nNo sanctity for a mosque or for Friday...\nThe Houthis bombed the Aqba bin Nafeh mosque in the city of Taiz while worshippers were performing Friday prayers, causing dozens of casualties.",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
