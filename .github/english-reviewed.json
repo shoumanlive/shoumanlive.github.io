@@ -299,6 +299,21 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
+  "2027-01-01-1vh3a1d-p7vmud-805": {
+    "sourceHash": "92287522db2c9f26f9b91dc8a68f324f070a3ed4c1a6d1bf6b2ef4210cb9e3ed",
+    "english": "Former Mossad chief reveals details of Ismail Hania's assassination in Tehran\n\nDavid Barnea, former head of Israel's Mossad, disclosed that all former heads of the agency had entered Iran covertly at least once. He explained in statements to the program \"Afda\" on Israel's Channel 12 that the assassination of Ismail Hania in Tehran was carried out by planting a small bomb in the bed he was to sleep in, noting that the agency had identified his sleeping location weeks earlier and detonated the device remotely from Tel Aviv.",
+    "by": "n8n"
+  },
+  "2027-01-01-mrhcfu-pkr796-48": {
+    "sourceHash": "d3d460bbcf0b96bed0648444a32a940abe481f42a9a0a83cc310f8dc09ad488a",
+    "english": "Warplanes spotted over cities in Iraq's Kurdistan region",
+    "by": "n8n"
+  },
+  "2027-01-01-1qymj61-e3zpdv-21": {
+    "sourceHash": "4b7bdd5c6e635b31e168a6671581d0605e54ca7f1934de185d13ed48c499a605",
+    "english": "Intensive US air activity over Erbil, Iraq",
+    "by": "n8n"
+  },
   "2027-01-01-jf1wfz-1kpybuv-75": {
     "sourceHash": "5422243c32f1c30e4c9c741c55a44f6b5b8d2cfcf022f46fc2f9c04a9cc75186",
     "english": "Large number of aircraft leave eastern airspace ahead of possible Yemeni attack",
@@ -357,6 +372,11 @@
   "w14354": {
     "sourceHash": "b8b53c591150ba07a41d5b3807396af9f42ac5c332691d644fbff880d4ea4fda",
     "english": "United Kingdom expels its embassy staff from Iran and urges its citizens to leave\n\nThe move comes amid circulating reports that US President Donald Trump may resume strikes against Iran.",
+    "by": "n8n"
+  },
+  "w14355": {
+    "sourceHash": "1faa587d7005d14a965ebdf66ad2bf91477fe25325eba126d7e6f34224c7126a",
+    "english": "Iranian foreign ministry spokesperson condemns martyrdom of Palestinians in Gaza coinciding with start of new year\n\nThe spokesperson for the Iranian Ministry of Foreign Affairs, Ismail Baghi, condemned the attacks launched by the Israeli army in the Gaza Strip at the start of the new year, which resulted in the martyrdom of at least 20 Palestinians and injuries to others. Baghi also criticized what he called the \"ineffective\" United Nations, holding the United States and countries that hinder international action responsible for these crimes, and denounced Israel's membership in the executive board of UNICEF, calling it a \"shameful blow\" to the international system.",
     "by": "n8n"
   },
   "2027-01-01-1deuped-1i2lc0f-86": {
@@ -982,31 +1002,6 @@
   "w14105": {
     "sourceHash": "6a74dee09480b1d433b4a0b4006fe128542b9f52798263bf6680ef7bdf0151ca",
     "english": "Ukrainian President Volodymyr Zelenskyy boasted about his country's field gains in 2026, criticizing US President Donald Trump's administration.\n\nAccording to Asharq Al-Awsat newspaper, Zelenskyy likened Ukraine in a New Year message to a \"wounded lioness\" fighting against Russia, directing sharp criticism at US President Donald Trump's administration and denouncing those he described as wearing the mask of the peace dove while betraying Kyiv by cutting off the Starlink communication system or depriving it of intelligence information. He pointed out that his country has developed drone technologies and ballistic missiles and carried out long-term strikes targeting Russian infrastructure, oil sector facilities, and the Crimean Bridge, considering that Russian President Vladimir Putin has begun waging a war on residential buildings after failing to achieve victory on the battlefield.",
-    "by": "n8n"
-  },
-  "w14111": {
-    "sourceHash": "e3c61a4b216df28fc92be1cdfa6fae05046c1a2912e7b6b892b739302d852724",
-    "english": "The Israeli army continues detonating suicide drones in the town of Mayfadoun in southern Lebanon",
-    "by": "n8n"
-  },
-  "w14102": {
-    "sourceHash": "8e483c800d12cb8886a7bdc04a1ab0114403bc99c45521a8990066c6c13be0b6",
-    "english": "Lebanese Forces plans to hold officials accountable for failing to curb Hezbollah supporters' movements in Beirut\n\nThe Lebanese Forces is heading towards escalating its political pressure against what it considers official laxity in dealing with protests and road blockages carried out by the party's supporters in the Lebanese capital and other regions, amid accusations against the security agencies and the army of failing to protect the Lebanese and apply the law to everyone without exception.",
-    "by": "n8n"
-  },
-  "w14101": {
-    "sourceHash": "7bdb4b26d0a642e0ad6cc9751d16c3e26189625d1c4aad0f52815e5e3d880ef6",
-    "english": "The Jordanian campaign has carried out more than 1,000 relief interventions in the Gaza Strip over 3 years\n\nNews reports stated that the Jordanian campaign has continued providing its relief services in the Gaza Strip, recording the achievement of more than 1,000 humanitarian and relief interventions over the past three years to support the population in the Strip.",
-    "by": "n8n"
-  },
-  "w14100": {
-    "sourceHash": "468e6acab17aadf0b5b90ad63f83a38325d6b8aacd0c3beefbd39b8853039548",
-    "english": "Israeli opposition leader Benjamin Netanyahu warns of the danger of the Iranian arsenal to Israel's existence\n\nIsraeli opposition leader Benjamin Netanyahu said in statements regarding Iran that Iran is a huge country with an area equivalent to the area of Germany, France and other countries combined, and a population of nearly one hundred million people, considering that Israel is a one-bomb country. He wondered whether Israel will keep waiting until Iran acquires bombs or shells it.",
-    "by": "n8n"
-  },
-  "w14096": {
-    "sourceHash": "c18d4cfe625db52ec289ea655aec157eee04b9f965651ec2a6406386fda0fcda",
-    "english": "Political and diplomatic sparring in Morocco against the backdrop of allegations regarding an empty vodka bottle\n\nA debate over an empty vodka bottle sparked political and diplomatic sparring in Morocco, after an adviser to the secretary-general of the opposition Justice and Development Party, Abdelilah Benkirane, based his remarks on the incident in the context of a political debate, which was met with a denial by a former Russian diplomat.",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
