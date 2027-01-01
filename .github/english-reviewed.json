@@ -299,6 +299,11 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
+  "2027-01-01-nuf8oz-198jhbf-81": {
+    "sourceHash": "9fe61244874d27ca785f966cb56a066ce8355adf12b51c8cc321594eae461e0f",
+    "english": "Journalist: Do you expect new attacks on Iran?\nTrump: Well, I won't tell you... Iran is behaving badly.",
+    "by": "n8n"
+  },
   "2027-01-01-fqziz5-12ybcsp-222": {
     "sourceHash": "c86a2f4e99955f3a048c30ee3debc7af7e866c7cc09ba696a0669101b58c442d",
     "english": "U.S. Air Force intensifies operations at Diego Garcia base.\n\nThe U.S. air base at Diego Garcia saw active movement, with many heavy transport aircraft arriving and departing in recent days; the base is a key hub for supporting U.S. naval operations and supplying them.",
@@ -307,6 +312,11 @@
   "2027-01-01-m16l3a-4u8c54-108": {
     "sourceHash": "ca28b4f60960c97fe96f1fa59c41d4cfc150dbb72e3d47c192167e9bbaa720bb",
     "english": "Martyrdom of a Palestinian paramedic and members of his family in an Israeli strike on their home in Gaza.\n\nThe Gaza Medical Relief Society named paramedic Walid Al‑Khalili as martyred along with his family members after the Israeli air force targeted their house.",
+    "by": "n8n"
+  },
+  "w13711": {
+    "sourceHash": "e273131fece14ba51023592f63f2ffc7e9c87b43076211a9d4c1f2cab986a059",
+    "english": "Calls grow among US Democrats to impeach US President Donald Trump over Cuba attack\n\nThese calls come amid criticism by Democratic lawmakers of President Trump's handling of the fallout from the attack, with some describing his actions as lacking political maturity.",
     "by": "n8n"
   },
   "2027-01-01-1wrrplz-d02a6d-213": {
@@ -1007,36 +1017,6 @@
   "w13410": {
     "sourceHash": "bd56bbec6c6a885512b1fed77e4335f6d6b002a5d60674f9442582418008dd96",
     "english": "Artillery shells hit homes in al‑Snafur area east of Gaza City\n\nThe artillery bombardment that struck residents' homes west of Salah al‑Din Street in al‑Snafur, east of Gaza City, resulted in a number of injuries.",
-    "by": "n8n"
-  },
-  "w13411": {
-    "sourceHash": "f4311e7f604488069c4e9f0b55edd205128f3151bc5d09746a1c7964a5b10771",
-    "english": "Saudi foreign minister discusses regional developments with counterparts in Qatar, Jordan and Egypt\n\nSaudi Foreign Minister Prince Faisal bin Farhan held separate phone calls with Qatari Prime Minister and Foreign Minister Sheikh Mohammed bin Abdulrahman bin Jassim, Jordanian Deputy Prime Minister and Foreign Minister Ayman Safadi, and Egyptian Foreign Minister Badr Abdel‑Ati, on the latest regional developments and diplomatic efforts to de‑escalate, emphasizing the importance of joint coordination to strengthen the region’s security and stability.",
-    "by": "n8n"
-  },
-  "2026-12-31-1djuwbp-13mbfm9-81": {
-    "sourceHash": "b59a131def8e13db60095a7d712c96fb3d0425104d0989a73642040e20e955fc",
-    "english": "Sounds of explosions and heavy gunfire heard near the government palace in central Beirut\n\nReports indicate clashes and explosion sounds in the area surrounding the Lebanese government headquarters in the capital Beirut.",
-    "by": "n8n"
-  },
-  "2026-12-31-1gig0qs-459xtc-134": {
-    "sourceHash": "9e7293bb410ea355e4d5b9d4ecebe01a0614f2d5a44ce854427c9b552562a3c6",
-    "english": "Axius on Arab officials:\n\nForeign ministers of Qatar, Saudi Arabia, Egypt, Turkey and Pakistan plan to visit Tehran on Sunday for talks with Iranian officials.",
-    "by": "n8n"
-  },
-  "2026-12-31-12z42k9-1sx778p-140": {
-    "sourceHash": "8a525fa79d72c5ede89cd510e1e5ed15f2acf60f0320ef0964c3a4306d55b00e",
-    "english": "Palestinian child martyred by Israeli army fire in Khan Younis, southern Gaza\n\nSix‑year‑old Imad Abdulhadi Ayash, a displaced person, was martyred after being hit by Israeli army fire near Well 19 in the Al‑Mawasi area of Khan Younis.",
-    "by": "n8n"
-  },
-  "2026-12-31-kgpedc-1flenl4-208": {
-    "sourceHash": "265adb848440cc4a883476a872dd09e5fc1ba959e8db49ef82b2c09fc9083d05",
-    "english": "Virginia governor declares emergency over rising cyber attacks\n\nGovernor of Virginia Abigail Spanberger declared a state of emergency in response to the increasing and ongoing cyber threats and attacks affecting state government agencies.",
-    "by": "n8n"
-  },
-  "2026-12-31-1mpq6tp-1tf0eel-270": {
-    "sourceHash": "1c7163b98e6a63f0f348e8b86ec035ee58515b95560d63ea097c6ef3bef3a70b",
-    "english": "Report of proposal for Israel to halt assassinations in Gaza for two weeks\n\nReports say the proposal emerged after a meeting between two Israeli envoys and representatives of the Gaza Peace Council, and includes a phased disarmament of Hamas according to a timeline agreed for Jan. 15.",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
