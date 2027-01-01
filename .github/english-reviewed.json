@@ -4,6 +4,11 @@
     "english": "Iranian local media: More than 10 strikes target Payam Airport in Karaj and violent strikes target Mehrabad Airport in Tehran",
     "by": "n8n"
   },
+  "14644": {
+    "sourceHash": "218727b334f6f486f6483859ca46bdd8ede4bb12429fcce2e395e574f4110e29",
+    "english": "Israeli municipalities announce opening shelters after raids on Iran",
+    "by": "n8n"
+  },
   "zFE5HR_W2-E": {
     "sourceHash": "c162036feb11f2f1f5cd4457ff8e42e09bfc7f67f86e02126083b13ad79d07b3",
     "english": "Mustafa Shouman live on Mekameleen TV"
@@ -304,6 +309,31 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
+  "w14645": {
+    "sourceHash": "1a4e147683197850f64549ad2bfa15e830d9d400a6b4a72ac102bc7a928f6ee0",
+    "english": "Rocket salvo detected heading toward Israel",
+    "by": "n8n"
+  },
+  "2027-01-01-eif631-13ldkmb-87": {
+    "sourceHash": "eb6a813236a0d672cfba1272b5b2c14279e09af3ee71d5cfbfc83c35687645c3",
+    "english": "Air raid sirens sound across large areas of Israel",
+    "by": "n8n"
+  },
+  "2027-01-01-13oce1p-b96ptf-60": {
+    "sourceHash": "7360803a90d0819bb7732b3329e2ff2f8c769111a4b8d5b338ff69c5861f3aa8",
+    "english": "Latest developments\n\n🔴 Reports of strikes in Iran without official statements from Israel or the United States.\n\n🔴 Israel and the United States carry out joint attacks on targets in Iran.\n\n🔴 Israeli media claim continued strikes on Iranian targets and use of Iraqi airspace.",
+    "by": "n8n"
+  },
+  "w14638": {
+    "sourceHash": "11db3f815acece2d86b16652e3bd7b3c9291ac736ebc7992335bcd2b86696576",
+    "english": "Sanandaj in Iran comes under attack\n\nReports say an attack occurred in the city of Sanandaj in Iran's Kurdistan province.",
+    "by": "n8n"
+  },
+  "2027-01-01-1iyoedh-15gplar-46": {
+    "sourceHash": "3ca767e8ebaf8147a8c4c2366f0b0824488eeabd87a4ffbcde8f484b9c5974fc",
+    "english": "Trump statement expected shortly...",
+    "by": "n8n"
+  },
   "2027-01-01-8j8j25-hxa6oh-68": {
     "sourceHash": "922987041f3af76d04c3823e3f832cd3585f71b18058ae9f0c6ba1539486dffa",
     "english": "Plumes of smoke rise in the Iranian capital Tehran",
@@ -332,6 +362,11 @@
   "2027-01-01-48nv1p-1wo27bj-39": {
     "sourceHash": "fc02fc9983d2976cc89277d26509a49c2e120e98d780e4cc7f562f5d6b6e6ff7",
     "english": "Latest developments\n\n🔴 Strikes hit the Iranian city of Kermanshah.\n\n🔴 US President Donald Trump is considering additional military action against Cuba and Iran.\n\n🔴 Air defenses activated in the Iranian capital, Tehran.\n\n🔴 Trump: It seems we will launch strikes against Iran at some point because they lack proper leadership\n\n🔴 Channel 14 correspondent in Israel claims Mojtaba Khamenei is the target.\n\n🔴 Additional US aerial refueling tankers take off from Ben Gurion Airport in Israel.\n\n🔴 Israeli media report the start of gradual US strikes against Iran.",
+    "by": "n8n"
+  },
+  "2027-01-01-vbjcdw-4zua2o-95": {
+    "sourceHash": "b61b2e9f49455d6d15cc11d0b0ba016a1df58dae785207a6945cb1967793593a",
+    "english": "Latest developments\n\n🔴 Rockets launched from Iran.\n\n🔴 Sounds of explosions heard in several Iranian cities and provinces.\n\n🔴 Axios: Trump issued orders to resume strikes against Iran despite opposition from some of his aides.\n\n🔴 Reports of strikes in the Iranian cities of Kermanshah, Isfahan and Mehrabad.\n\n🔴 The United States and Israel begin conducting raids in Iran.\n\n🔴 Public shelters opened in several cities inside Israel.\n\n🔴 Reports of a large‑scale attack in Iran.",
     "by": "n8n"
   },
   "2027-01-01-1jzbk95-1foxzjb-216": {
@@ -877,76 +912,6 @@
   "2027-01-01-11m3qky-gq6chk-59": {
     "sourceHash": "0ac34b49434222ca7e37465cbb57514370ce3cb4833ee3036b9d37b5c3167975",
     "english": "British navy says oil tanker targeted in Strait of Hormuz\n\nThe British navy reported that an oil tanker was attacked in the Strait of Hormuz, without providing further details about the vessel's identity or the nature of the targeting.",
-    "by": "n8n"
-  },
-  "2027-01-01-1raisi1-e4wyod-210": {
-    "sourceHash": "a2eba72335952ed7828ffae335a413d36de3d05ce0471ef2b43cce50f70709c3",
-    "english": "Syrian authorities say plot for attack in Tartus foiled\n\nSyrian authorities said they thwarted a plot for an attack that was to be carried out during the New Year, as part of an anti‑terrorism operation in the western Syrian province of Tartus, which resulted in the killing of two suspects believed to belong to the cell and the arrest of two others.",
-    "by": "n8n"
-  },
-  "w14336": {
-    "sourceHash": "40384e53bc7e91e98704ca0ec7db78f20f2630970fbc4c44fe0a8dd82180d916",
-    "english": "Israeli tanks open heavy fire east of Beit Lahia project, north Gaza",
-    "by": "n8n"
-  },
-  "w14328": {
-    "sourceHash": "f2715ea2c858d1648d5497e8c04669bb048b70f0f201bc49281b19085f25a5f3",
-    "english": "Palestinian Forces Alliance condemns ongoing Israeli army operations in Gaza\n\nThe central command of the Palestinian Forces Alliance condemned the Israeli army's continued military operations in Gaza, stating that changes in Israeli governments, including Gadi Eisenkot becoming prime minister, do not alter policies of killing and destruction. The command called for a unified Palestinian stance and urged the international community and Arab and Islamic states to act to stop what it called a war of extermination and lift the siege on the Strip.",
-    "by": "n8n"
-  },
-  "w14330": {
-    "sourceHash": "836c94d8dcb866c090b9dc7416ce1a1409ffaced953204997cca7e73cfb5ee6a",
-    "english": "Trump administration launches criminal probe into intelligence leaks and communist activities\n\nThe investigation, centered in southern Florida, follows President Trump's directive to enforce the 1954 Communist Control Act. Potential targets include the Democratic Socialists of America and the Communist Party USA, with a senior administration official describing the move as \"a new campaign to hunt communists and leakers\".",
-    "by": "n8n"
-  },
-  "w14331": {
-    "sourceHash": "2dddfbf844b4a64a3a30de71dfea8c2cd9d5d6a467b81b6eec393d40db1203e6",
-    "english": "Cuban President says he is ready to address differences with the United States through dialogue\n\nCuban President Miguel Díaz‑Canel affirmed his belief that the differences between his country and the United States can be resolved through a dialogue based on respect, seriousness and responsibility, stressing that the dialogue must be grounded in the principles of international law",
-    "by": "n8n"
-  },
-  "2027-01-01-16jvlaf-b9evo3-60": {
-    "sourceHash": "0816e8b9236f0fdc48eddc81edbb893c2946a813f138c353eac29591d420bb70",
-    "english": "Houthis claim explosive boat attack on Saudi targets in the Red Sea\n\nThe Houthi group in Yemen announced that it carried out an attack using explosive boats that targeted Saudi‑affiliated sites in the Red Sea.",
-    "by": "n8n"
-  },
-  "w14322": {
-    "sourceHash": "8f7b6661be188200da0efbc0a017dd308dcaccc7e319c826d00832e1c90c8252",
-    "english": "Anniversary of Qasem Soleimani's assassination marks continued war on Iran for the eleventh month\n\nThe anniversary comes seven years after the killing of Qasem Soleimani, commander of the Quds Force of the Iranian Revolutionary Guard, in an operation that U.S. President Donald Trump at the time justified as a desire to prevent a war.",
-    "by": "n8n"
-  },
-  "2027-01-01-1onul2i-116stpy-155": {
-    "sourceHash": "8cf02f34b952857125514d759e121df1bc782dcdc67f0c3db324c1643bc94afc",
-    "english": "Israeli media say air force ready for pre‑emptive strikes on Iranian targets\n\nIsraeli media reported that the security establishment may launch heavy air strikes against Iranian missile launch complexes and infrastructure if it detects Iranian preparations to fire missiles at Israel.",
-    "by": "n8n"
-  },
-  "2027-01-01-1tuj7bo-wrxd88-140": {
-    "sourceHash": "76fb0e0b411dc9bbe4bc58e1c519436940f1a9d67e43e62bf7752310626a2a6f",
-    "english": "Martyr Shadi Hassasna, Palestinian detainee, dies at Israel’s \"Shaare Zedek\" Hospital\n\nThe Prisoners and Released Persons Affairs Authority and the Palestinian Prisoners Club reported the martyrdom of administrative detainee Shadi Hassasna, from Al‑Ubaidiya north of Bethlehem in the West Bank, as a result of what they described as a \"medical crime\" he suffered in the Israeli ‘Ofer’ prison.",
-    "by": "n8n"
-  },
-  "w14324": {
-    "sourceHash": "5421b39aed51e202f292a4bc935abf9c59bcfd818b79419edcacf4049515fe8f",
-    "english": "Fire breaks out in delivery ward at Al-Qurna General Hospital in Basra province, Iraq",
-    "by": "n8n"
-  },
-  "2027-01-01-ytka5y-1ogsxpw-73": {
-    "sourceHash": "a54576994539c0713452996b8420b310280114f69ab19ba19ecdc6ece056517d",
-    "english": "Warplane flies over Syrian city of Daraa\n\nWarplane observed over Daraa, coming from the south of occupied Palestine and heading east.",
-    "by": "n8n"
-  },
-  "2027-01-01-x0w8gs-13hydxc-143": {
-    "sourceHash": "d68029d37aab94c558bb6d4142cda55c7045fa57fac56d8c76bb17ee9df67353",
-    "english": "Projectile falls into sea near oil tanker Rasiy north of Sohar in Oman\n\nThe UK Maritime Trade Operations Authority said the projectile, believed to be a drone, fell into the water near an oil tanker that was anchored north of the Omani city of Sohar at 16:00 UTC.",
-    "by": "n8n"
-  },
-  "w14308": {
-    "sourceHash": "c42c6d2495b417c0f891b69254aaed941753edfa4d327e02773efc628bd754d7",
-    "english": "British Maritime Trade Operations Authority reports projectile near a tanker 10 miles north of Sohar, Oman",
-    "by": "n8n"
-  },
-  "2027-01-01-zx9rwh-a1zp0p-151": {
-    "sourceHash": "3f5a6a8062635b50244cdb4857060509a166933e97d60d86ae9987e8b827026f",
-    "english": "Israel's army on high alert for possible resumption of fighting\n\nIsrael's broadcasting authority reported that the army is on high alert for a possible resumption of fighting in coordination with the United States, amid uncertainty over a decision to launch an attack and its timing.",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
