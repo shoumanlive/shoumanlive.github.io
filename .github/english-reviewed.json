@@ -299,6 +299,21 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
+  "2027-01-01-x0w8gs-13hydxc-143": {
+    "sourceHash": "d68029d37aab94c558bb6d4142cda55c7045fa57fac56d8c76bb17ee9df67353",
+    "english": "Projectile falls into sea near oil tanker Rasiy north of Sohar in Oman\n\nThe UK Maritime Trade Operations Authority said the projectile, believed to be a drone, fell into the water near an oil tanker that was anchored north of the Omani city of Sohar at 16:00 UTC.",
+    "by": "n8n"
+  },
+  "2027-01-01-1zgspx-c03za7-100": {
+    "sourceHash": "0c4b4f1fe6fe425fbbd57e917e7fce99238ccf5b150988acb98099d6aa45c20c",
+    "english": "Prisoner Club and Prisoners' Affairs Authority say prisoner Shadi Hassasna, from Al-Ubaidiya northeast of Bethlehem in the West Bank, was martyred",
+    "by": "n8n"
+  },
+  "w14308": {
+    "sourceHash": "c42c6d2495b417c0f891b69254aaed941753edfa4d327e02773efc628bd754d7",
+    "english": "British Maritime Trade Operations Authority reports projectile near a tanker 10 miles north of Sohar, Oman",
+    "by": "n8n"
+  },
   "2027-01-01-zx9rwh-a1zp0p-151": {
     "sourceHash": "3f5a6a8062635b50244cdb4857060509a166933e97d60d86ae9987e8b827026f",
     "english": "Israel's army on high alert for possible resumption of fighting\n\nIsrael's broadcasting authority reported that the army is on high alert for a possible resumption of fighting in coordination with the United States, amid uncertainty over a decision to launch an attack and its timing.",
@@ -307,6 +322,16 @@
   "2027-01-01-15qnii7-6hvwdj-167": {
     "sourceHash": "0eebdd6b14c8259277d332078ddc5bba4deec2ae5e6f7df62ccfd69db4519b10",
     "english": "11 killed and 17 injured in Saudi-led coalition strike north of Sana'a, Yemen\n\nAl-Masirah channel, run by the Houthis, said the strike hit residential areas at a cement plant north of the Yemeni capital Sana'a.",
+    "by": "n8n"
+  },
+  "w14307": {
+    "sourceHash": "d7c78b63e1193dffb8b9568bb7d2927a9541510db3d57a1a0171aa053d9791a4",
+    "english": "Israeli army opens investigation into Gaza airstrike that injured civilians",
+    "by": "n8n"
+  },
+  "w14266": {
+    "sourceHash": "7b79c9a1fd94583cc06d4e9ddf293599795deddd24b302496e2ac017eb52b7d6",
+    "english": "Palestinian confronts armed settler in Beit Furik east of Nablus, West Bank",
     "by": "n8n"
   },
   "2027-01-01-xb0vo2-1pvodbc-67": {
@@ -1007,31 +1032,6 @@
   "w14032": {
     "sourceHash": "b8e5192bca4c19dfa59ec065488855f9a5cf6ab8e5583c570c12e1c097d2de48",
     "english": "US Central Command announces rerouting 323 commercial vessels and disrupting 17 others during 2026\n\nThe US Central Command stated that these measures come within the framework of implementing blockade operations against Iran, affirming that the mission continues in the Arabian Sea.",
-    "by": "n8n"
-  },
-  "2027-01-01-426mzr-12blnib-248": {
-    "sourceHash": "c06bbd65be2a3b5c0c0a9a52f4e45daa8d98497391a6474283823cbdbac16da9",
-    "english": "Israeli Prime Minister Gadi Eisenkot affirms that long-term interests will guide government decisions regarding Iran\n\nIsraeli Prime Minister Gadi Eisenkot pointed to the possibility of the renewal of war with Iran, considering that previous decisions regarding the use of force were based on irrelevant considerations.",
-    "by": "n8n"
-  },
-  "2027-01-01-1ril6f3-1t0dy11-457": {
-    "sourceHash": "7fbe3c656a3a4f5c276dc82101e0dbddcfa4a3ac30d113aab1a148e3fe586ad7",
-    "english": "An Israeli drone strikes a vehicle near a displaced persons camp in Deir al-Balah in the central Gaza Strip\n\nAn Israeli drone targeted a vehicle immediately upon its arrival at a point near a displaced persons camp housing hundreds of families in the city of Deir al-Balah in the central Gaza Strip.",
-    "by": "n8n"
-  },
-  "w14047": {
-    "sourceHash": "af0e19f25ba145137c56e205ad7fcad47647f21b2879826214d38ec047693cbe",
-    "english": "The Israeli government decides to separate the powers of managing Bedouin community affairs from its budgets next Sunday\n\nReports stated that the government will transfer Bedouin authority to the Ministry of National Security under the responsibility of Minister Yair Golan, while the economic apparatus responsible for the five-year plan and budgets will be transferred to the Ministry of Social Equality.",
-    "by": "n8n"
-  },
-  "w14035": {
-    "sourceHash": "511306d535ba96cdbd62ee84aabedcae5645378d8e2fa4f2bb4b0a276577013d",
-    "english": "A citizen fires his weapon randomly in a street in Erbil Governorate in Iraq\n\nReports stated that a citizen proceeded to pull a pistol from his car and fire randomly in a street in Erbil Governorate in the Kurdistan Region of Iraq, amid a state of bewilderment among passersby.",
-    "by": "n8n"
-  },
-  "w14027": {
-    "sourceHash": "083e1a247d00023bb626acc8953a97eb2c2259d50ee717071f9440bdd6682c11",
-    "english": "US President Donald Trump expects the Castro family to leave Cuba\n\nFormer Cuban President Raul Castro expressed confidence in the ability of Cubans to overcome obstacles, in his first public statement since the military strikes launched by the United States on a shipyard in Havana on December 28. In a related context, the Iranian Foreign Ministry, through its spokesperson Esmaeil Baghaei, denied Washington's allegations regarding supplying Cuba with drones and offensive weapons, describing these claims as false.",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
