@@ -299,6 +299,11 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
+  "2027-01-01-6qsi4j-qn9h2v-132": {
+    "sourceHash": "f2eb77a58f5aa04628d25173f6528edf5477122d87f8b0dd335cf957b3b86b1c",
+    "english": "Qatar's Emir Sheikh Tamim bin Hamad Al Thani discusses strategic relations with US President Donald Trump",
+    "by": "n8n"
+  },
   "w13567": {
     "sourceHash": "35eef21b0dd90c1463fc934a90a04a695f6e6151b251a6b3941a1ec810d1525a",
     "english": "An oil tanker explodes from an unknown projectile north of the Sultanate of Oman\n\nThe United Kingdom Maritime Trade Operations reported receiving a report of an explosion resulting from an unknown projectile that struck the port side of an oil tanker, 9 nautical miles north of the city of Sohar in the Sultanate of Oman. The agency explained that the extent of the damage and environmental impact is not yet clear, confirming that no injuries have been reported.",
@@ -729,11 +734,6 @@
     "english": "Philippines treats New Year celebrations with high seriousness\nThe atmosphere resembles a war zone.",
     "by": "n8n"
   },
-  "w13433": {
-    "sourceHash": "2bd1da61c5ba26eab5213978f92aade88aeb918336ff15e146212bf14434cb16",
-    "english": "Qatar's Emir Sheikh Tamim bin Hamad urges US President Donald Trump to prioritize dialogue\n\nQatar's Emir Sheikh Tamim bin Hamad held a phone call with US President Donald Trump on Thursday, emphasizing the need to resort to diplomacy as the United States considers new strikes against Iran, according to a statement from the Qatari side.",
-    "by": "n8n"
-  },
   "w13434": {
     "sourceHash": "2cf1d24842b6a07f9a310b4b1b6400ebfa1ce3ee512f961bf644c29827b987f0",
     "english": "Ukrainian President Volodymyr Zelensky urges citizens to be proud of the country's achievements during the war\n\nUkrainian President Volodymyr Zelensky sent a New Year message to the nation's citizens, urging them to feel pride in the achievements Ukraine has made during the war.",
@@ -1027,21 +1027,6 @@
   "w13335": {
     "sourceHash": "1d383d115fe3bcfdb07637e031d87db2a2ac4bbb115ac6db7dd6052e26815313",
     "english": "Reports: US largest bombs may fail to destroy Iran's \"Mount Al-Maoul\" nuclear facility\n\nThe Washington Post reported that Iran's \"Mount Al-Maoul\" nuclear facility lies beneath layers of granite, which could shield it from the most powerful conventional weapons in the US arsenal, according to expert analyses.",
-    "by": "n8n"
-  },
-  "2026-12-31-1dh9vgt-1fo0ysr-86": {
-    "sourceHash": "3638fd457376f471bc01f38e16c4a50ea7bd5994db55987ba5eaac74a5370536",
-    "english": "Oil prices rise 7% amid reports that former US President Donald Trump is studying a resumption of strikes against Iran.",
-    "by": "n8n"
-  },
-  "w13345": {
-    "sourceHash": "d2272da7996d682d6cd7f0c42c01b62aa9e6299e4023d1e853b9be317f8438f3",
-    "english": "Saudi-led coalition says it was hit by cruise missiles, drones and a boat bomb\n\nThe Saudi-led coalition said it was attacked with at least one cruise missile and two drones launched by the Yemeni armed forces toward Riyadh and western Saudi Arabia, in addition to an attack by a boat bomb in the southern Red Sea in recent hours.",
-    "by": "n8n"
-  },
-  "2026-12-31-1c5b1h8-1b3pav0-232": {
-    "sourceHash": "16f46a453ae549d4dd1e2bf3798cfcdde1c6cc03af2039b800ae44e4f40625c8",
-    "english": "Saudi-led coalition says it intercepted and destroyed missiles, drones and a boat bomb launched by the Houthis\n\nThe Saudi-led coalition said it intercepted and destroyed a ballistic missile and a drone heading toward Riyadh, a drone heading toward the western region, and a boat bomb in the southern Red Sea, noting that all were launched by the Houthi group.",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
