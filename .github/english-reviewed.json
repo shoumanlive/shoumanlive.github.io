@@ -299,6 +299,11 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
+  "w14171": {
+    "sourceHash": "0e8a8f25202ca760c40ef30e1cd282d2cd52d74ee62ca8495761625b61f56ac9",
+    "english": "Binance suspends cryptocurrency transfer wallet services following a security incident\n\nBinance reported the suspension of cryptocurrency transfer services via its wallet following a security incident under investigation.",
+    "by": "n8n"
+  },
   "2027-01-01-177x2j2-68kiuc-68": {
     "sourceHash": "8ab0cf8a5c3ee6c83589c4f54bef70f615b0c99cd5f8989d0f3612442f333605",
     "english": "A helicopter disappeared in rugged areas in Iran's Yazd province",
@@ -307,6 +312,41 @@
   "2027-01-01-1n2pn1g-r7vuqk-254": {
     "sourceHash": "30ca8f90c6e3b24fc487c2a66449b4a0b18bb1e519df496d00c1865a5a75af83",
     "english": "A Palestinian was martyred in a strike targeting a motorcycle in Deir al-Balah in the central Gaza Strip.\n\nPalestinian Abdullah Abu Labda was martyred and another person was seriously injured when a motorcycle was targeted with two missiles in the Al-Mashaala area of Deir al-Balah in the central Gaza Strip, bringing the death toll from Israeli army fire in the Strip since this morning to 20 martyrs.",
+    "by": "n8n"
+  },
+  "w14167": {
+    "sourceHash": "bf1d5519b207cbc3a7bc6b60ec6d037dc6cd79879659b2ae1959c3bf31f47513",
+    "english": "Explosion heard north of the city of Shinas in Oman amid expectations that a new tanker has been targeted\n\nLocal reports stated that the sound of an explosion was heard about an hour ago in the northern areas of the Omani wilayat of Shinas, amid expectations that it resulted from a new maritime tanker being hit in the area.",
+    "by": "n8n"
+  },
+  "2027-01-01-1xdztfj-1usy1w3-189": {
+    "sourceHash": "4c8030b1214b8925f343c6a5b3d07a1187e65fd039634f30708e980dcabd30c2",
+    "english": "20 Palestinians martyred in an Israeli army bombardment targeting the Gaza Strip in the early hours of the new year\n\nSources reported that the bombardment, which included a series of airstrikes, artillery shelling, and gunfire targeting across the strip at the start of the new year, resulted in a large number of martyrs and wounded.",
+    "by": "n8n"
+  },
+  "w14148": {
+    "sourceHash": "cac4a591c77b427286d30e95d1f5af3b3e68fe193fcdd0b2955fb34ef38a67d4",
+    "english": "One person killed and others injured in a shooting at a shopping mall in the US state of Maryland\n\nUS authorities announced that one person was killed and others were injured in a shooting incident at a shopping mall in Maryland, shortly after participants celebrated the arrival of the new year, amid the presence of Harford County Sheriff's Office personnel at the scene to investigate.",
+    "by": "n8n"
+  },
+  "w14150": {
+    "sourceHash": "bf0cd4f4f6e40e1add81a19ea7b6d1234a7675cca4a1bb495df76f7c33f3e276",
+    "english": "Nine Iraqi tribal leaders released in Dhi Qar province\n\nPress reports stated on Friday that 9 southern Iraqi tribal leaders were released after being arrested for solidarity and support of Kataib Hezbollah's threat against the clan of Iraqi Prime Minister Ali Falih Al-Zubaidi, according to a security source in Iraq's Dhi Qar province.",
+    "by": "n8n"
+  },
+  "w14151": {
+    "sourceHash": "e62e2059de8b90cc3ff885c60184b41c240bc7199669b3d9e4a6499c91f0a039",
+    "english": "Abu Alaa al-Waiji calls for boosting Iraqi air defense and passing the Popular Mobilization Law\n\nThe Secretary-General of Sayyid al-Shuhada Brigades, Abu Alaa al-Waiji, in Iraq, called for enhancing the capabilities of the Iraqi armed forces by purchasing air defense systems and passing the Popular Mobilization Commission law, as well as ending the presence of Iranian opposition elements and the Kurdistan Workers' Party on Iraqi territory during the new year 2027, considering that the resistance factions have fulfilled their obligations, as Al-Quds Al-Arabi newspaper reported.",
+    "by": "n8n"
+  },
+  "w14152": {
+    "sourceHash": "24e33e52addebf10174cf0bf155b351d44f3a60470d33bae16a7c4cb352a3161",
+    "english": "US President Donald Trump denies any imminent action against Iran and confirms no decisions have been made\n\nUS President Donald Trump said that nothing is imminent against Iran, but expressed displeasure with Tehran's behavior, in remarks to reporters late Thursday. Trump denied knowing about reports of explosions in Iran, and the US Central Command (CENTCOM) denied carrying out any US strikes there, describing those reports as fake news. Trump noted that he is studying various options with his national security team without making a final decision on any military operations, at a time when media reports indicate a division within the US administration over the nature of the potential response.",
+    "by": "n8n"
+  },
+  "w14153": {
+    "sourceHash": "f15a19916dc2b4d291b8a69d0447eaf2880cf9402f592adf174c5ae0ca8fbd20",
+    "english": "Iranian support for the Iraqi initiative\nIranian Ambassador to Iraq Mohammad Kazem Al Sadeq stressed in the Iraqi capital, Baghdad, the importance of strengthening regional cooperation between the countries of the region, praising Iraq's role in supporting security originating from within the region and advancing the \"6+2\" regional cooperation initiative. He described Iraqi-Iranian relations as being based on bonds of brotherhood, friendship, and mutual trust.",
     "by": "n8n"
   },
   "2027-01-01-13x74bp-1jp3pox-52": {
@@ -972,36 +1012,6 @@
   "w13929": {
     "sourceHash": "d3f48f1dbbdd452a6e73d457298414348319c547dc81d7b5a300b69f5f0fe3ac",
     "english": "Peshmerga forces to participate in an Iraqi army military parade in Baghdad for the first time since 2003\n\nBakhtiyar Mohammed, Secretary-General of the Ministry of Peshmerga in the Kurdistan Region of Iraq, announced that 600 Peshmerga personnel will participate in the military parade scheduled for the sixth of this January on the occasion of the anniversary of the founding of the Iraqi army. He explained that the participants, who are from the military colleges in Qalachwalan and Zakho, headed to Baghdad to begin joint training, noting that this step represents a reassuring message and an affirmation of cooperation between the Peshmerga and the Iraqi army.",
-    "by": "n8n"
-  },
-  "2027-01-01-1fup2u8-1iy0xzo-64": {
-    "sourceHash": "968cf1d3fa5c0019292c1fe4a930ba326b202cc86d005b40a9a2573c6731fa27",
-    "english": "Kuwaiti authorities sound sirens across the country to verify their readiness\n\nKuwaiti authorities announced a test of the siren systems in various regions of the country, as part of a periodic plan to verify their efficiency and operational readiness in anticipation of any emergencies.",
-    "by": "n8n"
-  },
-  "2027-01-01-1d9n1i0-1umotqy-270": {
-    "sourceHash": "b4c6c265afbbd9d9ccd66a3ef023f809e7a02ca6ed8013d6b202637da00f5be6",
-    "english": "Fifteen Palestinians are martyred in strikes launched by the Israeli army on the Gaza Strip at the beginning of the new year\n\nThe Palestinian news agency reported that 15 Palestinians, including 8 from one family, were martyred as a result of an airstrike targeting a house belonging to the Al-Khalili family in the Tuffah neighborhood of Gaza City.",
-    "by": "n8n"
-  },
-  "w13926": {
-    "sourceHash": "c8422181478d075ffae47a2c46c03100a8502f7dfba66e826443d90c8b67711d",
-    "english": "China vows countermeasures in response to US law banning vehicles linked to it\n\nThe Chinese Ministry of Commerce vowed to take measures to protect its sovereignty, security and development interests after US President Donald Trump signed a law banning the import, manufacture and sale of vehicles linked to China in the United States until 2042. The ministry described the law as a unilateral and protectionist measure that violates World Trade Organization principles, affirming that it will announce the details of its response in due course. The new law grants the US Department of Commerce the authority to extend the ban indefinitely amid US concerns over the use of technologies linked to China in collecting driver data.",
-    "by": "n8n"
-  },
-  "w13927": {
-    "sourceHash": "e1f1b80ab47552e8c6fd51c1515a61b61314e9aaab6c0dd63fcdad0fc8727706",
-    "english": "Iraqi ambassador to Libya announces recovery of state property and return of 421 migrants during 2026\n\nThe Iraqi ambassador to Libya announced that the diplomatic mission succeeded in recovering property belonging to the Iraqi state, in addition to securing the return of 421 Iraqi migrants from Libyan territory to their country during the current year.",
-    "by": "n8n"
-  },
-  "2027-01-01-1rtwy7r-121gaep-45": {
-    "sourceHash": "b9ab4822fee6e87174f7676938310114ef7aae5511b1bbd5588479b700e64a3a",
-    "english": "Continuous artillery shelling targets the town of Haddatha in southern Lebanon",
-    "by": "n8n"
-  },
-  "2027-01-01-18z016p-yki283-116": {
-    "sourceHash": "d2fd564dc838e8ca632eba4477099a56bc827c205321f2c953c76706358294f1",
-    "english": "Yemeni health ministry says more than 49 health facilities damaged by Saudi shelling\n\nThe Yemeni health ministry reported that the shelling carried out by the Saudi-led coalition during the recent escalation led to a number of those facilities going completely out of service.",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
