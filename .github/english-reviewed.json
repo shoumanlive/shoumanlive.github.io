@@ -299,9 +299,39 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
+  "2027-01-01-imwmy9-m8vv3t-47": {
+    "sourceHash": "d049f538be0e510b65ab33e39ed0d47cbc0aecc3873fb338d34076e7258d1bc6",
+    "english": "Military aircraft flying over An Nasiriyah province in southern Iraq",
+    "by": "n8n"
+  },
+  "2027-01-01-qh5l66-1m092d4-217": {
+    "sourceHash": "03d9829746c64a71c3c6e5ea9a23ed926ef6cff23def5a92e420b681ee159243",
+    "english": "Reports say US President Donald Trump intends to issue orders for new airstrikes against Iran\n\nThe New York Post reported that US President Donald Trump has decided to resume military operations, noting that the timing remains unclear.",
+    "by": "n8n"
+  },
+  "w14388": {
+    "sourceHash": "450704b7b42599e9666e04ce4e64dfcf81f8323428316535cba764df02b132d8",
+    "english": "Solidarity march in Amasya, Turkey supporting Gaza and East Turkestan\n\nParticipants in the Turkish city of Amasya organized a solidarity march to express their support for the Gaza Strip and the Muslim minority in East Turkestan.",
+    "by": "n8n"
+  },
+  "w14384": {
+    "sourceHash": "5d5c3d2f11d153f6e489b2ed637ed4e02b612eb62c9d4831cb9dfe5299f59e4c",
+    "english": "Intense US Air Force activity observed over the Gulf\n\nReports noted movements of six US military aircraft, including five KC-46 aerial refueling planes operating between Saudi Arabia, Qatar and the United Arab Emirates, and a P-8 surveillance aircraft conducting patrols in the eastern Gulf off the UAE coast.",
+    "by": "n8n"
+  },
+  "w14385": {
+    "sourceHash": "c4533cf9c2a603797bb360c5a53f48b46aa31073578ee479c61f5fcc3c104405",
+    "english": "Around 670,000 people demonstrated in Istanbul supporting Gaza\n\nProtesters raised the Turkish and Palestinian flags and chanted slogans in support of the Gaza residents, according to organizers.",
+    "by": "n8n"
+  },
   "2027-01-01-1vh3a1d-p7vmud-805": {
     "sourceHash": "92287522db2c9f26f9b91dc8a68f324f070a3ed4c1a6d1bf6b2ef4210cb9e3ed",
     "english": "Former Mossad chief reveals details of Ismail Hania's assassination in Tehran\n\nDavid Barnea, former head of Israel's Mossad, disclosed that all former heads of the agency had entered Iran covertly at least once. He explained in statements to the program \"Afda\" on Israel's Channel 12 that the assassination of Ismail Hania in Tehran was carried out by planting a small bomb in the bed he was to sleep in, noting that the agency had identified his sleeping location weeks earlier and detonated the device remotely from Tel Aviv.",
+    "by": "n8n"
+  },
+  "w14391": {
+    "sourceHash": "8244b46af74d72bb80a0ce6d160ba00e4db9d33c4e47677a322b48d26de915c5",
+    "english": "Rescue teams continue their search for the missing helicopter",
     "by": "n8n"
   },
   "2027-01-01-mrhcfu-pkr796-48": {
@@ -994,16 +1024,6 @@
     "english": "US intelligence reports warn of growing drone capabilities in Cuba\nReports stated that four US intelligence agency heads warned Congress that Cuba's growing drone capabilities could pose a threat to US interests, based on recently declassified intelligence information. The US intelligence community acknowledged having limited capability to assess the stage that Cuban military programs have reached in this field.",
     "by": "n8n"
   },
-  "w14106": {
-    "sourceHash": "948f15d9e51494f8ae4dfc15d97dce6c03ad67a23b17e9be7795f1ea2e59346c",
-    "english": "Official warning in the Gaza Strip of an impending halt of three hospitals due to fuel shortages.\n\nMinistry of Health spokesperson in the Gaza Strip Zaher Al-Wahidi warned that three hospitals would go out of service in less than a week due to fuel shortages and generators stopping.",
-    "by": "n8n"
-  },
-  "w14105": {
-    "sourceHash": "6a74dee09480b1d433b4a0b4006fe128542b9f52798263bf6680ef7bdf0151ca",
-    "english": "Ukrainian President Volodymyr Zelenskyy boasted about his country's field gains in 2026, criticizing US President Donald Trump's administration.\n\nAccording to Asharq Al-Awsat newspaper, Zelenskyy likened Ukraine in a New Year message to a \"wounded lioness\" fighting against Russia, directing sharp criticism at US President Donald Trump's administration and denouncing those he described as wearing the mask of the peace dove while betraying Kyiv by cutting off the Starlink communication system or depriving it of intelligence information. He pointed out that his country has developed drone technologies and ballistic missiles and carried out long-term strikes targeting Russian infrastructure, oil sector facilities, and the Crimean Bridge, considering that Russian President Vladimir Putin has begun waging a war on residential buildings after failing to achieve victory on the battlefield.",
-    "by": "n8n"
-  },
   "r1PShlJ4JEE": {
     "sourceHash": "b7fc1b3f774af5d4aa70650a93dbd10cce4abd3ac6021443c59c04bc2c3ef4b3",
     "english": "Mustafa Shouman reveals behind‑the‑scenes of the dispute between Syrian and Saudi officers!!",
@@ -1012,6 +1032,16 @@
   "LWuVyPDLpfQ": {
     "sourceHash": "b856bd69ca5f98de68503f9a7b2b4474d9efa4d0844d7a536b7e1d35753324f6",
     "english": "Mustafa Shouman: Israel expects a US strike on Iran before Congress convenes on Jan 3!",
+    "by": "n8n"
+  },
+  "8VVNAf5nAWg": {
+    "sourceHash": "3058663fd422b05d5a62e3a92b99b3a4659cbf7a5aa0e2952945fba53f4512db",
+    "english": "America does not protect Israel out of courtesy, and this weapon is more dangerous than the nuclear.. Hot interview with Mustafa Shouman",
+    "by": "n8n"
+  },
+  "hzHITYHvfLQ": {
+    "sourceHash": "49e5b26b9e2e71da9e39ecdd6297443c1862c35c9a19f3544ad1b5d3a5406593",
+    "english": "🎙️ Interview with Mustafa Shouman on Mekameleen TV",
     "by": "n8n"
   }
 }
