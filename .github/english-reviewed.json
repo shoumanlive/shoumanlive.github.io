@@ -29,6 +29,41 @@
     "english": "Air raid sirens sounded from south of Tel Aviv",
     "by": "n8n"
   },
+  "14743": {
+    "sourceHash": "999b33ee12cbc8505f5c96efbf3a121022b4492caf548f903464cf109bd8387d",
+    "english": "Map of current alerts in Israel",
+    "by": "n8n"
+  },
+  "14744": {
+    "sourceHash": "2aabcaa7db0fad0099dec531a827d9fa7a7f05fd53da395b7c045f464ace2f68",
+    "english": "Early warning: Missile launches detected, sirens expected within minutes in southern Golan, northern Golan, central Galilee, lower Galilee, upper Galilee, Haifa Bay, Carmel, Beit She'an Valley, Wadi Ara, Menashe, and the front line",
+    "by": "n8n"
+  },
+  "14745": {
+    "sourceHash": "eddb4339c9b67f1d5ac40031ea854f5264522b39413b9a1bc4554dae60a1038d",
+    "english": "Interceptor missiles launched in the skies of several areas in Israel",
+    "by": "n8n"
+  },
+  "14746": {
+    "sourceHash": "6745c12dfe18974cba904895137017d8011d825661923e053bce043351ed6bd5",
+    "english": "Explosions heard in the skies of Jerusalem and Tel Aviv",
+    "by": "n8n"
+  },
+  "14747": {
+    "sourceHash": "8045103230b2f3acfc410615d972c9636ea7c6cfe4d96e18fcffc3fe7d6af2dd",
+    "english": "Sirens: Missile launches\n\nInner Plain, Lakhish, Dead Sea, Sharon, southern West Bank",
+    "by": "n8n"
+  },
+  "14748": {
+    "sourceHash": "aa05288769cfb3a9667e9652bb85e5e0ace299002da878171c05cccc6e30575c",
+    "english": "Sirens: Missile launches\n\nInner Plain, Lakhish, southern West Bank, northern West Bank, Tel Aviv area, Beit She'an Valley",
+    "by": "n8n"
+  },
+  "14754": {
+    "sourceHash": "4f72e6ad85c1f5c6867c8d5eb0c43c637f18a868dca0f6b67fc06f0a3026f59d",
+    "english": "Raids on Wasit in southern Iraq",
+    "by": "n8n"
+  },
   "zFE5HR_W2-E": {
     "sourceHash": "c162036feb11f2f1f5cd4457ff8e42e09bfc7f67f86e02126083b13ad79d07b3",
     "english": "Mustafa Shouman live on Mekameleen TV"
@@ -329,19 +364,84 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
+  "w14443": {
+    "sourceHash": "03da1bedb352dee53e1a24f215811516d61e3525df137d9f3fdec3e5d45b2b4d",
+    "english": "Iranian National Security Chief Mohsen Rezaei says\n\nHe said the responsibility for the unprecedented global economic crisis will fall on the enemy.",
+    "by": "n8n"
+  },
+  "2027-01-01-1es2vri-24ov70-52": {
+    "sourceHash": "3ba923d55ed36325b7df38e43be81cd3fa6e96b9b1c5e5a5d6031e00b869da11",
+    "english": "Airstrike hits Tel al-Hash in Nawa, Syria\n\nField reports say an explosion occurred in the town of Nawa in western Daraa countryside, coinciding with the flight of Israeli aircraft over the governorate.",
+    "by": "n8n"
+  },
+  "2027-01-01-1wmezv1-1fzdohn-45": {
+    "sourceHash": "cd03b36cd868c3fe5f397dc6d3d28a46c977f53368bb139dc8432a49a070dade",
+    "english": "Rocket fragments fall in Nawa, Daraa, Syria",
+    "by": "n8n"
+  },
+  "2027-01-01-5ewl4a-555v4e-62": {
+    "sourceHash": "cafecf840c3aef1d9be1337d42ef54353830e7800e046e8f68e2cef2ba03675c",
+    "english": "Fires continue to burn at explosion site in Daraa governorate",
+    "by": "n8n"
+  },
+  "2027-01-01-88uh05-od4bl1-98": {
+    "sourceHash": "97aa090422b8f3eaacefd6eda8972fad718c69e6516c6e4bdb2bfacc02a64bcb",
+    "english": "Washington moves offensive military equipment in preparation for possible second round of strikes in Cuba\n\nThe Wall Street Journal reported that US authorities are moving offensive military equipment as part of their preparations for the possibility of carrying out a second round of strikes in Cuba.",
+    "by": "n8n"
+  },
+  "w14451": {
+    "sourceHash": "2de17fde6c4d9e14996085750b786b28211e427cf799ca192c353e1912da067c",
+    "english": "Ceasefire between Russia and Ukraine ends for New Year",
+    "by": "n8n"
+  },
+  "w14435": {
+    "sourceHash": "7e78304ce79cc3ee8c70d71e8b835c13d0a1f548a4d0b03d9d86798829e665b4",
+    "english": "20 Palestinians martyred in Gaza after Israeli army bombing since start of new year\n\nMedical sources said 20 Palestinians, including children and women, were killed in the bombing and shooting carried out by the Israeli army in Gaza since early Friday.\n\nIsraeli Prime Minister Gadi Eisenkot said the wars that began in 2026 have not ended and their objectives have not been achieved.",
+    "by": "n8n"
+  },
+  "w14436": {
+    "sourceHash": "4504af0eb26bbcca1efb3f3a39d924e63f29e3aac268def8bee3509ebf51fe58",
+    "english": "Israeli military escalation in Gaza threatens peace plan led by US President Donald Trump\n\nReports indicate a widening gap between political understandings and the on‑ground reality in Gaza, as Israel’s military operations continue alongside Washington’s commitments to move forward with the peace plan.",
+    "by": "n8n"
+  },
+  "w14433": {
+    "sourceHash": "73f8b39f4696d001d74394befb916c84392ffefc72cfafc56fe05414e48c22e5",
+    "english": "Notable increase in Israeli raids on the Gaza Strip and 20 Palestinians martyred since Friday dawn amid collapse of medical system\n\nGaza Palestine",
+    "by": "n8n"
+  },
+  "w14428": {
+    "sourceHash": "03e0b516fdcb04c572a2ac9b6f5f3cd3ce7e2ed11cdbf932cdbe6f8163f49a72",
+    "english": "Britain announces precautionary withdrawal of its diplomatic staff in Iran",
+    "by": "n8n"
+  },
+  "w14431": {
+    "sourceHash": "8e6b34dc0b83495f1a8908cc369b0cf913a6ef635f3f029d60cc38914cc550b2",
+    "english": "Maritime agency: Two incidents occur involving two tankers off Sohar in Oman",
+    "by": "n8n"
+  },
+  "w14434": {
+    "sourceHash": "3da370bccd010e83fd819b85f2d7903b7581f07909cc3eaf936214e019133a77",
+    "english": "To be completed by end of 2027... UNIFIL announces start of \"safe\" and \"orderly\" withdrawal as mandate ends in Lebanon\n\nLebanon",
+    "by": "n8n"
+  },
+  "w14422": {
+    "sourceHash": "61c4b481f9e185a669ed33a070c98bb76b37a6e344f5a27ecf5b9fdf325466ae",
+    "english": "Israeli forces detain a Palestinian in Jaber neighborhood in the city of Hebron",
+    "by": "n8n"
+  },
+  "2027-01-01-imwmy9-m8vv3t-47": {
+    "sourceHash": "d049f538be0e510b65ab33e39ed0d47cbc0aecc3873fb338d34076e7258d1bc6",
+    "english": "Military aircraft flying over An Nasiriyah province in southern Iraq",
+    "by": "n8n"
+  },
+  "2027-01-01-qh5l66-1m092d4-217": {
+    "sourceHash": "03d9829746c64a71c3c6e5ea9a23ed926ef6cff23def5a92e420b681ee159243",
+    "english": "Reports say US President Donald Trump intends to issue orders for new airstrikes against Iran\n\nThe New York Post reported that US President Donald Trump has decided to resume military operations, noting that the timing remains unclear.",
+    "by": "n8n"
+  },
   "2027-01-01-1vh3a1d-p7vmud-805": {
     "sourceHash": "92287522db2c9f26f9b91dc8a68f324f070a3ed4c1a6d1bf6b2ef4210cb9e3ed",
     "english": "Former Mossad chief reveals details of Ismail Hania's assassination in Tehran\n\nDavid Barnea, former head of Israel's Mossad, disclosed that all former heads of the agency had entered Iran covertly at least once. He explained in statements to the program \"Afda\" on Israel's Channel 12 that the assassination of Ismail Hania in Tehran was carried out by planting a small bomb in the bed he was to sleep in, noting that the agency had identified his sleeping location weeks earlier and detonated the device remotely from Tel Aviv.",
-    "by": "n8n"
-  },
-  "w14391": {
-    "sourceHash": "8244b46af74d72bb80a0ce6d160ba00e4db9d33c4e47677a322b48d26de915c5",
-    "english": "Rescue teams continue their search for the missing helicopter",
-    "by": "n8n"
-  },
-  "w14381": {
-    "sourceHash": "0307942ec5389d63b7d4ca9d6982bca0e15c0830d9f6f26d118c019a943c92cb",
-    "english": "White House expects resumption of strikes against Iran today\n\nWhite House expects resumption of strikes against Iran today.",
     "by": "n8n"
   },
   "2027-01-01-mrhcfu-pkr796-48": {
@@ -349,9 +449,9 @@
     "english": "Warplanes spotted over cities in Iraq's Kurdistan region",
     "by": "n8n"
   },
-  "w14398": {
-    "sourceHash": "2ee72c438a1617d40af87865ffaacdc113d5e46476b03879ea6839f538e01cb7",
-    "english": "Israeli air force carries out raid on southern Lebanon\n\nIsraeli air force carries out raid on southern Lebanon.",
+  "2027-01-01-14xkdn1-1eq6cer-74": {
+    "sourceHash": "0c003bc0bc6737b56b6f08efce375e7c04060187a78801a29a539a01afbfb426",
+    "english": "Trump: Iran seeks to possess nuclear weapons",
     "by": "n8n"
   },
   "2027-01-01-15660t5-1uugmab-262": {
@@ -687,101 +787,6 @@
   "w14510": {
     "sourceHash": "2b078326b7118e91ad3db585418bf313cb9a0cadcce5e66b4d3f5432edf38e33",
     "english": "US President Donald Trump escalates trade war with Canada by increasing tariffs on cars\n\nThe New York Times reported that the White House administration decided to raise customs tariffs on Canadian cars, a move that comes amid indications of a Canadian trend to refuse to yield to US pressure.",
-    "by": "n8n"
-  },
-  "w14498": {
-    "sourceHash": "ef0e1500f243b301b84cf829c6071302d8955d1bb2489f3eb425da50e2893e0e",
-    "english": "British Prime Minister Andy Burnham holds emergency meeting to discuss security situation in Iran\n\nBritish Prime Minister Andy Burnham held an unscheduled meeting on Friday with senior ministers and officials to discuss security developments related to Iran.",
-    "by": "n8n"
-  },
-  "w14499": {
-    "sourceHash": "8d4e89e0fa417f01902d3de0df11e752482fe05770686cefd74c33b3035e0c87",
-    "english": "US President Donald Trump calls for sanctions on Iran during call with Emir of Qatar\n\nAn informed source reported that US President Donald Trump sharply criticized Iran during a phone call with the Emir of Qatar on Thursday, emphasizing the need to hold it accountable for its behavior.",
-    "by": "n8n"
-  },
-  "w14502": {
-    "sourceHash": "c0bf5e9a552603abab5626884d489d622ea001af1a244ce17d172e47d6ee9015",
-    "english": "Reports of evacuation operations by El Al aircraft from Ben Gurion Airport\n\nHebrew media reported, quoting local residents, the start of evacuation operations from the airport located in Israel.",
-    "by": "n8n"
-  },
-  "w14486": {
-    "sourceHash": "b1640c29f362b2e90abcdb965e1a540279a89528d72fafd4df69c0810e932b8b",
-    "english": "Gaza's children continue battle for water and survival among tents and rubble\n\nReports indicated that children in the Gaza Strip face severe difficulties in obtaining potable water, forcing them to move between dilapidated camps and rubble in search of temporary water sources.",
-    "by": "n8n"
-  },
-  "2027-01-01-1b8en3v-185zpfl-141": {
-    "sourceHash": "80a48c0f47fd83f3f74cba12c96775ceb9188f077ccd5dd29f1dfcd004f3558f",
-    "english": "Israeli army targets building in town of Tibnin, southern Lebanon\n\nThe Israeli army announced that it bombed and destroyed a building in the town of Tibnin in Lebanon's Nabatieh province, claiming that Hezbollah was using it to threaten its soldiers.",
-    "by": "n8n"
-  },
-  "w14471": {
-    "sourceHash": "4eba13969e2ca80be47b3fdde940d296ad1c17851c9b3330a2d5aa4a013d2450",
-    "english": "Fighter jets conduct aerial refueling over Iraq",
-    "by": "n8n"
-  },
-  "2027-01-01-cbx6kk-1cqurje-155": {
-    "sourceHash": "0df5ba8f371c7679c1cf1f0d2de3d24bec02529d5580aea8880e5ba91a1bbdd6",
-    "english": "Israeli airstrike hits the outskirts of Kfar Tebnit in southern Lebanon",
-    "by": "n8n"
-  },
-  "2027-01-01-1oqfh95-futcvv-39": {
-    "sourceHash": "bf9b6898902888d7656341d0d63cd94064a5b0615409b47ca1fecc4447af18d8",
-    "english": "Warplane flies over occupied Palestinian territories",
-    "by": "n8n"
-  },
-  "w14463": {
-    "sourceHash": "3eebe4dbef430f133641c0926a634fc946e1212021d6f808c519eb113c0f9224",
-    "english": "Ukraine declares alert in Kyiv and northern and central regions\nThe move came after the New Year ceasefire with Russia expired.",
-    "by": "n8n"
-  },
-  "w14473": {
-    "sourceHash": "a7dde406efe558adcdcce3ae2ddf779c38c0e84f057a7ea45e7ae64f7c995d99",
-    "english": "Israeli helicopter flies over southern Syria",
-    "by": "n8n"
-  },
-  "w14472": {
-    "sourceHash": "78e228358c59a367473fe47d0d05ca400e29210251cfa089d6ccea2c41b72dd6",
-    "english": "Turkey's foreign ministry condemns Israeli attacks on Gaza\nThe ministry condemned the Israeli attacks that killed civilians, including women and children, saying that leaving Palestinians under daily threat of death is unacceptable.",
-    "by": "n8n"
-  },
-  "w14470": {
-    "sourceHash": "0b5bcd17161ca53aa748e76054eda98b694b19efaa30eb7a1a36c969436e3f8f",
-    "english": "US military cargo plane lands in Abu Dhabi, UAE",
-    "by": "n8n"
-  },
-  "w14467": {
-    "sourceHash": "dd8536764f30ef5fa8799bb67947d152338bd4a5c0e0251b9df49fb900862b9b",
-    "english": "Lugov, Russia, holds funeral for 23 killed in Ukrainian attack\nHundreds of residents gathered in an Orthodox cathedral to mourn the victims of a Ukrainian strike that hit the city hours before the ceasefire for the holidays began.",
-    "by": "n8n"
-  },
-  "w14466": {
-    "sourceHash": "c41841dcc62606074dad0113a99680f1ace2b5e7b67d3695d2400454eaa10e33",
-    "english": "Ceasefire in Ukraine announced by Russian President Vladimir Putin comes to an end\n\nThe ceasefire period, which extended from 00:01 Moscow time on Thursday until 00:01 Moscow time on Friday, has ended.",
-    "by": "n8n"
-  },
-  "w14464": {
-    "sourceHash": "f33b46ca4adae8bd0b2d4cc48c12178ff8089f424269bea79398e3eff26c5bc7",
-    "english": "Pentagon positions offensive military equipment in preparation for possible new strikes on Cuba\n\nThe Wall Street Journal reported that the US Department of Defense (Pentagon) is preparing offensive military equipment in anticipation of a second round of strikes against Cuba, should US President Donald Trump issue an order to do so.",
-    "by": "n8n"
-  },
-  "w14462": {
-    "sourceHash": "f0ff4f11e5ac4a2f4e65079034eef7583217e16ccb1fe4ef8e2ab648f086f5e4",
-    "english": "Pentagon prepares offensive military equipment for potential second round of strikes on Cuba\n\nThe Wall Street Journal reported that the US Department of Defense (Pentagon) is positioning offensive military equipment in preparation for the possibility of carrying out a second round of strikes on Cuba, should US President Donald Trump issue an order to do so.",
-    "by": "n8n"
-  },
-  "w14457": {
-    "sourceHash": "1069b17d28cff6f14ab0b820e1a23702b993be4fbde04e1b77bb03a5c7199d5a",
-    "english": "Warplane flies over cities in Iraq's Kurdistan region",
-    "by": "n8n"
-  },
-  "w14453": {
-    "sourceHash": "3c393e4f4a1990305c9545d8ca27820145541f76c5257c353ea99b058490fd2b",
-    "english": "Iraqi factions carry out large-scale evacuations of their headquarters\n\nReports say armed factions in Iraq have begun carrying out large-scale evacuations of their headquarters in various areas.",
-    "by": "n8n"
-  },
-  "2027-01-01-dfv8gt-qw7b0l-237": {
-    "sourceHash": "8c76c99c299e1c40f6015e40e9cd20e28232c480b2afdc9fe57dfd082c4b389d",
-    "english": "48 military aircraft observed in the region in the past 24 hours\n\nThe air activity included 19 refueling aircraft, 13 military transport planes, 10 spy planes, and 4 transport aircraft that arrived from outside the region (including three American), as well as one fighter jet and a military helicopter.",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
