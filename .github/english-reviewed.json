@@ -299,6 +299,11 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
+  "x-2139086036894646748": {
+    "sourceHash": "f73d3f6135e88946ec748bce40690da9283cf73594bcde7604c28bb2d89355b3",
+    "english": "One of the world's largest fireworks detonated over Nagasaki, Japan\n\nOne of the world's largest fireworks (a single‑burst bomb) was launched over Nagasaki in Japan.",
+    "by": "n8n"
+  },
   "2027-01-01-imwmy9-m8vv3t-47": {
     "sourceHash": "d049f538be0e510b65ab33e39ed0d47cbc0aecc3873fb338d34076e7258d1bc6",
     "english": "Military aircraft flying over An Nasiriyah province in southern Iraq",
@@ -334,14 +339,29 @@
     "english": "Rescue teams continue their search for the missing helicopter",
     "by": "n8n"
   },
+  "w14381": {
+    "sourceHash": "0307942ec5389d63b7d4ca9d6982bca0e15c0830d9f6f26d118c019a943c92cb",
+    "english": "White House expects resumption of strikes against Iran today\n\nWhite House expects resumption of strikes against Iran today.",
+    "by": "n8n"
+  },
   "2027-01-01-mrhcfu-pkr796-48": {
     "sourceHash": "d3d460bbcf0b96bed0648444a32a940abe481f42a9a0a83cc310f8dc09ad488a",
     "english": "Warplanes spotted over cities in Iraq's Kurdistan region",
     "by": "n8n"
   },
+  "w14398": {
+    "sourceHash": "2ee72c438a1617d40af87865ffaacdc113d5e46476b03879ea6839f538e01cb7",
+    "english": "Israeli air force carries out raid on southern Lebanon\n\nIsraeli air force carries out raid on southern Lebanon.",
+    "by": "n8n"
+  },
   "2027-01-01-1qymj61-e3zpdv-21": {
     "sourceHash": "4b7bdd5c6e635b31e168a6671581d0605e54ca7f1934de185d13ed48c499a605",
     "english": "Intensive US air activity over Erbil, Iraq",
+    "by": "n8n"
+  },
+  "w14372": {
+    "sourceHash": "0c36e4d3978c0b5ac80fa98663531f8c6f88fb930e6e12483ad5b5e0ea9982b0",
+    "english": "US intelligence reveals Chinese support for drone programs in Cuba and Nicaragua\n\nAmerican intelligence reports say Cuba and Nicaragua rely on support from Beijing to develop drone programs, amid rising military and diplomatic tensions.",
     "by": "n8n"
   },
   "2027-01-01-jf1wfz-1kpybuv-75": {
@@ -1007,21 +1027,6 @@
   "2027-01-01-1htfgtt-1seq3dp-118": {
     "sourceHash": "d731ebac55cd7779cb536a7728eeffd9e25f16bb976fdb08790afdd40b46326d",
     "english": "A Palestinian house in the village of Deir Qaddis west of the West Bank city of Ramallah is vandalized in a settler attack.",
-    "by": "n8n"
-  },
-  "w14123": {
-    "sourceHash": "85f184b6d291f6ce5d6cba816ce17a04b2862cd761b7914a8e6d1ff356daa802",
-    "english": "Two Palestinians are wounded by Israeli forces' fire outside their areas of control in Al-Mawasi, Khan Younis.\n\nThe Gaza Strip's ambulance and emergency services reported that two people were shot by Israeli forces in the Al-Mawasi area of Khan Younis city.",
-    "by": "n8n"
-  },
-  "2027-01-01-1pnl2rg-12t9tow-102": {
-    "sourceHash": "2284b85913d977d330ca43654ef887bc927437341a196ff6d3354c53082e793d",
-    "english": "US President Donald Trump refused to confirm or deny whether he gave the green light for a possible Israeli attack on Iran\n\nResponding to a question about whether he had given the green light for a strike by Israel on Iran, US President Donald Trump said that people will hear about that.",
-    "by": "n8n"
-  },
-  "2027-01-01-1d9sxbq-1o1gi42-274": {
-    "sourceHash": "da03de3263e94eaaf2e84204a335877dcda3a18a7a73625d49c5be073d003e5a",
-    "english": "US intelligence reports warn of growing drone capabilities in Cuba\nReports stated that four US intelligence agency heads warned Congress that Cuba's growing drone capabilities could pose a threat to US interests, based on recently declassified intelligence information. The US intelligence community acknowledged having limited capability to assess the stage that Cuban military programs have reached in this field.",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
