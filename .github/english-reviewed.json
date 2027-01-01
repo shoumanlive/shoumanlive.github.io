@@ -299,6 +299,46 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
+  "2027-01-01-11ljn0z-180n6uz-25": {
+    "sourceHash": "c03579ef6085276d25e14208b06dcbea2b165acb5917b6caa8741bc430744158",
+    "english": "Explosion heard in Iranian city of Mashhad\n\nReports indicate that an explosion was heard in the Iranian city of Mashhad, with no further details regarding the nature of the incident or its causes reported so far.",
+    "by": "n8n"
+  },
+  "2027-01-01-81qbke-ca1wia-117": {
+    "sourceHash": "b9a1f512f5ccc0c6bf41ab093b342e9c481a3772d6ad73d7ec86ff1220d9c32e",
+    "english": "Three explosions heard in Iranian city of Mashhad\n\nA report stated that explosions were heard in the Iranian city of Mashhad between 1:20 AM and 1:35 AM on Saturday.",
+    "by": "n8n"
+  },
+  "2027-01-01-36geyp-10l9ush-54": {
+    "sourceHash": "219bb136007fe525308e3e08f189574e214d68efd63c9991af37c2f00858e29b",
+    "english": "Interceptor missile spotted in the sky over Atarot area in Jerusalem",
+    "by": "n8n"
+  },
+  "w14557": {
+    "sourceHash": "10288e96792597945ff399e37f7687bd205f31fe36b11a6bba33611f01c2169d",
+    "english": "Settlers attack Palestinian man and his son in Bidya town, west of Salfit in the West Bank\n\nA Palestinian man and his son were attacked by settlers while they were on their land in the town of Bidya, amid ongoing settler attacks on Palestinian landowners near settlement outposts.",
+    "by": "n8n"
+  },
+  "w14550": {
+    "sourceHash": "cc1118a7093c32111e8480a3e7ef8a088e1ae04e5b589ba8f84f89a2f10fb139",
+    "english": "Warplane sounds heard in the skies of Jordan, Iraq, and Qatar",
+    "by": "n8n"
+  },
+  "w14556": {
+    "sourceHash": "f9cf9ce0e69726b44ea4d62420bf9d9b4bdefb2be403613e8b6ab14663c34b4d",
+    "english": "Two US Air Force refueling aircraft take off from Florida toward the region\n\nThe two aircraft took off from a base in the city of Tampa, Florida, amid expectations that they are accompanying fighters or strategic bombers.",
+    "by": "n8n"
+  },
+  "w14548": {
+    "sourceHash": "9fe74e45e7098c8d77201fcd4d3be1fa7587ddd0096f6273cb8dbbf78b4d6e63",
+    "english": "United States prepares for a second round of strikes in Cuba, not limited to Iran",
+    "by": "n8n"
+  },
+  "x-2139055947787932125": {
+    "sourceHash": "577ae0a38b78295fa55a6d32d9ee992c03dd5bdadeaaee1e905b84dc660420cf",
+    "english": "Israel claims five \"fighters\" among twenty martyred today\n\nAmong the twenty who were martyred today at the hands of Israel, Israel claims that five are \"fighters\".\n\nAn entire family of 7 members—a grandfather, three sons, two grandsons, and their mother—none of whom were mentioned; why were they martyred?!\n\n15 civilians, by Israel's own admission, were martyred without cause.",
+    "by": "n8n"
+  },
   "x-2139086036894646748": {
     "sourceHash": "f73d3f6135e88946ec748bce40690da9283cf73594bcde7604c28bb2d89355b3",
     "english": "One of the world's largest fireworks detonated over Nagasaki, Japan\n\nOne of the world's largest fireworks (a single‑burst bomb) was launched over Nagasaki in Japan.",
@@ -917,31 +957,6 @@
   "2027-01-01-1yjpqa0-1g1nm56-76": {
     "sourceHash": "3e98b3a034b0e82b31586275107b80f8f0c14f91e757d8a585d3d8735e9c1cc5",
     "english": "Israeli security source says Hezbollah may join potential war against Iran\n\nAn Israeli security source announced readiness for the possibility that Hezbollah could become involved in a prospective conflict with Iran.",
-    "by": "n8n"
-  },
-  "2027-01-01-1bjq838-g8eknc-203": {
-    "sourceHash": "10bf53ddd01ef34dd5e055ef421d24d31c20254ec375b3f9d45e6a1d86c1d60f",
-    "english": "Houthis claim to have shot down Saudi-led coalition reconnaissance drone over Yemen's Hajjah governorate\n\nThe Houthi group said the aircraft was a Coyote model, noting it was the fifth drone downed since the latest escalation began.",
-    "by": "n8n"
-  },
-  "w14268": {
-    "sourceHash": "4d6b61573f9b2a4eeb6684bab5cee8daf0cdf46e67aa1a87ed2def059af2dbf1",
-    "english": "Trump to hold important meeting on Iran tonight\nTrump to hold important meeting on Iran tonight",
-    "by": "n8n"
-  },
-  "x-2139024967685857699": {
-    "sourceHash": "56bbcdbc8667efcd6335d5729a5253e5a4359dedf0069e061160f89a079f0a80",
-    "english": "While enjoying time with his grandchildren\n\nOthers' grandchildren, their grandfather, father and mother were killed in the bombing of their home in the Gaza Strip today.",
-    "by": "n8n"
-  },
-  "2027-01-01-udjaeu-jhhu4m-211": {
-    "sourceHash": "6c9ef8982bbf527d05ec56e6501f1e80e8cbdf2f0b650030c70dfa881911b929",
-    "english": "British Foreign Office temporarily withdraws its staff from Iran due to security conditions\n\nThe ministry announced that this measure is precautionary, noting that the British embassy in Iran continues its work remotely.",
-    "by": "n8n"
-  },
-  "2027-01-01-uixete-pn0oli-46": {
-    "sourceHash": "3650e498995564290096ea44fb3d402ed0ffda7a33bfaea708129966a4a0b0a9",
-    "english": "Landing operations halted at Dammam Airport in eastern Saudi Arabia",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
