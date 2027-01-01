@@ -299,9 +299,24 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
+  "2027-01-01-1mr4mbq-1fmst7u-821": {
+    "sourceHash": "5575b8a050c26b24bbe698c639f0a201aafde237e16941190ccd23685a6cdf93",
+    "english": "Iranian Revolutionary Guards announce the explosion of two oil tankers east of the Strait of Hormuz and north of Ghanem Island\n\nThe Iranian Revolutionary Guards reported that two giant oil tankers suffered explosions and fires as a result of striking sea mines, noting that the incident occurred in the eastern region of the Strait of Hormuz and in the waters north of Oman's Ghanem Island. The Revolutionary Guards claimed that the two vessels were involved in oil smuggling operations, warning companies against cooperating with the US army in this field.",
+    "by": "n8n"
+  },
+  "2027-01-01-v9c831-182t6mp-343": {
+    "sourceHash": "63e65fa6b30477995bd976349f7158f3c1341119368bcdfd3bc24f187948dff3",
+    "english": "Revolutionary Guards spokesman Brigadier General Mohebbi:\nIf America could attack, it would not have failed now; any adventure will be met with a response in both the military and economic fields.\n\n- America's despair during the Ramadan War and its attempt to find a mediator to start negotiations showed that it cannot continue.\n\n- The deterrence power, high readiness of the armed forces, and strong will of the people are the main obstacles to the enemy's military action.",
+    "by": "n8n"
+  },
   "2027-01-01-1g6tk5p-22665h-217": {
     "sourceHash": "a57b516c1bf0f9ee4b8203ec4ac0d292f47fc6e9c307f1f0b233c954f93a9ce4",
     "english": "Mass crowds participate in a solidarity march for Palestinians in Gaza in the Turkish city of Istanbul\n\nEminonu Square in the Turkish city of Istanbul filled with participants in the Galata Bridge march, expressing solidarity with Palestinians in the Gaza Strip.",
+    "by": "n8n"
+  },
+  "w13865": {
+    "sourceHash": "e06f9129e8074bc04547dceb6bdb91fae0645627ffb1b2854d6f72ff8494b910",
+    "english": "Democrats formulate a strategy to handle investigations into US President Donald Trump\n\nThe Washington Post reported that Democratic Party members are seeking to strike a balance in their investigations concerning US President Donald Trump by dividing investigative files to avoid duplication of effort and ensure the efficiency of legislative work.",
     "by": "n8n"
   },
   "w13863": {
@@ -342,6 +357,11 @@
   "w13840": {
     "sourceHash": "56b5e068b44a62f0cebcb5a98a6a593fda52eea424be812464cecd37ac0aecf4",
     "english": "The director of Al-Shifa Medical Complex: The health system in Gaza is suffering from an acute shortage of fuel and medical supplies.\n\nThe director of Al-Shifa Medical Complex affirmed that the health sector in Gaza is facing difficult conditions at the start of the new year, pointing to the continued fall of martyrs and wounded, amid an acute shortage of generator fuel oils, beds, and essential medical supplies.",
+    "by": "n8n"
+  },
+  "w13841": {
+    "sourceHash": "ea6aac64ef213140a037b3b33436f27279d92e4727bfced56faa71d5ebaf77ad",
+    "english": "Gaza Strip residents welcome 2027 amidst rain-soaked tents\n\nPalestinian displaced persons in the Strip are living in harsh humanitarian conditions as the war continues, with tents flooded by rainwater, while children express their wishes to return to their homes and schools destroyed by Israeli army operations.",
     "by": "n8n"
   },
   "w13854": {
@@ -422,11 +442,6 @@
   "w13812": {
     "sourceHash": "2358c016242ff47021760a8ad79463c4fa84d84df4521d18f28e0ea00c1a3e26",
     "english": "An analysis reveals a shrinking of the space available for life in the Gaza Strip during 2026 as a result of Israel's military expansion\n\nAn analysis conducted by Al Jazeera's open-source unit showed that the military expansion of the Israeli army led to a reduction of the spaces available for life in various areas of the Gaza Strip, starting from Beit Lahiya in the north all the way to Rafah in the south, during the year 2026.",
-    "by": "n8n"
-  },
-  "w13819": {
-    "sourceHash": "7d119887ccc9194345241a41d1fc8f669b68a698d8078206a0c62958f72975d7",
-    "english": "Iranian Revolutionary Guard says two fuel tankers caught fire near the Strait of Hormuz\n\nThe Iranian Revolutionary Guard reported that the fire on the two tankers resulted from them striking mines in the area near the Strait of Hormuz.",
     "by": "n8n"
   },
   "w13810": {
@@ -1007,31 +1022,6 @@
   "w13605": {
     "sourceHash": "09ad5d89d12d6edf391e262cb8c45a337dfa6f9a4c2ee92826243f353cc7b9a3",
     "english": "Ivory Coast sends 750 troops to Haiti for UN‑backed force\n\nReports say the force will help Haitian police combat gangs, marking the first time Ivorian soldiers are deployed outside Africa.",
-    "by": "n8n"
-  },
-  "2027-01-01-1y00plx-x4olnp-373": {
-    "sourceHash": "1f627891e696d7e3305fe3595b14cacc96b2054367f9ca7a8484482eadf618d1",
-    "english": "Protesters in Stockholm hold solidarity march for Palestinians during New Year celebrations\n\nParticipants demanded a halt to Israeli military operations in Gaza and an end to the occupation, calling for a boycott of New Year celebrations in the Swedish capital.",
-    "by": "n8n"
-  },
-  "w13607": {
-    "sourceHash": "72e7dd45086285ba67d2b40f0916c08206c8f174d849eb957417493d737e710a",
-    "english": "US President Donald Trump directs his administration to activate a law dating back to the 1950s against supporters of the Cuban government\n\nUS President Donald Trump directed his administration to identify individuals and organizations that can be prosecuted under the \"Communist Control Act\" of 1954, on the grounds of their support for the Cuban government or seeking to overthrow the system of government in the United States. This move comes in the wake of widespread criticism directed at Trump by human rights and political organizations following the strikes carried out by his administration last Monday against a naval shipyard in Cuba. For their part, legal experts questioned the constitutionality of this measure, considering that the mentioned law has rarely been used for seven decades, and that its current employment could represent a violation of the First Amendment to the US Constitution regarding freedom of expression.",
-    "by": "n8n"
-  },
-  "w13574": {
-    "sourceHash": "94648eda1c54bc1476e59812dbb732b85cf4bcd2d4fe83a175d113cc83e0d19e",
-    "english": "Trump raises tariffs on cars and auto parts imported from Canada to 35%\n\nUS President Donald Trump signed a presidential proclamation raising tariffs on Canadian cars to 35% in a new escalation within the approach pursued by Washington toward one of its most prominent trading partners.",
-    "by": "n8n"
-  },
-  "2027-01-01-10to3w3-g4uf25-102": {
-    "sourceHash": "4757212ce17ba42e979588f3f723cbef819cec0ad2675f9268a621e03534c441",
-    "english": "Israeli army storms a residential building in the West Bank city of Salfit",
-    "by": "n8n"
-  },
-  "2027-01-01-1xqd2ov-sqd4ib-201": {
-    "sourceHash": "b3f61eb4e9b6251934771ac338aeccd29d50ff56ee0d67cb7710718cfd854a75",
-    "english": "Israeli soldiers terrorize a Palestinian child in Al-Arroub camp in the West Bank\n\nFootage documented Israeli soldiers terrorizing a Palestinian child who sought refuge in a commercial shop in Al-Arroub camp, north of the West Bank city of Hebron, following a raid by Israeli forces into the camp.",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
