@@ -299,6 +299,21 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
+  "w13897": {
+    "sourceHash": "339d4d0045f6a97e893eb7fa6bc68bf48aeba2204cc3f6a5c3478b1b12e42566",
+    "english": "The Jordan Hashemite Charity Organization distributes thousands of winter packages to displaced people in the Gaza Strip\n\nThe Jordan Hashemite Charity Organization announced the implementation of a relief campaign to distribute thousands of winter packages to displaced Palestinian families in the Gaza Strip, as part of ongoing Jordanian efforts to support the population amid the difficult humanitarian conditions they are experiencing.",
+    "by": "n8n"
+  },
+  "w13899": {
+    "sourceHash": "16590c8d47f1225ac0ba136e3466f12447b16bb29eebdc5858665d3457bf348a",
+    "english": "Moves to nominate Fatah leader Marwan Barghouti for the Palestinian presidential election\n\nReports indicate efforts are underway to nominate Barghouti, who is detained in Israeli prisons, for the upcoming presidential election, amid questions regarding the possibility of his release and his stance on succeeding Palestinian President Mahmoud Abbas.",
+    "by": "n8n"
+  },
+  "w13895": {
+    "sourceHash": "91d043a6cf79ab28cc637ee1329553d9d79e5991ca2376940cccefa080ac18df",
+    "english": "Former Cuban President Raul Castro affirms his country's ability to overcome obstacles following US strikes\n\nFormer Cuban President Raul Castro (95 years old) stated in a New Year message carried by state media that he is confident in Cuba's ability to overcome all obstacles, in his first remarks following US strikes that targeted the Casablanca neighborhood in the capital Havana three days ago.",
+    "by": "n8n"
+  },
   "w13898": {
     "sourceHash": "fdc15838ef830aa15ef0b7a9230ab246982f0e4e01ca82dc22e13c60956abfbe",
     "english": "Former royal advisor in Jordan Atef Al-Hajaya passes away\n\nAtef Al-Hajaya, who previously served as royal advisor in Jordan, has passed away.",
@@ -344,11 +359,6 @@
     "english": "Iranian hacking team claims to uncover a project to produce one million small drones for the Israeli army\n\nIranian Students News Agency reported that a team calling itself \"Handala\" revealed in a message addressed to the Israeli army the existence of a project to produce one million small drones.",
     "by": "n8n"
   },
-  "2027-01-01-1ls6ru8-171awp8-233": {
-    "sourceHash": "165fad1570769e3784387b0219dcefc39f7758ffa2b5df0650145e0f86b291a9",
-    "english": "Houthi missile and drone attacks cause deaths and injuries in the Saudi capital, Riyadh\n\nThe New York Times reported that attacks launched by the Houthi group in Yemen targeted the Saudi capital, Riyadh, resulting in dozens of deaths and injuries and causing material damage to a number of towers.",
-    "by": "n8n"
-  },
   "2027-01-01-3jqsp0-6gjxoa-50": {
     "sourceHash": "a6e5c6b479c383e6106ef0455ad1af8f11ef31d31e57807aba9f0fe556957abb",
     "english": "Artillery shelling targets the Zibqin valley in Jabal Amel, southern Lebanon",
@@ -372,11 +382,6 @@
   "w13874": {
     "sourceHash": "7fc63173a597bc5214170a38d2588586e1b05fbd0863399639baa03a9cf47921",
     "english": "US estimates indicate Iran possesses between 1,500 and 2,500 missiles\n\nUS media reports stated that estimates indicate the process of rebuilding Iran's missile arsenal is continuing.",
-    "by": "n8n"
-  },
-  "2027-01-01-1mr4mbq-1fmst7u-821": {
-    "sourceHash": "5575b8a050c26b24bbe698c639f0a201aafde237e16941190ccd23685a6cdf93",
-    "english": "Iranian Revolutionary Guards announce the explosion of two oil tankers east of the Strait of Hormuz and north of Ghanem Island\n\nThe Iranian Revolutionary Guards reported that two giant oil tankers suffered explosions and fires as a result of striking sea mines, noting that the incident occurred in the eastern region of the Strait of Hormuz and in the waters north of Oman's Ghanem Island. The Revolutionary Guards claimed that the two vessels were involved in oil smuggling operations, warning companies against cooperating with the US army in this field.",
     "by": "n8n"
   },
   "w13870": {
@@ -1012,26 +1017,6 @@
   "2027-01-01-1cg2d6x-v0wpxf-82": {
     "sourceHash": "bcf55048705da06495a8997e44caadf5ed4132480e37797167532a62a1d2737e",
     "english": "A raid targets the Amran Cement Factory in Yemen's Amran Governorate\n\nMedia affiliated with the Houthi group reported that a raid targeted the Amran Cement Factory in Yemen's Amran Governorate.",
-    "by": "n8n"
-  },
-  "w13633": {
-    "sourceHash": "18d803a32953ec9b1e21fe56f66790066189a170a72d9473abd8a35f2c3ef104",
-    "english": "Former Australian finance minister doubts Pentagon plane‑crash claim\n\nA former Australian finance minister questioned the authenticity of the alleged plane collision with the Pentagon during the September 11, 2001 attacks on the United States.",
-    "by": "n8n"
-  },
-  "w13632": {
-    "sourceHash": "9adcf8826533cfb3a8c6aabcbeb9e7de7e25da7e7f76b42d538f4ed23dfeaf25",
-    "english": "Federal committee advances Trump’s corridor plan at Lincoln Memorial\n\nThe Washington Post reported that a federal committee has moved forward with a project planned by President Donald Trump to create a white‑stone corridor and plaza adjoining the Lincoln Memorial.",
-    "by": "n8n"
-  },
-  "w13631": {
-    "sourceHash": "89b270eb34f17ea1a72aa3708e05f6e8fbb47c167c054ac733d412d22343328f",
-    "english": "Trump says Castro family will leave Cuba\n\nPresident Donald Trump said he believes the Castro family, which ruled Cuba for about 60 years, will depart the island, commenting on this week’s strikes on Cuba. He added that nothing is imminent regarding Iran, noting the possibility of reaching an agreement with Canada.",
-    "by": "n8n"
-  },
-  "2027-01-01-39fi7p-nxjf07-777": {
-    "sourceHash": "7d3f578bc5de274e3ad58ac0c2a32bf6a6c53b52ac53df9ad728467bd92b5919",
-    "english": "Coalition forces in Yemen discover and remove 26 sea mines in the Red Sea\n\nThe Yemen legitimacy-support coalition announced the discovery and removal of 26 sea mines planted by the Houthi group in maritime navigation routes and global trade in the southern Red Sea. Coalition spokesperson Major General Turki al-Maliki warned of the repercussions of these practices on the safety of commercial vessels, freedom of navigation, supply chains and the global economy, confirming that joint forces will continue to protect the waterways.",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
