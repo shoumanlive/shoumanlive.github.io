@@ -299,6 +299,16 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
+  "2027-01-01-vfx6bp-16b16y9-88": {
+    "sourceHash": "8dd72b35e112ddcbfd2f2e61e401756c06b3425cc1d83028b3cf5d1dadedb3d4",
+    "english": "China says it will take countermeasures in response to US ban on Chinese car sales\n\nThe Chinese Ministry of Commerce said Beijing strongly opposes the legislation signed by US President Donald Trump this week that bans the sale of Chinese cars at least until 2042. The ministry affirmed that China will adopt firm countermeasures to protect its national sovereignty, security and development interests.",
+    "by": "n8n"
+  },
+  "2027-01-01-1lw4l8m-1t6crme-139": {
+    "sourceHash": "86c749d688af311f1822cf071a41c6921a75a691d379da418ebde35a6ea3d1f6",
+    "english": "6 Palestinians, including a child, killed in bombing that hit a house in Gaza\n\nSix Palestinians, including a child, were martyred early Friday morning after a bombing by the Israeli army targeted a house in the Al‑Tuffah neighborhood east of Gaza City.",
+    "by": "n8n"
+  },
   "2027-01-01-1v8nlyj-n5evxr-106": {
     "sourceHash": "25e50609b0aa2de894bb16d7b30d390114268b70a4ddebcef0076c6fbfebdf95",
     "english": "Iran hosts meeting for foreign ministers of six regional countries overlooking the Gulf and the Sea of Oman\n\nThe spokesperson for the Iranian Foreign Ministry announced the agreement to hold the meeting with the aim of consolidating trust and confronting regional threats.",
@@ -317,11 +327,6 @@
   "w13673": {
     "sourceHash": "24e06c9d4d7fe092218325267106caf3fb36da63127c58ff0134c0b862935b6b",
     "english": "US military official: We have not launched strikes on Iran",
-    "by": "n8n"
-  },
-  "w13669": {
-    "sourceHash": "f99689ff93fc32f9625778d8a4b6cf7e4f9f4299f735296ed1cb4406f54f461a",
-    "english": "China announces intent to respond to US legislation banning sale of Chinese cars\n\nA spokesperson for the Chinese Ministry of Commerce stated that Beijing will respond to the legislation signed by US President Donald Trump this week, which bans the sale of Chinese cars until at least 2042. The spokesperson emphasized China's strong opposition to this legislation, noting that firm countermeasures will be taken to protect national sovereignty, security, and developmental interests, with these measures to be announced in due course.",
     "by": "n8n"
   },
   "2027-01-01-1q6crqe-egr8cq-108": {
@@ -1032,16 +1037,6 @@
   "w13370": {
     "sourceHash": "63f2130a1232af453269d38e64f703338e019b5c89ac1a93956e40887c0064a3",
     "english": "Jordanian army seizes over 21 million Captagon tablets and 8,251 hashish bundles this year\n\nThe Jordanian armed forces reported confiscating more than 21 million Captagon tablets, 8,251 bundles of hashish, and quantities of cocaine, hydro, lyxus and crystal during the current year.",
-    "by": "n8n"
-  },
-  "w13371": {
-    "sourceHash": "e006f55f9f0ea3604dcea46c91f670448f7f788801fb872d20f3f88dd9ac6b0e",
-    "english": "Jordanian army foils 362 infiltration and smuggling attempts this year\n\nThe Jordanian armed forces reported thwarting 362 infiltration and smuggling attempts during the current year, including 63 drones and 299 directed balloons.",
-    "by": "n8n"
-  },
-  "w13358": {
-    "sourceHash": "7c468c64fa0d4c4e292dcec47aca256f5edd3fb722c9af17127b8818699a9e82",
-    "english": "Israeli army forces enter eastern Nablus area via Huwara checkpoint\n\nIsraeli army forces entered the eastern area of Nablus in the West Bank through the Huwara checkpoint.",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
