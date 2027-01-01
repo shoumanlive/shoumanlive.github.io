@@ -299,6 +299,11 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
+  "x-2139086036894646748": {
+    "sourceHash": "f73d3f6135e88946ec748bce40690da9283cf73594bcde7604c28bb2d89355b3",
+    "english": "One of the world's largest fireworks detonated over Nagasaki, Japan\n\nOne of the world's largest fireworks (a single‑burst bomb) was launched over Nagasaki in Japan.",
+    "by": "n8n"
+  },
   "w14516": {
     "sourceHash": "2ed0bd95c0f01ca706fb640265e2e775bc37324da5bff5e6a9670e87ce591f6f",
     "english": "British president holds meeting regarding developments concerning Iran",
@@ -372,6 +377,46 @@
   "w14512": {
     "sourceHash": "a48034a0431da299e6fa4320faceb12ff9e63f1845ee61e95339be9e4fccb881",
     "english": "Iranian National Security Council warns of unprecedented offensive response to any new aggression\n\nReports indicate that the Secretary of the Iranian National Security Council stated that any new aggression would be countered with unprecedented offensive capabilities, noting that this could threaten the global economy. The spokesperson did not provide additional details regarding the nature of the response or the circumstances that might trigger it.",
+    "by": "n8n"
+  },
+  "w14506": {
+    "sourceHash": "d97dbf9a81818825f8db41f126e4d3635af16b76d6a07f17ed182617cf83c3d7",
+    "english": "Report raises questions about contradictions in US and Israeli policies toward regional countries\n\nAl-Quds Al-Arabi newspaper indicated a paradox in US and Israeli policies toward the Middle East, as both countries demand that weapons be restricted to the Lebanese state, the end of militias in Iraq, and the prevention of armed groups in Yemen, while their policies raise questions about the future of Syria's unity, the possibility of establishing an independent Palestinian state, and the limits of military power permitted for regional countries.",
+    "by": "n8n"
+  },
+  "w14509": {
+    "sourceHash": "5b3db99a8465206f765ea82ca97f80068d925e9921361605c477d1299be69415",
+    "english": "Israeli UN envoy gifts US counterpart Hanukkah menorah and promises to make organization \"great again\"\n\nIsrael's Permanent Representative to the United Nations, Danny Danon, praised his departing US counterpart Mike Waltz, coinciding with the latter assuming his new position as White House spokesperson.",
+    "by": "n8n"
+  },
+  "w14510": {
+    "sourceHash": "2b078326b7118e91ad3db585418bf313cb9a0cadcce5e66b4d3f5432edf38e33",
+    "english": "US President Donald Trump escalates trade war with Canada by increasing tariffs on cars\n\nThe New York Times reported that the White House administration decided to raise customs tariffs on Canadian cars, a move that comes amid indications of a Canadian trend to refuse to yield to US pressure.",
+    "by": "n8n"
+  },
+  "w14498": {
+    "sourceHash": "ef0e1500f243b301b84cf829c6071302d8955d1bb2489f3eb425da50e2893e0e",
+    "english": "British Prime Minister Andy Burnham holds emergency meeting to discuss security situation in Iran\n\nBritish Prime Minister Andy Burnham held an unscheduled meeting on Friday with senior ministers and officials to discuss security developments related to Iran.",
+    "by": "n8n"
+  },
+  "w14499": {
+    "sourceHash": "8d4e89e0fa417f01902d3de0df11e752482fe05770686cefd74c33b3035e0c87",
+    "english": "US President Donald Trump calls for sanctions on Iran during call with Emir of Qatar\n\nAn informed source reported that US President Donald Trump sharply criticized Iran during a phone call with the Emir of Qatar on Thursday, emphasizing the need to hold it accountable for its behavior.",
+    "by": "n8n"
+  },
+  "w14502": {
+    "sourceHash": "c0bf5e9a552603abab5626884d489d622ea001af1a244ce17d172e47d6ee9015",
+    "english": "Reports of evacuation operations by El Al aircraft from Ben Gurion Airport\n\nHebrew media reported, quoting local residents, the start of evacuation operations from the airport located in Israel.",
+    "by": "n8n"
+  },
+  "w14486": {
+    "sourceHash": "b1640c29f362b2e90abcdb965e1a540279a89528d72fafd4df69c0810e932b8b",
+    "english": "Gaza's children continue battle for water and survival among tents and rubble\n\nReports indicated that children in the Gaza Strip face severe difficulties in obtaining potable water, forcing them to move between dilapidated camps and rubble in search of temporary water sources.",
+    "by": "n8n"
+  },
+  "2027-01-01-1b8en3v-185zpfl-141": {
+    "sourceHash": "80a48c0f47fd83f3f74cba12c96775ceb9188f077ccd5dd29f1dfcd004f3558f",
+    "english": "Israeli army targets building in town of Tibnin, southern Lebanon\n\nThe Israeli army announced that it bombed and destroyed a building in the town of Tibnin in Lebanon's Nabatieh province, claiming that Hezbollah was using it to threaten its soldiers.",
     "by": "n8n"
   },
   "w14471": {
@@ -897,46 +942,6 @@
   "2027-01-01-uixete-pn0oli-46": {
     "sourceHash": "3650e498995564290096ea44fb3d402ed0ffda7a33bfaea708129966a4a0b0a9",
     "english": "Landing operations halted at Dammam Airport in eastern Saudi Arabia",
-    "by": "n8n"
-  },
-  "w14262": {
-    "sourceHash": "85e910644c5695da6460b96c7719491bfa8ed4f089081dfefb2edb48c672519a",
-    "english": "40 soldiers injured and a protester killed in clashes between the army and Hezbollah supporters in Beirut\n\nThe Arab Jerusalem newspaper reported that clashes on New Year's Eve in the Lebanese capital Beirut, between elements of the Lebanese army and Hezbollah supporters who deliberately blocked major streets ahead of New Year's celebrations, resulted in 40 soldiers being injured and one protester being martyred.",
-    "by": "n8n"
-  },
-  "w14249": {
-    "sourceHash": "308d1d0da8b7f8dd8c1429cd9f46a745f13e5544b63427ccdddda6b6e350884e",
-    "english": "Intensive helicopter flights by the Israeli army over Syria's Daraa province",
-    "by": "n8n"
-  },
-  "w14248": {
-    "sourceHash": "b877abdf094ac40f974c5850e864ab90835bb9ef66c6eb5eafa5ead63803d976",
-    "english": "Shelters opened in Israel's Ashdod and Ashkelon\n\nIsraeli media reported that authorities have issued instructions to open shelters in the cities of Ashdod and Ashkelon amid the current security developments.",
-    "by": "n8n"
-  },
-  "2027-01-01-uwfy2v-1j3vw19-418": {
-    "sourceHash": "30cda49da280f5ccb7630ce1e5046b47235005c5c9c747937c77124af448bbbd",
-    "english": "Saudi-led coalition air force carries out air raids on Yemen's Sana'a, Taiz, Lahj, Saada, Hodeidah, Amran, Dhamar and Al-Dhaleh\n\nReports said that the raids conducted in the past 24 hours totalled 163 air strikes and missiles, targeting civilian sites, resulting in dozens of martyrs and wounded women and children.",
-    "by": "n8n"
-  },
-  "w14238": {
-    "sourceHash": "15733b68465922a111c0a95efe1c224e4ed8c5e48239d18338a6c6e936e1ee2e",
-    "english": "US President Donald Trump holds new meeting with senior national security advisers on Iran\n\nThe meeting, scheduled for Friday despite the New Year holiday, follows a Wednesday gathering where the president discussed military options with senior officials.",
-    "by": "n8n"
-  },
-  "w14228": {
-    "sourceHash": "dc62a6c2e33d63908ca5983c38016753bd17fbfe4673d1089d49cde994a63e8d",
-    "english": "Hundreds of Peshmerga troops to take part in Iraq's Army Day parade in Baghdad for the first time\n\nOfficials in the federal government and the Kurdistan Region of Iraq announced that hundreds of Peshmerga forces will participate in the Federal Army Day parade scheduled in Baghdad on 6 January. Peshmerga Ministry Secretary General Brigadier General Bakhtiar Mohamed said the Peshmerga will take part in the parade for the first time.",
-    "by": "n8n"
-  },
-  "w14230": {
-    "sourceHash": "027acb6548dd94ee7087f7c16599f1a938a9af83197bffdfcf38687f93d5a622",
-    "english": "Israeli Prime Minister Gadi Eisenkot adopts military pressure strategy to impose political settlements\n\nThe Middle East newspaper reported that Israeli Prime Minister Gadi Eisenkot is pursuing a hardline military approach aimed at closing the fighting fronts in Gaza and Lebanon on Israel's terms, contrasting with the policy of his predecessor Benjamin Netanyahu. The paper noted that since taking office on 10 December, Eisenkot has overseen a series of strikes, including the assassination of Hezbollah military commander Muhammad Ali Sharaf, while at least 104 Palestinians have been martyred by Israeli forces in Gaza during the same period, according to the Health Ministry.",
-    "by": "n8n"
-  },
-  "w14232": {
-    "sourceHash": "2a5593718b31edb8ae570f2483054083f16cf15876b389e3d7f32768ef2f790a",
-    "english": "Slovak prime minister rejects using pension funds to support war in Ukraine\n\nPrime Minister Robert Fico warned against being drawn into military adventures, confirming his refusal to use pension money to finance military operations in Ukraine.",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
