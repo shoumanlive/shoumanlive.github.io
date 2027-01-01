@@ -299,14 +299,39 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
+  "2027-01-01-lhuzen-152yw15-162": {
+    "sourceHash": "67c3ba3aabaa45c22768a77d6c5492c8892deef189bbce209f236744e15c33a2",
+    "english": "14 Palestinians martyred in raids launched by the Israeli army on the Gaza Strip\n\nThe martyrs include two children and seven members of a single family.",
+    "by": "n8n"
+  },
+  "2027-01-01-4max8t-fbqsk3-90": {
+    "sourceHash": "b241d8117b1187f9302e0df1862a000d41356fab6d59a20ceda520b7960f1f55",
+    "english": "Son of Deir al-Balah mayor martyred in an Israeli strike on a vehicle in the Gaza Strip\n\nAhmad Khalil Abu Samra, the son of the mayor of Deir al-Balah, was martyred after Israeli aircraft targeted a vehicle he was riding in inside the Strip.",
+    "by": "n8n"
+  },
   "2027-01-01-1xkt3yz-15552r-75": {
     "sourceHash": "cae62d2b96d83272ca30fadd482ab22bcafbb0035eaf198082f4217e6930a449",
     "english": "Explosions occur in the Iranian city of Bandar Abbas\n\nReports indicated that explosions occurred in the Iranian city of Bandar Abbas, likely caused by the detonation of war remnants.",
     "by": "n8n"
   },
+  "2027-01-01-mas7et-z1yv7t-106": {
+    "sourceHash": "57430743647c65927a277fecb64314b08d67184cd68f313dd2027fd19f1939d0",
+    "english": "Palestinians welcome the New Year inside Gaza hospitals amid ongoing Israeli bombardment\n\nResidents of the Gaza Strip are spending the beginning of the New Year inside hospitals in light of the continuous bombardment launched by the Israeli army, amid difficult humanitarian conditions.",
+    "by": "n8n"
+  },
   "2027-01-01-16ttne1-1w9b2d7-115": {
     "sourceHash": "6f8aa11a972a07bf13fdf260bbeeb1ca43fa163ad88e8556b44232793fc284d9",
     "english": "Toys are recovered from under the rubble in a Gaza Strip park repeatedly targeted during the war\n\nChildren in the Gaza Strip reused toys recovered from under the rubble in a park that was repeatedly shelled during the ongoing war.",
+    "by": "n8n"
+  },
+  "w13791": {
+    "sourceHash": "6aa7d0277eed86bcda223bf8980b880aff1b4687b40a55d89a2830c606e9a078",
+    "english": "Massive march held in Turkey's Istanbul in support of the Gaza Strip\n\nThe Turkish city witnessed crowds turning out in a solidarity march with Palestinians in the Gaza Strip.",
+    "by": "n8n"
+  },
+  "w13792": {
+    "sourceHash": "e512d416d8993cb1cb718e4e41423cb5852d32d27acca26218dab288ac4bebda",
+    "english": "Prosecutor's statement filed against a suspect in an assault in the Old City of Jerusalem\n\nIsraeli prosecutors filed a prosecutor's statement against a suspect in the severe beating of a person in the Old City of Jerusalem, in preparation for filing a formal indictment against him.",
     "by": "n8n"
   },
   "2027-01-01-122z647-c8s7jt-75": {
@@ -1017,11 +1042,6 @@
   "2026-12-31-5j2a4-1dwtqx0-44": {
     "sourceHash": "9c1a494aee39487435aaea60614163eca7039d8a5dc1226d0e2d0da0e8b36c4a",
     "english": "Iranian source denies any attack on Bandar Abbas airport",
-    "by": "n8n"
-  },
-  "2026-12-31-1fga6qr-pxyb2h-133": {
-    "sourceHash": "22cfc5645f95775dbf86e4083da6a9b6333b2dc555bae142e2a43e0e1b2b4ad1",
-    "english": "Two Palestinians injured by Israeli artillery shelling in eastern Gaza\n\nThe two wounded were taken to the Shifa Medical Complex after artillery shells hit civilian homes west of Salah al-Din Street.",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
