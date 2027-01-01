@@ -299,6 +299,11 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
+  "2027-01-01-udjaeu-jhhu4m-211": {
+    "sourceHash": "6c9ef8982bbf527d05ec56e6501f1e80e8cbdf2f0b650030c70dfa881911b929",
+    "english": "British Foreign Office temporarily withdraws its staff from Iran due to security conditions\n\nThe ministry announced that this measure is precautionary, noting that the British embassy in Iran continues its work remotely.",
+    "by": "n8n"
+  },
   "2027-01-01-5w6fdr-1qpg7et-55": {
     "sourceHash": "63912f81b76f7b91d6454f279180481a7e47d415d2a0d3554e9f6118f82a75e0",
     "english": "Damage observed on ship in the Strait of Hormuz after it was targeted",
@@ -392,6 +397,31 @@
   "w14194": {
     "sourceHash": "05a9af9764f350b5b89a8d42b7fa5fd69536a4b8bcbf9f5459ac2900109d8304",
     "english": "U.S. intelligence: Cuba and Nicaragua rely on China for drone systems",
+    "by": "n8n"
+  },
+  "w14180": {
+    "sourceHash": "79641b25de357e9b2e3f8c8306d72060e69d57131c1c26366b1f0e6e512eb306",
+    "english": "Joint list condemns Israel's army attacks and ongoing bombing in Gaza\n\nChannel 12 Hebrew reported that the joint list affirmed that killing and bombing in Gaza will not bring security to anyone, calling for an immediate halt to the bloodshed and condemning the ongoing crimes against the population in the strip.",
+    "by": "n8n"
+  },
+  "w14181": {
+    "sourceHash": "f5edab20bd4c87d00dbbf875407be7a93e637313236b27bc1dea9ff92a344898",
+    "english": "US provides extensive military support to Central Command in the Middle East with over 20 warships\n\nReports said the US army continues to support Central Command's activity in the Middle East through more than 20 warships, including imposing a naval blockade on Iran.",
+    "by": "n8n"
+  },
+  "w14182": {
+    "sourceHash": "679cbc8103b2a18f32423306e746ec7bc70f131c04ab0f9ff45a240302fedc97",
+    "english": "Widespread alert in Israel's army in Gaza after call from within the strip\n\nIsrael army radio reported a wide alert among Israel's forces in Gaza following a phone call from a specific number located inside the strip, amid fears of a kidnapping incident, before security doubts were cleared after sweeping operations.",
+    "by": "n8n"
+  },
+  "w14183": {
+    "sourceHash": "cb81f99752256f0460bce67de5a33ce83be9924b74dd74c4aa98fa724310b0ca",
+    "english": "US envoy Jared Kushner says 2026 ended without rockets from Gaza toward Israel for first time in 25 years\n\nKushner said on social media that it is essential to work throughout 2027 to cement this progress, make it permanent and ensure its sustainability, describing the absence of any rocket crossing during the past year as an encouraging milestone.",
+    "by": "n8n"
+  },
+  "w14144": {
+    "sourceHash": "c17b88dc9ab54d0e1b220b3498236980545aa93d3f8f45ae74c7b37046918215",
+    "english": "Death toll in Gaza rises to 20 martyrs amid ongoing bombing\n\nMedical sources reported that the number of Palestinian martyrs killed by Israeli bombing in Gaza has risen since dawn today.",
     "by": "n8n"
   },
   "2027-01-01-1cfh8m3-5l60ex-88": {
@@ -952,21 +982,6 @@
   "w13980": {
     "sourceHash": "deaa9b9fc68edd3d1ae498f950824cb0862a8e6918832b7391943b1cd054adfb",
     "english": "Discrepancies in understandings between the Iraqi government and armed factions regarding weapons outside state institutions\n\nPress reports revealed divisions within the Coordination Framework regarding the interpretation of the \"Sovereignty Document,\" following the entry of security forces into the Jurf al-Sakhar area north of Babylon province, which has been controlled by Kataib Hezbollah for years. An informed Iraqi politician reported that Prime Minister Ali Al-Zaidi carried out structural changes in the military and security establishment, including the appointing of new military leaders, the dismissal of intelligence chief Hamid Al-Shatri, and Al-Zaidi assuming the leadership of the agency himself—steps that raised concerns among political parties that Al-Zaidi is seeking to tighten his grip on the security and intelligence apparatuses.",
-    "by": "n8n"
-  },
-  "w13982": {
-    "sourceHash": "e664075acb42e6f5c20875eb0722a4d4f40f1862a2e3be6014dcf1be8859793f",
-    "english": "Jordan's Umma Party announces participation in upcoming municipal elections amid expectations of broad gains\n\nMoaz Al-Khawaldeh, Secretary-General of Jordan's opposition Islamic Umma Party, announced the party's participation in the municipal elections scheduled for mid-April. Al-Quds Al-Arabi newspaper reported that this step comes amid expectations that the party will achieve broad gains, noting that the party has faced a campaign of criticism by writers affiliated with the authorities over the past two weeks, while the party's opponents face choices related to the course of the electoral process.",
-    "by": "n8n"
-  },
-  "w13983": {
-    "sourceHash": "7760176f03f434edc151ecd3edd8f75c8aefe7669b3cdc1fce2722f424037761",
-    "english": "Cuba calls for \"unconditional\" dialogue with the United States\n\nUS President Donald Trump stressed that all options remain on the table and did not rule out launching new strikes on the island.",
-    "by": "n8n"
-  },
-  "w13970": {
-    "sourceHash": "37771949e0b9d47e2b17ea63f41f83e29d6030f3ef5a0ff7f8852481706e4a49",
-    "english": "A US military CMV-22B Osprey aircraft squawks a general emergency code over the Sultanate of Oman\n\nFlight tracking data showed that the US Navy aircraft squawked the \"7700\" emergency code while flying over Omani airspace, with no additional information available regarding the reasons.",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
