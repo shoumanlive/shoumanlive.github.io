@@ -299,6 +299,21 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
+  "2027-01-01-1deuped-1i2lc0f-86": {
+    "sourceHash": "01d3399ed57b9c111a252aef43f15c5727b105b575b5ce2aca84f273e833defe",
+    "english": "Five fuel‑supply aircraft take off from Al‑Manyat air base in Qatar toward the Gulf airspace and the Strait of Hormuz",
+    "by": "n8n"
+  },
+  "2027-01-01-22sfaa-zoh1wi-59": {
+    "sourceHash": "7c0c78adea0743973a9f363b8fb3546c4f2cfa2395af57937c37fb0536f89b5f",
+    "english": "Intensive flights by Israel's war aviation over Palestinian airspace",
+    "by": "n8n"
+  },
+  "w14348": {
+    "sourceHash": "1082336ff21d754b5e84129b9ac064967dbd398ecb6e969116558cca15aa387a",
+    "english": "Ukrainian President criticises Starlink in New Year address\n\nUkrainian President Volodymyr Zelensky accused Starlink of \"treason and injustice\" in his New Year speech, noting that his country was deprived of the ability to detect attacks in 2026",
+    "by": "n8n"
+  },
   "2027-01-01-1qi2vpv-1rbdnph-305": {
     "sourceHash": "ac2872af666fee10b4a964d3d90b7e0c99d247b2a328384ab1483da8bb3abfd1",
     "english": "Israeli army says it targeted over five Palestinians in Gaza\n\nThe Israeli army announced it had targeted more than five Palestinians in the Gaza Strip, claiming they belong to Hamas and were planning attacks against its forces and rebuilding the military capabilities of the factions.",
@@ -357,6 +372,11 @@
   "w14330": {
     "sourceHash": "836c94d8dcb866c090b9dc7416ce1a1409ffaced953204997cca7e73cfb5ee6a",
     "english": "Trump administration launches criminal probe into intelligence leaks and communist activities\n\nThe investigation, centered in southern Florida, follows President Trump's directive to enforce the 1954 Communist Control Act. Potential targets include the Democratic Socialists of America and the Communist Party USA, with a senior administration official describing the move as \"a new campaign to hunt communists and leakers\".",
+    "by": "n8n"
+  },
+  "w14331": {
+    "sourceHash": "2dddfbf844b4a64a3a30de71dfea8c2cd9d5d6a467b81b6eec393d40db1203e6",
+    "english": "Cuban President says he is ready to address differences with the United States through dialogue\n\nCuban President Miguel Díaz‑Canel affirmed his belief that the differences between his country and the United States can be resolved through a dialogue based on respect, seriousness and responsibility, stressing that the dialogue must be grounded in the principles of international law",
     "by": "n8n"
   },
   "2027-01-01-16jvlaf-b9evo3-60": {
@@ -992,41 +1012,6 @@
   "2027-01-01-12adg5r-cdw9xj-125": {
     "sourceHash": "c162e6145efae485d28b863923f463e120b11f2ed2366ad203d5b03be3fbdd67",
     "english": "Ahmed Khalil Abu Samra was martyred in an occupation air raid on Deir al-Balah\n\n- Young man Ahmed Khalil Abu Samra, son of the mayor of Deir al-Balah, was martyred as a result of an occupation air strike targeting a vehicle in the city of Deir al-Balah in the central Gaza Strip this afternoon.",
-    "by": "n8n"
-  },
-  "w14071": {
-    "sourceHash": "df61c3502f5a9b89aaa4aee70d2870d8ed6024aeb2cfa8238ae22e2222af3c96",
-    "english": "US President Donald Trump announces a real opportunity for cooperation with Democrats.\n\nUS President Donald Trump affirmed, in statements from his Mar-a-Lago resort on the eve of the New Year, that there is a possibility of working with Democrats on several files, including immigration and healthcare, instead of resorting to using the veto or entering into a conflict with them over the next two years.",
-    "by": "n8n"
-  },
-  "2027-01-01-1ie7nrl-p7zpwv-201": {
-    "sourceHash": "f51a62fdcc21563b469852cd0ef2e483285e79f7b60849f9cc3ead8855a05405",
-    "english": "Drones were spotted flying in Iraqi airspace on Thursday, December 31, 2026\n\n- Reports stated that 11 MQ-9 drones and two MQ-1 drones were spotted flying in Iraqi airspace, noting that they launched from bases in Jordan.",
-    "by": "n8n"
-  },
-  "w14064": {
-    "sourceHash": "dcdcf5a684f5b402fd9735515a55475aaeee56f6f3e8d70c9a6281757ed3ad61",
-    "english": "Germany begins implementing a federal program to encourage asylum seekers to return voluntarily in exchange for financial incentives.\n\nWith the beginning of the new year, the German authorities started implementing a program that grants asylum seekers, including Syrians, financial sums if they decide to return voluntarily to their country before their asylum applications are decided, in an effort to reduce the costs resulting from the rejection of applications later.",
-    "by": "n8n"
-  },
-  "w14065": {
-    "sourceHash": "386834518e9cd38c60d1f3c6e54a9b55ee96262179f79d44e9cf14ff48db0a70",
-    "english": "The Iranian Revolutionary Guard announces the organization of security drills in Tehran coinciding with the anniversary of previous protests.\n\n- The Iranian Revolutionary Guard announced the organization of defensive-security drills in the squares of the capital Tehran during the period between January 6 and 9, coinciding with the first anniversary of the bloodiest days of protests in the country. The commander of the Revolutionary Guard in Tehran, Brigadier General Hassan Hassanzadeh, explained that these drills will be carried out by volunteer battalions, pointing out that they come within the framework of confronting what he described as the enemy's cognitive war, while Iranian Foreign Minister Abbas Araghchi warned earlier that the authorities will use force again if any potential protests take a-armed character.",
-    "by": "n8n"
-  },
-  "w14067": {
-    "sourceHash": "6b4a242f90f9fd562ac944edd183fa53b68b196aac831f55d8d875e3607a486b",
-    "english": "Politico warns that US President Donald Trump's policies are exhausting the US military.\n\nPolitico reported in a report that US President Donald Trump's wars may lead to reshaping the balances of US power for years, noting that these conflicts are exhausting the US military and raising allies' fears of a world divided into spheres of influence, at a time when Democrats are preparing to challenge Trump's use of force.",
-    "by": "n8n"
-  },
-  "w14063": {
-    "sourceHash": "69a3eee5b5da4a559c442fea3a12a6cf3b42cfd57bb2606e006a12a92a8c9890",
-    "english": "The Israeli army confiscates 30 vehicles belonging to freed Palestinian prisoners in the West Bank and Jerusalem within days.\n\nPrison affairs expert Hassan Abed Rabbo explained that this step comes within the framework of the escalation of Israeli authorities in seizing the property of freed Palestinian prisoners in the West Bank.",
-    "by": "n8n"
-  },
-  "2027-01-01-zge3g7-byxf6b-240": {
-    "sourceHash": "b449fe8634f352effff031f005b55157d6f32edceed310fb9840d3d264e1ea35",
-    "english": "Video footage shows an Iranian drone colliding with a US early warning aircraft in Saudi Arabia\n\nVideo footage showed an Iranian Shahed-136 drone colliding with a US E-3 Sentry aircraft at Prince Sultan Air Base in the Kingdom of Saudi Arabia, during March of last year.",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
