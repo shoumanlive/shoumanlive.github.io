@@ -299,6 +299,31 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
+  "w14594": {
+    "sourceHash": "22db42fade30c7f4d501a9a3fc4fe4e9215c406189bbdeaf37ef1710477d71ca",
+    "english": "Explosions in the Iranian city of Mashhad are suspected to be an assassination operation\n\nHebrew Channel 12 reported that there are assessments indicating that the explosions witnessed in the city of Mashhad in Iran were the result of an assassination operation.",
+    "by": "n8n"
+  },
+  "w14570": {
+    "sourceHash": "36fcd6ba4e56a239a44502808ad4d3712465ada660badd189aa28458b5dc583e",
+    "english": "Iran threatens a global economic crisis if subjected to a military attack\n\nReports indicated that Iranian authorities warned of widespread global economic repercussions if the country is subjected to any attack, pointing to the possibility that energy markets and the international economy could be directly affected.",
+    "by": "n8n"
+  },
+  "w14562": {
+    "sourceHash": "fed1ca1178fca82859753bcd36da4fe02a334a7edc6b080d025e0ebd5e451e93",
+    "english": "Air defenses activated in the Iranian city of Mashhad",
+    "by": "n8n"
+  },
+  "w14565": {
+    "sourceHash": "748dd745067cc415d5b0140e21c06c7913984ff323837f1e272f928e29c9c86e",
+    "english": "Alert level in Israel raised to maximum following movements of Revolutionary Guard forces inside Iran\n\nMedia outlets in Israel reported that the maximum state of alert came as a result of monitoring military movements of Iranian Revolutionary Guard forces inside Iranian territory.",
+    "by": "n8n"
+  },
+  "w14356": {
+    "sourceHash": "fc550f25a44405ae44fab49a786e78b14bcc3ce42c3900a3f8373cdb28e2d258",
+    "english": "US President Donald Trump holds a meeting with senior security officials at Mar-a-Lago resort\n\nUS President Donald Trump left his golf course and headed to the Mar-a-Lago resort in the United States to hold the meeting.",
+    "by": "n8n"
+  },
   "2027-01-01-11ljn0z-180n6uz-25": {
     "sourceHash": "c03579ef6085276d25e14208b06dcbea2b165acb5917b6caa8741bc430744158",
     "english": "Explosion heard in Iranian city of Mashhad\n\nReports indicate that an explosion was heard in the Iranian city of Mashhad, with no further details regarding the nature of the incident or its causes reported so far.",
@@ -342,6 +367,21 @@
   "x-2139086036894646748": {
     "sourceHash": "f73d3f6135e88946ec748bce40690da9283cf73594bcde7604c28bb2d89355b3",
     "english": "One of the world's largest fireworks detonated over Nagasaki, Japan\n\nOne of the world's largest fireworks (a single‑burst bomb) was launched over Nagasaki in Japan.",
+    "by": "n8n"
+  },
+  "2027-01-01-n1p02t-2un7gt-33": {
+    "sourceHash": "ff81096a70022d64bfe5fae42df40524ba53e6f3ad7fbb1ade0f2da71fdfc1fa",
+    "english": "Air traffic suspended at King Khalid International Airport in Riyadh, Saudi Arabia\n\nInitial reports indicated that operations at the airport stopped without clarification of the reasons so far.",
+    "by": "n8n"
+  },
+  "2027-01-01-9ffsco-1adaekw-151": {
+    "sourceHash": "26dd1f72e12ff5b5829d4915516effb89a4857396d264948bf15a4e1980c4a44",
+    "english": "Sounds of explosions heard in the Iranian city of Mashhad\n\nThe nature of the explosions was not clear, nor whether they resulted from strikes targeting the city or from the firing of Iranian air defense systems.",
+    "by": "n8n"
+  },
+  "w14525": {
+    "sourceHash": "f34d6b173c7eea7fe4d0c363d64fb5befd9f2c12c3d5ee4c8805642c3fd6c7ef",
+    "english": "🇮🇶🫡 Your presence tomorrow on Airport Street in the capital Baghdad is the highest form of loyalty to the leaders of victory",
     "by": "n8n"
   },
   "w14516": {
@@ -932,31 +972,6 @@
   "w14261": {
     "sourceHash": "3d9e7d287167beb4eebcf5fdf8569fd5e2ad6234849e670713d82dd4ac54161a",
     "english": "Ethiopian Prime Minister Abiy Ahmed Ali says country ready to boost cooperation with Arab world\n\nAbiy Ahmed Ali said Ethiopia is prepared to open broader prospects for cooperation with Arab states in the fields of economy, investment, trade, energy and food security, while criticizing what he described as 'deprivation' from access to the Red Sea.",
-    "by": "n8n"
-  },
-  "w14264": {
-    "sourceHash": "7a98a7b41f61739488419066d5e1b04fa37b5efd379bee61b16bebacf7e81a84",
-    "english": "Contact lost with helicopter in Mahriam area of Yazd province, Iran\n\nReports say Iranian authorities have launched a search for a helicopter that lost contact in a mountainous, rugged area of Yazd province, with no official statement yet identifying the aircraft or its crew.",
-    "by": "n8n"
-  },
-  "w14253": {
-    "sourceHash": "1904567c3a767d4e19815b3d6df840c63ab76140848e45e82f02a9f372b314c6",
-    "english": "UK Foreign Office says its embassy in Iran will operate remotely\n\nThe ministry explained the decision follows the withdrawal of its staff from Tehran as a precautionary measure.",
-    "by": "n8n"
-  },
-  "w14256": {
-    "sourceHash": "b8d62284b5e62e6afe78037e9e54b8b7adb2ee4eccbc1f0285f63071bd1f0135",
-    "english": "Israeli army forces storm Silat al-Harthiya town west of Jenin in the West Bank",
-    "by": "n8n"
-  },
-  "w14257": {
-    "sourceHash": "d2cb32b59004cbce8a5cbd20dd4dee974aa1cc6615b50726561ebdb22db14245",
-    "english": "Protesters gather in Amsterdam at night in solidarity with Gaza\n\nThe gathering was part of popular events coinciding with the New Year celebrations to express solidarity with Palestinians in the enclave.",
-    "by": "n8n"
-  },
-  "2027-01-01-1yjpqa0-1g1nm56-76": {
-    "sourceHash": "3e98b3a034b0e82b31586275107b80f8f0c14f91e757d8a585d3d8735e9c1cc5",
-    "english": "Israeli security source says Hezbollah may join potential war against Iran\n\nAn Israeli security source announced readiness for the possibility that Hezbollah could become involved in a prospective conflict with Iran.",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
