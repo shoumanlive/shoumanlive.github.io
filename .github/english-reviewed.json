@@ -299,14 +299,19 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
-  "2027-01-01-1nnhojd-1lj480l-81": {
-    "sourceHash": "f3a4782f93677915dc2d086e7683cef9f1c0ae804cdf0fe23cfdda2a87f7a4f5",
-    "english": "Oil tanker targeted by unknown projectile north of the city of Sohar in the Sultanate of Oman\n\nThe British Navy reported that an oil tanker was targeted by a projectile of unknown origin in the waters of the Gulf of Oman, north of the city of Sohar.",
+  "w13543": {
+    "sourceHash": "2ba8c907732638f75c2f15b03f1f2a00c8009d9c44fef2f287579a8ed567574a",
+    "english": "Commercial vessel targeted off Oman's coast\n\nReports say a vessel was targeted in international waters off the coast of Oman, with no further details on the ship's identity, the nature of the targeting or any injuries.",
     "by": "n8n"
   },
   "2027-01-01-1yvqgrz-a3bty5-465": {
     "sourceHash": "2e111cc8db16744f8cd518948b9394cfd796bbc71351c6d7b42fc9b0ff5d402e",
     "english": "Oil tanker suffers explosion off Oman's coast\n\nThe British Marine Trade Operations Authority said it received a report of an incident 9 nautical miles north of the Omani city of Sohar, where an oil tanker reported its port side was hit by an explosion from an unknown projectile. The authority noted no human casualties have been recorded so far, while the extent of damage and environmental impact remains unknown as investigations continue.",
+    "by": "n8n"
+  },
+  "w13460": {
+    "sourceHash": "a716a6aa2178ca800fc11e4dcb545a92aa8cc88ec48ed00466e9a0dcf4a86f62",
+    "english": "American-Palestinian detainee Hatem al-Muhtasib begins hunger strike in Israeli prisons\n\nHis wife announced on Thursday that her husband has started a hunger strike to demand his immediate release from Israeli prisons, ahead of his appearance before a military court on Jan. 4.",
     "by": "n8n"
   },
   "2027-01-01-nrcinj-1yzisfp-35": {
@@ -317,11 +322,6 @@
   "w13532": {
     "sourceHash": "33442b5806a3af9c73a7e3476615139564082fafa1f0c78cd1fe630ba2c6331d",
     "english": "Trump administration reconsiders military option against Iran\n\nThe Wall Street Journal reported that President Donald Trump's administration is reconsidering the military option against Iran, with the issue returning to the forefront as diplomatic efforts stall.",
-    "by": "n8n"
-  },
-  "w13535": {
-    "sourceHash": "2c26aa29210b7dd460aa4f7679510ab2760c7bf447da12f43889f089efbd1ba5",
-    "english": "US aerial refueling aircraft continue landing in Tel Aviv\n\nThe moves come after several aircraft were evacuated from Al‑Daheya air base in Qatar.",
     "by": "n8n"
   },
   "w13526": {
