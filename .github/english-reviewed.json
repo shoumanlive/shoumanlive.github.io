@@ -304,9 +304,29 @@
     "english": "US President Donald Trump discusses the Iranian file with Israeli Prime Minister Gadi Eisenkot\n\nAxios reported that US President Donald Trump held a phone call with Israeli Prime Minister Gadi Eisenkot on Thursday, during which the two sides discussed the Iranian file.",
     "by": "n8n"
   },
+  "2027-01-01-1v4yn06-14p15t2-418": {
+    "sourceHash": "9036df2696c012d0a2aff7cff6ccae421a812a84b19ce20b2e502de33bd6c1d4",
+    "english": "Israeli army arrests four Palestinians as settlers attack West Bank properties\n\nThe Israeli army arrested, on Friday, four Palestinians including an elderly man, after it stormed gatherings and towns in the West Bank, coinciding with attacks carried out by settlers that targeted two homes and Palestinian property. Local sources said a military unit of the Israeli army entered the Khirbet al‑Hadidiya gathering in the northern Jordan Valley and raided residents' tents, resulting in the arrest of the elderly man Omar Aref and another young man.",
+    "by": "n8n"
+  },
+  "w14218": {
+    "sourceHash": "6607e91593038a0a680d0ac299bc86aa7cd7e3de384df24e9cbcf056a0d066ad",
+    "english": "Britain evacuates its embassy in Iran and warns citizens against travel\n\nBritish authorities announced the evacuation of their embassy in Iran and issued a warning to citizens not to travel there.",
+    "by": "n8n"
+  },
   "2027-01-01-2x668l-nyxe6r-206": {
     "sourceHash": "67321d9a0b5540f001d27eb795ebc0c05e7a63c0df4131440cf0a99ce5dcbc04",
     "english": "Israeli army announces elimination of more than five Hamas operatives in airstrikes in Gaza\n\nAn Israeli army spokesperson reported that its forces targeted and eliminated more than five Hamas operatives during airstrikes carried out throughout the day in various areas of the Gaza Strip.",
+    "by": "n8n"
+  },
+  "w14205": {
+    "sourceHash": "02580f1dd836fb204f8619c643def0aec91848ce0479c2105c2835b3f0eb18f2",
+    "english": "UK temporarily withdraws staff from its embassy in Iran over security concerns\n\nThe British Foreign Office in the United Kingdom announced the temporary withdrawal of its staff from Iran due to prevailing security conditions, noting that the embassy will continue its duties and operations remotely.",
+    "by": "n8n"
+  },
+  "w14203": {
+    "sourceHash": "d53dd8642e4ecb3df71aad4540074e7d0339f8658706ff15d8c2e850552f85f7",
+    "english": "Sudan's Sovereign Council head Abdel Fattah al-Burhan promoted to field marshal\n\nSudanese Sovereign Council President Abdel Fattah al‑Burhan signed two decrees promoting him to the rank of field marshal and restoring the name “Armed Forces of the People,” a move that recalled earlier eras.",
     "by": "n8n"
   },
   "https://t.me/skypress24/23871": {
@@ -317,6 +337,21 @@
   "2027-01-01-1m7vxjj-c3e745-275": {
     "sourceHash": "014054fb14e12069b26ec4f96dfff292aef367d577ff5aed756b727a0982970f",
     "english": "20 Palestinians martyred in Israeli army shelling on various areas in the Gaza Strip\n\nMedical sources in the Gaza Strip announced the martyrdom of 20 Palestinians by Israeli army fire, including 7 from one family, in a series of raids that included various areas of the Strip.",
+    "by": "n8n"
+  },
+  "w14196": {
+    "sourceHash": "564cfd94b868f3620fcae423639f0c7a21e5647ec06461f4f4f3e257a5e6fb17",
+    "english": "Burhan warns of military clash with Ethiopia, accuses Addis Ababa of backing RSF\n\nSovereign Council Chairman and Sudanese Armed Forces commander‑in‑chief Field Marshal Abdel Fattah al‑Burhan warned in Khartoum of a possible military confrontation with Ethiopia, accusing the Ethiopian regime of meddling in Sudan’s internal affairs, supporting the Rapid Support Forces and being involved in attacks on Sudan’s borders. Meanwhile, Sudan’s ambassador in Ankara said Israel is engineering attacks on Sudan with the aim of dismantling the country.",
+    "by": "n8n"
+  },
+  "w14197": {
+    "sourceHash": "99ed2e75e0245abf83e5312507240272eedd7134c62d57d918b48c978c4e6be8",
+    "english": "Venezuelans call for presidential election and economic relief a year after Nicolas Maduro’s detention\n\nThe demand comes amid popular anticipation for a date to hold presidential elections, as living and economic conditions continue to deteriorate in the country.",
+    "by": "n8n"
+  },
+  "w14191": {
+    "sourceHash": "247df35c92345363728425a1ddc814afcbd494497d1c589ad773dddfcbf4da42",
+    "english": "Syrian interior ministry says terrorist plot to target New Year celebrations in Tartus foiled\n\nSyria",
     "by": "n8n"
   },
   "2027-01-01-1cfh8m3-5l60ex-88": {
@@ -342,11 +377,6 @@
   "x-2139017635643928832": {
     "sourceHash": "803fb6535204ed3b2b1cfab1c9cc09adb8f4e23dc341e81e74ecf5bc1c7eefe4",
     "english": "Hong Kong last night\n\nHong Kong last night",
-    "by": "n8n"
-  },
-  "x-2139024967685857699": {
-    "sourceHash": "56bbcdbc8667efcd6335d5729a5253e5a4359dedf0069e061160f89a079f0a80",
-    "english": "While enjoying time with his grandchildren\n\nOthers' grandchildren, their grandfather, father and mother were killed in the bombing of their home in the Gaza Strip today.",
     "by": "n8n"
   },
   "2027-01-01-19lhcu3-reb691-328": {
@@ -952,31 +982,6 @@
   "w13972": {
     "sourceHash": "e20365fedbb91c29aa93582d2762af4e85256b5ff011bf61a37f48238136d949",
     "english": "Explosion heard in Iraq's Kirkuk governorate amid reports of an airstrike\n\nReports indicated that an explosion was heard in Iraq's Kirkuk governorate, with circulating news that Iraqi warplanes carried out an airstrike targeting ISIS positions in the area.",
-    "by": "n8n"
-  },
-  "2027-01-01-1xbkrt1-xko655-105": {
-    "sourceHash": "6caf69e86880e23513360ac66c76da3b3d43fdbb31dd5d88ce1202a099b9200c",
-    "english": "Son of Deir al-Balah mayor martyred in an Israeli raid targeting his father's vehicle\n\nReports stated that an Israeli army drone targeted the vehicle of Deir al-Balah mayor Khalil Abu Samra in the Gaza Sector, resulting in the martyrdom of his eldest son Ahmed.",
-    "by": "n8n"
-  },
-  "w13951": {
-    "sourceHash": "aa657b42abdd84d690e55d86ecc7a5df249f149bc7a8babbb00977b6f432afcc",
-    "english": "Criticism in Israel over a government proposal to appoint 400 additional envoys abroad\n\nJournalist Ariel Kahana criticized a government proposal to send 400 additional people to work as envoys abroad, considering the move to lack professional justification and to be \"exponential corruption.\" Kahana pointed out that the Israeli Foreign Ministry currently includes only 350 envoys, explaining that many ambassadors represent Israel in more than one country for cost-saving purposes, and warned that the new appointments might be allocated to unqualified individuals.",
-    "by": "n8n"
-  },
-  "2027-01-01-fw704l-191ue79-785": {
-    "sourceHash": "d7903c191a7a1277d7181cd6839768d323e7f11ffb7dcba8da3270bf7dfe7a39",
-    "english": "7 Palestinians martyred in Israeli shelling targeting a house in Gaza City\n\n7 Palestinians, including two children and a woman, were martyred in an airstrike launched by the Israeli army on the morning of the first day of the year 2027, targeting an apartment belonging to the Al-Khalili family near Al-Shawwa Square in the Al-Tuffah neighbourhood east of Gaza City.",
-    "by": "n8n"
-  },
-  "x-2138927163315487083": {
-    "sourceHash": "5b6e334db8390e2b80c3703dd4ee28eadcdae5ed11ba484ca53c390d3467fddc",
-    "english": "\"I am not shouting\"\n\nKnesset member Tali Gotliv attacks another Knesset member from the Haredim over their joining Eisenkot, and screams saying: \"She is not shouting\".",
-    "by": "n8n"
-  },
-  "x-2138942183252078728": {
-    "sourceHash": "4d6493c1e4b5250ec9a32a5c96bfabd0996adb04db3624dd524c1a3b763ddec7",
-    "english": "Israel assassinates an eyewitness along with members of his family\n\nJust a few hours after the start of the new year, grandfather Anwar Al-Khalili and his sons Youssef, Pasha, and Waleed were martyred. Martyred alongside Waleed were his wife and two children, Rakan and Saeb.\nIsrael had previously killed two other sons of Anwar in earlier shelling, namely Moatasem and Mohammed, as well as Ahmed and Anwar, the sons of Youssef.\n\nAs a result, the family lost members from three generations: the grandfather, his five sons, four of his grandchildren, and the wife of his son Waleed.\n\nWaleed was an ambulance driver for the Palestinian Medical Relief Society, and he was arrested by the Israeli army on November 10, 2023, after being sent to rescue four wounded people in Gaza City.\n\nIn 2024, he provided Human Rights Watch with a detailed testimony about being tortured by Israeli soldiers at the Sde Teiman camp in late 2023. He stated that soldiers pointed a rifle at his head and threatened to burn him with gasoline before transferring him to the camp, where he was suspended by an iron chain and subjected to beatings and electrocution, and that one of the investigators recited the names of his children and threatened them. He was later released without charge.\n\nWhat happened is the execution of an eyewitness along with members of his family.\n\n15 martyrs in the Gaza Strip on the first day of the new year, in one of the most heavily bombed and bloodiest nights in recent times.",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
