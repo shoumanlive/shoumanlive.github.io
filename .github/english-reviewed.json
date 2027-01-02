@@ -64,29 +64,49 @@
     "english": "Raids on Wasit in southern Iraq",
     "by": "n8n"
   },
-  "14815": {
-    "sourceHash": "c06737a34aba26daf580fd815b8a34895b4b9f5f64eb2eb57dac794dcb077e2d",
-    "english": "Missiles launched again toward Israel",
+  "14772": {
+    "sourceHash": "d79874f906469ef20efad8aa611f964ea0612ff8970e42a96e2f7d33afcb35f1",
+    "english": "Iran launches rocket salvo toward Israel\n🔴 Observed launch of a rocket salvo from Iran toward Israel.",
     "by": "n8n"
   },
-  "14816": {
-    "sourceHash": "fd37da7e5f73e095559ca5a462cf8bee7ec693e8bf274970632ea521ebcf1d52",
-    "english": "Explosions heard in Iran's Kermanshah province",
+  "14779": {
+    "sourceHash": "bdb32e7e3bd7d8b67aae09a7cb56ba2f143d009a56639c435ebd517e654a1f51",
+    "english": "Video from Jordan circulates\n🔴 Circulating video from Jordan",
     "by": "n8n"
   },
-  "14822": {
-    "sourceHash": "23f184ee3442edb08c16b1a0dc7e98c529a04d3efed79775989ad86bf078e49d",
-    "english": "Early warning: Missile launches detected, sirens expected within minutes in southern West Bank, Dead Sea, Jerusalem, and western Lachish",
+  "14780": {
+    "sourceHash": "9f7b14205f46f8992901005e09879de6b0077760115426730507b5a8173bbe44",
+    "english": "Missile launches reported\n📍 Upper Galilee, Yarkon, Tel Aviv area, Sharon, Interior Plain, Lakhish",
     "by": "n8n"
   },
-  "14823": {
-    "sourceHash": "37260ec60f5d722ba3f7637dee1c9e8dfc47a418b11a5ee5bd619113100ebe1d",
-    "english": "New attack on holy Karbala province",
+  "14901": {
+    "sourceHash": "a87f6a862b1090bfae6cf9ce5712c007bb71f99ac9792fdd65b9df32179d965a",
+    "english": "🚨 War alerts\n\n🔴 Iraqi media: hearing explosions in the capital Baghdad",
     "by": "n8n"
   },
-  "14834": {
-    "sourceHash": "22bfa1c88221596e7a34046798dd6cb4d89fa7490fce832adf23eb550308636f",
-    "english": "Interceptor missiles launched in Jerusalem and Tel Aviv",
+  "14904": {
+    "sourceHash": "7f63293e8319bff0ccf04b26b879907c436d3f4c42b14e9627c85a32121c9b5a",
+    "english": "🚨 War alerts\n\n🔴 Iranian missiles in Tel Aviv sky",
+    "by": "n8n"
+  },
+  "14905": {
+    "sourceHash": "0f9d4e1abf52894cfe6dd51f7944a088a5ce52c9329c4a72f65105a84694a5a6",
+    "english": "🚨 War alerts\n\n🔴 Continued missile launches from Iran toward hostile targets",
+    "by": "n8n"
+  },
+  "14906": {
+    "sourceHash": "a55e74cd3953438c4bc29daa4568cc624478193f9ffc4a2db8de1ffd235762da",
+    "english": "🚨 Sirens: missile launch\n\n📍 Haifa Bay, Upper Galilee, Northern Golan, Galilee Center, Karmel, Tel Aviv area, Sharon, the Coast, Yarkon, North of the West Bank",
+    "by": "n8n"
+  },
+  "14907": {
+    "sourceHash": "f682699f75336071b08031b76938e0210565fc0526588cd9490a151781d8c270",
+    "english": "🚨 War alerts\n\n🔴 Intense launch of ballistic missiles targeting Tel Aviv",
+    "by": "n8n"
+  },
+  "14908": {
+    "sourceHash": "06b9e447df85cd2234dd30ec07871db38bdcc313af4016f13ed29c0b19f3d096",
+    "english": "🚨 War alerts\n\n🔴 Scenes from the aggression on Iraq's Wasit province",
     "by": "n8n"
   },
   "zFE5HR_W2-E": {
@@ -389,6 +409,46 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
+  "2027-01-01-wutj6v-1u22nq1-63": {
+    "sourceHash": "739c59e64e187add43496f1038ab91c1f2f2d9877a45690779c4ba8331034239",
+    "english": "Trump accuses Iran of developing chemical weapons and planning fentanyl attacks\n🔴 President Donald Trump accuses Iran of developing chemical weapons and planning to use fentanyl against densely populated areas.",
+    "by": "n8n"
+  },
+  "2027-01-01-w9ot7u-1ip9wqc-421": {
+    "sourceHash": "2e9a4f7fc222e84b2e385680775f7056cfce77ecaffb06779aec655b48785532",
+    "english": "Missiles launched from Iran's Isfahan province toward central Israel\n🔴 Observed missile launches from Isfahan province in Iran toward central Israel.",
+    "by": "n8n"
+  },
+  "2027-01-01-15bsv09-14qm1hz-171": {
+    "sourceHash": "b29b11ddb8f1602ac4a7b9aa61f7e07c3ad6569c1b7d12ac089c437a34cc2f6c",
+    "english": "Airstrike targets Iraq's Salah al-Din province\n🔴 Airstrike targeting Salah al-Din province in Iraq.",
+    "by": "n8n"
+  },
+  "2027-01-01-19q9md8-1ssj2vk-120": {
+    "sourceHash": "5fad74e44914ce381c03d002b2fb0e85f6ff2f0498460ec4d592087cbfec31be",
+    "english": "Iranian MP Ibrahim Azizi says others ignited fire with limitless flames\n🔴 Ibrahim Azizi, head of the National Security and Foreign Policy Committee in the Iranian parliament, said: You are the ones who ignited this fire, and its flames know no limits.",
+    "by": "n8n"
+  },
+  "2027-01-01-pfht8l-s6a8w7-295": {
+    "sourceHash": "8a059491336d56433b44483bdceccba0a806b075983459522e3c6d0f55ab18be",
+    "english": "Democratic leader Hakeem Jeffries to introduce bill to end costly war in Iran\n🔴 Hakeem Jeffries, leader of the Democrats in the House of Representatives, said Democrats will introduce a binding bill aimed at ending the reckless and costly war in Iran.",
+    "by": "n8n"
+  },
+  "2027-01-01-1b8en3v-185zpfl-141": {
+    "sourceHash": "80a48c0f47fd83f3f74cba12c96775ceb9188f077ccd5dd29f1dfcd004f3558f",
+    "english": "Israeli army targets building in town of Tibnin, southern Lebanon\n\nThe Israeli army announced that it bombed and destroyed a building in the town of Tibnin in Lebanon's Nabatieh province, claiming that Hezbollah was using it to threaten its soldiers.",
+    "by": "n8n"
+  },
+  "2027-01-02-1vw5imr-1ikr4zp-95": {
+    "sourceHash": "e654484e45f4905b01f0d2237c60a5c4111b5e09747969c9efcc96701c531d74",
+    "english": "🚨 War alerts\n\n🔴 Iranian missiles over Tel Aviv sky in Israel",
+    "by": "n8n"
+  },
+  "2027-01-01-2vnn3v-1hdx65v-157": {
+    "sourceHash": "06e67cf03e04996c7922a7049bf456c706d58d471defb8dd176dc9b28ca0cefa",
+    "english": "🚨 War alerts\n\n🔴 Hearing sounds of warplanes flying over the Iranian cities of Isfahan and Qazvin",
+    "by": "n8n"
+  },
   "2027-01-01-14xkdn1-1eq6cer-74": {
     "sourceHash": "0c003bc0bc6737b56b6f08efce375e7c04060187a78801a29a539a01afbfb426",
     "english": "Trump: Iran seeks to possess nuclear weapons",
@@ -477,121 +537,6 @@
   "2027-01-01-1iyoedh-15gplar-46": {
     "sourceHash": "3ca767e8ebaf8147a8c4c2366f0b0824488eeabd87a4ffbcde8f484b9c5974fc",
     "english": "Trump statement expected shortly...",
-    "by": "n8n"
-  },
-  "2027-01-01-8j8j25-hxa6oh-68": {
-    "sourceHash": "922987041f3af76d04c3823e3f832cd3585f71b18058ae9f0c6ba1539486dffa",
-    "english": "Plumes of smoke rise in the Iranian capital Tehran",
-    "by": "n8n"
-  },
-  "2027-01-01-kcg012-b0syfm-754": {
-    "sourceHash": "d61a45601a1ab65aa53aa3b32976835ed8141be00321723c14e3eace5d1a56c3",
-    "english": "Announcement No. 1 from the Red Crescent Society",
-    "by": "n8n"
-  },
-  "2027-01-01-121dfr1-h3eglx-96": {
-    "sourceHash": "6afffd34c294bb8c22b1666a98dd73c2f3a8c932f82065125de733980ee27d9a",
-    "english": "Latest developments\n\n🔴 Explosions heard in the city of Ahvaz, Iran.\n\n🔴 Heavy aircraft activity over Israel and southern Syria.\n\n🔴 Black smoke rises from the Imam Reza Shrine in the Iranian city of Mashhad.",
-    "by": "n8n"
-  },
-  "2027-01-01-1sd9mbv-kzz5kr-50": {
-    "sourceHash": "33ea986a16d89b726b6c1ed460f5d38cc09bc1c2bb234fe99dace189f0ec32e7",
-    "english": "Dimona municipality in Israel opens public shelters following reports of explosions in Iran\n\nThe Dimona municipality announced the opening of shelters to the public following reports of explosions inside Iran.",
-    "by": "n8n"
-  },
-  "2027-01-01-48nv1p-1wo27bj-39": {
-    "sourceHash": "fc02fc9983d2976cc89277d26509a49c2e120e98d780e4cc7f562f5d6b6e6ff7",
-    "english": "Latest developments\n\n🔴 Strikes hit the Iranian city of Kermanshah.\n\n🔴 US President Donald Trump is considering additional military action against Cuba and Iran.\n\n🔴 Air defenses activated in the Iranian capital, Tehran.\n\n🔴 Trump: It seems we will launch strikes against Iran at some point because they lack proper leadership\n\n🔴 Channel 14 correspondent in Israel claims Mojtaba Khamenei is the target.\n\n🔴 Additional US aerial refueling tankers take off from Ben Gurion Airport in Israel.\n\n🔴 Israeli media report the start of gradual US strikes against Iran.",
-    "by": "n8n"
-  },
-  "2027-01-01-vbjcdw-4zua2o-95": {
-    "sourceHash": "b61b2e9f49455d6d15cc11d0b0ba016a1df58dae785207a6945cb1967793593a",
-    "english": "Latest developments\n\n🔴 Rockets launched from Iran.\n\n🔴 Sounds of explosions heard in several Iranian cities and provinces.\n\n🔴 Axios: Trump issued orders to resume strikes against Iran despite opposition from some of his aides.\n\n🔴 Reports of strikes in the Iranian cities of Kermanshah, Isfahan and Mehrabad.\n\n🔴 The United States and Israel begin conducting raids in Iran.\n\n🔴 Public shelters opened in several cities inside Israel.\n\n🔴 Reports of a large‑scale attack in Iran.",
-    "by": "n8n"
-  },
-  "2027-01-01-1jzbk95-1foxzjb-216": {
-    "sourceHash": "f931449e9b6cacdb7aa6de604962953b7e2cac60a30ea427c2e7076045d3d335",
-    "english": "Five explosions heard in Khorramabad, Iran",
-    "by": "n8n"
-  },
-  "2027-01-01-1in0f36-1v7dw0i-173": {
-    "sourceHash": "b0b2b2dbf9d1b3fb9c737029cd907793ad90150c2b1a5e5d259efb980817b1a5",
-    "english": "Palestinian in northern Khan Younis uses car wreckage to shield his tent from bullets\n\nIt comes after his son was martyred by an Israeli army drone missile, and his infant daughter died of malnutrition amid harsh humanitarian conditions in the southern Gaza Strip.",
-    "by": "n8n"
-  },
-  "2027-01-01-hmk57-btg83p-70": {
-    "sourceHash": "68a8a0d62cb2a6477047f2ada33a2f673f6aa5bd8e168f24bfd9130b52881146",
-    "english": "Israeli media report explosion targeting a senior official",
-    "by": "n8n"
-  },
-  "2027-01-01-11ljn0z-180n6uz-25": {
-    "sourceHash": "c03579ef6085276d25e14208b06dcbea2b165acb5917b6caa8741bc430744158",
-    "english": "Explosion heard in Iranian city of Mashhad\n\nReports indicate that an explosion was heard in the Iranian city of Mashhad, with no further details regarding the nature of the incident or its causes reported so far.",
-    "by": "n8n"
-  },
-  "2027-01-01-81qbke-ca1wia-117": {
-    "sourceHash": "b9a1f512f5ccc0c6bf41ab093b342e9c481a3772d6ad73d7ec86ff1220d9c32e",
-    "english": "Three explosions heard in Iranian city of Mashhad\n\nA report stated that explosions were heard in the Iranian city of Mashhad between 1:20 AM and 1:35 AM on Saturday.",
-    "by": "n8n"
-  },
-  "2027-01-01-36geyp-10l9ush-54": {
-    "sourceHash": "219bb136007fe525308e3e08f189574e214d68efd63c9991af37c2f00858e29b",
-    "english": "Interceptor missile spotted in the sky over Atarot area in Jerusalem",
-    "by": "n8n"
-  },
-  "2027-01-01-n1p02t-2un7gt-33": {
-    "sourceHash": "ff81096a70022d64bfe5fae42df40524ba53e6f3ad7fbb1ade0f2da71fdfc1fa",
-    "english": "Air traffic suspended at King Khalid International Airport in Riyadh, Saudi Arabia\n\nInitial reports indicated that operations at the airport stopped without clarification of the reasons so far.",
-    "by": "n8n"
-  },
-  "2027-01-01-9ffsco-1adaekw-151": {
-    "sourceHash": "26dd1f72e12ff5b5829d4915516effb89a4857396d264948bf15a4e1980c4a44",
-    "english": "Sounds of explosions heard in the Iranian city of Mashhad\n\nThe nature of the explosions was not clear, nor whether they resulted from strikes targeting the city or from the firing of Iranian air defense systems.",
-    "by": "n8n"
-  },
-  "2027-01-01-1dffg98-1hkbnok-98": {
-    "sourceHash": "a5b43ece612d7523701ffab7e8d35bd4b27cf684e42acccad9c27502ae9da4ec",
-    "english": "Unidentified drone shot down near Nawa city in Daraa countryside in Syria\n\nReports indicated that aircraft belonging to the Israeli army shot down an unidentified drone in the area located west of Nawa city in Syria's Daraa governorate.",
-    "by": "n8n"
-  },
-  "2027-01-01-1mevg9w-49uznq-43": {
-    "sourceHash": "836f7470a5152c3772c1c0b73b4532fe01177fd401c82ae9b5f437bc89d12dc5",
-    "english": "Intense flight of warplanes in the skies of Jerusalem city",
-    "by": "n8n"
-  },
-  "2027-01-01-zh9txd-1o8y7hl-56": {
-    "sourceHash": "9a2d93b15eb119604a73ed606f95fc0989b0b6928a3f0f8e69471a0b35c317da",
-    "english": "US warplanes fly over Aqaba, Jordan",
-    "by": "n8n"
-  },
-  "2027-01-01-8jy7ri-efz7li-48": {
-    "sourceHash": "c450e03f95e1a459a21d9f4c556738d959a509483c563211568410379d151c2a",
-    "english": "Israeli aircraft shoot down drone in southern Syria\n\nReports indicate that Israeli aircraft shot down a drone in the southern region of Syria.",
-    "by": "n8n"
-  },
-  "x-2139055947787932125": {
-    "sourceHash": "577ae0a38b78295fa55a6d32d9ee992c03dd5bdadeaaee1e905b84dc660420cf",
-    "english": "Israel claims five \"fighters\" among twenty martyred today\n\nAmong the twenty who were martyred today at the hands of Israel, Israel claims that five are \"fighters\".\n\nAn entire family of 7 members—a grandfather, three sons, two grandsons, and their mother—none of whom were mentioned; why were they martyred?!\n\n15 civilians, by Israel's own admission, were martyred without cause.",
-    "by": "n8n"
-  },
-  "x-2139086036894646748": {
-    "sourceHash": "f73d3f6135e88946ec748bce40690da9283cf73594bcde7604c28bb2d89355b3",
-    "english": "One of the world's largest fireworks detonated over Nagasaki, Japan\n\nOne of the world's largest fireworks (a single‑burst bomb) was launched over Nagasaki in Japan.",
-    "by": "n8n"
-  },
-  "2027-01-01-bcqysq-1yvjyoi-42": {
-    "sourceHash": "25461b22e47341e9ed6cd088e79f9d19e529caa2c71b4512327d10e9d62d1723",
-    "english": "Sirens activated in Gaza envelope areas and Ashkelon",
-    "by": "n8n"
-  },
-  "2027-01-01-1rlj9l5-13n580z-84": {
-    "sourceHash": "786d3e18d7b27580465e0d72677cb395edd79e142b915fe95ff75bae5b6c2f17",
-    "english": "Syrian Aviation Authority head: Airspace closed and flights from Damascus airport suspended for 24 hours",
-    "by": "n8n"
-  },
-  "2027-01-01-1fuxqg7-1f0zhj9-93": {
-    "sourceHash": "6bf7c4e6b2397e5ccf5f6e8b21be742c76666cfed363dc43df0b1a9bc92c4a55",
-    "english": "Ballistic missiles hit Tel Aviv tonight",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
