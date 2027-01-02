@@ -19,19 +19,49 @@
     "english": "Moment of an explosion in the sky over the city of Mashhad, northeastern Iran",
     "by": "n8n"
   },
-  "14772": {
-    "sourceHash": "d79874f906469ef20efad8aa611f964ea0612ff8970e42a96e2f7d33afcb35f1",
-    "english": "Iran launches rocket salvo toward Israel\n🔴 Observed launch of a rocket salvo from Iran toward Israel.",
+  "14707": {
+    "sourceHash": "1295571cab7484598c864a431e0a9517a12c1f6a3f29697a4d89bb7b6e78fce6",
+    "english": "Air raid sirens now sounding in central Israel and Jerusalem",
     "by": "n8n"
   },
-  "14779": {
-    "sourceHash": "bdb32e7e3bd7d8b67aae09a7cb56ba2f143d009a56639c435ebd517e654a1f51",
-    "english": "Video from Jordan circulates\n🔴 Circulating video from Jordan",
+  "14718": {
+    "sourceHash": "f5e1af0a6464bb94c7dbd29ffee7ba6022e18400857c1d2daca7e62e14681d78",
+    "english": "Air raid sirens sounded from south of Tel Aviv",
     "by": "n8n"
   },
-  "14780": {
-    "sourceHash": "9f7b14205f46f8992901005e09879de6b0077760115426730507b5a8173bbe44",
-    "english": "Missile launches reported\n📍 Upper Galilee, Yarkon, Tel Aviv area, Sharon, Interior Plain, Lakhish",
+  "14743": {
+    "sourceHash": "999b33ee12cbc8505f5c96efbf3a121022b4492caf548f903464cf109bd8387d",
+    "english": "Map of current alerts in Israel",
+    "by": "n8n"
+  },
+  "14744": {
+    "sourceHash": "2aabcaa7db0fad0099dec531a827d9fa7a7f05fd53da395b7c045f464ace2f68",
+    "english": "Early warning: Missile launches detected, sirens expected within minutes in southern Golan, northern Golan, central Galilee, lower Galilee, upper Galilee, Haifa Bay, Carmel, Beit She'an Valley, Wadi Ara, Menashe, and the front line",
+    "by": "n8n"
+  },
+  "14745": {
+    "sourceHash": "eddb4339c9b67f1d5ac40031ea854f5264522b39413b9a1bc4554dae60a1038d",
+    "english": "Interceptor missiles launched in the skies of several areas in Israel",
+    "by": "n8n"
+  },
+  "14746": {
+    "sourceHash": "6745c12dfe18974cba904895137017d8011d825661923e053bce043351ed6bd5",
+    "english": "Explosions heard in the skies of Jerusalem and Tel Aviv",
+    "by": "n8n"
+  },
+  "14747": {
+    "sourceHash": "8045103230b2f3acfc410615d972c9636ea7c6cfe4d96e18fcffc3fe7d6af2dd",
+    "english": "Sirens: Missile launches\n\nInner Plain, Lakhish, Dead Sea, Sharon, southern West Bank",
+    "by": "n8n"
+  },
+  "14748": {
+    "sourceHash": "aa05288769cfb3a9667e9652bb85e5e0ace299002da878171c05cccc6e30575c",
+    "english": "Sirens: Missile launches\n\nInner Plain, Lakhish, southern West Bank, northern West Bank, Tel Aviv area, Beit She'an Valley",
+    "by": "n8n"
+  },
+  "14754": {
+    "sourceHash": "4f72e6ad85c1f5c6867c8d5eb0c43c637f18a868dca0f6b67fc06f0a3026f59d",
+    "english": "Raids on Wasit in southern Iraq",
     "by": "n8n"
   },
   "14815": {
@@ -359,6 +389,36 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
+  "2027-01-01-14xkdn1-1eq6cer-74": {
+    "sourceHash": "0c003bc0bc6737b56b6f08efce375e7c04060187a78801a29a539a01afbfb426",
+    "english": "Trump: Iran seeks to possess nuclear weapons",
+    "by": "n8n"
+  },
+  "2027-01-01-va5ef3-q6uuz-91": {
+    "sourceHash": "4d51be02fce9cc9c9e48ac6f087524d196a1589156fc93dec9939fa4ae493079",
+    "english": "Trump: Iran escalates attacks on global navigation and trade to cause worldwide oil and energy shortage",
+    "by": "n8n"
+  },
+  "2027-01-01-qg679k-1avgeae-74": {
+    "sourceHash": "35cde37584bb0052e55c0104720a8a337d2e91f1f133d2a527715ffbe45c7b2d",
+    "english": "Power outage hits Natanz and Kashan; Israeli army announces joint US operation targeting Iran's nuclear program\n🔴 Power outage in the Iranian cities of Natanz and Kashan.\n🔴 Israeli army announces the start of a joint military operation with the United States targeting Iran's nuclear program.",
+    "by": "n8n"
+  },
+  "2027-01-01-5rwq9y-pyqu9k-99": {
+    "sourceHash": "b20b44e71ce1fef13686a3688316b962f1492fe4fd37e2e5940084ff37d1364c",
+    "english": "Trump: If Iran attacks regional energy sources, its own energy, infrastructure and economy will be destroyed",
+    "by": "n8n"
+  },
+  "2027-01-01-5dtgng-9skwds-67": {
+    "sourceHash": "d9ba6c8c36030eaf09cddfd0cf8ca34a2701d480ef762c718e0933c1b07c1461",
+    "english": "Israeli official says operation hit senior Iranian commander; sirens activated in West Bank, Ghor and Jerusalem; hostile missiles over Iraq\n🔴 Israeli official announces execution of an operation that targeted a senior Iranian commander.\n🔴 Sirens activated in areas of the West Bank.\n🔴 Sirens activated in the Ghor area.\n🔴 Sirens activated in Jerusalem and its surroundings.\n🔴 Hostile missiles flying over Iraq.",
+    "by": "n8n"
+  },
+  "2027-01-01-142vc1c-q5xuw4-95": {
+    "sourceHash": "1e4bb74c78738b521b726455803ef5fe75c50fe8019bd4059c054c3dd3dee8c8",
+    "english": "Trump: If Tehran attacks the regional energy sector, Iran's infrastructure and economy will be completely destroyed",
+    "by": "n8n"
+  },
   "w14682": {
     "sourceHash": "93f9fe697bc0fac5ca5c1bfd487a30431349d9a1d93207197751a09629d50a77",
     "english": "Media reports indicate successful assassination in Israel\n\nReports stated that an assassination operation was successful, without providing additional details regarding the identity of the target or the location of the incident.",
@@ -532,126 +592,6 @@
   "2027-01-01-1fuxqg7-1f0zhj9-93": {
     "sourceHash": "6bf7c4e6b2397e5ccf5f6e8b21be742c76666cfed363dc43df0b1a9bc92c4a55",
     "english": "Ballistic missiles hit Tel Aviv tonight",
-    "by": "n8n"
-  },
-  "2027-01-01-1b8en3v-185zpfl-141": {
-    "sourceHash": "80a48c0f47fd83f3f74cba12c96775ceb9188f077ccd5dd29f1dfcd004f3558f",
-    "english": "Israeli army targets building in town of Tibnin, southern Lebanon\n\nThe Israeli army announced that it bombed and destroyed a building in the town of Tibnin in Lebanon's Nabatieh province, claiming that Hezbollah was using it to threaten its soldiers.",
-    "by": "n8n"
-  },
-  "2027-01-01-cbx6kk-1cqurje-155": {
-    "sourceHash": "0df5ba8f371c7679c1cf1f0d2de3d24bec02529d5580aea8880e5ba91a1bbdd6",
-    "english": "Israeli airstrike hits the outskirts of Kfar Tebnit in southern Lebanon",
-    "by": "n8n"
-  },
-  "2027-01-01-1oqfh95-futcvv-39": {
-    "sourceHash": "bf9b6898902888d7656341d0d63cd94064a5b0615409b47ca1fecc4447af18d8",
-    "english": "Warplane flies over occupied Palestinian territories",
-    "by": "n8n"
-  },
-  "2027-01-01-dfv8gt-qw7b0l-237": {
-    "sourceHash": "8c76c99c299e1c40f6015e40e9cd20e28232c480b2afdc9fe57dfd082c4b389d",
-    "english": "48 military aircraft observed in the region in the past 24 hours\n\nThe air activity included 19 refueling aircraft, 13 military transport planes, 10 spy planes, and 4 transport aircraft that arrived from outside the region (including three American), as well as one fighter jet and a military helicopter.",
-    "by": "n8n"
-  },
-  "2027-01-01-wutj6v-1u22nq1-63": {
-    "sourceHash": "739c59e64e187add43496f1038ab91c1f2f2d9877a45690779c4ba8331034239",
-    "english": "Trump accuses Iran of developing chemical weapons and planning fentanyl attacks\n🔴 President Donald Trump accuses Iran of developing chemical weapons and planning to use fentanyl against densely populated areas.",
-    "by": "n8n"
-  },
-  "2027-01-01-w9ot7u-1ip9wqc-421": {
-    "sourceHash": "2e9a4f7fc222e84b2e385680775f7056cfce77ecaffb06779aec655b48785532",
-    "english": "Missiles launched from Iran's Isfahan province toward central Israel\n🔴 Observed missile launches from Isfahan province in Iran toward central Israel.",
-    "by": "n8n"
-  },
-  "2027-01-01-15bsv09-14qm1hz-171": {
-    "sourceHash": "b29b11ddb8f1602ac4a7b9aa61f7e07c3ad6569c1b7d12ac089c437a34cc2f6c",
-    "english": "Airstrike targets Iraq's Salah al-Din province\n🔴 Airstrike targeting Salah al-Din province in Iraq.",
-    "by": "n8n"
-  },
-  "2027-01-01-19q9md8-1ssj2vk-120": {
-    "sourceHash": "5fad74e44914ce381c03d002b2fb0e85f6ff2f0498460ec4d592087cbfec31be",
-    "english": "Iranian MP Ibrahim Azizi says others ignited fire with limitless flames\n🔴 Ibrahim Azizi, head of the National Security and Foreign Policy Committee in the Iranian parliament, said: You are the ones who ignited this fire, and its flames know no limits.",
-    "by": "n8n"
-  },
-  "2027-01-01-pfht8l-s6a8w7-295": {
-    "sourceHash": "8a059491336d56433b44483bdceccba0a806b075983459522e3c6d0f55ab18be",
-    "english": "Democratic leader Hakeem Jeffries to introduce bill to end costly war in Iran\n🔴 Hakeem Jeffries, leader of the Democrats in the House of Representatives, said Democrats will introduce a binding bill aimed at ending the reckless and costly war in Iran.",
-    "by": "n8n"
-  },
-  "w14443": {
-    "sourceHash": "03da1bedb352dee53e1a24f215811516d61e3525df137d9f3fdec3e5d45b2b4d",
-    "english": "Iranian National Security Chief Mohsen Rezaei says\n\nHe said the responsibility for the unprecedented global economic crisis will fall on the enemy.",
-    "by": "n8n"
-  },
-  "2027-01-01-1es2vri-24ov70-52": {
-    "sourceHash": "3ba923d55ed36325b7df38e43be81cd3fa6e96b9b1c5e5a5d6031e00b869da11",
-    "english": "Airstrike hits Tel al-Hash in Nawa, Syria\n\nField reports say an explosion occurred in the town of Nawa in western Daraa countryside, coinciding with the flight of Israeli aircraft over the governorate.",
-    "by": "n8n"
-  },
-  "2027-01-01-1wmezv1-1fzdohn-45": {
-    "sourceHash": "cd03b36cd868c3fe5f397dc6d3d28a46c977f53368bb139dc8432a49a070dade",
-    "english": "Rocket fragments fall in Nawa, Daraa, Syria",
-    "by": "n8n"
-  },
-  "2027-01-01-5ewl4a-555v4e-62": {
-    "sourceHash": "cafecf840c3aef1d9be1337d42ef54353830e7800e046e8f68e2cef2ba03675c",
-    "english": "Fires continue to burn at explosion site in Daraa governorate",
-    "by": "n8n"
-  },
-  "2027-01-01-88uh05-od4bl1-98": {
-    "sourceHash": "97aa090422b8f3eaacefd6eda8972fad718c69e6516c6e4bdb2bfacc02a64bcb",
-    "english": "Washington moves offensive military equipment in preparation for possible second round of strikes in Cuba\n\nThe Wall Street Journal reported that US authorities are moving offensive military equipment as part of their preparations for the possibility of carrying out a second round of strikes in Cuba.",
-    "by": "n8n"
-  },
-  "w14451": {
-    "sourceHash": "2de17fde6c4d9e14996085750b786b28211e427cf799ca192c353e1912da067c",
-    "english": "Ceasefire between Russia and Ukraine ends for New Year",
-    "by": "n8n"
-  },
-  "w14435": {
-    "sourceHash": "7e78304ce79cc3ee8c70d71e8b835c13d0a1f548a4d0b03d9d86798829e665b4",
-    "english": "20 Palestinians martyred in Gaza after Israeli army bombing since start of new year\n\nMedical sources said 20 Palestinians, including children and women, were killed in the bombing and shooting carried out by the Israeli army in Gaza since early Friday.\n\nIsraeli Prime Minister Gadi Eisenkot said the wars that began in 2026 have not ended and their objectives have not been achieved.",
-    "by": "n8n"
-  },
-  "w14436": {
-    "sourceHash": "4504af0eb26bbcca1efb3f3a39d924e63f29e3aac268def8bee3509ebf51fe58",
-    "english": "Israeli military escalation in Gaza threatens peace plan led by US President Donald Trump\n\nReports indicate a widening gap between political understandings and the on‑ground reality in Gaza, as Israel’s military operations continue alongside Washington’s commitments to move forward with the peace plan.",
-    "by": "n8n"
-  },
-  "w14433": {
-    "sourceHash": "73f8b39f4696d001d74394befb916c84392ffefc72cfafc56fe05414e48c22e5",
-    "english": "Notable increase in Israeli raids on the Gaza Strip and 20 Palestinians martyred since Friday dawn amid collapse of medical system\n\nGaza Palestine",
-    "by": "n8n"
-  },
-  "w14428": {
-    "sourceHash": "03e0b516fdcb04c572a2ac9b6f5f3cd3ce7e2ed11cdbf932cdbe6f8163f49a72",
-    "english": "Britain announces precautionary withdrawal of its diplomatic staff in Iran",
-    "by": "n8n"
-  },
-  "w14431": {
-    "sourceHash": "8e6b34dc0b83495f1a8908cc369b0cf913a6ef635f3f029d60cc38914cc550b2",
-    "english": "Maritime agency: Two incidents occur involving two tankers off Sohar in Oman",
-    "by": "n8n"
-  },
-  "w14434": {
-    "sourceHash": "3da370bccd010e83fd819b85f2d7903b7581f07909cc3eaf936214e019133a77",
-    "english": "To be completed by end of 2027... UNIFIL announces start of \"safe\" and \"orderly\" withdrawal as mandate ends in Lebanon\n\nLebanon",
-    "by": "n8n"
-  },
-  "w14422": {
-    "sourceHash": "61c4b481f9e185a669ed33a070c98bb76b37a6e344f5a27ecf5b9fdf325466ae",
-    "english": "Israeli forces detain a Palestinian in Jaber neighborhood in the city of Hebron",
-    "by": "n8n"
-  },
-  "2027-01-01-imwmy9-m8vv3t-47": {
-    "sourceHash": "d049f538be0e510b65ab33e39ed0d47cbc0aecc3873fb338d34076e7258d1bc6",
-    "english": "Military aircraft flying over An Nasiriyah province in southern Iraq",
-    "by": "n8n"
-  },
-  "2027-01-01-qh5l66-1m092d4-217": {
-    "sourceHash": "03d9829746c64a71c3c6e5ea9a23ed926ef6cff23def5a92e420b681ee159243",
-    "english": "Reports say US President Donald Trump intends to issue orders for new airstrikes against Iran\n\nThe New York Post reported that US President Donald Trump has decided to resume military operations, noting that the timing remains unclear.",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
