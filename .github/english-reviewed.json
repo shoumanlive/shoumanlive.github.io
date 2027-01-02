@@ -1,22 +1,52 @@
 {
-  "16629": {
-    "sourceHash": "f900a7b62b84624086dad87668645dc42c0d46d50201ebab84b3d10f9688f31d",
-    "english": "Dead and wounded in holy Karbala",
+  "16553": {
+    "sourceHash": "36eb5f25bb99dceb6fde9954f2e4c43255f9fdb1ab03ad87d04c9727042501ed",
+    "english": "Sirens sound: Rocket launches\n\nLocation: Inland Plain, southern West Bank, Jerusalem, northern West Bank, Dead Sea, Jordan Valley",
     "by": "n8n"
   },
-  "16630": {
-    "sourceHash": "6af1699a4ee90cb5598ca3a52d0dcb87658b3532e3d3af757a4d9edb3e410272",
-    "english": "Once again, booby-trapped drones target the US embassy in Baghdad",
+  "16558": {
+    "sourceHash": "4f2c1e4eb5dea668e3c8127671cc0e9ae2319a948c513ae6be3a611011da4cd0",
+    "english": "Massive explosions in Jerusalem",
     "by": "n8n"
   },
-  "16631": {
-    "sourceHash": "e4dee1fbee0e5474cdf05558452f704f2f21036651ce7b7e61968bb5701a8117",
-    "english": "A drone attack targets the US embassy in Kuwait",
+  "16560": {
+    "sourceHash": "dbf83c002b7bcdad96c54b3258363c7713c8f5b66bca9ea200460ae994e02577",
+    "english": "Green zone in central Baghdad",
     "by": "n8n"
   },
-  "16633": {
-    "sourceHash": "222a751c5a304651df32cd8a3748f474470b66a2950ee686fb86ac8db6fd8b5d",
-    "english": "Saudi Civil Defense: Sirens activated in the city of Riyadh and Al-Kharj governorate",
+  "16562": {
+    "sourceHash": "dc7e347740480da79a8fe8390a87361cb8665b53cc863ab8acb10310cb2ebc12",
+    "english": "Explosions again shake Erbil",
+    "by": "n8n"
+  },
+  "16565": {
+    "sourceHash": "999b33ee12cbc8505f5c96efbf3a121022b4492caf548f903464cf109bd8387d",
+    "english": "Map of alerts now in Israel",
+    "by": "n8n"
+  },
+  "16566": {
+    "sourceHash": "6396ba5d18d1f0028156e307868b04037a902f334e07e0da485d898a7058e54e",
+    "english": "Early warning: rockets detected, sirens expected within minutes in Lachish, the Interior Plain, Tel Aviv area, Yarkon, the coast, northern West Bank, Sharon",
+    "by": "n8n"
+  },
+  "16590": {
+    "sourceHash": "f83780aaf3c3e54b6b39e5d3c0e8c27bd661130ae840f2305b1570184a6f6db7",
+    "english": "Israeli Police: Reports of missile debris falling in the Jerusalem area",
+    "by": "n8n"
+  },
+  "16592": {
+    "sourceHash": "e663d94754e9eb685f9e2acf8da7a0396cce576a17eafc1738cd68ca925f7630",
+    "english": "Sirens sound in Tel Aviv and its surroundings",
+    "by": "n8n"
+  },
+  "16602": {
+    "sourceHash": "3299e005c9225104e64cc67ca36633d10b4f9f0b10e120cc8db279b7aadd6616",
+    "english": "US base in Erbil on fire",
+    "by": "n8n"
+  },
+  "16604": {
+    "sourceHash": "f08efe52b19f25f4adf1d9d1fde0c6e7b9f3404a5b410899021835b0f3fc7c48",
+    "english": "Explosion in Karbala",
     "by": "n8n"
   },
   "16654": {
@@ -34,49 +64,54 @@
     "english": "Popular Mobilization Forces headquarters bombed in Balad district, south of Salah al-Din governorate",
     "by": "n8n"
   },
-  "16751": {
-    "sourceHash": "776d2cf9d2b77144d2d1deaac91769a13806eebe6f98343167478ab96c65bc82",
-    "english": "Bombardment hits a farm in the city of Balad south of Saladin",
+  "16660": {
+    "sourceHash": "bd4ae5d652137f817609c204ee14b154cdf66ac8be027818378f129ec00e7217",
+    "english": "Al-Ahed TV correspondent injured in Karbala bombing",
     "by": "n8n"
   },
-  "16760": {
-    "sourceHash": "f3b2dd0bb52fd3cc05a009fcb0c83a14fa837f17ba27e2c5ae29765cce12a41e",
-    "english": "Saudi Ministry of Defense: Our defenses intercepted two ballistic missiles launched from Iran toward the Riyadh region",
+  "16664": {
+    "sourceHash": "b0daedf3cd493174c98267f28a0f9185b4d1fff9086a5292767c452e15ad3cc4",
+    "english": "Holy Karbala",
     "by": "n8n"
   },
-  "16763": {
-    "sourceHash": "861282b000dde793122c5d6e85427492f8934b51a6051f16daf4ac958dcbccd4",
-    "english": "Large number of casualties in Karbala and retrieval difficulties due to continuous threat of renewed bombardment",
+  "16668": {
+    "sourceHash": "01d59395e165bf57305e535c7564ce4d722741bc1df490322f29562af3b9dc8c",
+    "english": "Sirens sound in Jerusalem following Iranian missile launch",
     "by": "n8n"
   },
-  "16764": {
-    "sourceHash": "a16367561c7e9f080c127514acf630707631ee7f0f9e6e68d8e1db2947ad5cd7",
-    "english": "Iran's Markazi province: Shazand petrochemical complex targeted by enemy projectiles",
+  "16672": {
+    "sourceHash": "00c7a09bf4f390cdcec3cdcf518de0b99da9faf3e3397ba0f3fbc303402dbe74",
+    "english": "Additional footage of the raids on Karbala",
     "by": "n8n"
   },
-  "16803": {
-    "sourceHash": "77fe734538b8ec1f409c7b016cf01f332029269674587361223533e4f49b6619",
-    "english": "Israeli army spokesperson: We have struck numerous targets in Iran and will continue to strike them",
+  "16674": {
+    "sourceHash": "748f604b3af1fc8d95b13911dbdff04efe0953123496e365feee069ae75df46f",
+    "english": "Explosions rock Kuwait",
     "by": "n8n"
   },
-  "16811": {
-    "sourceHash": "4f2f919e287a52d6c90d1bb0af6cbc5d5067f01bbded3cea2ab900b1c19996bd",
-    "english": "Footage of the attack that hit Kirkuk governorate",
+  "16692": {
+    "sourceHash": "1163a05e57d08901de710be88ed7cfd341e21a34be08dd3bd10975ce2137905f",
+    "english": "Airstrikes target a position of Hezbollah Brigades in the Jurf area south of Baghdad",
     "by": "n8n"
   },
-  "16815": {
-    "sourceHash": "b2c5908528b66ad787b25898b9f2c182ffd9bed160a2483385e1621f6cf2eb53",
-    "english": "Israeli army spokesperson in response to a question about targeting the Houthis: We do not wish to target any party that does not attack us",
+  "16695": {
+    "sourceHash": "3151785febeed4933118a962f6b7a1093cf708e5829abf6126b3cc0957ff6604",
+    "english": "Kuwaiti army: A missile attack hits Kuwait",
     "by": "n8n"
   },
-  "16817": {
-    "sourceHash": "843aa81e0f86201f75d3de7581b6632778f3681d81a26ea746a8e789adce8d77",
-    "english": "Explosion heard in the outskirts of Tal Afar",
+  "16703": {
+    "sourceHash": "362a94528c18173f068c055d6f28c6f0b88a26aaf730de5761c4d51e3f6a802d",
+    "english": "Iranian Revolutionary Guard: The enemy targeted a school in Minab in the south of the country with two projectiles this morning",
     "by": "n8n"
   },
-  "16822": {
-    "sourceHash": "89cfe9f4bf0fb66f98a31702dc329695d25accdc05b6444bb25d1d12255e580f",
-    "english": "Attacks target Erbil governorate in northern Iraq",
+  "16704": {
+    "sourceHash": "fdf0a4a6a072ea53837df8a0879f322689fa014ac0d4f07638722c67f32dcf9f",
+    "english": "Explosions shake the US embassy in Riyadh",
+    "by": "n8n"
+  },
+  "16713": {
+    "sourceHash": "adfb56268f666b1888f439bb4ad7d2af6e37ef0ec74012c5cdf0cb778a9f1a3c",
+    "english": "US missiles fired from Kuwait toward Iran",
     "by": "n8n"
   },
   "16829": {
@@ -94,6 +129,31 @@
     "english": "Footage of the raids that targeted a number of locations in Iraq",
     "by": "n8n"
   },
+  "16844": {
+    "sourceHash": "822f06fee55b81fabeeafa38bd1fbdfd97b48be25c21bfaca4e5d6f0fa6d7dea",
+    "english": "An explosion in the capital, Baghdad",
+    "by": "n8n"
+  },
+  "16846": {
+    "sourceHash": "ddf4e765636f1e6a8a7a4f6043ce26fd02f35cdd6f8b35813891994e4f36ca8b",
+    "english": "An attack targets the Iranian city of Bandar Abbas",
+    "by": "n8n"
+  },
+  "16848": {
+    "sourceHash": "b47118c591f37b30f9aea0fe54755569c15ef2e4278be4f6dfaf9789257da4d6",
+    "english": "New explosions in Al-Suwaira within Wasit Governorate",
+    "by": "n8n"
+  },
+  "16855": {
+    "sourceHash": "125f6455396866c40815a0bfbcc7dac878239ceef9fb5b2553c8fb99359b162a",
+    "english": "Footage from the event",
+    "by": "n8n"
+  },
+  "16861": {
+    "sourceHash": "ba966dd96a4d9f948bf13faacac95fff8d9f963a3bf438ae939f91cf72128649",
+    "english": "Drone attacks target American interests in Sulaymaniyah and Erbil",
+    "by": "n8n"
+  },
   "16883": {
     "sourceHash": "5745ffa34b6c486b4c6b680ce74cabf4dc004fff04e2fb9a44ea5746a57d3626",
     "english": "An attack targets locations in Baghdad near the pilgrims of Imam Musa al-Kadhim, peace be upon him",
@@ -107,21 +167,6 @@
   "16892": {
     "sourceHash": "a56a0050ce56e759d63f9f1c09e0b2393b20a283673756a53e2d5add64676b7c",
     "english": "The group protected by all laws and legislation worldwide, all that remains of them in the holy governorate of Karbala",
-    "by": "n8n"
-  },
-  "16913": {
-    "sourceHash": "227b2ff47160b8a77c2818b2ab76d18e5291fa382279d58993c8f542111f2942",
-    "english": "Shelling hits the Badr Organization political headquarters",
-    "by": "n8n"
-  },
-  "16919": {
-    "sourceHash": "adf373a8512169e338afcbb55976c82fc9b185deb8d34dea21e3583cd447b584",
-    "english": "Attack toward the UAE",
-    "by": "n8n"
-  },
-  "16922": {
-    "sourceHash": "a23e4bf9d85ef3d0da0baf7fba059cfd84955fde562efe07aeedc81e72407a7f",
-    "english": "US and Israeli airstrikes on Diyala",
     "by": "n8n"
   },
   "16927": {
@@ -149,64 +194,29 @@
     "english": "Footage of the moment of targeting in Samawah",
     "by": "n8n"
   },
-  "16977": {
-    "sourceHash": "580f2e2ec1054f4ef2942d063d56d3144529adad7d3d37871a7e6123d6995358",
-    "english": "Several killed and wounded in Samawah, southern Iraq, following the Israeli-American attack",
+  "16973": {
+    "sourceHash": "68f8af16b5c8f8c3509317cb028888a0deae021e0b83d335a7fb1d8e7b46a730",
+    "english": "Renewal of the attack on Samawah in Iraq",
     "by": "n8n"
   },
-  "16978": {
-    "sourceHash": "9fe57b092525937d2e264e9b99688fdfa4d879507f833373c2aa6006779a7036",
-    "english": "Sirens sound as missiles are launched\n\nYarkon, Sharon, Tel Aviv area, northern West Bank, Jordan Valley",
+  "16975": {
+    "sourceHash": "6236c54416ea9fca2249bada460658a69f81580e3f373bffcc65cb8b5cfd737f",
+    "english": "New attack on Samawah targeting Al-Khidr",
     "by": "n8n"
   },
-  "16981": {
-    "sourceHash": "04643b4aaa5b9f5775fae4291d3070ba05f6a9ff30609de185ab3e816d2d3070",
-    "english": "Explosions in Sulaymaniyah in Iraqi Kurdistan",
+  "17016": {
+    "sourceHash": "964721f291c68636532163261749804d4fbf2fd1795c6ce7e685731d6d36319a",
+    "english": "The Wall Street Journal reports a fire broke out at the US Embassy in Riyadh following an Iranian attack",
     "by": "n8n"
   },
-  "16983": {
-    "sourceHash": "762ab087a0d95e4446f826a74308405729cf2e120bb4112d849a96fac4b7e4b7",
-    "english": "Attack on Anbar Governorate in western Iraq",
+  "17019": {
+    "sourceHash": "adfadb908df0b26fb8b29bed8d907196f9d9b32333debe6f8f4f89bee581b54e",
+    "english": "Suicide drones over southern Iraq",
     "by": "n8n"
   },
-  "16985": {
-    "sourceHash": "5b9d7d5fce4cf51eb079775db11b14e80c4459db7a005b75002f413b79d25485",
-    "english": "Explosions shake Basra Governorate",
-    "by": "n8n"
-  },
-  "17026": {
-    "sourceHash": "5275e6d63dd622c26f2d9e1f68735dd9fa3e995492ac7db3a5b4e98546d0987b",
-    "english": "Attack on Iran's Bandar Abbas",
-    "by": "n8n"
-  },
-  "17032": {
-    "sourceHash": "87141cb574128fd1fbe36a29dc4462c3e62bf32d38b5a37df2f799eba0f07142",
-    "english": "Criminal bombardment targets Brigade 26 in the Nukhaib sector in Anbar province",
-    "by": "n8n"
-  },
-  "17034": {
-    "sourceHash": "125f6455396866c40815a0bfbcc7dac878239ceef9fb5b2553c8fb99359b162a",
-    "english": "Footage from the event",
-    "by": "n8n"
-  },
-  "17038": {
-    "sourceHash": "e521d26f21d8661a5dff88c56b12c9d109846dc8489ab40168b0e46e925c9175",
-    "english": "Explosions heard in Basra, southern Iraq",
-    "by": "n8n"
-  },
-  "17041": {
-    "sourceHash": "ca87a7511eef41f5d6be9c0c11ba44edb096cba1b16befe87425dbcdc5da60ba",
-    "english": "Qatar: A building targeted in Education City",
-    "by": "n8n"
-  },
-  "17042": {
-    "sourceHash": "9325c47a6cd2721a0910a5b11aa86e67c2272088559df6e3390ffb91c6356153",
-    "english": "Jordan witnesses violent explosions",
-    "by": "n8n"
-  },
-  "17045": {
-    "sourceHash": "215aef791ad535d5b22e54fc45b1b929f8874c1a45fe41335bb6c8c0ba7b93a1",
-    "english": "Sirens sound in 166 locations in Tel Aviv and wide areas across central Israel",
+  "17021": {
+    "sourceHash": "63e0d9f3f97a950b15939426c15888545539ae734aa6c968480148c58378cb91",
+    "english": "UAE Foreign Ministry: We hold Iran responsible for these attacks and their repercussions and stress the need to halt them immediately",
     "by": "n8n"
   },
   "zFE5HR_W2-E": {
@@ -509,6 +519,51 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
+  "w16965": {
+    "sourceHash": "c4c93c8e279617cd29ff31c0c392a5835d6146c4b984c620bcce879c9be0cd37",
+    "english": "Airstrikes target Al-Khalis district in Iraq's Diyala province\n\nLocal reports said airstrikes targeted sites in the Al-Khalis district of Iraq's Diyala province.",
+    "by": "n8n"
+  },
+  "2027-01-02-1tllkw6-4rsybk-29": {
+    "sourceHash": "e3c8611fb55a0bae362fe9ffc1c60108724ecaec9dbe56184a0c88acb8703908",
+    "english": "Columns of smoke rise in the city of Kadhmiya in Iraq.",
+    "by": "n8n"
+  },
+  "2027-01-02-5mm7cu-1lyp95w-59": {
+    "sourceHash": "b59b846c19f81b45b8d927a000f6a5fd516650aa9389d352c6c63db29797329e",
+    "english": "Bahrain is subjected to new attacks without sirens being activated",
+    "by": "n8n"
+  },
+  "2027-01-02-tffkkj-1dsd28b-158": {
+    "sourceHash": "9023d55fce02ecb81269af8de8d5d56e7e705d00aeb221afcb42e7cdc7ccb26c",
+    "english": "The Israeli Home Front Command announces the end of the state of alert in wide areas of the center of the country.",
+    "by": "n8n"
+  },
+  "2027-01-02-1svjbrn-11nk6rp-149": {
+    "sourceHash": "f7025e01ce323b2a7935a70f9bc83ea89c00cb12c35e6408ccdbfe559e6f99ca",
+    "english": "Qatar expresses concern over the military escalation between Iran and Israel and calls for a return to dialogue.",
+    "by": "n8n"
+  },
+  "2027-01-02-ruxbk0-4rsydi-29": {
+    "sourceHash": "b847bb5c2430855a099bd46ee2b00d78456c9cf17be43344dbf0631e4855f60a",
+    "english": "Explosion occurs in Karbala, Iraq, near Al-Kafil Hospital",
+    "by": "n8n"
+  },
+  "2027-01-02-x190ys-1dlrbf0-61": {
+    "sourceHash": "bee53feb276827c90eac9ccae3a90c66f37cc9cd6a70e69ce758de5829c69ebc",
+    "english": "Scenes from the Iraqi capital, Baghdad\nAttack targets the US embassy",
+    "by": "n8n"
+  },
+  "2027-01-02-16tqua2-as5bs6-40": {
+    "sourceHash": "7ca701495e610b8433f0dc016a3d5a41157f166e64e8d71c0ef85b26326b748a",
+    "english": "Moment of attack on US Embassy in Baghdad",
+    "by": "n8n"
+  },
+  "2027-01-02-1m1t1xs-qs7rpk-78": {
+    "sourceHash": "a0f7a45850cac10a59bff5bcfbe39dc20bb0387235282fab13787ff62cc4e4ab",
+    "english": "Civil Aviation Authority announces closure of Iraqi airspace to all flights for 24 hours",
+    "by": "n8n"
+  },
   "2027-01-02-1em4j3j-8o34o9-45": {
     "sourceHash": "135eb24ff6fec8515bc42c6a04120fc3c6bce2107dfcf32ec95fbaee550ee7da",
     "english": "Two members of the Popular Mobilization Forces martyred in a bombing in the Amerli subdistrict in Iraq.",
@@ -517,86 +572,6 @@
   "2027-01-02-uvwsc2-brsl3w-74": {
     "sourceHash": "ec6b47c7d0d06f4c0606e487aa9550800a2c0d54cc63c7cf043fbe0b7d16b433",
     "english": "Kuwaiti Directorate General of Civil Aviation: Canceling some flights and diverting others to other airports",
-    "by": "n8n"
-  },
-  "2027-01-02-osv5jn-u7xjph-187": {
-    "sourceHash": "84213789aa772e69559523156692e9924aafd3fcc6448cad71c99676fcf80609",
-    "english": "The Lebanese president and prime minister call for keeping the country out of the regional conflict",
-    "by": "n8n"
-  },
-  "2027-01-02-t6j5xa-16gzbxw-130": {
-    "sourceHash": "1855e8dfe625041ec0fcefda964ee969dbc76ff7c3a1294e9c97a9d0ee844721",
-    "english": "Members of the Popular Mobilization Forces martyred in an airstrike in the Samawah desert in Iraq's Muthanna province",
-    "by": "n8n"
-  },
-  "2027-01-02-nc3izj-1eh5tvp-147": {
-    "sourceHash": "f9ef66c4e661f6981d18aa651760c5d44b69a71a035cc6e5009abc882ea94728",
-    "english": "Jordan condemns Iranian attacks on its territory.\n\nThe Jordanian government condemned what it described as \"heinous\" attacks targeting the kingdom's territory, without providing further details on the nature or timing of these attacks.",
-    "by": "n8n"
-  },
-  "2027-01-02-gy8b3q-14pnfgk-67": {
-    "sourceHash": "1c404982f698b046e31e8a2bcf0421f5818999b3e64fd7ae645f11415ac1a0b0",
-    "english": "The Israeli army announces the detection of missiles launched from Iran.\n\nThe Israeli army reported that defense systems are working to intercept the missiles and called on the public to follow Home Front Command instructions.",
-    "by": "n8n"
-  },
-  "2027-01-02-uzfpta-z8c8v6-417": {
-    "sourceHash": "69f266ecdfb0472b73a601b819e4151ccd71c163acdcc32abb75b269de888945",
-    "english": "Le Figaro: US President Trump defies the Democratic Congress and resumes the war against Iran",
-    "by": "n8n"
-  },
-  "2027-01-02-15kpbru-1u4ufnu-25": {
-    "sourceHash": "c4c1df85c2928435ac39a4bbb1bc4313a35ca484fe84ab00ecb9286effce105e",
-    "english": "Cancellation of flights and diversion of others in Kuwait",
-    "by": "n8n"
-  },
-  "2027-01-02-u6ksiv-1rhy7ap-377": {
-    "sourceHash": "800a883059eec40b58835752a3813550d2ebf0f08746bd93cda4aeb51c44623a",
-    "english": "Secretary-General of the Gulf Cooperation Council strongly condemns Iranian attacks on GCC countries, describing them as a flagrant violation of sovereignty and a disregard for civilian lives",
-    "by": "n8n"
-  },
-  "w16916": {
-    "sourceHash": "697a14b97abe0e027c8fe54f15353769b1bfee1730a4e65476187f4965228271",
-    "english": "Jordan's Social Security Corporation enables expatriates to complete transactions electronically starting in 2027\n\nThe corporation announced that its mobile application will be made available to Jordanian expatriates during the second week of 2027, enabling them to follow up on their optional subscriptions and complete their insurance transactions from outside the kingdom without the need to visit the corporation's headquarters inside Jordan. This came during a meeting held by the corporation's director general, Mohammed Al-Rahahleh, who stressed that social security represents a safety net for Jordanians and their families wherever they are.",
-    "by": "n8n"
-  },
-  "2027-01-02-e50dib-1qzlkc9-253": {
-    "sourceHash": "45ffa36dd9d07389e82f7c64a2602773bbbb002db6cff3dc117ed5b36c4fed0c",
-    "english": "Widespread Gulf and Arab condemnations of Iranian attacks targeting Saudi Arabia, the UAE, Qatar, Kuwait, Bahrain, Oman and Jordan",
-    "by": "n8n"
-  },
-  "2027-01-02-170te9l-s0nj49-39": {
-    "sourceHash": "d08006da12e7dd949f0087455f81a268eaf8489a12a2902149c3fa198f5843a9",
-    "english": "Syrian airspace closed for the second time",
-    "by": "n8n"
-  },
-  "2027-01-02-11isw5u-2j6m1i-79": {
-    "sourceHash": "17e85661739eb26487f9e810f6f2e87bce0312a3bf5498cca6c320810ab3657a",
-    "english": "Explosion heard in the outskirts of Tal Afar district in Iraq's Nineveh governorate.",
-    "by": "n8n"
-  },
-  "2027-01-02-xsuyve-rd6mey-356": {
-    "sourceHash": "6c02f142182311d97e9ed96dc2ec6c7317aa32e556e3b024592019ee64fab5c0",
-    "english": "US Democratic Representative Ro Khanna and Representative Angela Gonzalez-Torres announce they will introduce articles of impeachment against President Trump on Sunday, following the resumption of US military strikes against Iran. Khanna published a statement saying, \"Trump has reignited the illegal war in Iran, in addition to what he did in Cuba. We have no other choice. I am working with Gonzalez-Torres, who will introduce the articles of impeachment on January 3\"",
-    "by": "n8n"
-  },
-  "2027-01-02-1d9cke1-1xj79yx-921": {
-    "sourceHash": "f34b91435dca1a5d8e55ac7641bda0a4f659c693f5c6320fbffd7428ff520f7f",
-    "english": "Explosions heard in the Khobar area in Saudi Arabia.",
-    "by": "n8n"
-  },
-  "2027-01-02-19n36v6-84u5is-189": {
-    "sourceHash": "04f7bc73adc9d3fef289a954bc2f1a4b36c40a9c22172b7b213f322a9cd8bd43",
-    "english": "Jordan condemns Iranian ballistic missile attacks and affirms its right to protect its sovereignty",
-    "by": "n8n"
-  },
-  "2027-01-02-hkotjd-mor1rb-74": {
-    "sourceHash": "106bb14bcfd9d900bfda4d78b9bdb422f9beb0995e0c5918aa6212e5a30e42c3",
-    "english": "Fragments of Iranian missiles fall on neighborhoods in occupied Jerusalem",
-    "by": "n8n"
-  },
-  "2027-01-02-agnjtl-xcx7ax-35": {
-    "sourceHash": "c38ecf77c89291f1cf4af028889e0685cb6b1697600a875bf4bf5bdc99e018e2",
-    "english": "Communications tower targeted in Al-Nukhaib district of Iraq's Anbar province",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
