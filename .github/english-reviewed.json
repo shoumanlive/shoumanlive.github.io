@@ -1,87 +1,52 @@
 {
-  "17507": {
-    "sourceHash": "f6c89f080be0d19b644da55c47cf722d66050d847495774d0775523c67a70e4b",
-    "english": "Attack on Karrada area in Baghdad near University of Technology",
+  "17583": {
+    "sourceHash": "5571a2ea10c7b208e2ad13b0b28508da7351f419c5312eec680961ff4bd46adc",
+    "english": "Hezbollah political council member Mahmoud Qamati: The party has not yet decided to participate in supporting Iran and we will act according to developments",
     "by": "n8n"
   },
-  "17555": {
-    "sourceHash": "e7d62f91cae28e6857310b832fc2c676eaf68563223b6f14e9171e8dcdeec88a",
-    "english": "Sound of explosions heard in Saudi Arabia",
+  "17590": {
+    "sourceHash": "abdecbbb5a8545e50bd7104846489c59eef4ae8a6c03bea4a8237f38fdbd7065",
+    "english": "Head of the Israeli Hasbara directorate Daniel Hagari: Educational system suspended until further notice",
     "by": "n8n"
   },
-  "17557": {
-    "sourceHash": "09ca632af3006db9f9558a5e70d9cd1d5073a9ce1cb315fdf858dde4fbde07e7",
-    "english": "US President Trump posts: We bombed 159 sites in Iran",
+  "17594": {
+    "sourceHash": "5a6943155f8cb55fd5792a24679b74fd1a652af2567b167062d3a14b5b32c231",
+    "english": "US attack targets the Shalamcheh border crossing with Iraq",
     "by": "n8n"
   },
-  "17596": {
-    "sourceHash": "4d50480f1eb03f5bff07b0e6e94a7280c818a35792342f65f10a62124ea1460c",
-    "english": "Israeli national spokesperson Daniel Hagari: Operations in Iran aim to inflict significant, long-term damage on the regime's capabilities",
+  "17637": {
+    "sourceHash": "c6b225b032f90e6358a6f3f40d4539406579377c72758b9db70ae01b87a27538",
+    "english": "Tasnim news agency: US-Israeli forces attack Shalamcheh border crossing between Iran and Iraq\nIranian Tasnim agency: The American-Israeli forces attacked the Shalamcheh border crossing between Iran and Iraq.",
     "by": "n8n"
   },
-  "17598": {
-    "sourceHash": "2b8cda33da8b56a33c242208ae6d10a0e120a9a0ec2aafed8e5e7c8d209f030b",
-    "english": "Attack targets Eastern Province in Saudi Arabia",
+  "17777": {
+    "sourceHash": "bb11ea7ac98c61388eb04c3a6b87cf0179cf688a3b554ea48880f041141a4e11",
+    "english": "White House: The US military will not allow vital global shipping routes to become tools of intimidation",
     "by": "n8n"
   },
-  "17600": {
-    "sourceHash": "d63945585f28fa450aa3bfd3ab75cae179b4a319835bf42eda3a942ab5be7027",
-    "english": "Unprecedented security alert as security sources monitor coordination between Hamas and the Islamic Revolutionary Guard Corps to target militia headquarters inside the yellow line in Gaza.",
+  "17778": {
+    "sourceHash": "33fd17a239e900865f5dc4d6264f4792c9b2665ae29dacac3e83600151d19e5e",
+    "english": "White House: Iran attempted to plant mines in Hormuz 3 times during the past month and our forces confronted them",
     "by": "n8n"
   },
-  "17643": {
-    "sourceHash": "f232af25a5ef85268ab979af1f04c746a9a91c36d32cf5262511d3baddd95bd0",
-    "english": "Violent clashes in the skies of the capital Baghdad\nViolent clashes took place in the skies of the capital Baghdad.",
+  "17914": {
+    "sourceHash": "5530f59d3535b1058b9a6f9728785e5e501063a8c2ca594c847f40b6c212a510",
+    "english": "Air raid sirens: missile launch\n\nSharon, Tel Aviv area, north of the West Bank, the Jordan Valley, Lachish, the coast, Yarkon, Ghorbet Shan",
     "by": "n8n"
   },
-  "17748": {
-    "sourceHash": "8975d5c3e7c798a0b25d32e16fdd43345b74fb0cc68aeef13859acd6a877e7b9",
-    "english": "Evacuation of Akrotiri village, which hosts the British base in Cyprus",
+  "17921": {
+    "sourceHash": "de3ce529d8f601ccf9d86a0587e8b00ee24011445d33d96e2324439e8536dd03",
+    "english": "Attack targets Bahrain",
     "by": "n8n"
   },
-  "17750": {
-    "sourceHash": "a7ab06b07d94c8fd2e96f747a04fc21f3888b5586925eafd3471f72a5a46847e",
-    "english": "Footage of attacks on US bases in Kuwait",
+  "17924": {
+    "sourceHash": "125f6455396866c40815a0bfbcc7dac878239ceef9fb5b2553c8fb99359b162a",
+    "english": "Footage from the incident",
     "by": "n8n"
   },
-  "17758": {
-    "sourceHash": "91b79aec6ff0618e88ef8cfbc2cdd682a4a606f2147c31adcadf4c330e26c188",
-    "english": "Renewed Iranian missile wave targets US bases in the region",
-    "by": "n8n"
-  },
-  "17782": {
-    "sourceHash": "a9f51ff286d3ebec52103ea6f40ad2239d8fd0697040a66d5479c805028b557d",
-    "english": "Reports of a hostile fighter jet shot down in central Iran",
-    "by": "n8n"
-  },
-  "17786": {
-    "sourceHash": "27cf1f8d89f3acb1618b5dccb482dbccd04420550ab387482bba6e87362dffdf",
-    "english": "Head of the Israeli government Gadi Eisenkot follows the progress of operations in Iran with the Minister of Defense and security officials",
-    "by": "n8n"
-  },
-  "17882": {
-    "sourceHash": "01af3748ba59e7aac91d0fff126205f3d73c9a54247931039dadaedefa1f0035",
-    "english": "Footage of the moment a drone strikes the US Embassy in Baghdad",
-    "by": "n8n"
-  },
-  "17886": {
-    "sourceHash": "3ad37edd9c1ca72fe79bca7019f769936ae4808929e41d13808ff3c7c9135ff2",
-    "english": "Missiles towards Tel Aviv",
-    "by": "n8n"
-  },
-  "17894": {
-    "sourceHash": "ab9791820b8c8475e9772117184581372338de82b199db0ecdeae575729a3236",
-    "english": "Israeli Army Radio: Estimates that the attack in Natanz hit the facility where highly enriched uranium was buried",
-    "by": "n8n"
-  },
-  "17896": {
-    "sourceHash": "0cde0780640b77236d00cfdad3245533a9408d63a82f39e1ae7cb4c236a552a3",
-    "english": "Revolutionary Guard announces targeting and shooting down an MQ-1 reconnaissance and combat drone",
-    "by": "n8n"
-  },
-  "17897": {
-    "sourceHash": "bae19fc35d27f00436e1769dc9c605045535067e4d19b7ea11808b3096e5ea5b",
-    "english": "The Israeli spokesperson claims they are defending the world",
+  "17926": {
+    "sourceHash": "8f1c159be6ba6d31632d1b8abbc93fd159872fdbbe0f82632ca659ed0a567a65",
+    "english": "Explosions reported again in Israel",
     "by": "n8n"
   },
   "zFE5HR_W2-E": {
@@ -384,94 +349,79 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
-  "2027-01-02-more1c-l48twc-249": {
-    "sourceHash": "dbe898ecb99737af6b5d4e57777a451fbdcf18868d6743df792fedbd3b3e1726",
-    "english": "Sounds of three explosions heard in Limassol, Cyprus",
+  "x-2139313417655583153": {
+    "sourceHash": "37604035dd6041109273b6fac130d07f5594a55838db44b3a2a1fcf6dd359dd0",
+    "english": "Israel announces a state of emergency regarding natural gas, with operations temporarily suspended in offshore gas fields and supplies rationed, as announced by the energy minister\n\nThis is likely the result of Iran targeting Israeli gas fields in the Mediterranean Sea or vital storage stations and pipelines.",
     "by": "n8n"
   },
-  "2027-01-02-1s99y9h-aplry1-32": {
-    "sourceHash": "965ba98ae81a007feb0e637a40dd492c13e49c1596c55bd167efd9a5f499ed7f",
-    "english": "Iraqi Parliament",
+  "2027-01-02-1xoy7wc-ea0sw0-21": {
+    "sourceHash": "9f895396044fd3d72aa8e88b844d071d44064b64d5465a4739079b6496e26269",
+    "english": "Sounds of explosions heard in the Ras Tanura area in Saudi Arabia",
     "by": "n8n"
   },
-  "2027-01-02-1xjubs3-1sx1acx-346": {
-    "sourceHash": "4abeae693144ee03ecd70c250c11d158fe4677fb9d835c094aa2181ec079da45",
-    "english": "Sudden Qatar Airways decision affecting Jordan and five Arab countries",
+  "x-2139314326360018947": {
+    "sourceHash": "0c03d4c32d6cc29de0df20eea451ee0d33f4617e5fc3733d455fcd39be95455a",
+    "english": "From Tel Aviv tonight during the Iranian attack on Israel",
     "by": "n8n"
   },
-  "2027-01-02-1ixtghv-1qlrlqn-122": {
-    "sourceHash": "49e85fe01e9cc697eb8534b154cad9e955529078b45f1ea5a2b19fa4a10f1006",
-    "english": "Iranian official Ahmad Vahidi says Iran will target energy infrastructure\nIranian official Ahmad Vahidi said that Iran would target energy infrastructure, pointing out that they did not want to do that but would do so now.",
+  "x-2139315377373163568": {
+    "sourceHash": "7e7848c811fd6fb01250e4b61d4d1e75b92d36d55547b1b46cf5293247375948",
+    "english": "Iranian ballistic missiles strike industrial areas in Riyadh without triggering alarms",
     "by": "n8n"
   },
-  "2027-01-02-5y8ds6-1cqtvpi-133": {
-    "sourceHash": "dd5bb2ea89b0227d3a8c5fb28e25368050de820749f26b1523787ed92b2ccf46",
-    "english": "Qatari Foreign Ministry condemns targeting of US embassies in Doha, Riyadh and Baghdad\nThe Qatari Foreign Ministry condemned the targeting of the US embassies in Doha, Riyadh and Baghdad.",
+  "2027-01-02-nlqw8v-zn7dxh-239": {
+    "sourceHash": "f8b0714df9758ca4ac853ede0bd216a299a9433f13aeca513ad8fffb008742a4",
+    "english": "Iranian first vice president says life in Iran goes on.. US President Trump is in a dilemma in the Strait of Hormuz and the field response will be overwhelming",
     "by": "n8n"
   },
-  "2027-01-02-159tsdf-ixaoz7-87": {
-    "sourceHash": "d2c27f55451db53578a62820f7bd22dd1ad41e62348b6bffa1ec3f5ea17197a5",
-    "english": "Central Bank of Iraq denies reports that its building was bombed\nThe Central Bank of Iraq denied the accuracy of reports talking about its building being subjected to bombardment.",
+  "x-2139331140632613315": {
+    "sourceHash": "aae3db87909b1db3d6b55fc05f54ba2ec06ca28c87210e8a032f8546ddf3eaef",
+    "english": "Iranian health ministry says 97 people have been killed so far in US‑Israeli strikes",
     "by": "n8n"
   },
-  "2027-01-02-tz643x-1i68qz-62": {
-    "sourceHash": "4769fa4f0dcb3945119cb688ff4bd7830ea0aa7031deb84de407632a8e05b488",
-    "english": "US consulate in Saudi Arabia targeted with plumes of smoke rising\nThe US consulate in the Kingdom of Saudi Arabia was targeted and columns of smoke rose.",
+  "x-2139330452267880478": {
+    "sourceHash": "f5fbfc37a7bc7398af62999b9f12b2f2f546b07890aeef070610dcc5fed90caa",
+    "english": "Iraqi army says death toll from today's attacks across the country rose to 42, with 165 injured",
     "by": "n8n"
   },
-  "2027-01-02-6e5xcs-1mkara-123": {
-    "sourceHash": "9031b5d75cce88f9ed4378e9ad50d4d184cd692cd3ce6a57475f1c961c91ed74",
-    "english": "Qatari Foreign Ministry condemns Iranian drone attack targeting Awsaj Academy of Qatar Foundation",
+  "x-2139312316885688703": {
+    "sourceHash": "6c470df11531483d6c4d997ca080964d3c1ee6f8bfb0152e06c5820ece4f041d",
+    "english": "Kuwaiti army statement: the armed forces have detected, since dawn today until now, a number of hostile Iranian ballistic missiles and drones in Kuwaiti airspace, which have been intercepted and dealt with according to standard procedures",
     "by": "n8n"
   },
-  "2027-01-02-ko5obw-1xo1pme-100": {
-    "sourceHash": "5ea670726c8f59b23ad1236027fda471220f4c71ff462c78da0becbf4cf9c95f",
-    "english": "Explosion reported in the Iranian city of Jask in Hormozgan province\nReports indicated that an explosion occurred in the city of Jask, located in Iran's Hormozgan province, at 4:06 PM local time.",
+  "x-2139332851900551345": {
+    "sourceHash": "92935aeea9c8329921894173017b31a0d1fe46a551709d7d9006b6ed76f6a08c",
+    "english": "Israeli army says it has detected a new wave of missiles from Iran heading toward Israel",
     "by": "n8n"
   },
-  "2027-01-02-tkj0pe-1b9cuj2-221": {
-    "sourceHash": "f56a65aa3a12e7cd3bcedb4626f4a2dc1b2552efd63b7c6e1935c10d60e34a3f",
-    "english": "Middle East ports have asked ships to leave their facilities following Iranian threats.",
+  "x-2139341231398273431": {
+    "sourceHash": "309dc53bebf801cd99fa8f863a8a860b8bebd828e52cb8a26c8dbb059e0f2f6d",
+    "english": "Jordan says it intercepted seven Iranian missiles over the kingdom, and their fragments fell in six areas",
     "by": "n8n"
   },
-  "2027-01-02-p7ty62-1y3cnry-233": {
-    "sourceHash": "490ca77d26495318dbef8ad01cb775c4851c7888f5899fb97806d7af1a549462",
-    "english": "US officials are relocating to military bases due to Iranian threats.",
+  "2027-01-02-wso6kj-8ak731-85": {
+    "sourceHash": "09f9360df6fdb2bfba416a3234685daa00b8b5e3886953612faabd06524baf70",
+    "english": "Qatari Foreign Ministry: We stress the need to spare diplomatic mission headquarters the consequences of armed conflicts\nThe Qatari Foreign Ministry: We stress the need to spare the headquarters of diplomatic missions the consequences of armed conflicts.",
     "by": "n8n"
   },
-  "2027-01-02-do91a2-ayw5uu-38": {
-    "sourceHash": "88eca1d644d32b6836df11ea60d1cd7800ce5da295f00cb62bf0f704b11c46ea",
-    "english": "Direct impact reported at the US embassy in Baghdad.",
+  "2027-01-02-1vu3wxh-1rzz1zx-86": {
+    "sourceHash": "0b6cd7928a1913900caa4d89429bd139400444938402fd445fefbfd11404de98",
+    "english": "Qatari Foreign Ministry: We renew the call to immediately halt military escalation and return to dialogue and diplomacy\nThe Qatari Foreign Ministry: We renew the call to immediately stop the military escalation and return to dialogue and diplomacy.",
     "by": "n8n"
   },
-  "2027-01-02-5oy6l7-7828n9-139": {
-    "sourceHash": "0c922c15dc233d0840ce3d86eb1f78a1a5c7c2bf4b6ee9c7345d93bc7edc5939",
-    "english": "UAE condemns Iranian attack targeting several Arab countries",
+  "2027-01-02-cyz77t-60sozj-171": {
+    "sourceHash": "8282bcdc9f85f7dc2add4ce5c3d22c57fa8c9de7cb44a2bb3c5be779df063b61",
+    "english": "Explosions heard in Cyprus",
     "by": "n8n"
   },
-  "2027-01-02-1j7jcxu-1ypho62-324": {
-    "sourceHash": "e5369790d7cb03fdef4bbae47d06a85ce5fbbbd71a219f7a79f257981cf39e2f",
-    "english": "Announcement of lifting state of emergency",
+  "2027-01-02-c6qa5l-1030e9-70": {
+    "sourceHash": "614238efc7bc85d54cc60ad3f67dcc94d280531d0975cc6e75dd0d121db14b88",
+    "english": "CNN: Disruptions in US flights heading to the Middle East",
     "by": "n8n"
   },
-  "2027-01-02-1kuvzd1-5yxkib-118": {
-    "sourceHash": "d73cf0ce73ab4ef7d6ca3f57ddf54b8c487930091848eb9a563e67ed4568e98a",
-    "english": "A drone falls inside the US Embassy compound in the Iraqi capital, Baghdad",
-    "by": "n8n"
-  },
-  "2027-01-02-1h06cvx-1xjovir-142": {
-    "sourceHash": "179cf2545852fe659425f17940c0f520d8c0dae4de1e4f74af57c4996c82e3b7",
-    "english": "Kuwaiti Ministry of Interior calls on citizens and residents to avoid leaving home except out of extreme necessity",
-    "by": "n8n"
-  },
-  "2027-01-02-pogkjb-1fdb17h-783": {
-    "sourceHash": "762aa22d24442623a8f72eda9ac9aeae640b9e395ca4ff8f67e959bab17b8785",
-    "english": "Hezbollah Secretary-General Naim Qassem criticizes the Lebanese authority's choices in dealing with current developments",
-    "by": "n8n"
-  },
-  "w17697": {
-    "sourceHash": "920e5f2edfe529bdbd4d0f3364216a35b5752ff3c0080bd8ba29dfb97499f03c",
-    "english": "Drones fly in the skies of Iraqi Basra\n\nFootage captured drones flying in the airspace of Basra Governorate in Iraq.",
+  "2027-01-02-of43s4-1yzkmem-199": {
+    "sourceHash": "3d3a5ee7aaf2b67635ee961c0c397af91a1f717f82a49484ff1097bcb9ac13cb",
+    "english": "US State Department urges Americans in the Middle East to exercise caution",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
