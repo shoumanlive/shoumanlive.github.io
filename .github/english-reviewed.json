@@ -1,27 +1,52 @@
 {
-  "19564": {
-    "sourceHash": "f1bb48c1e9a8ebf4b3d59ca54ec25d225c71c062f2d3e8feb8197a3dadc1939c",
-    "english": "🔴 Israel's Foreign Minister Yaïr Lapid links global market fluctuations to Iranian policies",
+  "19658": {
+    "sourceHash": "c05aaf04c8d3288afe50852710482adb7e66b6160a04f828af708ef1f359f636",
+    "english": "Lying U.S. President Trump: Iranian officials asked us to halt the bombing campaign, Iranians want the bombing stopped",
     "by": "n8n"
   },
-  "19570": {
-    "sourceHash": "d00563e1d7a041590445aa58588b74cf0ad4f5e2cd544bd338633b642f8941ad",
-    "english": "Israeli Prime Minister Eisenkot: We have confirmed the assassination of the Iranian leader\n\nIsraeli Prime Minister Eisenkot informed US President Trump of the success of the operation to assassinate Sayyid Khamenei.",
+  "19661": {
+    "sourceHash": "cd496dfe154937fe3522fa6241de9c8e248b7bed247a9585f62f1a9f83d42c88",
+    "english": "Haydar missiles hit Israeli territory",
     "by": "n8n"
   },
-  "19573": {
-    "sourceHash": "ffca7eb2f603a2b07f684fe35ae9d1c80345b10a6e01c474eab3289e0400e07b",
-    "english": "🔴 Fox News reports Trump says tonight will be harsh on Iran",
+  "19665": {
+    "sourceHash": "6e97a112e82b0abc4202d51445bef72b8264db35fc4392aa02567f3b0cd77f05",
+    "english": "U.S. President Donald Trump downplays Iran's combat capabilities",
     "by": "n8n"
   },
-  "19576": {
-    "sourceHash": "82dd19352faa615033507367ee10ff44c26f5ed8251f84d27c695ac3be0b6729",
-    "english": "🔴 US and Israeli raids target Tehran",
+  "19681": {
+    "sourceHash": "cc58383140fc5fe6d9544d73cb225c203786cf40d38b774633216ba8f1336bfd",
+    "english": "Drones hit the embassy",
     "by": "n8n"
   },
-  "19634": {
-    "sourceHash": "0e5817a4707896cd984064eade319ec84e9e57d0a1d7a5ff724ec16d7477aa96",
-    "english": "Sound of an explosion heard in Baghdad",
+  "19747": {
+    "sourceHash": "aee77207ff602285ab8cd137c64ad67a0bf10e184ff8f614685b220e46063e7c",
+    "english": "Explosions heard in Kuwait",
+    "by": "n8n"
+  },
+  "19749": {
+    "sourceHash": "eb6adc617fcdf291c21e6648981ab9a2734573d829acd2ef640846aa9a948ada",
+    "english": "Iran denies the killing of Supreme Leader Mojtaba Khamenei, and Foreign Minister Abbas Araghchi says he is fine",
+    "by": "n8n"
+  },
+  "19751": {
+    "sourceHash": "f9a7ff3114123d1bea294369f50aac370f5b1f04b2c9eae85b295c8c0ec46db5",
+    "english": "More circulating footage of the moment the US embassy in Muscat was targeted",
+    "by": "n8n"
+  },
+  "19753": {
+    "sourceHash": "0c845c5c045cd3fdb6ea2fff7f5d70eaaaa6263ab1a591ac1d6fb1fa25e75eba",
+    "english": "Direct hit on the US embassy",
+    "by": "n8n"
+  },
+  "19759": {
+    "sourceHash": "dd2e6bffbc18701efe58b96df163fc739a24456beff9e7d646edb6ec24722e13",
+    "english": "Residents of Basra receive the dead from US and Israeli raids",
+    "by": "n8n"
+  },
+  "19764": {
+    "sourceHash": "125f6455396866c40815a0bfbcc7dac878239ceef9fb5b2553c8fb99359b162a",
+    "english": "Scenes from the event",
     "by": "n8n"
   },
   "zFE5HR_W2-E": {
@@ -324,54 +349,29 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
-  "2027-01-02-hme19g-1yzxc44-663": {
-    "sourceHash": "64180c8c9db968511bb8b193318f846732bcc5805072efeda8fe4b8cd9176b19",
-    "english": "Turkish Foreign Minister Hakan Fidan criticizes the continuation of Israeli policies in the region",
+  "2027-01-02-1icg799-uu34ur-54": {
+    "sourceHash": "1b1d3229b7b59b2c2c17d3ebcc5dede0f75a343c38a0adc27344b67e0d2bf047",
+    "english": "Strong explosions occur in the city of Ahvaz, Iran",
     "by": "n8n"
   },
-  "2027-01-02-516d39-10l86vv-177": {
-    "sourceHash": "76af072e0ff27df232c32f2511279486fc90ce2a83b7bd6869d16ed4e5956b72",
-    "english": "Cancellation of all scheduled Global Aviation flights within 24 hours at Madinah Airport in Saudi Arabia",
+  "2027-01-02-1ctzybx-jw295f-140": {
+    "sourceHash": "9dbb53b27ff12cb3b76c45991f0bc4ce9129f0882ddad93160ea1f4332345250",
+    "english": "Israeli army claims targeting 23 Iranian military and scientific figures, including Iranian Supreme Leader Mojtaba Khamenei",
     "by": "n8n"
   },
-  "2027-01-02-5fy5h7-1mbd3fv-141": {
-    "sourceHash": "6b31cc9ed260cc8010395c7bae231b833922999483619f3126db9499fe5224b1",
-    "english": "🔴 Statement from Iran's Supreme Leader Ali Khamenei, followed by the spokesperson for the Seal of the Prophets headquarters, stresses need to continue attacks on Israel and not halt the ceasefire",
+  "2027-01-02-1l62l33-1t69tir-186": {
+    "sourceHash": "5c0d2f431c0d8ffba8e10a63270d458f886c568b68a7de9838c78b5757f08881",
+    "english": "Israeli army claims wide strikes on Natanz nuclear facility in Iran\n\nWarplanes launch extensive raids on military targets and nuclear installations in Iran",
     "by": "n8n"
   },
-  "2027-01-02-yed1lp-wdh24z-176": {
-    "sourceHash": "79ebd71aa8d518c182ab8653f3dde6c642377c2568dd7455cbb9e5865151c652",
-    "english": "🔴 UAE Ministry of Defense says it has dealt with 27 missiles and 75 drones since Iranian attacks began",
+  "2027-01-02-1blwret-1rackpt-179": {
+    "sourceHash": "0877cc42bbf5468c899caf3c0c698dc78afb9872aef138461b148b7a4c13c1db",
+    "english": "Israeli opposition leader Yair Lapid says no confirmation on fate of Iran's Supreme Leader Ali Khamenei\n\nConflicting reports emerge about the fate of Iran's Supreme Leader Ali Khamenei after a U.S. announcement of his death",
     "by": "n8n"
   },
-  "2027-01-02-nnscju-4ekw6s-243": {
-    "sourceHash": "41ce8175f0aa27b40364eb9c874fba6fb75bbf1e603ddc47b231c5103802c53c",
-    "english": "🔴 Russian Foreign Minister Sergei Lavrov holds talks with Middle East counterparts to contain escalation in Iran",
-    "by": "n8n"
-  },
-  "2027-01-02-1iqtqg-1k9vnji-197": {
-    "sourceHash": "abb072fb987ad5a29c2e8a676fd0fd2030d1903a6b067b906e7bc76637d76054",
-    "english": "🔴 Iran moves toward escalation in response to recent US and Israeli strikes",
-    "by": "n8n"
-  },
-  "2027-01-02-1tdhkei-m3htx4-1956": {
-    "sourceHash": "09dbef9395c750d8cca464c63d0837915a8d9d8281b373d31f59a7b0591600e0",
-    "english": "Precise airstrikes target Iranian Revolutionary Guard and Hezbollah sites in Iraq",
-    "by": "n8n"
-  },
-  "2027-01-02-1ryx3q0-j7gm86-270": {
-    "sourceHash": "82f248b03920c488a281b61555077197914f0f70f3599241b51f489a8ae3a177",
-    "english": "Iranian Foreign Minister Abbas Araghchi announces the killing of the Supreme Leader's representative in Iran's Supreme National Security Council Saeed Jalili and Deputy Secretary of the Supreme National Security Council Ali Bagheri Kani",
-    "by": "n8n"
-  },
-  "2027-01-02-1oxbz65-15t6c2f-70": {
-    "sourceHash": "1782f396a40e8bd5e91d7be644070eca55825fa2dff32fdbea4695dfdfd3deb0",
-    "english": "Assistant Chief of Staff of the Iranian Armed Forces Brigadier General Ahmad Abdollahzadeh killed",
-    "by": "n8n"
-  },
-  "2027-01-02-k0iwj2-su6jgw-120": {
-    "sourceHash": "b3e66cbd45e47d3432d8e9d3f97758cd6add78574b9810b3cb05bbc9d53e4315",
-    "english": "Iranian officials tell Reuters a secret group was formed to manage Iran's affairs if the killing of Iranian Supreme Leader Mojtaba Khamenei is confirmed\n\nReports of targeting Iranian Supreme Leader Mojtaba Khamenei as part of a new campaign of airstrikes on Iran.\n\nThe Israeli army and the US military will hold a joint situation assessment within the next hour, amid conflicting reports about the fate of Iranian Supreme Leader Mojtaba Khamenei.\n\nReports indicate that Secretary of Iran's Supreme National Security Council Mohsen Rezaei will assume leadership of Iran if the killing of Iranian Supreme Leader Mojtaba Khamenei is confirmed.\n\nUS President Trump: Iranian Supreme Leader Mojtaba Khamenei is dead.",
+  "2027-01-02-1aw06xs-foxokm-87": {
+    "sourceHash": "80a0fa09ffbddc0214e20dbd2f23be928e537079257f69174fe7e7d406ca2e9d",
+    "english": "Second strike targets the Mamoot plant in Iran",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
