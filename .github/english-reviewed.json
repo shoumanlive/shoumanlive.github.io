@@ -1,122 +1,72 @@
 {
-  "14959": {
-    "sourceHash": "b8254a42c6648a7649d96301d281ab57a4f3839188cb0164ed19f23a6cd0dcb9",
-    "english": "🚨 Early warning: missile launch detected, sirens expected within minutes in Jerusalem, South West Bank, the Dead Sea.",
+  "15076": {
+    "sourceHash": "53543ff05bbeceb7d3a814f6539b8fa4d475e046edca72205da1efc735c332ac",
+    "english": "Smoke rises from Tehran after US-Zionist attack",
     "by": "n8n"
   },
-  "14964": {
-    "sourceHash": "0a5155f5e31473aeec3d7e52d24705ef85a2a53ee2d253b019b56a464afbbfda",
-    "english": "🚨 War alerts\n🔴 A missile fell directly north of Israel",
+  "15083": {
+    "sourceHash": "a83c2797c0f2e6c47135f73f127bada4b13e6b5039a051df33e813a52a90211f",
+    "english": "Israeli army recruits tens of thousands of reservists in various formations and regions\n\nSecurity source: This is a partial mobilization at this stage - if necessary, we will expand it.",
     "by": "n8n"
   },
-  "14976": {
-    "sourceHash": "771a40669a41cade252609f72b69ebaca49ae4e283fa6e9c572f8a347b69ff2d",
-    "english": "🚨 Alert sirens: missile launches\n📍 Jerusalem, South West Bank, the Dead Sea, North West Bank, the Jordan Valley, the interior plain",
+  "15084": {
+    "sourceHash": "47de6742ae8dc0333f3d23feaa006d13918c27a3be9292a6b397424f3ca1cb8e",
+    "english": "Another wave of missiles launched from Iran toward the occupied territories",
     "by": "n8n"
   },
-  "14977": {
-    "sourceHash": "162cbaacdd0bb3ed992273b95b92ea2988d590444c4707af0707420b6c152f73",
-    "english": "🚨 Alert sirens: missile launches\n📍 North West Bank, South West Bank, the Jordan Valley, the Dead Sea, Jerusalem, Ghor al-Bisan",
+  "15230": {
+    "sourceHash": "c159306fe48243e2bd9a6a36ca1ab4f602467694fa05f51b2332bfe27ae0e317",
+    "english": "Missile barrage launched now from the Islamic Republic toward Israel and US bases in the region",
     "by": "n8n"
   },
-  "14978": {
-    "sourceHash": "85079d03d390343475a5470415015152cd4bce78b60bf0d687af4a3e4b70bacc",
-    "english": "🚨 War alerts\n🔴 Fires flare up at a gas plant in southern Israel",
+  "15231": {
+    "sourceHash": "92e9b1c432e3fd683d3959ad055831215d8fd5f6395b9fb7fb79a3caba5b1fdd",
+    "english": "Attack targets Bahrain",
     "by": "n8n"
   },
-  "14981": {
-    "sourceHash": "139eb774960e82b57efd1fd6ad30ee341625af38d8c52240552dabd33bab93a3",
-    "english": "🚨 War alerts\n🔴 US State Department updates travel warning for Bahrain: Level 4, do not travel",
+  "15234": {
+    "sourceHash": "1dbf12fbd031ca9a01bad3d662a088f55f21d1bcffbeee7b6f926baf266e4e67",
+    "english": "Explosions shake the UAE",
     "by": "n8n"
   },
-  "15153": {
-    "sourceHash": "c736c0b0d74a84d3c736feff163879d104ba23a070dafa6ee479b5608fd1b945",
-    "english": "🚨 War alerts\n\n🔴 Channel 12 (Hebrew):",
+  "15235": {
+    "sourceHash": "d561938710bf0548cc12cf430b795cb136d98ad2cd3bc51a50614dfcb0acd768",
+    "english": "Iranian missiles toward Israel",
     "by": "n8n"
   },
-  "15154": {
-    "sourceHash": "dcb788c7505e0356148e81c043e281614ed1de7d69197571a36d521e14480ae9",
-    "english": "🚨 War alerts\n\n🔴 Israeli army raises alert level in the north and on the Lebanese border, anticipating Hezbollah entry into the war front.",
+  "15257": {
+    "sourceHash": "3a6ea90484d366f78e740b3c2e344280ddcaef2d87f46d60a5cf84d313c6db29",
+    "english": "🚨 War alerts\n\n🔴 Israel targeted Jabal Fas in Iran.",
     "by": "n8n"
   },
-  "15155": {
-    "sourceHash": "e79ea1f4033fc207b58cdc4e83222a77b8c94de3bd4aaf410f9cd299c0d94823",
-    "english": "🚨 War alerts\n\n🔴 Large explosion heard in Kuwait, Salmiya area, coastal side.",
+  "15262": {
+    "sourceHash": "f42641ef44ef74acab4673a83878a529015568eb540a961d14939561be7a68fd",
+    "english": "🚨 War alerts\n\n🔴 Iranians in the squares.",
     "by": "n8n"
   },
-  "15156": {
-    "sourceHash": "6aea1c93c566734bf6d3028c19ea9219f65dd426610a072a3898873fe5bb1a75",
-    "english": "🚨 War alerts\n\n🔴 Interception of an object over Qeshm Island.",
+  "15263": {
+    "sourceHash": "12f85c7bec3e937911c96fb7ce3dfeab8de932c3560ca85eb3361bd0ae909c11",
+    "english": "🚨 War alerts\n\n🔴 American and Israeli airstrikes in the holy city of Karbala.",
     "by": "n8n"
   },
-  "15157": {
-    "sourceHash": "999b33ee12cbc8505f5c96efbf3a121022b4492caf548f903464cf109bd8387d",
-    "english": "🗺️ Map of alerts now in Israel",
+  "15323": {
+    "sourceHash": "d4f479093c6af7b0637b38d0b6a93b187626fe5c1d20b731679b51188f45437d",
+    "english": "Powerful explosions in Kuwait, heard from the Iraqi side",
     "by": "n8n"
   },
-  "15158": {
-    "sourceHash": "ec8c3ed447b0cb9181eed00963b528b982ceae52bb8da35547d7883ab87c9ac7",
-    "english": "🚨 Early warning: rockets detected, sirens expected within minutes in Tel Aviv, Yarkon, the coast, north of the West Bank.",
+  "15369": {
+    "sourceHash": "c51c8d93f68280c40cecba8d34243afee535938259de235e054bc36fd2147f1e",
+    "english": "Explosion heard in Bandar Abbas, Iran",
     "by": "n8n"
   },
-  "15213": {
-    "sourceHash": "e94abf6f57a30f4665f69f8d8784485de687950290afb6b29c3c8cbd098e7d12",
-    "english": "Initial reports of a missile launch from Yemen",
+  "15372": {
+    "sourceHash": "d29a6f4db8860cd58048ecac80731d1ffc82b9a78ca66f5c762ab4dd3428d5c9",
+    "english": "Explosions shake Abu Dhabi",
     "by": "n8n"
   },
-  "15215": {
-    "sourceHash": "5db67a284a522ff44d831328b58298f1590a1ba1a58c1a219c44078da07a2696",
-    "english": "Sirens sound in Tel Aviv",
-    "by": "n8n"
-  },
-  "15216": {
-    "sourceHash": "cc5e96f542352ff108b72d2f42360593e90fd718ec1dc330e375ff19ee8a9fd8",
-    "english": "British Navy reports major military activity in the Strait of Hormuz",
-    "by": "n8n"
-  },
-  "15293": {
-    "sourceHash": "6769d781f2f74fa1abb5c811594d548b4a6f7f3394928527529b19286a02e0eb",
-    "english": "Attack targets Kuwait now",
-    "by": "n8n"
-  },
-  "15296": {
-    "sourceHash": "1ba0f1ac6f3055e5a1dfe5038cd1159a6f64499390ad67671ac399b61c9bc77b",
-    "english": "Attack targets Saudi Arabia",
-    "by": "n8n"
-  },
-  "15355": {
-    "sourceHash": "426caa4ed958bb03a277d2d79a54519d0e886422103c7863d2938572ada9ca11",
-    "english": "Rocket attack targets US sites in the UAE\n\n🔴 Rocket attack targets US sites in the UAE",
-    "by": "n8n"
-  },
-  "15357": {
-    "sourceHash": "a148f9b76237ff75b00b1b21172e1ba7230a38ea50a73f244ddec2f62d1e3a6a",
-    "english": "Explosions shake occupied Jerusalem\n\n🔴 Explosions shake occupied Jerusalem",
-    "by": "n8n"
-  },
-  "15359": {
-    "sourceHash": "e3e4ae6fe45c63ecb86100e0308fdc9d4a4c6d3ed177f54caca0bc36ad5a515a",
-    "english": "Air defenses launch over Ashdod sky in Israel\n\n🔴 Air defenses launch over Ashdod sky in Israel",
-    "by": "n8n"
-  },
-  "15361": {
-    "sourceHash": "0a1625359dfe935b39a76e28ae529cb020c0ccab4a5c51d7421dde7be0f249c6",
-    "english": "Explosions in holy Karbala\n\n🔴 Explosions in holy Karbala",
-    "by": "n8n"
-  },
-  "15363": {
-    "sourceHash": "189f60aa993cc3ed28e8c63827b31214edc6ed754603944773190cc6aeaeb9ab",
-    "english": "US and Israeli raids on Iraq renewed\n\n🔴 US and Israeli raids on Iraq renewed",
-    "by": "n8n"
-  },
-  "15365": {
-    "sourceHash": "1f131c3f1ccfdee21bb67f9620f22731eb788793ddbe55b41ccf99ebd7275724",
-    "english": "Iranian ballistic missiles target US base in Al-Kharj, Saudi Arabia\n\n🔴 Iranian ballistic missiles target US base in Al-Kharj, Saudi Arabia",
-    "by": "n8n"
-  },
-  "15367": {
-    "sourceHash": "af8266d6616c3f5a75b46e1c4a07afb79bf14309262ef957fa1be86fead0b497",
-    "english": "Iranian bombing of Tel Aviv, Jerusalem and Haifa after a brief pause\n\n🔴 Iranian bombing of Tel Aviv, Jerusalem and Haifa after a brief pause",
+  "15381": {
+    "sourceHash": "7b573711bd746d4ec1145c178c8bbf4e8fa7957413cda10b45754789675f39cd",
+    "english": "Tel Aviv skies",
     "by": "n8n"
   },
   "zFE5HR_W2-E": {
@@ -419,74 +369,69 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
-  "2027-01-02-jyvarg-12ftux2-75": {
-    "sourceHash": "8305c6237b11a5669a7e46a627b4fcb50c75f3ca05fb723313ba9351687bcb97",
-    "english": "US Central Command official says operation against Iran's Revolutionary Guard continues\n\n🔴 US Central Command official says operation against Iran's Revolutionary Guard continues",
+  "w15249": {
+    "sourceHash": "8e7eff8caaec147f99a3fb4b6c5a548ce41b49a0d29921cc1fe4c3cccf8c3d20",
+    "english": "UK Maritime Trade Operations Authority: Intensive military activity in the Strait of Hormuz",
     "by": "n8n"
   },
-  "w15253": {
-    "sourceHash": "179178cea20ce648b2072a0487c2f20d3ae5b762357d841fc4089c51a9f4b2ff",
-    "english": "Iraqi Prime Minister monitors missiles and aircraft from Israel and the US passing through Iraqi airspace toward Iran",
+  "2027-01-02-1vj9nl9-1pzepff-68": {
+    "sourceHash": "b97307fea36dbd420b25beae2cbbf4eac85f2b480b0422b82747c4d762ba9c3f",
+    "english": "Three passenger planes flying around Muscat International Airport in the Sultanate of Oman",
     "by": "n8n"
   },
-  "2027-01-02-1ijyvj-xj8kp1-141": {
-    "sourceHash": "6d1fc40149f2b38c4650fdb21d51128828801b4cb6a5d44cd495eb88c40fe60d",
-    "english": "Jordanian Government Communications Minister confirms dealing with missiles that penetrated Jordanian airspace",
+  "2027-01-02-9r5b0e-9necdu-89": {
+    "sourceHash": "54e0d0954ff60261dcf65ec9f659a27111ef23481f04bd76c8d26aef0a0a6b7c",
+    "english": "Representative of the Leader of the Revolution in the Supreme National Security Council of Iran, Dr. Saeed Jalili, martyred",
     "by": "n8n"
   },
-  "w15243": {
-    "sourceHash": "b28d1bf25cd50fdc3eaf433b416743a84f900f86920aaa1bffbb6df45e6277ee",
-    "english": "Headquarters of the 17th Brigade of the Popular Mobilization Forces in Iraq targeted\n\nThe Popular Mobilization Forces announced in a statement that the headquarters of its 17th Brigade was targeted, without providing further details on the nature of the attack or any casualties.",
+  "2027-01-02-19i6xi0-c3zig8-83": {
+    "sourceHash": "e61a95c654dbd48d708683301ebe9ac9a0e70f9b05906e4befd4ad8027fc6e81",
+    "english": "First image of the criminal Trump following the first wave of attacks on Iran in the operations room",
     "by": "n8n"
   },
-  "2027-01-02-eitfaz-1g4vdmt-153": {
-    "sourceHash": "9013d4d2e8d4efc9836bc6b68398c5d7226e8fba686b46287c68ab92a6506bff",
-    "english": "Jordan continues to receive flights despite the closure of neighboring countries' airspace",
+  "2027-01-02-1xed8r3-183yyqj-193": {
+    "sourceHash": "4b6b53a714d27239684af7dfe153cff9ad4ed20078ec1dca56d5ebb91140699e",
+    "english": "🚨 War alerts\n\n🔴 Destruction of two bridges in northwestern Iran due to American and Israeli strikes.",
     "by": "n8n"
   },
-  "2027-01-02-zrrcwh-et2h5n-181": {
-    "sourceHash": "ce0ed0ca66aea7dc2dbf5fdd4d5456273d1abc9f62b195dea54cbcf7255d42e2",
-    "english": "Sirens sound in Kuwait and Tel Aviv",
+  "2027-01-02-rq2mf1-18z1go3-24": {
+    "sourceHash": "352f68715ed0f24076f73e22b71fcd5dc208157904f9f49d317a2b7d8d3e3945",
+    "english": "🚨 War alerts\n\n🔴 The Israeli army publishes photos of its chief of staff and military leaders in the air force command room.",
     "by": "n8n"
   },
-  "2027-01-02-6rnl3q-k3x53o-92": {
-    "sourceHash": "57af1931f87f9d2f9addc77404e41ea5cb8d11cf70b0c97f880c033b5fcc60bc",
-    "english": "Reports indicate that Israeli and Iranian strikes targeted high-level Iranian leaders",
+  "2027-01-02-1pzm3me-12wz7ts-270": {
+    "sourceHash": "549169f07178e223b57118de050ddfa9d599373f7aa4831bd4002e848f511b11",
+    "english": "🚨 War alerts\n\n🔴 The United States shells the Jabal al-Fas area in Iran.",
     "by": "n8n"
   },
-  "2027-01-02-bhftkl-1j2h6ih-80": {
-    "sourceHash": "8ad2c746a9ef3074019374699d75edc60829ab6904142bd0a7a9217dc7598e5d",
-    "english": "Dr. Ali Bagheri Kani, deputy for international affairs at the Iranian National Security Council, martyred",
+  "2027-01-02-ev547u-1x77x5c-74": {
+    "sourceHash": "38cfd6cc7b84c6e8d55a26026c104903efd553c322d54bbdb43c22419a97dac7",
+    "english": "Additional missiles spotted launched from Iran toward Israel",
     "by": "n8n"
   },
-  "2027-01-02-1bp4j7j-v4ct45-75": {
-    "sourceHash": "6ace44c0243fae0e611ae9fcd75d73c60065ed3ce84091caf77927a20bf96c5e",
-    "english": "Fox News reports US bombers struck Iranian nuclear facilities with the \"Mother of All Bombs\"",
+  "2027-01-02-1omc2br-tzjxen-53": {
+    "sourceHash": "c4cdf24860d9953968601da7f23e22b3655a1eee92ce375c6f9455e4582a1c6e",
+    "english": "Reports of a projectile launched from the Bidganeh area in Iran",
     "by": "n8n"
   },
-  "2027-01-02-1wy24bg-1j3057c-91": {
-    "sourceHash": "7f9afdc6bded177f3650511beff5c107ea2a0fc537665476660a5fd15fc350de",
-    "english": "White House: President Trump declassified information regarding Iranian plots to assassinate US officials",
+  "2027-01-01-1yagkhn-1a11zpx-47": {
+    "sourceHash": "8ac5dae58dd49c6498aac7d30574021b2f671d67f479b31bb04f4e3c53c24b03",
+    "english": "Attack occurs in Souq Al-Shuyukh district of Dhi Qar governorate in Iraq",
     "by": "n8n"
   },
-  "2027-01-02-duvd82-hcy0oe-58": {
-    "sourceHash": "055916904cec1becd47940e9cf91f6165d28dac7e713b222e61620b7b14b181b",
-    "english": "Two explosions heard in the Iranian city of Shiraz at dawn today, Saturday",
+  "2027-01-02-wpt727-rtbuiz-75": {
+    "sourceHash": "e3a835f011258ef035c4a33af60d3d9eecd9edeb84eb2f2ac9d6c81c81aea3d7",
+    "english": "Iranian National Security Council: Iran did not seek war but is ready for such a moment",
     "by": "n8n"
   },
-  "2027-01-02-itxts7-1hxlvt1-365": {
-    "sourceHash": "10f1bebc6bce015d5d6896674ecb4750c051053e26521346a75a969bb6644e2e",
-    "english": "🚨 War alerts\n\n🔴 Reports say the shelter of Iran's Supreme Leader Ali Khamenei in Mashhad was hit by US strikes.",
+  "2027-01-02-10157ra-dfbcag-62": {
+    "sourceHash": "6095f28fa3dfc59d575579a19243b07a86fc1bb2cab9c3d007817089e7911b2f",
+    "english": "Iranian National Security Council: There will be no disruption in the state's administration",
     "by": "n8n"
   },
-  "2027-01-02-1qjqvj9-bfh2mp-80": {
-    "sourceHash": "4f1d592a97fbc1a0aa562bcc531bdd4bcf36c99e74052a8288723ff6b7928967",
-    "english": "🚨 War alerts\n🔴 Trump officially announces resumption of strikes on Iran",
-    "by": "n8n"
-  },
-  "2027-01-01-1cu49bb-vye1n7-60": {
-    "sourceHash": "668c47960220e58db5fa8533cee02ce6327a1f49231f33d68e36e9c37bd3dd4a",
-    "english": "🚨 War alerts\n🔴 Iranian missiles heading",
+  "2027-01-02-1vg3o34-hd77gc-78": {
+    "sourceHash": "a34da7d575e77d5c18d32a59e566341dd719fca04139b72220842cd41f9d7966",
+    "english": "Iranian National Security Council: The enemy will face a harsher fate than it did in the previous two wars",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
