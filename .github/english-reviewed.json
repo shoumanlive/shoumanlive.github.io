@@ -24,6 +24,11 @@
     "english": "Iranian Tasnim News Agency: Air defenses activated in Tehran\n\nWar updates",
     "by": "n8n"
   },
+  "15744": {
+    "sourceHash": "de0462ef952d301921f06583ccbeff6f9426ea164e9bb6670c76d6294231f325",
+    "english": "Kuwait launches missiles toward Iran\nWar alerts",
+    "by": "n8n"
+  },
   "15747": {
     "sourceHash": "4c9593c5138adc255530e60b37f4c451e02f56c8fadf3d63769c50450c0793ed",
     "english": "Additional rockets heading toward Tel Aviv",
@@ -39,19 +44,9 @@
     "english": "Direct hits in Israel",
     "by": "n8n"
   },
-  "15759": {
-    "sourceHash": "fe7435c6f0574598e7e7e361896ab70678c07de1ed26c8314e4d172a6ab6e246",
-    "english": "Israeli army: Sirens sound in Tel Aviv",
-    "by": "n8n"
-  },
-  "15767": {
-    "sourceHash": "999b33ee12cbc8505f5c96efbf3a121022b4492caf548f903464cf109bd8387d",
-    "english": "Alert map right now in Israel",
-    "by": "n8n"
-  },
-  "15768": {
-    "sourceHash": "ec8c3ed447b0cb9181eed00963b528b982ceae52bb8da35547d7883ab87c9ac7",
-    "english": "Early warning: Rocket launches detected, sirens expected within minutes in the Tel Aviv area, Yarkon, the Coast, and northern West Bank",
+  "15787": {
+    "sourceHash": "7e9f9023f9da66f36bfdc821255eed020262d752d704b2ec300c2a4c8f962d70",
+    "english": "Iranian missile creates a visual display while heading toward a hostile target in the region\nWar alerts",
     "by": "n8n"
   },
   "15789": {
@@ -69,29 +64,49 @@
     "english": "Multiple flights to Doha currently suspended amid Iranian strikes on Al Udeid Air Base in Qatar\n\nWar updates",
     "by": "n8n"
   },
-  "15832": {
-    "sourceHash": "685ff5fda7b1ed100547d7afe8c0b82e9098b2db54f310102cffc665a9f5ae47",
-    "english": "Explosion heard in holy Qom\n\nWar updates",
+  "15799": {
+    "sourceHash": "8c4dad2d77d55abe51370e3a1911e765f57a9b2becb4875781179eb4320a9cab",
+    "english": "Sirens sound in Tel Aviv as explosions are heard\n\nWar updates",
     "by": "n8n"
   },
-  "15835": {
-    "sourceHash": "3899555d005da6f901a752024daf1837c8a62538abd871fba68b4daa8420d4d7",
-    "english": "Iranian security forces: Currently reinforcing security presence and all infantry and police vehicles in cities and roads to ensure citizens' security\n\nWar updates",
+  "15803": {
+    "sourceHash": "a9852b890fecbc6fc0e5046177b37776443a6239f6a973bc74e2e9d5226eeb86",
+    "english": "Siren alerts: Missile launches\n\nInner Plain, Yarkon, northern West Bank, Tel Aviv area, Lachish",
     "by": "n8n"
   },
-  "15883": {
-    "sourceHash": "48d63f9a8a8b6b8fd35d7d76b7ff9b0a3f230c44bc817038e4bcba38a8a22adc",
-    "english": "US and Israeli raids on Qeshm\n\nWar updates",
+  "15849": {
+    "sourceHash": "e5b5712a5928b01fda93ca8c609bb0c4c8ee30b1b06bb9e33d67358f6b95d747",
+    "english": "In a move repeated during escalation rounds with Tehran… Israeli aircraft “Zion Wing” takes off from Nevatim base minutes before Iranian missiles are detected\n\nWar alerts",
+    "by": "n8n"
+  },
+  "15857": {
+    "sourceHash": "fad949fffd6717f23bdf7410a47562af7d9837d71259aefbd36d8ee62f38a55e",
+    "english": "Reports of hearing an explosion in Shiraz\n\nWar alerts",
+    "by": "n8n"
+  },
+  "15860": {
+    "sourceHash": "c6f7c711ac6596c8361bb7a3a8347be05256a6d9ca6f9ac76bed5d11804acfc3",
+    "english": "New rockets arrive amid violent explosions shaking Tel Aviv\n\nWar alerts",
+    "by": "n8n"
+  },
+  "15862": {
+    "sourceHash": "74476b22dedcb535c8acba0c342b6cdc435fbb256bec2fd5475ec8a0eca69a16",
+    "english": "Air Force carries out third wave of strikes in Iran\n\nWar alerts",
+    "by": "n8n"
+  },
+  "15889": {
+    "sourceHash": "8f6e9ba391ba260ad04cc7a6e76fc5fa3e60483f18a116eb3c70bbffdd0647da",
+    "english": "Military aircraft are not landing in Tel Aviv as Iranian attacks continue, without confirmation whether targeting a site caused the landing ban",
+    "by": "n8n"
+  },
+  "15893": {
+    "sourceHash": "00939ead5b9e129b717f7642854802d115925597247e61a45d99327cb6a9bae6",
+    "english": "Aftereffects of US and Israeli airstrikes on holy Karbala",
     "by": "n8n"
   },
   "15918": {
     "sourceHash": "2a8342d636aaaf5bc4bc38ab986d309915daae029c471707363145a5e2c668b8",
     "english": "Hawza in Najaf suspends lessons as attacks on Iraq and Iran resume",
-    "by": "n8n"
-  },
-  "15926": {
-    "sourceHash": "61419b7d8e967846f8cdc2b5d372b647a3ad1015e654265759f855929f8fdaf6",
-    "english": "Civilian deaths in Tabriz city following the targeting of a residential building",
     "by": "n8n"
   },
   "15930": {
@@ -134,44 +149,34 @@
     "english": "Iranian negotiation delegation close associate Mohammad Marandi via platform \"X\": Trump has made a grave miscalculation",
     "by": "n8n"
   },
-  "15991": {
-    "sourceHash": "bf9592c3c4e34925ea2b8dfae3f21486cf340dfb45c490e7a9cc28d0240bc121",
-    "english": "Iranian attack targeting Qatar now",
-    "by": "n8n"
-  },
-  "15994": {
-    "sourceHash": "fc2e1ad85b0e6632653a299a1bf1fd18f71c1f04e304c76ce3d51fb474d4015a",
-    "english": "Iranian Revolutionary Guard Corps: We targeted US military infrastructure at Al-Kharj base in Saudi Arabia and equipment at Liwa base in the UAE",
-    "by": "n8n"
-  },
-  "16002": {
-    "sourceHash": "8d8bb5eb831751d90ac16a6d8baa66fd8c427921e665b4888df6cfa3d4ecef63",
-    "english": "IRGC: We targeted Israeli defense industries in Haifa",
-    "by": "n8n"
-  },
-  "16003": {
-    "sourceHash": "f2b90082c1e203934509cec4d496ce93e3f17de1943abc49b9b5635798a4faa6",
-    "english": "Drones in the skies of Iraq's Anbar province",
-    "by": "n8n"
-  },
-  "16012": {
-    "sourceHash": "929b1843a776483f481ac97557aedc19288015c345d295a8acbde6e755f7a855",
-    "english": "Estimates in Israel indicate Mojtaba Khamenei was killed in the attack",
-    "by": "n8n"
-  },
-  "16013": {
-    "sourceHash": "6d8f5f1b31fdc82e9b2ee64b13033fa30349b2e1949099894b77c8ea178e3ca1",
-    "english": "Iranian Revolutionary Guard: We targeted US military infrastructure at Al Udeid base in Qatar and Ali Al Salem base in Kuwait",
-    "by": "n8n"
-  },
-  "16023": {
-    "sourceHash": "ea2861d831e781003c0c132c379905f24e14172460269e28540d4a1d41e2b99c",
-    "english": "Missile attack strikes Saudi city of Dammam",
+  "15989": {
+    "sourceHash": "da97596b3f168075c3427324d6640372538f4bba50017bcd922bbb6338d7bb65",
+    "english": "US and Israeli raids targeting the Iranian city of Mashhad",
     "by": "n8n"
   },
   "16059": {
     "sourceHash": "71fb80896eb19cc7a992b39255d79a7a79c343cc00583896fd9d629525eecdc1",
     "english": "Iranian attack targets Bahrain as well",
+    "by": "n8n"
+  },
+  "16119": {
+    "sourceHash": "f8b99308ec05091da5cb78232ee782ba1cdefc12658a92759eaab1f4e1656f5c",
+    "english": "Drones launched toward enemy targets",
+    "by": "n8n"
+  },
+  "16121": {
+    "sourceHash": "8d7b350ae9907c59667dfbc6e288cc7ecafe7b844ed244033a003e461dd467a7",
+    "english": "Explosion heard in Khorramshahr, southern Iran",
+    "by": "n8n"
+  },
+  "16130": {
+    "sourceHash": "c898970b646933ecc4747636ef8a236cdb88633c416df9717271981d176dd7b1",
+    "english": "US Central Command: Aircraft carriers Theodore Roosevelt and George H.W. Bush participating in operations against Iran",
+    "by": "n8n"
+  },
+  "16133": {
+    "sourceHash": "583d1c06fbab02c70f54e569725a559f77ce9c08a32dda089ab66d8a5386be9b",
+    "english": "Violent explosion heard in Erbil",
     "by": "n8n"
   },
   "16151": {
@@ -182,6 +187,11 @@
   "16155": {
     "sourceHash": "bbfee22795b776d01d691691d9e9ac777211f8e7837b164e1fab414f098832d2",
     "english": "Footage of US and Israeli raids on the holy site in Mashhad",
+    "by": "n8n"
+  },
+  "16215": {
+    "sourceHash": "b6879e3287c5aca96c25d621f93b440be8fdb1555783a531230d58b997dc1448",
+    "english": "Explosions in Abu Dhabi",
     "by": "n8n"
   },
   "zFE5HR_W2-E": {
@@ -484,6 +494,91 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
+  "2027-01-02-kci4sr-zrdk5v-416": {
+    "sourceHash": "d49ab581dd6ea52fc19806e3d8b29cb38759cf7391e13647b0987aa9c6b5050e",
+    "english": "Explosion occurs inside a US military base in the Jordanian capital, Amman",
+    "by": "n8n"
+  },
+  "x-2139187510064390641": {
+    "sourceHash": "0175ea71c6785b3e2c4a13153dbbfc8f72d30a9d0ec2036cd4aea1f5ab6b6ce2",
+    "english": "US State Department warns Americans in the Middle East of escalating hostilities and Iranian threats, calling on them to exercise caution, monitor airport operations, and develop contingency plans",
+    "by": "n8n"
+  },
+  "x-2139219841575977132": {
+    "sourceHash": "65e1f734acf721268e9adc6e6a63d86d1641d9c182bf2791343826150c592c73",
+    "english": "Iran requests emergency UN Security Council session following US-Israeli strikes",
+    "by": "n8n"
+  },
+  "x-2139224637443621281": {
+    "sourceHash": "ae7d94f95557091a0a5b48cabe9ef9f43fd7979f2167a91134073b27c1124a6a",
+    "english": "US Embassy in Djibouti orders staff to shelter in place, encouraging Americans to do the same and be cautious of potential flight cancellations and airspace closures",
+    "by": "n8n"
+  },
+  "x-2139213696668938392": {
+    "sourceHash": "d1ccad82b769d13f9668849e74948c840cb943f3b93034a03c8e5ca4a4d9bc90",
+    "english": "Trump: Strikes on Iran will continue \"for a long time\"",
+    "by": "n8n"
+  },
+  "x-2139181134776820150": {
+    "sourceHash": "7826eee0435231093c28f3f3034215662bc4f07c474b72422b9a0c906f7f0273",
+    "english": "US Mission in UAE directs staff to stay home due to escalating regional hostilities, except for medical emergencies or safety threats",
+    "by": "n8n"
+  },
+  "x-2139173386840604713": {
+    "sourceHash": "234479dba808d3d82d5819c28650b6f1d159fa2ccd372f94e34c695bf3417f04",
+    "english": "US State Department raises travel warning for Qatar to Level 4 (Do Not Travel) due to the risk of armed conflict",
+    "by": "n8n"
+  },
+  "x-2139172979905024322": {
+    "sourceHash": "02f58a8e88291457d04dc291245c7db8c6bf2863992c45320eae7537abb263c8",
+    "english": "US State Department raises travel warning for Kuwait to Level 4 (Do Not Travel) due to armed conflict, mines, and crime",
+    "by": "n8n"
+  },
+  "2027-01-02-1aqujd6-1458his-70": {
+    "sourceHash": "8bc9b79b60813f7d75e9db68d6127d90c4a4b3079cf7e2e51353c4d7e2f94ae4",
+    "english": "Kuwaiti Ministry of Foreign Affairs condemns new attacks targeting the country and affirms its right to self-defense",
+    "by": "n8n"
+  },
+  "2027-01-02-1e5op5q-19y6azq-96": {
+    "sourceHash": "c9f10c7ac1c48cc5938c7b406787432dc0eed1afe769c9a795389fda329f06fc",
+    "english": "Bahrain: We condemn in the strongest terms the Iranian attacks on our territories and on a number of sisterly GCC countries",
+    "by": "n8n"
+  },
+  "2027-01-02-2wvxsx-1ikgod1-26": {
+    "sourceHash": "49c4a210bb767c1bd822ce2fd5eef39a0a4b22bf2ac9b1b9e37a9948ea5cb291",
+    "english": "Israeli army publishes footage of F-35 aircraft taking off to participate in strikes against targets in Iran",
+    "by": "n8n"
+  },
+  "2027-01-02-wkzjx0-ceey1u-109": {
+    "sourceHash": "fbf4d701c7e16e0699088748933b5f2def16d54d73af717468484e23db9d2877",
+    "english": "Qatari Ministry of Defense announces Saturday that its armed forces continue to repel a number of aerial attacks targeting the State of Qatar",
+    "by": "n8n"
+  },
+  "2027-01-02-pg7hwq-1vlmmr8-25": {
+    "sourceHash": "340e13d9a26961e9c09a1ec98f51df69d57891c17d657f8c0c641c70fe9169fd",
+    "english": "UAE temporarily closes part of its airspace",
+    "by": "n8n"
+  },
+  "2027-01-02-146c84c-118ohq-23": {
+    "sourceHash": "84e31527d9d7df59727fbae10cedad8add20150c063c91f770039a0aa1ca3063",
+    "english": "Air raids target Nineveh province in Iraq\n\nWar alerts",
+    "by": "n8n"
+  },
+  "2027-01-02-jsbvlx-1xw92jr-296": {
+    "sourceHash": "47c53445078330747ca84727fe696805260c4a94ae8abaf421187d0509df0606",
+    "english": "Additional missiles launched from Iran\n\nWar updates",
+    "by": "n8n"
+  },
+  "2027-01-02-1dxve2e-9myb7o-45": {
+    "sourceHash": "513bc7eacf099488452fa5fec6657bce1bbaf4a5a34c3b85138f45a56c2d4143",
+    "english": "Explosion heard in Ahvaz city in Iran's Khuzestan province\n\nReports indicated the explosion was heard at 06:46 local time, with no further details available regarding the nature of the incident or its causes so far",
+    "by": "n8n"
+  },
+  "w16185": {
+    "sourceHash": "9a8a7c4ad8a7f55b4ca7281b07a9628fff468f7d6c4924a51fddca49e63a1634",
+    "english": "Bahrain defense forces intercept and destroy Iranian air attacks",
+    "by": "n8n"
+  },
   "w16153": {
     "sourceHash": "84ad04901f1782de51a2f1d2c244f7ba544c34984360f8800faff7c40fcc24ba",
     "english": "Houthi group announces targeting of US defense systems and radars in UAE, Saudi Arabia, Jordan, and Qatar\n\nThe Houthi group announced the execution of operations targeting \"THAAD\" missile defense systems stationed in the UAE, Saudi Arabia, and Jordan, in addition to US early warning and anti-missile radars in the UAE and Qatar.",
@@ -584,29 +679,29 @@
     "english": "US Vice President avoids endorsing new strikes on Iran\n\nHe expressed his wishes for the safety of US forces\n\nWar updates",
     "by": "n8n"
   },
+  "2027-01-02-jzufls-1d95lw8-38": {
+    "sourceHash": "ddf531a20dffd021a0e6205170a8603ecd3e28732675a7532a8cd9fc0781dc34",
+    "english": "Air raid sirens sounded across large areas of the West Bank and the Sharon region in Israel\nWar alerts",
+    "by": "n8n"
+  },
+  "w15720": {
+    "sourceHash": "30de612619b1f9977e3d71ec42e6087765c2f0c3d35bd0520f66517526b29332",
+    "english": "Emirates A380 activates general emergency code near Qatar\n\nFlight tracking data show the Emirates aircraft (flight UAE1J) transmitted the emergency code “7700” about 80 km from Doha while cruising at 24,000 feet. The reason for the activation has not been determined.",
+    "by": "n8n"
+  },
+  "w15700": {
+    "sourceHash": "53ba5e5849b1b164cbfcdac4d585853e5220c5798026727492bc1b478edccda9",
+    "english": "Intense activity reported by air defenses over western Tehran",
+    "by": "n8n"
+  },
+  "w15695": {
+    "sourceHash": "bb24cf6039149e97f13dd3ae406e997339819e5c92c7a51cf0e8096a633cc60d",
+    "english": "US Central Command releases photos of massive bomb drop on Iranian island\n\nThe US Central Command posted images documenting the moment a “Mother of Bombs” bomb was dropped on an island belonging to Iran.",
+    "by": "n8n"
+  },
   "2027-01-02-1uscr6p-1dfl6t1-155": {
     "sourceHash": "a8fa533ce1eb6058cda06620696bbebf0244ee8ad557b360d5bf4e2f91d6495a",
     "english": "Iranian Revolutionary Guard announces destruction of launch pads for US and Israeli attacks\n\nWar updates",
-    "by": "n8n"
-  },
-  "2027-01-02-egjrom-1a6jzzs-181": {
-    "sourceHash": "b8587e5f6db9fdc007640657381ee7562c78c37362985398efbbc7851664f050",
-    "english": "US Senator Bernie Sanders: Trump is out of control, four days ago it was Cuba and now Iran. Congress must stop military funding for a president who does not believe in the constitution and the rule of law and thrives on global turmoil",
-    "by": "n8n"
-  },
-  "2027-01-02-1mult3v-16uznl-107": {
-    "sourceHash": "38f09d9d2ef978796ca7e54601d07b0793d83f7d6683a56e3a2fc9e4fb3796e1",
-    "english": "Senior US official: Operation duration will be determined by field conditions and will continue until President Trump decides objectives are met\n\nWar updates",
-    "by": "n8n"
-  },
-  "2027-01-02-1jqe06t-1edzne9-283": {
-    "sourceHash": "4a78d13b8ddc4929c1ce17e95a282a6e2c4cb5be994f651aa1844ca60681d339",
-    "english": "Loud explosions heard in Iranian city of Qom\n\nWar updates",
-    "by": "n8n"
-  },
-  "2027-01-02-1ptg7iq-t9dvw4-409": {
-    "sourceHash": "039b018d4cc8d9b685a5883db89cc2a5ec928903cb895ed46b26d82d45cade85",
-    "english": "Iranian Atomic Energy Organization announces Fordow nuclear facility was subjected to strikes on Saturday",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
