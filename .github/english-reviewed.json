@@ -1,57 +1,92 @@
 {
-  "20287": {
-    "sourceHash": "cd74d9f55b288583a7a0168b4c31f36523a4e1ecc07dd1cadfa6648ef3308cbd",
-    "english": "Basra in southern Iraq denounces US attack\nBasra in southern Iraq denounces the US attack.",
+  "20366": {
+    "sourceHash": "08c7558602958d059bba0488feb9aa91cd8ed56ed134007a278b2f24b67cdcd2",
+    "english": "Houthis prepare to close Bab al-Mandab Strait",
     "by": "n8n"
   },
-  "20344": {
-    "sourceHash": "d10ac1781e357b1063f86e4b7535b4f30719d3d0d579c08c9f744880895ba849",
-    "english": "French Foreign Minister Jean-Noël Barrot says his country stands with the Iranian people",
+  "20379": {
+    "sourceHash": "d31d4a38d7d2610dc998553babdaa3346de04d30c252539509dfbdacea06611c",
+    "english": "IRGC: We targeted important military and strategic targets in the heart of the occupied territories with missiles in the seventh wave",
     "by": "n8n"
   },
-  "20349": {
-    "sourceHash": "a038d6e89c55a730e5327ca75d2fee14a6107477b6831f8e639a7e5ee3184705",
-    "english": "Explosion in the Shahriar area of Tehran",
+  "20442": {
+    "sourceHash": "691416d27d91786c79e0bd45b2506fa5e89509b200847792810fa000e45c092b",
+    "english": "Explosions in Mazandaran province, northern Iran",
     "by": "n8n"
   },
-  "20354": {
-    "sourceHash": "8d9733b2c44acb48e7e3dc5d716dfec8aeb4601ad51ca006a5167ac521196dc1",
-    "english": "Air defenses activated east of Tehran",
+  "20450": {
+    "sourceHash": "be6a820772115f5f9022e1637e9d4fbf5c965648c7335125af32bae61461d444",
+    "english": "Footage of the moment of the Iranian attack on the Saudi Jubail facilities",
     "by": "n8n"
   },
-  "20358": {
-    "sourceHash": "a391fdbd88f0f2c92e6ee22afac17a2876d9c0e3f2c07767662faacf79ae5ed7",
-    "english": "Prime Minister of Israel Gadi Eisenkot announces an operation that targeted Iran's Supreme Leader Mojtaba Khamenei",
+  "20451": {
+    "sourceHash": "ec05d0ed93fc36a24bb6f62d474e3c6419d93095c6a12cc24548cfa964fa3fd4",
+    "english": "Revolutionary Guard says it bombed the THAAD air‑defence system and military‑industry facilities on the outskirts of Tel Aviv and the Ain Shamir air base east of the city of Khadira",
     "by": "n8n"
   },
-  "20491": {
-    "sourceHash": "5178f294065c8d4c27ef60aa19f333bda7f4f91888ce0862929c815c2fe19ca3",
-    "english": "Iranian TV: Enemy attacks over the past few hours included Khuzestan Steel Company and the Natanz uranium enrichment complex",
+  "20452": {
+    "sourceHash": "82168a262e5d40e09041b3a1e9d6d9b98dc6a44e8893a2680d71776094e4cfe0",
+    "english": "Explosion heard in Basra province, southern Iraq",
     "by": "n8n"
   },
-  "20492": {
-    "sourceHash": "4f78ec498ab64bb66d9e2d96ba3e2749e8c86b003e8f388d7f527ee397704cdd",
-    "english": "Footage of fires at Saudi oil refineries following Iranian missile attacks",
+  "20459": {
+    "sourceHash": "1489cfe8d7b6fefa5209b65d91ed9cb033cd9a21537b2b4f739cd16e08e69a81",
+    "english": "Revolutionary Guard says it bombed the Hakriya complex in Tel Aviv and two early‑warning radar systems in its vicinity",
     "by": "n8n"
   },
-  "20497": {
-    "sourceHash": "329e4f59e8e7ebfe76cf05f4bc326f96a13a0f4f8bd5fa7e945c802f845c1e77",
-    "english": "French Foreign Minister Jean-Yves Le Drian accuses Iran of launching a campaign of indiscriminate strikes in the region",
+  "20462": {
+    "sourceHash": "659339cddcad2b334082dcee59ad960bdd9bcb05fae910a11438b40cd36f8374",
+    "english": "Iranian Revolutionary Guard says it shot down an Israeli Heron drone in southern territorial waters",
     "by": "n8n"
   },
-  "20499": {
-    "sourceHash": "8e2925a466215beec2bbd346868bb4704b4261adcdac029d333fd0ee295618e8",
-    "english": "Iranian attack targets Tel Aviv",
+  "20586": {
+    "sourceHash": "1ab1dfe8abd3fb58c769ecc1786d2b2738259e41b41f413ea62e650f9b9ed3b0",
+    "english": "Iranian missiles heading toward their targets",
     "by": "n8n"
   },
-  "20500": {
-    "sourceHash": "999b33ee12cbc8505f5c96efbf3a121022b4492caf548f903464cf109bd8387d",
-    "english": "Map of current alerts in Israel",
+  "20591": {
+    "sourceHash": "125f6455396866c40815a0bfbcc7dac878239ceef9fb5b2553c8fb99359b162a",
+    "english": "Footage of the event",
     "by": "n8n"
   },
-  "20501": {
-    "sourceHash": "8a452ced63dda0cbe4c0f494be426b9fcbbca08e34da7f0830fc93f8274cfb34",
-    "english": "Early warning: Missile launches detected, sirens expected within minutes in the northern West Bank, Tel Aviv area, Yarkon, the coast, Sharon, and the Jordan Valley",
+  "20594": {
+    "sourceHash": "16e6e618d8fe146862012121c7ab4c7f58165a51f48af33f4b96282eb83653dd",
+    "english": "Footage of Iranian missiles from southern Lebanon",
+    "by": "n8n"
+  },
+  "20598": {
+    "sourceHash": "5947ae83742c682a1b43be91e120a90a2e319a0b83da78c96645c2ac7f91d4c7",
+    "english": "New Iranian missiles heading toward Jerusalem",
+    "by": "n8n"
+  },
+  "20601": {
+    "sourceHash": "03fcd0c3753bab5507ca10043401cc322befe1798ffbc668ba10b41bddd0303b",
+    "english": "Missile attacks strike Israel",
+    "by": "n8n"
+  },
+  "20662": {
+    "sourceHash": "fc6a45829d8fd5f6121924da12bad26f29532cac6c30d241891f71410bb53aa0",
+    "english": "🔴 Air battle over Israel",
+    "by": "n8n"
+  },
+  "20664": {
+    "sourceHash": "125f6455396866c40815a0bfbcc7dac878239ceef9fb5b2553c8fb99359b162a",
+    "english": "🔴 🎥 Footage from the incident",
+    "by": "n8n"
+  },
+  "20669": {
+    "sourceHash": "0e5817a4707896cd984064eade319ec84e9e57d0a1d7a5ff724ec16d7477aa96",
+    "english": "🔴 Sound of an explosion in Baghdad",
+    "by": "n8n"
+  },
+  "20672": {
+    "sourceHash": "3d5ee2600699ca5dbc5b3f8e893df68a24e23f664f8d1cd881cb4eb43bc7f2f2",
+    "english": "🔴 Explosions in Baghdad, Karbala and Najaf",
+    "by": "n8n"
+  },
+  "20674": {
+    "sourceHash": "1653033643693038d76105a69091769beb228a458a9103cb2e067f63832244db",
+    "english": "🔴 Jordanian armed forces: destroyed two Balistiyin missiles and eight drones that targeted the kingdom",
     "by": "n8n"
   },
   "zFE5HR_W2-E": {
@@ -354,64 +389,59 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
-  "2027-01-02-23uor7-1fkrhux-46": {
-    "sourceHash": "a7a2109ea8a60fd4f23c552f6e8986cee0b86f3920d085a38f9b43f4d98d882b",
-    "english": "Missiles detected in the airspace over Saudi Arabia",
+  "2027-01-02-rqhr0i-1pkk762-34": {
+    "sourceHash": "4e86216a90e9ccc58b8e73d04138c99d6d071eb067706a315ee1f9ef90c5ed49",
+    "english": "Reports of aerial clashes over Israel",
     "by": "n8n"
   },
-  "2027-01-02-1ub271n-tydf9x-127": {
-    "sourceHash": "54bb9403fb289104cc7086ffdcd8e18929c200a7cb2776bd74aa4f9acb8ba01c",
-    "english": "A missile site in the Bidganeh area of Tehran province in Iran was subjected to an intensive attack",
+  "w20653": {
+    "sourceHash": "eb3ddf8ee98453312f288c6f5795c3bdc1354a4cab86555bea3dcec1040049e5",
+    "english": "Shirazi Husayniya targeted in Iraq",
     "by": "n8n"
   },
-  "2027-01-02-1p7oxn-101hu17-114": {
-    "sourceHash": "a2f1a9cb1fea8a42f77c8e973d066d46eadc0373ed98db253dd333f983c39b6e",
-    "english": "Mourners arrive at Hussein Military Hospital in Iraq to mourn those killed by bombing.\n\nCrowds of mourners gather near Hussein Military Hospital in the Iraqi capital Baghdad to lay out the bodies of martyrs",
+  "2027-01-02-3icnvb-qqrb7-28": {
+    "sourceHash": "b35b0d9ea01cd83e64d0aaa8733a08dfd0af93289a69017759e512e986aee110",
+    "english": "🔴 The Jurf al-Nasr area in Iraq was hit by air raids",
     "by": "n8n"
   },
-  "2027-01-02-1iicux-1cgo7ox-115": {
-    "sourceHash": "a2684e95358cacc80b5dae2cb968049be67779c250d396f73fb5d553cb2d7dfd",
-    "english": "U.S. President Donald Trump launches new air strikes against Iranian leaders",
+  "2027-01-02-dp59e-njiy2y-3081": {
+    "sourceHash": "63870be044193d124fbbe5c8e3fb721ddcebc115ed6b06529f7b2facfe7b03d9",
+    "english": "Israel's Home Front Command announces the end of the state of alert in wide areas",
     "by": "n8n"
   },
-  "2027-01-02-kaxm83-1a55eb7-244": {
-    "sourceHash": "bb681f9e2b58a65fc0ca7d1f015e453328f18e372f7e6ba84dfbc8f3285a4f4a",
-    "english": "U.S. administration accuses Iran of spending huge sums to sponsor what it described as terrorism",
+  "2027-01-02-b5vaf0-14ujp06-28": {
+    "sourceHash": "88d1a1e6ba752ca44d72c21129233a27d63c572e85d4911c09a56100a870f66e",
+    "english": "Massive explosions heard in central Palestine",
     "by": "n8n"
   },
-  "2027-01-02-5eoqvx-jvjjsf-2344": {
-    "sourceHash": "182a3c7de0b7775b58874e29b123aade3a719e0464b774d910abe21a6183e422",
-    "english": "U.S. President Donald Trump justifies escalating the war against Iran with claims of plots to assassinate him",
+  "2027-01-02-7w6yoj-1bno4tz-29": {
+    "sourceHash": "e36592c40096440cc521b73250c699c38176b7fbf63eccf74a51042bfefa566e",
+    "english": "An earthquake occurs in central Israel",
     "by": "n8n"
   },
-  "2027-01-02-1i1e82h-1r1jggt-164": {
-    "sourceHash": "fe2ac34e704522593a4488e109527a376388e09c8eb8ad9494e795a4ee618d41",
-    "english": "Iranian Army targets early warning radars in UAE and Qatar bases\nThe Islamic Republic of Iran Army announced the targeting of early warning radars at bases in the UAE and Qatar.",
+  "2027-01-02-si62dq-6ea312-167": {
+    "sourceHash": "0eff5a6b1075eb2e6d9b188c68f909a85ed56e28b3582bb76aa2a3262827b3a3",
+    "english": "Iranian foreign ministry spokesperson accuses Washington of hostility for assassinating its Iranian negotiators",
     "by": "n8n"
   },
-  "2027-01-02-zc82r-o2ibpj-194": {
-    "sourceHash": "1b1d3e0e74bd1041f301b94c313c1504af3d277ef6df3c4a1c9221c96e10de2a",
-    "english": "Britain not planning to deploy warships to protect airbase in Cyprus\nBritain does not plan to deploy warships to protect its airbase in Cyprus.",
+  "2027-01-02-7vdjmk-ys9o6o-106": {
+    "sourceHash": "b86f1cbb2d01a45a6704c7f38bfe1b7732f6f52fed6369e054815042cf1cc09d",
+    "english": "Explosion hits Kohstak area in Hormozgan province, Iran",
     "by": "n8n"
   },
-  "2027-01-02-pe5ic-9x43gc-130": {
-    "sourceHash": "b9de72221574a3e21fc26769d862c9b6638fe54bd64db7a166b9dca5625a7fbd",
-    "english": "Projectiles hit two sites in Iran's Chaharmahal and Bakhtiari province\nProjectiles fell in two locations in Chaharmahal and Bakhtiari province in Iran.",
+  "2027-01-02-17kb7fa-o8qpdi-44": {
+    "sourceHash": "d6d2323f14b0c1b1553333eebf2984830f9466211625a220fe53fd27cf4e0842",
+    "english": "Videos circulate showing the targeting of Jubail industrial facilities in Saudi Arabia",
     "by": "n8n"
   },
-  "2027-01-02-1rppvx3-1thbp83-189": {
-    "sourceHash": "a379caa99f556993d888b208b6ae714f1dab81f8058497cf9600b2295794145c",
-    "english": "Israeli Foreign Minister Yair Lapid discusses cooperation against Iran's nuclear programs with US Secretary of State Marco Rubio\nIsraeli Foreign Minister Yair Lapid discusses cooperation against Iran's nuclear programs with US Secretary of State Marco Rubio.",
+  "2027-01-02-1s0rssb-1p61k9z-157": {
+    "sourceHash": "c236f4dceb6dbfe61ae34d97748cf9d1b03cb00ede17a5e9ebb34ae30db06865",
+    "english": "More than 1,270 people killed and injured in Iran, Iraq, and Gulf states following renewed conflict",
     "by": "n8n"
   },
-  "2027-01-02-zatd36-dk2rlm-117": {
-    "sourceHash": "927633471df552ccf8e90ecfef0ec1e60461599cfe60ab8d0596c61cf8eb8711",
-    "english": "Russian Foreign Ministry: Lavrov and Iranian counterpart stress importance of ending combat and returning to diplomacy\nRussian Foreign Ministry: Minister Lavrov and his Iranian counterpart emphasized in a phone call the importance of ending combat operations and returning to diplomacy.",
-    "by": "n8n"
-  },
-  "2027-01-02-1ruh9ej-de3yfb-82": {
-    "sourceHash": "cba689239546f67e2cf82aee0887dcb7d84b7c1f3e61cfb227b2b726d672de97",
-    "english": "Turkish Presidency: Erdogan calls on Trump to resolve disputes through negotiations\nTurkish Presidency: Erdogan called during a phone call with US President Trump for the resolution of disputes through negotiations.",
+  "2027-01-02-11yrdk7-1eni9jf-168": {
+    "sourceHash": "5f523838df72ed3f360d462b12faf50638ec9eece05d81237ce49c462d634b3d",
+    "english": "Number of people killed and injured in airstrike targeting food production unit in Iranian city of Hamadan",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
