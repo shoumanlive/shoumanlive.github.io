@@ -1,52 +1,122 @@
 {
-  "14815": {
-    "sourceHash": "c06737a34aba26daf580fd815b8a34895b4b9f5f64eb2eb57dac794dcb077e2d",
-    "english": "Missiles launched again toward Israel",
+  "14707": {
+    "sourceHash": "1295571cab7484598c864a431e0a9517a12c1f6a3f29697a4d89bb7b6e78fce6",
+    "english": "Air raid sirens now sounding in central Israel and Jerusalem",
     "by": "n8n"
   },
-  "14816": {
-    "sourceHash": "fd37da7e5f73e095559ca5a462cf8bee7ec693e8bf274970632ea521ebcf1d52",
-    "english": "Explosions heard in Iran's Kermanshah province",
+  "14718": {
+    "sourceHash": "f5e1af0a6464bb94c7dbd29ffee7ba6022e18400857c1d2daca7e62e14681d78",
+    "english": "Air raid sirens sounded from south of Tel Aviv",
     "by": "n8n"
   },
-  "14822": {
-    "sourceHash": "23f184ee3442edb08c16b1a0dc7e98c529a04d3efed79775989ad86bf078e49d",
-    "english": "Early warning: Missile launches detected, sirens expected within minutes in southern West Bank, Dead Sea, Jerusalem, and western Lachish",
-    "by": "n8n"
-  },
-  "14823": {
-    "sourceHash": "37260ec60f5d722ba3f7637dee1c9e8dfc47a418b11a5ee5bd619113100ebe1d",
-    "english": "New attack on holy Karbala province",
-    "by": "n8n"
-  },
-  "14834": {
-    "sourceHash": "22bfa1c88221596e7a34046798dd6cb4d89fa7490fce832adf23eb550308636f",
-    "english": "Interceptor missiles launched in Jerusalem and Tel Aviv",
-    "by": "n8n"
-  },
-  "15017": {
+  "14743": {
     "sourceHash": "999b33ee12cbc8505f5c96efbf3a121022b4492caf548f903464cf109bd8387d",
     "english": "Map of current alerts in Israel",
     "by": "n8n"
   },
-  "15018": {
-    "sourceHash": "ebc5d7ef9209a667670f49ad1aa7f3faa3d0f70c973c0a20d7e10befbadf7ef3",
-    "english": "Early warning: Rocket launches detected, sirens expected within minutes in Tel Aviv, Yarkon, and the coast",
+  "14744": {
+    "sourceHash": "2aabcaa7db0fad0099dec531a827d9fa7a7f05fd53da395b7c045f464ace2f68",
+    "english": "Early warning: Missile launches detected, sirens expected within minutes in southern Golan, northern Golan, central Galilee, lower Galilee, upper Galilee, Haifa Bay, Carmel, Beit She'an Valley, Wadi Ara, Menashe, and the front line",
     "by": "n8n"
   },
-  "15019": {
-    "sourceHash": "0ab43d250a2bad60a39bd9b1dd10b5e6232a247d8704757ba383dcf698ce0138",
-    "english": "First moments of Israeli-affiliated US raids on the Iranian city of Mashhad",
+  "14745": {
+    "sourceHash": "eddb4339c9b67f1d5ac40031ea854f5264522b39413b9a1bc4554dae60a1038d",
+    "english": "Interceptor missiles launched in the skies of several areas in Israel",
     "by": "n8n"
   },
-  "15022": {
-    "sourceHash": "e8d26c1238b041b9737b62d2290456f111e64678384c9e69b28cb6c55918c8ec",
-    "english": "Zionist-American aggression in Kermanshah",
+  "14746": {
+    "sourceHash": "6745c12dfe18974cba904895137017d8011d825661923e053bce043351ed6bd5",
+    "english": "Explosions heard in the skies of Jerusalem and Tel Aviv",
     "by": "n8n"
   },
-  "15023": {
-    "sourceHash": "858353191dda1df348b570e31c85002b9f233e8278ce5d5d57f7a47a1d2309bd",
-    "english": "Office of the Commander-in-Chief: Popular Mobilization Forces logistics support headquarters in Tuz Khurmatu district of Salah al-Din province subjected to brutal shelling",
+  "14747": {
+    "sourceHash": "8045103230b2f3acfc410615d972c9636ea7c6cfe4d96e18fcffc3fe7d6af2dd",
+    "english": "Sirens: Missile launches\n\nInner Plain, Lakhish, Dead Sea, Sharon, southern West Bank",
+    "by": "n8n"
+  },
+  "14748": {
+    "sourceHash": "aa05288769cfb3a9667e9652bb85e5e0ace299002da878171c05cccc6e30575c",
+    "english": "Sirens: Missile launches\n\nInner Plain, Lakhish, southern West Bank, northern West Bank, Tel Aviv area, Beit She'an Valley",
+    "by": "n8n"
+  },
+  "14754": {
+    "sourceHash": "4f72e6ad85c1f5c6867c8d5eb0c43c637f18a868dca0f6b67fc06f0a3026f59d",
+    "english": "Raids on Wasit in southern Iraq",
+    "by": "n8n"
+  },
+  "14772": {
+    "sourceHash": "d79874f906469ef20efad8aa611f964ea0612ff8970e42a96e2f7d33afcb35f1",
+    "english": "Iran launches rocket salvo toward Israel\n🔴 Observed launch of a rocket salvo from Iran toward Israel.",
+    "by": "n8n"
+  },
+  "14779": {
+    "sourceHash": "bdb32e7e3bd7d8b67aae09a7cb56ba2f143d009a56639c435ebd517e654a1f51",
+    "english": "Video from Jordan circulates\n🔴 Circulating video from Jordan",
+    "by": "n8n"
+  },
+  "14780": {
+    "sourceHash": "9f7b14205f46f8992901005e09879de6b0077760115426730507b5a8173bbe44",
+    "english": "Missile launches reported\n📍 Upper Galilee, Yarkon, Tel Aviv area, Sharon, Interior Plain, Lakhish",
+    "by": "n8n"
+  },
+  "14901": {
+    "sourceHash": "a87f6a862b1090bfae6cf9ce5712c007bb71f99ac9792fdd65b9df32179d965a",
+    "english": "🚨 War alerts\n\n🔴 Iraqi media: hearing explosions in the capital Baghdad",
+    "by": "n8n"
+  },
+  "14904": {
+    "sourceHash": "7f63293e8319bff0ccf04b26b879907c436d3f4c42b14e9627c85a32121c9b5a",
+    "english": "🚨 War alerts\n\n🔴 Iranian missiles in Tel Aviv sky",
+    "by": "n8n"
+  },
+  "14905": {
+    "sourceHash": "0f9d4e1abf52894cfe6dd51f7944a088a5ce52c9329c4a72f65105a84694a5a6",
+    "english": "🚨 War alerts\n\n🔴 Continued missile launches from Iran toward hostile targets",
+    "by": "n8n"
+  },
+  "14906": {
+    "sourceHash": "a55e74cd3953438c4bc29daa4568cc624478193f9ffc4a2db8de1ffd235762da",
+    "english": "🚨 Sirens: missile launch\n\n📍 Haifa Bay, Upper Galilee, Northern Golan, Galilee Center, Karmel, Tel Aviv area, Sharon, the Coast, Yarkon, North of the West Bank",
+    "by": "n8n"
+  },
+  "14907": {
+    "sourceHash": "f682699f75336071b08031b76938e0210565fc0526588cd9490a151781d8c270",
+    "english": "🚨 War alerts\n\n🔴 Intense launch of ballistic missiles targeting Tel Aviv",
+    "by": "n8n"
+  },
+  "14908": {
+    "sourceHash": "06b9e447df85cd2234dd30ec07871db38bdcc313af4016f13ed29c0b19f3d096",
+    "english": "🚨 War alerts\n\n🔴 Scenes from the aggression on Iraq's Wasit province",
+    "by": "n8n"
+  },
+  "14959": {
+    "sourceHash": "b8254a42c6648a7649d96301d281ab57a4f3839188cb0164ed19f23a6cd0dcb9",
+    "english": "🚨 Early warning: missile launch detected, sirens expected within minutes in Jerusalem, South West Bank, the Dead Sea.",
+    "by": "n8n"
+  },
+  "14964": {
+    "sourceHash": "0a5155f5e31473aeec3d7e52d24705ef85a2a53ee2d253b019b56a464afbbfda",
+    "english": "🚨 War alerts\n🔴 A missile fell directly north of Israel",
+    "by": "n8n"
+  },
+  "14976": {
+    "sourceHash": "771a40669a41cade252609f72b69ebaca49ae4e283fa6e9c572f8a347b69ff2d",
+    "english": "🚨 Alert sirens: missile launches\n📍 Jerusalem, South West Bank, the Dead Sea, North West Bank, the Jordan Valley, the interior plain",
+    "by": "n8n"
+  },
+  "14977": {
+    "sourceHash": "162cbaacdd0bb3ed992273b95b92ea2988d590444c4707af0707420b6c152f73",
+    "english": "🚨 Alert sirens: missile launches\n📍 North West Bank, South West Bank, the Jordan Valley, the Dead Sea, Jerusalem, Ghor al-Bisan",
+    "by": "n8n"
+  },
+  "14978": {
+    "sourceHash": "85079d03d390343475a5470415015152cd4bce78b60bf0d687af4a3e4b70bacc",
+    "english": "🚨 War alerts\n🔴 Fires flare up at a gas plant in southern Israel",
+    "by": "n8n"
+  },
+  "14981": {
+    "sourceHash": "139eb774960e82b57efd1fd6ad30ee341625af38d8c52240552dabd33bab93a3",
+    "english": "🚨 War alerts\n🔴 US State Department updates travel warning for Bahrain: Level 4, do not travel",
     "by": "n8n"
   },
   "zFE5HR_W2-E": {
@@ -349,34 +419,84 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
-  "2027-01-02-1azjv0z-x8nebp-1179": {
-    "sourceHash": "52852253ecc2ea1bd2e2a0c5884dfa481edfdc90800948d5e8b052b1f4ca80f6",
-    "english": "Israeli government head Gadi Eisenkot announces start of joint military operation with the United States against Iran",
+  "2027-01-02-1qjqvj9-bfh2mp-80": {
+    "sourceHash": "4f1d592a97fbc1a0aa562bcc531bdd4bcf36c99e74052a8288723ff6b7928967",
+    "english": "🚨 War alerts\n🔴 Trump officially announces resumption of strikes on Iran",
     "by": "n8n"
   },
-  "w14984": {
-    "sourceHash": "b8b0f04b559645181b2a5480affc267c85a1cbb492b04d03a16b1d24e4ecdd33",
-    "english": "7 people martyred in shelling targeting Popular Mobilization Forces headquarters in Baghdad\n\nA security source reported that the shelling hit the headquarters of the staff, technical equipment, and the Third Brigade of the Popular Mobilization Forces, noting that the targeted site is one kilometer away from the Iraqi Prime Minister's palace.",
+  "2027-01-01-1cu49bb-vye1n7-60": {
+    "sourceHash": "668c47960220e58db5fa8533cee02ce6327a1f49231f33d68e36e9c37bd3dd4a",
+    "english": "🚨 War alerts\n🔴 Iranian missiles heading",
     "by": "n8n"
   },
-  "2027-01-02-1cmhwpp-1fsrg67-95": {
-    "sourceHash": "2a31d965fa8ce89c7d4e6badb0581dceb21481451317950097a927e54606d4c6",
-    "english": "Iran's Supreme National Security Council: Country's management arrangements were previously approved and received the Supreme Leader's approval",
+  "2027-01-02-1vw5imr-1ikr4zp-95": {
+    "sourceHash": "e654484e45f4905b01f0d2237c60a5c4111b5e09747969c9efcc96701c531d74",
+    "english": "🚨 War alerts\n\n🔴 Iranian missiles over Tel Aviv sky in Israel",
     "by": "n8n"
   },
-  "2027-01-01-bcqysq-1yvjyoi-42": {
-    "sourceHash": "25461b22e47341e9ed6cd088e79f9d19e529caa2c71b4512327d10e9d62d1723",
-    "english": "Sirens activated in Gaza envelope areas and Ashkelon",
+  "2027-01-01-2vnn3v-1hdx65v-157": {
+    "sourceHash": "06e67cf03e04996c7922a7049bf456c706d58d471defb8dd176dc9b28ca0cefa",
+    "english": "🚨 War alerts\n\n🔴 Hearing sounds of warplanes flying over the Iranian cities of Isfahan and Qazvin",
     "by": "n8n"
   },
-  "2027-01-01-1rlj9l5-13n580z-84": {
-    "sourceHash": "786d3e18d7b27580465e0d72677cb395edd79e142b915fe95ff75bae5b6c2f17",
-    "english": "Syrian Aviation Authority head: Airspace closed and flights from Damascus airport suspended for 24 hours",
+  "2027-01-01-wutj6v-1u22nq1-63": {
+    "sourceHash": "739c59e64e187add43496f1038ab91c1f2f2d9877a45690779c4ba8331034239",
+    "english": "Trump accuses Iran of developing chemical weapons and planning fentanyl attacks\n🔴 President Donald Trump accuses Iran of developing chemical weapons and planning to use fentanyl against densely populated areas.",
     "by": "n8n"
   },
-  "2027-01-01-1fuxqg7-1f0zhj9-93": {
-    "sourceHash": "6bf7c4e6b2397e5ccf5f6e8b21be742c76666cfed363dc43df0b1a9bc92c4a55",
-    "english": "Ballistic missiles hit Tel Aviv tonight",
+  "2027-01-01-w9ot7u-1ip9wqc-421": {
+    "sourceHash": "2e9a4f7fc222e84b2e385680775f7056cfce77ecaffb06779aec655b48785532",
+    "english": "Missiles launched from Iran's Isfahan province toward central Israel\n🔴 Observed missile launches from Isfahan province in Iran toward central Israel.",
+    "by": "n8n"
+  },
+  "2027-01-01-15bsv09-14qm1hz-171": {
+    "sourceHash": "b29b11ddb8f1602ac4a7b9aa61f7e07c3ad6569c1b7d12ac089c437a34cc2f6c",
+    "english": "Airstrike targets Iraq's Salah al-Din province\n🔴 Airstrike targeting Salah al-Din province in Iraq.",
+    "by": "n8n"
+  },
+  "2027-01-01-19q9md8-1ssj2vk-120": {
+    "sourceHash": "5fad74e44914ce381c03d002b2fb0e85f6ff2f0498460ec4d592087cbfec31be",
+    "english": "Iranian MP Ibrahim Azizi says others ignited fire with limitless flames\n🔴 Ibrahim Azizi, head of the National Security and Foreign Policy Committee in the Iranian parliament, said: You are the ones who ignited this fire, and its flames know no limits.",
+    "by": "n8n"
+  },
+  "2027-01-01-pfht8l-s6a8w7-295": {
+    "sourceHash": "8a059491336d56433b44483bdceccba0a806b075983459522e3c6d0f55ab18be",
+    "english": "Democratic leader Hakeem Jeffries to introduce bill to end costly war in Iran\n🔴 Hakeem Jeffries, leader of the Democrats in the House of Representatives, said Democrats will introduce a binding bill aimed at ending the reckless and costly war in Iran.",
+    "by": "n8n"
+  },
+  "2027-01-01-14xkdn1-1eq6cer-74": {
+    "sourceHash": "0c003bc0bc6737b56b6f08efce375e7c04060187a78801a29a539a01afbfb426",
+    "english": "Trump: Iran seeks to possess nuclear weapons",
+    "by": "n8n"
+  },
+  "2027-01-01-va5ef3-q6uuz-91": {
+    "sourceHash": "4d51be02fce9cc9c9e48ac6f087524d196a1589156fc93dec9939fa4ae493079",
+    "english": "Trump: Iran escalates attacks on global navigation and trade to cause worldwide oil and energy shortage",
+    "by": "n8n"
+  },
+  "2027-01-01-qg679k-1avgeae-74": {
+    "sourceHash": "35cde37584bb0052e55c0104720a8a337d2e91f1f133d2a527715ffbe45c7b2d",
+    "english": "Power outage hits Natanz and Kashan; Israeli army announces joint US operation targeting Iran's nuclear program\n🔴 Power outage in the Iranian cities of Natanz and Kashan.\n🔴 Israeli army announces the start of a joint military operation with the United States targeting Iran's nuclear program.",
+    "by": "n8n"
+  },
+  "2027-01-01-5rwq9y-pyqu9k-99": {
+    "sourceHash": "b20b44e71ce1fef13686a3688316b962f1492fe4fd37e2e5940084ff37d1364c",
+    "english": "Trump: If Iran attacks regional energy sources, its own energy, infrastructure and economy will be destroyed",
+    "by": "n8n"
+  },
+  "2027-01-01-5dtgng-9skwds-67": {
+    "sourceHash": "d9ba6c8c36030eaf09cddfd0cf8ca34a2701d480ef762c718e0933c1b07c1461",
+    "english": "Israeli official says operation hit senior Iranian commander; sirens activated in West Bank, Ghor and Jerusalem; hostile missiles over Iraq\n🔴 Israeli official announces execution of an operation that targeted a senior Iranian commander.\n🔴 Sirens activated in areas of the West Bank.\n🔴 Sirens activated in the Ghor area.\n🔴 Sirens activated in Jerusalem and its surroundings.\n🔴 Hostile missiles flying over Iraq.",
+    "by": "n8n"
+  },
+  "2027-01-01-142vc1c-q5xuw4-95": {
+    "sourceHash": "1e4bb74c78738b521b726455803ef5fe75c50fe8019bd4059c054c3dd3dee8c8",
+    "english": "Trump: If Tehran attacks the regional energy sector, Iran's infrastructure and economy will be completely destroyed",
+    "by": "n8n"
+  },
+  "w14682": {
+    "sourceHash": "93f9fe697bc0fac5ca5c1bfd487a30431349d9a1d93207197751a09629d50a77",
+    "english": "Media reports indicate successful assassination in Israel\n\nReports stated that an assassination operation was successful, without providing additional details regarding the identity of the target or the location of the incident.",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
