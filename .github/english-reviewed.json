@@ -1,77 +1,37 @@
 {
-  "15230": {
-    "sourceHash": "c159306fe48243e2bd9a6a36ca1ab4f602467694fa05f51b2332bfe27ae0e317",
-    "english": "Missile barrage launched now from the Islamic Republic toward Israel and US bases in the region",
+  "15451": {
+    "sourceHash": "999b33ee12cbc8505f5c96efbf3a121022b4492caf548f903464cf109bd8387d",
+    "english": "Map of current warnings in Israel",
     "by": "n8n"
   },
-  "15231": {
-    "sourceHash": "92e9b1c432e3fd683d3959ad055831215d8fd5f6395b9fb7fb79a3caba5b1fdd",
-    "english": "Attack targets Bahrain",
+  "15452": {
+    "sourceHash": "299c449f50ba477e2f2cac89ccdde0f7e94918690d2eb4903262bca85ea64d26",
+    "english": "Early warning: Rocket launches detected, sirens expected within minutes in Beit She'an, Northern Golan, Central Galilee, Lower Galilee, Upper Galilee, and Southern Golan",
     "by": "n8n"
   },
-  "15234": {
-    "sourceHash": "1dbf12fbd031ca9a01bad3d662a088f55f21d1bcffbeee7b6f926baf266e4e67",
+  "15455": {
+    "sourceHash": "5d2aee1d02e3109a1f4d56786d66c2648de937f95b5ebbed60f44cf6fc60ce0e",
+    "english": "US Embassy staff in Jordan instructed to seek shelter underground and remain in place immediately",
+    "by": "n8n"
+  },
+  "15457": {
+    "sourceHash": "999b33ee12cbc8505f5c96efbf3a121022b4492caf548f903464cf109bd8387d",
+    "english": "Map of current warnings in Israel",
+    "by": "n8n"
+  },
+  "15458": {
+    "sourceHash": "d80f30efd01af0155081920be853ae21a2745b3969d2a37ebed7f3d211e7229c",
+    "english": "Early warning: Rocket launches detected, sirens expected within minutes in Beit She'an, Northern Golan, Central Galilee, Lower Galilee, Upper Galilee, Southern Golan, Northern West Bank, Sharon, Wadi Ara, and Menashiyeh",
+    "by": "n8n"
+  },
+  "15460": {
+    "sourceHash": "3c17623e8fc89ec3d6ae80f74765f9373b03814f32e64278557a69f4b5d90d88",
     "english": "Explosions shake the UAE",
     "by": "n8n"
   },
-  "15235": {
-    "sourceHash": "d561938710bf0548cc12cf430b795cb136d98ad2cd3bc51a50614dfcb0acd768",
-    "english": "Iranian missiles toward Israel",
-    "by": "n8n"
-  },
-  "15257": {
-    "sourceHash": "3a6ea90484d366f78e740b3c2e344280ddcaef2d87f46d60a5cf84d313c6db29",
-    "english": "🚨 War alerts\n\n🔴 Israel targeted Jabal Fas in Iran.",
-    "by": "n8n"
-  },
-  "15262": {
-    "sourceHash": "f42641ef44ef74acab4673a83878a529015568eb540a961d14939561be7a68fd",
-    "english": "🚨 War alerts\n\n🔴 Iranians in the squares.",
-    "by": "n8n"
-  },
-  "15263": {
-    "sourceHash": "12f85c7bec3e937911c96fb7ce3dfeab8de932c3560ca85eb3361bd0ae909c11",
-    "english": "🚨 War alerts\n\n🔴 American and Israeli airstrikes in the holy city of Karbala.",
-    "by": "n8n"
-  },
-  "15323": {
-    "sourceHash": "d4f479093c6af7b0637b38d0b6a93b187626fe5c1d20b731679b51188f45437d",
-    "english": "Powerful explosions in Kuwait, heard from the Iraqi side",
-    "by": "n8n"
-  },
-  "15369": {
-    "sourceHash": "c51c8d93f68280c40cecba8d34243afee535938259de235e054bc36fd2147f1e",
-    "english": "Explosion heard in Bandar Abbas, Iran",
-    "by": "n8n"
-  },
-  "15372": {
-    "sourceHash": "d29a6f4db8860cd58048ecac80731d1ffc82b9a78ca66f5c762ab4dd3428d5c9",
-    "english": "Explosions shake Abu Dhabi",
-    "by": "n8n"
-  },
-  "15381": {
-    "sourceHash": "7b573711bd746d4ec1145c178c8bbf4e8fa7957413cda10b45754789675f39cd",
-    "english": "Tel Aviv skies",
-    "by": "n8n"
-  },
-  "15468": {
-    "sourceHash": "e730f3dc19a16874ea83ddedb11f6cf7073023f9b5c41c27bbf1f2fb40a8d164",
-    "english": "Fox News correspondent in Tel Aviv",
-    "by": "n8n"
-  },
-  "15470": {
-    "sourceHash": "4f6b27e50c4691cbe689eb2d89c69d11fae3e748846881cda2b3a1bc8d358dee",
-    "english": "Air defenses activated in Tabriz",
-    "by": "n8n"
-  },
-  "15481": {
-    "sourceHash": "7e9ed33ce98b12a388f5ca4b2637fa7073b0a96f33fde913bb3d188a69bae695",
-    "english": "Head of Iranian Red Crescent: More than 27 provinces targeted by airstrikes",
-    "by": "n8n"
-  },
-  "15490": {
-    "sourceHash": "e3d57b0373b6b31d136f095118c93dd28bab72387815858e5441eb8a2dc63203",
-    "english": "Trump to hold press conference with Defense Secretary Pete Hegseth and CIA Director\n\n16:00 Israel time: Trump will hold a press conference alongside Defense Secretary Pete Hegseth and the Director of the US Central Intelligence Agency (CIA).",
+  "15462": {
+    "sourceHash": "001eee8357e757641422a833a1254ad3b4a7e4860778b1e85bf7a89e87b699e8",
+    "english": "Three explosions heard in the Iranian city of Shiraz",
     "by": "n8n"
   },
   "zFE5HR_W2-E": {
@@ -374,69 +334,9 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
-  "w15443": {
-    "sourceHash": "db5abc12a0e09bf6d10d45f68331616e51eca5d77c32b0b0ab5ece6e70a4c5a1",
-    "english": "Israeli officials identify Iranian nuclear program as central target for current operations\n\nThe Wall Street Journal reported that Israeli officials are focusing specifically on the fortified underground \"Jabal al-Ma'wal\" nuclear facility.",
-    "by": "n8n"
-  },
-  "2027-01-02-1gz9qmc-1dlftwm-149": {
-    "sourceHash": "2dfd3d042ba595ff40751e194e261e1b92225c20cc162501eab605ad0dd44156",
-    "english": "Israeli army issues urgent warning to those near military industry factories and nuclear facilities in Iran",
-    "by": "n8n"
-  },
-  "2027-01-02-x9ohdh-cu7qin-32": {
-    "sourceHash": "a022e64094b6181bcc09d76dc701f50cf5e4e63b315d3f538214ecfa92f79c84",
-    "english": "Sirens activated in wide areas of the occupied Golan",
-    "by": "n8n"
-  },
-  "2027-01-02-v89ajo-1esyd7w-76": {
-    "sourceHash": "4f6ce3d514098bb22ce983c6de8481ee78dabf3a8eaa1520859da6618265a54e",
-    "english": "Trump: I will target all Iranian power stations if Iran targets energy in the Gulf",
-    "by": "n8n"
-  },
-  "2027-01-02-1vj9nl9-1pzepff-68": {
-    "sourceHash": "b97307fea36dbd420b25beae2cbbf4eac85f2b480b0422b82747c4d762ba9c3f",
-    "english": "Three passenger planes flying around Muscat International Airport in the Sultanate of Oman",
-    "by": "n8n"
-  },
-  "2027-01-02-9r5b0e-9necdu-89": {
-    "sourceHash": "54e0d0954ff60261dcf65ec9f659a27111ef23481f04bd76c8d26aef0a0a6b7c",
-    "english": "Representative of the Leader of the Revolution in the Supreme National Security Council of Iran, Dr. Saeed Jalili, martyred",
-    "by": "n8n"
-  },
-  "2027-01-02-19i6xi0-c3zig8-83": {
-    "sourceHash": "e61a95c654dbd48d708683301ebe9ac9a0e70f9b05906e4befd4ad8027fc6e81",
-    "english": "First image of the criminal Trump following the first wave of attacks on Iran in the operations room",
-    "by": "n8n"
-  },
-  "2027-01-02-1xed8r3-183yyqj-193": {
-    "sourceHash": "4b6b53a714d27239684af7dfe153cff9ad4ed20078ec1dca56d5ebb91140699e",
-    "english": "🚨 War alerts\n\n🔴 Destruction of two bridges in northwestern Iran due to American and Israeli strikes.",
-    "by": "n8n"
-  },
-  "2027-01-02-rq2mf1-18z1go3-24": {
-    "sourceHash": "352f68715ed0f24076f73e22b71fcd5dc208157904f9f49d317a2b7d8d3e3945",
-    "english": "🚨 War alerts\n\n🔴 The Israeli army publishes photos of its chief of staff and military leaders in the air force command room.",
-    "by": "n8n"
-  },
-  "2027-01-02-1pzm3me-12wz7ts-270": {
-    "sourceHash": "549169f07178e223b57118de050ddfa9d599373f7aa4831bd4002e848f511b11",
-    "english": "🚨 War alerts\n\n🔴 The United States shells the Jabal al-Fas area in Iran.",
-    "by": "n8n"
-  },
-  "2027-01-02-ev547u-1x77x5c-74": {
-    "sourceHash": "38cfd6cc7b84c6e8d55a26026c104903efd553c322d54bbdb43c22419a97dac7",
-    "english": "Additional missiles spotted launched from Iran toward Israel",
-    "by": "n8n"
-  },
-  "2027-01-02-1omc2br-tzjxen-53": {
-    "sourceHash": "c4cdf24860d9953968601da7f23e22b3655a1eee92ce375c6f9455e4582a1c6e",
-    "english": "Reports of a projectile launched from the Bidganeh area in Iran",
-    "by": "n8n"
-  },
-  "2027-01-01-1yagkhn-1a11zpx-47": {
-    "sourceHash": "8ac5dae58dd49c6498aac7d30574021b2f671d67f479b31bb04f4e3c53c24b03",
-    "english": "Attack occurs in Souq Al-Shuyukh district of Dhi Qar governorate in Iraq",
+  "2027-01-02-1tecuhh-kl6mw5-125": {
+    "sourceHash": "a0773cbf2f4fbea5664020f683ec5b3238a2982bb04775cbf29b0ffe6f0e1871",
+    "english": "Jordanian authorities confirm continued aerial operations without closing the airspace",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
