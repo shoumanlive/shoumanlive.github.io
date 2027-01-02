@@ -1,4 +1,19 @@
 {
+  "19507": {
+    "sourceHash": "e71f912f50aa17aafe3d72daf00f31dd16fe96b0de62de483c82138c82de8b08",
+    "english": "Explosions shake Riyadh now",
+    "by": "n8n"
+  },
+  "19522": {
+    "sourceHash": "2c3eb9ae62253c0d7be5f4e5b2fd2e57117ecb6fc012edd5722247ed0474594d",
+    "english": "Lapid to foreign media: If Iran escalates, we will destroy its energy infrastructure",
+    "by": "n8n"
+  },
+  "19532": {
+    "sourceHash": "41a70c6f394f282b111800d4b953553c88b40d60fc9143878a3365fd7ec0eddf",
+    "english": "US President Trump: Iranian Supreme Leader Khamenei was more responsible than anyone for the escalation of the campaign of violence, repression, terrorism, and mass killing",
+    "by": "n8n"
+  },
   "zFE5HR_W2-E": {
     "sourceHash": "c162036feb11f2f1f5cd4457ff8e42e09bfc7f67f86e02126083b13ad79d07b3",
     "english": "Mustafa Shouman live on Mekameleen TV"
@@ -298,6 +313,31 @@
   "m165845": {
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
+  },
+  "2027-01-02-63owme-27af7o-249": {
+    "sourceHash": "40fa0bb09c387b966c8b51ea558806520481b60b9f83045447c342ae0bee9021",
+    "english": "Funeral for martyred prisoner Shadi Hassasneh and injuries in settler attacks in the West Bank",
+    "by": "n8n"
+  },
+  "2027-01-02-1n8vdgk-lf8iba-130": {
+    "sourceHash": "a3a753562f9466ea4abcffc5c22b81f20e91ad42d0c95c67258a594d80cf70fb",
+    "english": "Jordanian Foreign Ministry condemns Iranian attacks targeting US embassies in Riyadh, Doha, and Manama",
+    "by": "n8n"
+  },
+  "2027-01-02-5hhiam-1wc2q42-40": {
+    "sourceHash": "1f9aab24ed63d65b993cc1f273a2c1d966da66792605b99b0aab24043ae3e59e",
+    "english": "Oil complex in Jubail and US consulate in Dhahran, eastern Saudi Arabia, targeted",
+    "by": "n8n"
+  },
+  "2027-01-02-1u1nmjn-qx81wh-174": {
+    "sourceHash": "4b2a03ad3e91cabe3e8f7d69681d607ef4452f15bf5d5c88451b15e48824c826",
+    "english": "Iranian Parliament Speaker Mohammad Baqer Qalibaf vows to make 2027 unforgettable for the failed empire and its followers",
+    "by": "n8n"
+  },
+  "x-2139365666851533268": {
+    "sourceHash": "ed91c3e59538431ca06f77f2d4b578cdeeb164c5c08d9aa31bfc1c2239b9a759",
+    "english": "US Consulate in Dammam, Saudi Arabia, targeted\n\nUS Consulate in Dhahran, eastern Saudi Arabia, targeted\n\nOil complex in Jubail and US consulate in Dhahran, eastern Saudi Arabia, targeted",
+    "by": "n8n"
   },
   "r1PShlJ4JEE": {
     "sourceHash": "b7fc1b3f774af5d4aa70650a93dbd10cce4abd3ac6021443c59c04bc2c3ef4b3",
