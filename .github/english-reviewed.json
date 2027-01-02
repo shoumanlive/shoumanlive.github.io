@@ -1,69 +1,4 @@
 {
-  "14640": {
-    "sourceHash": "d8bc273aa9c5c5a43c07ae963b9c36abe4a32a782b7afeb6f04c68f2bb00e70a",
-    "english": "Iranian local media: More than 10 strikes target Payam Airport in Karaj and violent strikes target Mehrabad Airport in Tehran",
-    "by": "n8n"
-  },
-  "14644": {
-    "sourceHash": "218727b334f6f486f6483859ca46bdd8ede4bb12429fcce2e395e574f4110e29",
-    "english": "Israeli municipalities announce opening shelters after raids on Iran",
-    "by": "n8n"
-  },
-  "14678": {
-    "sourceHash": "ac539a7998e50df2ef2366dad0a0899ffad436088b8f28d5e3599bed6728fc8c",
-    "english": "Israeli radio: The name of the current operation against Iran is \"True Alliance\"",
-    "by": "n8n"
-  },
-  "14686": {
-    "sourceHash": "fc4fc4f4f023866b3d502c29b56f0e641dbe77f01b7b1f2704aff3e8f632c40e",
-    "english": "Moment of an explosion in the sky over the city of Mashhad, northeastern Iran",
-    "by": "n8n"
-  },
-  "14707": {
-    "sourceHash": "1295571cab7484598c864a431e0a9517a12c1f6a3f29697a4d89bb7b6e78fce6",
-    "english": "Air raid sirens now sounding in central Israel and Jerusalem",
-    "by": "n8n"
-  },
-  "14718": {
-    "sourceHash": "f5e1af0a6464bb94c7dbd29ffee7ba6022e18400857c1d2daca7e62e14681d78",
-    "english": "Air raid sirens sounded from south of Tel Aviv",
-    "by": "n8n"
-  },
-  "14743": {
-    "sourceHash": "999b33ee12cbc8505f5c96efbf3a121022b4492caf548f903464cf109bd8387d",
-    "english": "Map of current alerts in Israel",
-    "by": "n8n"
-  },
-  "14744": {
-    "sourceHash": "2aabcaa7db0fad0099dec531a827d9fa7a7f05fd53da395b7c045f464ace2f68",
-    "english": "Early warning: Missile launches detected, sirens expected within minutes in southern Golan, northern Golan, central Galilee, lower Galilee, upper Galilee, Haifa Bay, Carmel, Beit She'an Valley, Wadi Ara, Menashe, and the front line",
-    "by": "n8n"
-  },
-  "14745": {
-    "sourceHash": "eddb4339c9b67f1d5ac40031ea854f5264522b39413b9a1bc4554dae60a1038d",
-    "english": "Interceptor missiles launched in the skies of several areas in Israel",
-    "by": "n8n"
-  },
-  "14746": {
-    "sourceHash": "6745c12dfe18974cba904895137017d8011d825661923e053bce043351ed6bd5",
-    "english": "Explosions heard in the skies of Jerusalem and Tel Aviv",
-    "by": "n8n"
-  },
-  "14747": {
-    "sourceHash": "8045103230b2f3acfc410615d972c9636ea7c6cfe4d96e18fcffc3fe7d6af2dd",
-    "english": "Sirens: Missile launches\n\nInner Plain, Lakhish, Dead Sea, Sharon, southern West Bank",
-    "by": "n8n"
-  },
-  "14748": {
-    "sourceHash": "aa05288769cfb3a9667e9652bb85e5e0ace299002da878171c05cccc6e30575c",
-    "english": "Sirens: Missile launches\n\nInner Plain, Lakhish, southern West Bank, northern West Bank, Tel Aviv area, Beit She'an Valley",
-    "by": "n8n"
-  },
-  "14754": {
-    "sourceHash": "4f72e6ad85c1f5c6867c8d5eb0c43c637f18a868dca0f6b67fc06f0a3026f59d",
-    "english": "Raids on Wasit in southern Iraq",
-    "by": "n8n"
-  },
   "14772": {
     "sourceHash": "d79874f906469ef20efad8aa611f964ea0612ff8970e42a96e2f7d33afcb35f1",
     "english": "Iran launches rocket salvo toward Israel\n🔴 Observed launch of a rocket salvo from Iran toward Israel.",
@@ -77,6 +12,31 @@
   "14780": {
     "sourceHash": "9f7b14205f46f8992901005e09879de6b0077760115426730507b5a8173bbe44",
     "english": "Missile launches reported\n📍 Upper Galilee, Yarkon, Tel Aviv area, Sharon, Interior Plain, Lakhish",
+    "by": "n8n"
+  },
+  "14815": {
+    "sourceHash": "c06737a34aba26daf580fd815b8a34895b4b9f5f64eb2eb57dac794dcb077e2d",
+    "english": "Missiles launched again toward Israel",
+    "by": "n8n"
+  },
+  "14816": {
+    "sourceHash": "fd37da7e5f73e095559ca5a462cf8bee7ec693e8bf274970632ea521ebcf1d52",
+    "english": "Explosions heard in Iran's Kermanshah province",
+    "by": "n8n"
+  },
+  "14822": {
+    "sourceHash": "23f184ee3442edb08c16b1a0dc7e98c529a04d3efed79775989ad86bf078e49d",
+    "english": "Early warning: Missile launches detected, sirens expected within minutes in southern West Bank, Dead Sea, Jerusalem, and western Lachish",
+    "by": "n8n"
+  },
+  "14823": {
+    "sourceHash": "37260ec60f5d722ba3f7637dee1c9e8dfc47a418b11a5ee5bd619113100ebe1d",
+    "english": "New attack on holy Karbala province",
+    "by": "n8n"
+  },
+  "14834": {
+    "sourceHash": "22bfa1c88221596e7a34046798dd6cb4d89fa7490fce832adf23eb550308636f",
+    "english": "Interceptor missiles launched in Jerusalem and Tel Aviv",
     "by": "n8n"
   },
   "14901": {
@@ -409,6 +369,21 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
+  "2027-01-01-bcqysq-1yvjyoi-42": {
+    "sourceHash": "25461b22e47341e9ed6cd088e79f9d19e529caa2c71b4512327d10e9d62d1723",
+    "english": "Sirens activated in Gaza envelope areas and Ashkelon",
+    "by": "n8n"
+  },
+  "2027-01-01-1rlj9l5-13n580z-84": {
+    "sourceHash": "786d3e18d7b27580465e0d72677cb395edd79e142b915fe95ff75bae5b6c2f17",
+    "english": "Syrian Aviation Authority head: Airspace closed and flights from Damascus airport suspended for 24 hours",
+    "by": "n8n"
+  },
+  "2027-01-01-1fuxqg7-1f0zhj9-93": {
+    "sourceHash": "6bf7c4e6b2397e5ccf5f6e8b21be742c76666cfed363dc43df0b1a9bc92c4a55",
+    "english": "Ballistic missiles hit Tel Aviv tonight",
+    "by": "n8n"
+  },
   "2027-01-01-wutj6v-1u22nq1-63": {
     "sourceHash": "739c59e64e187add43496f1038ab91c1f2f2d9877a45690779c4ba8331034239",
     "english": "Trump accuses Iran of developing chemical weapons and planning fentanyl attacks\n🔴 President Donald Trump accuses Iran of developing chemical weapons and planning to use fentanyl against densely populated areas.",
@@ -447,96 +422,6 @@
   "2027-01-01-2vnn3v-1hdx65v-157": {
     "sourceHash": "06e67cf03e04996c7922a7049bf456c706d58d471defb8dd176dc9b28ca0cefa",
     "english": "🚨 War alerts\n\n🔴 Hearing sounds of warplanes flying over the Iranian cities of Isfahan and Qazvin",
-    "by": "n8n"
-  },
-  "2027-01-01-14xkdn1-1eq6cer-74": {
-    "sourceHash": "0c003bc0bc6737b56b6f08efce375e7c04060187a78801a29a539a01afbfb426",
-    "english": "Trump: Iran seeks to possess nuclear weapons",
-    "by": "n8n"
-  },
-  "2027-01-01-va5ef3-q6uuz-91": {
-    "sourceHash": "4d51be02fce9cc9c9e48ac6f087524d196a1589156fc93dec9939fa4ae493079",
-    "english": "Trump: Iran escalates attacks on global navigation and trade to cause worldwide oil and energy shortage",
-    "by": "n8n"
-  },
-  "2027-01-01-qg679k-1avgeae-74": {
-    "sourceHash": "35cde37584bb0052e55c0104720a8a337d2e91f1f133d2a527715ffbe45c7b2d",
-    "english": "Power outage hits Natanz and Kashan; Israeli army announces joint US operation targeting Iran's nuclear program\n🔴 Power outage in the Iranian cities of Natanz and Kashan.\n🔴 Israeli army announces the start of a joint military operation with the United States targeting Iran's nuclear program.",
-    "by": "n8n"
-  },
-  "2027-01-01-5rwq9y-pyqu9k-99": {
-    "sourceHash": "b20b44e71ce1fef13686a3688316b962f1492fe4fd37e2e5940084ff37d1364c",
-    "english": "Trump: If Iran attacks regional energy sources, its own energy, infrastructure and economy will be destroyed",
-    "by": "n8n"
-  },
-  "2027-01-01-5dtgng-9skwds-67": {
-    "sourceHash": "d9ba6c8c36030eaf09cddfd0cf8ca34a2701d480ef762c718e0933c1b07c1461",
-    "english": "Israeli official says operation hit senior Iranian commander; sirens activated in West Bank, Ghor and Jerusalem; hostile missiles over Iraq\n🔴 Israeli official announces execution of an operation that targeted a senior Iranian commander.\n🔴 Sirens activated in areas of the West Bank.\n🔴 Sirens activated in the Ghor area.\n🔴 Sirens activated in Jerusalem and its surroundings.\n🔴 Hostile missiles flying over Iraq.",
-    "by": "n8n"
-  },
-  "2027-01-01-142vc1c-q5xuw4-95": {
-    "sourceHash": "1e4bb74c78738b521b726455803ef5fe75c50fe8019bd4059c054c3dd3dee8c8",
-    "english": "Trump: If Tehran attacks the regional energy sector, Iran's infrastructure and economy will be completely destroyed",
-    "by": "n8n"
-  },
-  "w14682": {
-    "sourceHash": "93f9fe697bc0fac5ca5c1bfd487a30431349d9a1d93207197751a09629d50a77",
-    "english": "Media reports indicate successful assassination in Israel\n\nReports stated that an assassination operation was successful, without providing additional details regarding the identity of the target or the location of the incident.",
-    "by": "n8n"
-  },
-  "2027-01-01-m6lxw2-10kgf8m-54": {
-    "sourceHash": "ea05cbdb2a23d8b8c1f5a5c0f25cf9d61851a15f51f0bba7052f60b0e46fb6f3",
-    "english": "Latest developments\n\nAn assassination operation took place in the Iranian capital, Tehran.\n\nIraqi authorities announce the closure of Iraqi airspace to air navigation.\n\nAn apartment in the Iranian city of Mashhad was targeted.",
-    "by": "n8n"
-  },
-  "2027-01-01-1pg13zm-15y6cxa-23": {
-    "sourceHash": "604abcb6fd1b3a66ffa8555cb31104feca4308ab1c4e27b95b71579e33907a98",
-    "english": "Latest developments\n\nReports of an Israeli attempt to assassinate Iranian guide Mojtaba Khamenei.\n\nFour ballistic missiles launched from Kermanshah province in Iran.\n\nAn explosion occurred in the Iranian city of Bandar Abbas.",
-    "by": "n8n"
-  },
-  "2027-01-01-1vhvlmu-1bwgcje-136": {
-    "sourceHash": "7346a82b6e1a633d9e1933f3c70c97d25ac8231a7d248a837223c96d0edee4a2",
-    "english": "Dozens of US and Israeli projectiles spotted over Iraqi airspace heading toward Iran\n\nReports stated that dozens of projectiles belonging to the United States and Israel were spotted over Iraqi airspace on their way to Iran.",
-    "by": "n8n"
-  },
-  "2027-01-01-gtn3xb-taa0z1-138": {
-    "sourceHash": "dba766202de2e276c46ed179e5a4ed92dc12d4d1b8f39c3aa1ac18c4161a5cd8",
-    "english": "Israeli attempt to assassinate Iranian guide Mojtaba Khamenei in the city of Mashhad",
-    "by": "n8n"
-  },
-  "w14659": {
-    "sourceHash": "593862e6ec30ae9de90e657a3f5d84486ad48036dfacebe50ebb9ba0d0346d1a",
-    "english": "Missiles in the sky over Iraq's Maysan province",
-    "by": "n8n"
-  },
-  "2027-01-01-tfrtcs-20sbc4-378": {
-    "sourceHash": "10288e96792597945ff399e37f7687bd205f31fe36b11a6bba33611f01c2169d",
-    "english": "Settlers attack Palestinian civilian and his son in Badiya, west of Salfit in the West Bank\n\nA Palestinian civilian and his son were assaulted by settlers while they were on their land in the town of Badiya, amid ongoing settler attacks on Palestinian property near settlement clusters.",
-    "by": "n8n"
-  },
-  "w14645": {
-    "sourceHash": "1a4e147683197850f64549ad2bfa15e830d9d400a6b4a72ac102bc7a928f6ee0",
-    "english": "Rocket salvo detected heading toward Israel",
-    "by": "n8n"
-  },
-  "2027-01-01-eif631-13ldkmb-87": {
-    "sourceHash": "eb6a813236a0d672cfba1272b5b2c14279e09af3ee71d5cfbfc83c35687645c3",
-    "english": "Air raid sirens sound across large areas of Israel",
-    "by": "n8n"
-  },
-  "2027-01-01-13oce1p-b96ptf-60": {
-    "sourceHash": "7360803a90d0819bb7732b3329e2ff2f8c769111a4b8d5b338ff69c5861f3aa8",
-    "english": "Latest developments\n\n🔴 Reports of strikes in Iran without official statements from Israel or the United States.\n\n🔴 Israel and the United States carry out joint attacks on targets in Iran.\n\n🔴 Israeli media claim continued strikes on Iranian targets and use of Iraqi airspace.",
-    "by": "n8n"
-  },
-  "w14638": {
-    "sourceHash": "11db3f815acece2d86b16652e3bd7b3c9291ac736ebc7992335bcd2b86696576",
-    "english": "Sanandaj in Iran comes under attack\n\nReports say an attack occurred in the city of Sanandaj in Iran's Kurdistan province.",
-    "by": "n8n"
-  },
-  "2027-01-01-1iyoedh-15gplar-46": {
-    "sourceHash": "3ca767e8ebaf8147a8c4c2366f0b0824488eeabd87a4ffbcde8f484b9c5974fc",
-    "english": "Trump statement expected shortly...",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
