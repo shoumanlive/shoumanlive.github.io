@@ -1,12 +1,47 @@
 {
-  "18705": {
-    "sourceHash": "ba649cd1289dd1aa9b735fd1699844bf6ee37fda94553d441a452a405ee6fdf1",
-    "english": "Chairman of the US Joint Chiefs of Staff: Abraham Lincoln and George Bush aircraft carrier groups participated in striking Iran",
+  "18279": {
+    "sourceHash": "297e1668cd410911b9d4105975333a8309db2eda67dc5099945cef835c49a8d8",
+    "english": "US President Trump: the war will end within a week if we agree with the Democrats' stance.\nUS President Donald Trump claims the war with Iran will end in less than a week if Democrats rally behind him.\nUS President Donald Trump claims the war with Iran will end in less than a week if Democrats rally behind him.",
     "by": "n8n"
   },
-  "18707": {
-    "sourceHash": "beb9d8448e1ab0f5b4bdc462b862c7532a005c20abd88cd8a9c84184b61a03d7",
-    "english": "Scenes from the sky over Tel Aviv",
+  "18446": {
+    "sourceHash": "5d17c1492d30f1d8dcaa67f96a8a67b9bce965f7465d7e3af85c3c364363dc1c",
+    "english": "US President Donald Trump announces release of classified documents revealing Iranian plans to target US officials",
+    "by": "n8n"
+  },
+  "18449": {
+    "sourceHash": "6ce5160d221fd350baa91470e7633f24a048e9b4371c3cf01a47ed0e0379f2db",
+    "english": "Suicide drones over Baghdad",
+    "by": "n8n"
+  },
+  "18514": {
+    "sourceHash": "50234fc628b23a8112d2709e24069cd8480412a34cd218ea02e433fd0e8881d8",
+    "english": "British Prime Minister: We are deeply frustrated by Iran's non-engagement in meaningful negotiations but renewed conflict is not a solution",
+    "by": "n8n"
+  },
+  "18532": {
+    "sourceHash": "9cb9cc13770df97a535bb463bf96f634336bb3eada1103a1d8155e1023e425cc",
+    "english": "US Secretary of Defense Hegseth: We will put an end to the Iranian threat on our terms",
+    "by": "n8n"
+  },
+  "18535": {
+    "sourceHash": "90a5dfdebb391ab1a31d1c52e3a6e3f17738bc3c8c0294b0455d4d89329e7f47",
+    "english": "Launch of another missile from Iran toward Israel is under examination and verification",
+    "by": "n8n"
+  },
+  "18662": {
+    "sourceHash": "a12b5e059d41e8f45ce1c22e4d87660807667966865c533c2a59696d9f6eea06",
+    "english": "Missiles toward Israel",
+    "by": "n8n"
+  },
+  "18664": {
+    "sourceHash": "a06be8ba908b99a0acf1ab2032045248ffc9ad837a1c538de9aadbfa4814b86f",
+    "english": "Kin: Operation launched with cyber attacks and space missions to disrupt Iranian communications",
+    "by": "n8n"
+  },
+  "18671": {
+    "sourceHash": "3d8daaaef637fc95c4ae6960191622a29b16ff285cc32ddbc2b325b2703bf013",
+    "english": "Kin: First phase aims to achieve air superiority over Iran and disable its air defense systems",
     "by": "n8n"
   },
   "zFE5HR_W2-E": {
@@ -309,34 +344,64 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
-  "2027-01-02-1sqhku4-12t0b7a-197": {
-    "sourceHash": "2784787c17603da6401ec960a29d9429f7e7e54dbcd98b3d88f0629a2f8e6307",
-    "english": "CIA claims Iran is accelerating development of chemical warheads",
+  "https://t.me/alibk3/45368": {
+    "sourceHash": "7f9f8f8db899b438a25a9d0c76839f95dc68b79a9008249fe755e4361d613f6e",
+    "english": "President-elect Donald Trump vows to continue military action until Iranian military capabilities are destroyed\n\nTrump said the US army will continue its operations until it destroys what he described as Iran's war machine, its chemical weapons and its ability to display force, emphasizing his country's commitment to achieving its military objectives to what he called a complete victory.",
     "by": "n8n"
   },
-  "2027-01-02-kagj25-1f89tj1-197": {
-    "sourceHash": "755260b97b1f61598ac41a7a68845bf252dc2a1630bb17b6c39b78208c5c55ab",
-    "english": "Second wave of US airstrikes begins in the region",
+  "2027-01-02-1w7uzg9-zqlpwl-165": {
+    "sourceHash": "c1893022f2c78c567d5c1ee98bb6491577fe8d45799083f9638418ba3b5cf8e8",
+    "english": "US embassy in Riyadh targeted by two missiles, no reports of casualties",
     "by": "n8n"
   },
-  "2027-01-02-13b9c4g-1i1tcd0-213": {
-    "sourceHash": "32ffe39869ec36766c0f4ee7b184a90de505976ee66c1801ccf87f3f900a5eeb",
-    "english": "Commander of US Central Command announces continuation of strikes against Iranian nuclear, chemical and biological capabilities",
+  "2027-01-02-1d03yhu-1mvudl8-226": {
+    "sourceHash": "f8855983a6b94a570b2c79f6ad3b5f6670e36162921656f8725bde2a98b23f7f",
+    "english": "US Secretary of War Pete Hegseth announces doubled air and naval force in latest attack on Iran\n\nHegseth said the attack launched on Iran last night employed twice the air and naval power used at the start of the \"Epic Rage\" operation, with a 70% increase in air defenses, noting that the Iranian response so far has been less capable.",
     "by": "n8n"
   },
-  "2027-01-02-cb00q4-gke5tw-30": {
-    "sourceHash": "8dc063a61952ed8ad34fd1fd39c5c5802f766dedc44da0f4145df176954c0831",
-    "english": "Airstrikes target Akashat area in Anbar Province, western Iraq",
+  "2027-01-02-1nyr9ju-157it5w-2114": {
+    "sourceHash": "099d0980e136ed4c9129a2f12f83cdc85f2a0b7afcb1f76c69bde14703986566",
+    "english": "Severe fuel crisis in Yemen's capital Sana'a amid public anger and accusations against the Houthis",
     "by": "n8n"
   },
-  "2027-01-02-1wvm8h0-1855nzw-134": {
-    "sourceHash": "8d4a1bea59b118c7ec6aaffb4536df267e6a95b92a9eed39cc8e2b686b058ade",
-    "english": "CIA Director John Ratcliffe presents intelligence regarding Iran",
+  "2027-01-02-1av7eqd-kphm3p-331": {
+    "sourceHash": "a7d34ded131e7b5a03c4e188b999709c3d76b79c23c9a68b999c2b850e56d48f",
+    "english": "Israeli Foreign Minister Yael Lapid discusses Iranian threats with European counterparts",
     "by": "n8n"
   },
-  "2027-01-02-upxwsj-uitap3-43": {
-    "sourceHash": "81e76bdcd80e899a6f61b96d54887839716bfe9fc1bcc52a7d55e5544566d8e6",
-    "english": "Explosions shake central occupied Palestine and northern West Bank",
+  "2027-01-02-opu2uk-1cu2yv4-103": {
+    "sourceHash": "f59e5138abdf5f6e9f0df7221d7ff3b262b6e3513d3035a63879a026cba4efdc",
+    "english": "Explosion occurs in the city of Bushehr in Iran's Bushehr Province\n\nReports stated that an explosion occurred in the Iranian city of Bushehr at 18:07 local time.",
+    "by": "n8n"
+  },
+  "2027-01-02-13wipzb-11wywmr-20": {
+    "sourceHash": "f9d67a004b823f88dc09ee42e2d6d409918150cd2a099acd147326e5fee5f8fc",
+    "english": "Sounds of explosions heard in the city of Dubai in the UAE",
+    "by": "n8n"
+  },
+  "2027-01-02-w65obh-5nvgcr-80": {
+    "sourceHash": "d191fb64a05516bc96cc0de2f7fec2916f7745e60d228e86b282f162ddc73439",
+    "english": "Iranian health sector official announces 161 people martyred as a result of US and Israeli bombardment\n\nAl-Quds Al-Arabi newspaper reported that an Iranian health sector official stated that the martyr toll as a result of strikes carried out by US forces and Israeli forces reached 161 martyrs.",
+    "by": "n8n"
+  },
+  "2027-01-02-16zasr7-115k2d-115": {
+    "sourceHash": "68acd850644e99a708d2e9830436ce503787618b6b5da55715f8a95ccf98753c",
+    "english": "Air defenses activated in Iran's Khuzestan province",
+    "by": "n8n"
+  },
+  "2027-01-02-1bg3blm-1jareac-112": {
+    "sourceHash": "1c21ed698c91a3b1fc65dff1e2321f37a50b680347d496948f3a3a2b986cfc30",
+    "english": "Air defense activity detected in Dezful, Khuzestan province, Iran",
+    "by": "n8n"
+  },
+  "2027-01-02-rzi3zg-ovffta-1124": {
+    "sourceHash": "036747ef6b0258b9f00d5deff9bb0acc08ea09759c4e37981cb927769c85ef41",
+    "english": "Near-total internet outage in Iran and suspension of flights at Imam Khomeini Airport",
+    "by": "n8n"
+  },
+  "2027-01-02-bgga6a-prg9o2-172": {
+    "sourceHash": "ad0a769d2907ad1439b1628a8330b497baa7cea3af63f241e760048586aeb27a",
+    "english": "France and Italy will send warships to waters off Cyprus after the area was hit by a missile strike",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
