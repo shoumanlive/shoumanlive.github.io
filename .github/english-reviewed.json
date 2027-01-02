@@ -1,102 +1,107 @@
 {
-  "17045": {
-    "sourceHash": "215aef791ad535d5b22e54fc45b1b929f8874c1a45fe41335bb6c8c0ba7b93a1",
-    "english": "Sirens sound in 166 locations in Tel Aviv and wide areas across central Israel",
+  "17016": {
+    "sourceHash": "964721f291c68636532163261749804d4fbf2fd1795c6ce7e685731d6d36319a",
+    "english": "The Wall Street Journal reports a fire broke out at the US Embassy in Riyadh following an Iranian attack",
     "by": "n8n"
   },
-  "17076": {
-    "sourceHash": "a086b1fed4e70fc68ea3e8a58a0de9ae4fe06c2ea1b485054edbdfa16f93e726",
-    "english": "German government: US and Iran must quickly return to diplomatic negotiations",
+  "17019": {
+    "sourceHash": "adfadb908df0b26fb8b29bed8d907196f9d9b32333debe6f8f4f89bee581b54e",
+    "english": "Suicide drones over southern Iraq",
     "by": "n8n"
   },
-  "17077": {
-    "sourceHash": "d3a2378b6ec20403184a7a6189f7c86c35038b7d9b5edfdb7a3302de0694c2f2",
-    "english": "Al-Douh cement plant is subjected to bombardment in Iraq's Al-Muthanna province",
+  "17021": {
+    "sourceHash": "63e0d9f3f97a950b15939426c15888545539ae734aa6c968480148c58378cb91",
+    "english": "UAE Foreign Ministry: We hold Iran responsible for these attacks and their repercussions and stress the need to halt them immediately",
     "by": "n8n"
   },
-  "17080": {
-    "sourceHash": "53a81cb16c7c05f2da26935a2a7c0da06bbb5102eb63e6f30c9cd0e0f51a799e",
-    "english": "Sound of explosions heard in Abu Dhabi",
+  "17026": {
+    "sourceHash": "5275e6d63dd622c26f2d9e1f68735dd9fa3e995492ac7db3a5b4e98546d0987b",
+    "english": "Attack on Iran's Bandar Abbas",
     "by": "n8n"
   },
-  "17081": {
-    "sourceHash": "11f145944c3331905f4662ee0f3a54c4cd345e924287c8b5ea730736862a733f",
-    "english": "Iraqi Security Media Cell: A policeman and 4 civilians wounded in the targeting of the communications department in Al-Khalis district, Diyala",
+  "17032": {
+    "sourceHash": "87141cb574128fd1fbe36a29dc4462c3e62bf32d38b5a37df2f799eba0f07142",
+    "english": "Criminal bombardment targets Brigade 26 in the Nukhaib sector in Anbar province",
     "by": "n8n"
   },
-  "17083": {
-    "sourceHash": "66aae59715a6ec60ac64d3302034399218f786cb45f1ebd3cc46e9b7ca204642",
-    "english": "Report of falling interception missile shrapnel in the city of Tel Aviv",
-    "by": "n8n"
-  },
-  "17085": {
-    "sourceHash": "370b076ba396be93d1d1d8f92f4b7e380b77a2a5d91d12c8a44759e966908b30",
-    "english": "Reuters: Suspension of oil loading operations at a terminal near the port of Basra in Iraq after two drones exploded above it",
-    "by": "n8n"
-  },
-  "17087": {
-    "sourceHash": "785b883b6c7882accef3003e1a9af43de9a18ff66c87e3d096ad3476623311f0",
-    "english": "Cancellation of the Olympic football match between Iraq and Iran in Basra",
-    "by": "n8n"
-  },
-  "17089": {
-    "sourceHash": "978b7347c76f1d2bf7ca54863e6100c870f417d00cd26d8fa997edadeccd9a64",
-    "english": "US and Israeli airstrikes on Iraqi cities",
-    "by": "n8n"
-  },
-  "17121": {
-    "sourceHash": "948b96cd73ec1a8737046f9137bf0794ff9568ef068e18f78feba71f8c54b9e6",
-    "english": "Samawah is bleeding due to Israeli bombardment of Iraq",
-    "by": "n8n"
-  },
-  "17122": {
-    "sourceHash": "c34082eb21a493e772dc0c66527a26c0f7c0e3269f4aea5e9aba6489cc5a569f",
-    "english": "Joint statement by the European Commission President and the European Council President: We take Iran's threats against oil tankers in the Gulf very seriously",
-    "by": "n8n"
-  },
-  "17134": {
+  "17034": {
     "sourceHash": "125f6455396866c40815a0bfbcc7dac878239ceef9fb5b2553c8fb99359b162a",
     "english": "Footage from the event",
     "by": "n8n"
   },
-  "17136": {
-    "sourceHash": "23bd3d1059b3a9b26eccf0e08b5a0f73abdf9a462973239761cae3b0339a5025",
-    "english": "Attacks on Iran continue at an intense pace, and according to reports from Iranian sources, a base belonging to the Revolutionary Guard was targeted in the west of the country.",
+  "17038": {
+    "sourceHash": "e521d26f21d8661a5dff88c56b12c9d109846dc8489ab40168b0e46e925c9175",
+    "english": "Explosions heard in Basra, southern Iraq",
     "by": "n8n"
   },
-  "17139": {
-    "sourceHash": "d17f0a10ab22474147197b0160b23336c78a0ff45d70688c2d8f1a54eab9cb68",
-    "english": "A new rocket barrage is launched toward Israel",
+  "17041": {
+    "sourceHash": "ca87a7511eef41f5d6be9c0c11ba44edb096cba1b16befe87425dbcdc5da60ba",
+    "english": "Qatar: A building targeted in Education City",
     "by": "n8n"
   },
-  "17140": {
-    "sourceHash": "750f9e3e3970ddfcd4f420c10e3f8d989cf5b295c5da6604bb4a9219612c72dd",
-    "english": "Explosions shake Israel",
+  "17042": {
+    "sourceHash": "9325c47a6cd2721a0910a5b11aa86e67c2272088559df6e3390ffb91c6356153",
+    "english": "Jordan witnesses violent explosions",
     "by": "n8n"
   },
-  "17146": {
-    "sourceHash": "d55caadda73acc85ba8ce9570a58f50e4e311fcfc46be811f9a471a2168b362a",
-    "english": "Reminder: A speech by Hezbollah Secretary-General Sheikh Naim Qassem today at 14:30",
+  "17128": {
+    "sourceHash": "4a7b547633018450fa1270bcded393d5e3d44953bf632388686356936ee33119",
+    "english": "Walla website, citing an Israeli official: The building where Iranian Supreme Leader Khamenei stayed was completely destroyed, the results look good and we are awaiting final confirmation",
     "by": "n8n"
   },
-  "17214": {
-    "sourceHash": "7c84b6499df62a61f324a6bd7287c168e0f3de73cb5089825b1b30bac5729618",
-    "english": "Israeli bombardment focused on communication towers and thermal cameras",
+  "17130": {
+    "sourceHash": "22647ada6a3b66333bfbbe9e545c1fd4c4d356415c6abf13dea3123245645c18",
+    "english": "Qatar: Building damaged after being hit by a drone in Doha, with no casualties reported",
     "by": "n8n"
   },
-  "17215": {
-    "sourceHash": "3f22a7805c71f012de3f28bc993f041d4039a98f53e042f47a7a7f05ad31d181",
-    "english": "Attack in the Iranian city of Hamadan",
+  "17132": {
+    "sourceHash": "b59ea7629d690f1817533ac0251830195763d9990cfb5046f19c56404e48716d",
+    "english": "A communications tower is targeted in Samawah",
     "by": "n8n"
   },
-  "17221": {
-    "sourceHash": "0da811d3041880526ec20108fe7060476b9093512d83ca02595176d13210f245",
-    "english": "Explosions shake Erbil",
+  "17190": {
+    "sourceHash": "d7453aaf55a851b2ee6f416c02c7e7b5d5a3f26e4ffa63c51c5bcdb4785f1d18",
+    "english": "Documentation from the missile camera: Destruction of a rocket launcher in western Iran and targeting of a cell that fired rockets toward Israeli territory",
     "by": "n8n"
   },
-  "17224": {
+  "17196": {
+    "sourceHash": "cf5e2f41f9e1f230071941519d9df5f7a8a746280451e248f58fd74189257d2a",
+    "english": "A third strike on Mount Sinjar",
+    "by": "n8n"
+  },
+  "17199": {
+    "sourceHash": "4fc6f72340ff12c3130dfa531ed2335dbd78f5db3c1a8764afad426431d6e13f",
+    "english": "Chants against the US and Israel inside the blessed Al-Kazimiyah shrine following the Israeli strikes on Iraq",
+    "by": "n8n"
+  },
+  "17209": {
+    "sourceHash": "28193d59ab4744c98818ec24faa88fd86c12c4face233dcc1a3ad2a35d9931d0",
+    "english": "Israeli army: Air force targeted a cell responsible for rocket launches in western Iran",
+    "by": "n8n"
+  },
+  "17249": {
+    "sourceHash": "f23bdc51f9a3e232cc0643e0b84dddaf3371045f7d9bd63eff4354c1e0f5e9ab",
+    "english": "Iranian Foreign Ministry: Iranian Foreign Minister Araghchi stressed the need for regional countries to exercise the utmost vigilance regarding malicious US and Israeli plots",
+    "by": "n8n"
+  },
+  "17251": {
+    "sourceHash": "74802aea7630e1690965ef26573c01409c37e2474e12bb98879fd5d7c3bf6707",
+    "english": "Drones launch toward their targets",
+    "by": "n8n"
+  },
+  "17254": {
     "sourceHash": "125f6455396866c40815a0bfbcc7dac878239ceef9fb5b2553c8fb99359b162a",
-    "english": "Footage from the event",
+    "english": "🎥 Footage from the event",
+    "by": "n8n"
+  },
+  "17265": {
+    "sourceHash": "85fe4594471754ffbb53c8144d2c64a130d048b7cfacf1f6f0d2fe5d3d1a4aa1",
+    "english": "Israel's Broadcasting Corporation, citing a security source: Iranian Supreme Leader Mojtaba Khamenei has been killed",
+    "by": "n8n"
+  },
+  "17267": {
+    "sourceHash": "567ad316ecefdd4e9a512f4229e3dbf42358dc365e2089718b6c27dac4a9b1db",
+    "english": "A massive explosion occurred in Bahrain following the impact of an Iranian missile carrying a heavy warhead.",
     "by": "n8n"
   },
   "17277": {
@@ -149,39 +154,24 @@
     "english": "Yemeni missiles target Saudi Arabia",
     "by": "n8n"
   },
-  "17347": {
-    "sourceHash": "8a452ced63dda0cbe4c0f494be426b9fcbbca08e34da7f0830fc93f8274cfb34",
-    "english": "Early warning: Missile launches detected and sirens expected within minutes in the northern West Bank, the Tel Aviv area, Yarkon, the Coast, Sharon, and the Jordan Valley",
+  "17327": {
+    "sourceHash": "0b0d60429b39770c33a2f8aabdd292900329da5affd1e297342e50cc67b51e28",
+    "english": "American refueling planes and Israeli aircraft over Iraq heading towards Iran",
     "by": "n8n"
   },
-  "17396": {
-    "sourceHash": "739ef2240f8bcae3d627695fe1685d5b415f612dfc03a1611140a4630ab4468d",
-    "english": "Attack in Kermanshah, Iran",
+  "17331": {
+    "sourceHash": "a3ec74adcaa7215f1ac31a720c56d76d2cd90cbab61f853944c1f8166979057b",
+    "english": "A Popular Mobilization Forces fighter emerges from the rubble in Samawah without letting go of his weapon during bombardment",
     "by": "n8n"
   },
-  "17397": {
-    "sourceHash": "3ed8ccd8f53b327b620678202d6d56395fc2666902b7e04bbcc37470c3a07461",
-    "english": "US and Israeli raids on Abadan, Iran",
+  "17382": {
+    "sourceHash": "4834e813e56686356784838c5b1d66a85ffc4c8b018926e0b7122d705a560d8b",
+    "english": "Sirens: Rocket launch\n\nSharon, Tel Aviv area, northern West Bank, the Coastal Plain, Yarkon",
     "by": "n8n"
   },
-  "17399": {
-    "sourceHash": "4eb78b8a0dcbdc2a3febd89fb0897a913eb290f1caf2b97182c2359994950f33",
-    "english": "Aggression targets the Shazand Arak petrochemical plant in Iran",
-    "by": "n8n"
-  },
-  "17404": {
-    "sourceHash": "999b33ee12cbc8505f5c96efbf3a121022b4492caf548f903464cf109bd8387d",
-    "english": "Current alert map in Israel",
-    "by": "n8n"
-  },
-  "17405": {
-    "sourceHash": "fec1c6defd7ae511bb20faa405417becadbafab2258da38ea84400c538eb59cb",
-    "english": "Early warning: Missile launches detected and sirens expected within minutes in the Tel Aviv area, Yarkon, the Coast, the northern West Bank, and Sharon",
-    "by": "n8n"
-  },
-  "17415": {
-    "sourceHash": "e1cc06435180d978ffdead4ec7f0526bfb5f78be7f752a2e4f2fa816a3247ed9",
-    "english": "Iraqi provincial skies fill with drones",
+  "17384": {
+    "sourceHash": "c7a92c9f40e6e72c896dfcf0df1af9e27f92e578f9a991d76b9df8504a11fa3f",
+    "english": "Israeli army: We monitored the launch of missiles from #Iran toward central Israel and we are working to intercept them",
     "by": "n8n"
   },
   "zFE5HR_W2-E": {
@@ -484,6 +474,101 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
+  "2027-01-02-1bvii9n-sltw55-284": {
+    "sourceHash": "dc19b69f10378a50c90713269c7cb667637a548392d97c980f2a918ac53a25df",
+    "english": "Interception operations monitored in the skies over the city of Tel Aviv in Israel.",
+    "by": "n8n"
+  },
+  "2027-01-02-byvrgx-of5lfd-485": {
+    "sourceHash": "5cb30d2d1ee963ce095bfc5a3d63a3c1c2eadd168a2d6d578e7d70e54ede02fa",
+    "english": "Hundreds killed and injured in US and Israeli strikes in Iran",
+    "by": "n8n"
+  },
+  "w17388": {
+    "sourceHash": "d14582d9c1c1e943a4fff109206d512c4473b27528d84f1c87641734f30ee2ee",
+    "english": "Hundreds of rockets launched from Lebanon toward wide areas in Israel.\nSirens sounded in more than 140 towns and cities including Tel Aviv, Haifa, the Sharon, the central region, and West Bank settlements, amid reports of a large-scale targeting.",
+    "by": "n8n"
+  },
+  "w17385": {
+    "sourceHash": "59776ea6a0d5f186d3db55d4f284d3dabbc68de0acc0872ce9889160848f6261",
+    "english": "Qatari authorities suspend all marine activities until further notice\n\nExplosions shake the US Fifth Fleet",
+    "by": "n8n"
+  },
+  "2027-01-02-86b7p-150fdmf-95": {
+    "sourceHash": "6b26229f4a6dd3513758c9165d8832d3affa753cf04816aa81d83b45c641bd55",
+    "english": "Saudi Ministry of Defense: Fire resulting from the US embassy in Riyadh being attacked by two drones launched from Iran",
+    "by": "n8n"
+  },
+  "w17372": {
+    "sourceHash": "5770d5ddf9028cfb7d727d7ba94f0db7f657335a764d20f3ab80eec9fd3d6c0e",
+    "english": "US Central Command published footage of its forces dealing with threats from the Iranian Revolutionary Guard.\n\nThis came during the renewed Operation Epic Fury, according to what the command published.",
+    "by": "n8n"
+  },
+  "2027-01-02-ak091-8yex6v-66": {
+    "sourceHash": "f87a10f7170566464ac023a959917cbd5a274a7fa87f6df13a2bfb32c0578a08",
+    "english": "An explosion hits an Iranian military facility in the town of Fardis",
+    "by": "n8n"
+  },
+  "2027-01-02-1wz1o8y-uteafc-98": {
+    "sourceHash": "d49fec66dacaf2ad189a1af73cc438a274720bc83b46ef6874f821b6053e29f9",
+    "english": "Iranian Deputy Health Minister: No abnormal radiation levels at the Fordo and Natanz nuclear facilities",
+    "by": "n8n"
+  },
+  "w17297": {
+    "sourceHash": "93c264c55a30553f607cca1bce93a70a4bbb663217af7c786d02bf97ad44d7e2",
+    "english": "28 people killed and 120 others injured in separate attacks across Iraq\n\nThe office of the Commander-in-Chief of the Iraqi Armed Forces announced that a series of attacks across Iraq on Saturday resulted in the death of 28 people and the injury of 120 others.",
+    "by": "n8n"
+  },
+  "2027-01-02-dv49fz-1nqwu4l-55": {
+    "sourceHash": "f9ee053202dd6baa803b00e339d08fb8d4bd0fac867048ff569ec0f5e7a3d14a",
+    "english": "Potential suspension of flights in Qatar for security reasons until January 9",
+    "by": "n8n"
+  },
+  "w17295": {
+    "sourceHash": "c80a2afd6ef1b9df58bd0162e1402c27e2f27cab2c5285d7e73298f69b13ff0c",
+    "english": "Shazand Petrochemical Complex in Iran hit by US-Israeli strikes\nIranian Deputy Governor Hassan Qamari reported that projectiles hit the Shazand Petrochemical Complex located in Iran's Markazi province during the US-Israeli strikes, noting that emergency and firefighting teams were dispatched to the site.",
+    "by": "n8n"
+  },
+  "w17270": {
+    "sourceHash": "7dc02075b62f6758f407cfa537d42799dd23cec3bc598e52ac4e0e52f1fab3f3",
+    "english": "Four people killed and 41 others injured following strikes targeting two residential areas in the Iranian city of Tabriz\n\nOfficials reported that the strikes occurred at around 2:30 AM.",
+    "by": "n8n"
+  },
+  "2027-01-02-18x1mpj-skd2fp-91": {
+    "sourceHash": "ccc3e4bc1ff09a5f48cfdd47025f2df53dd267d4979503d15c7382fe85e75597",
+    "english": "Two people killed in attacks in the city of Boshruyeh in Iran's Khorasan province.",
+    "by": "n8n"
+  },
+  "2027-01-02-63blgb-d5r0yp-143": {
+    "sourceHash": "e7dfb6890c8bcf75dd41c7207eb413354bd0fa0c7d404caef668be0a1825ce39",
+    "english": "A cement plant in the city of Samawah in Iraq's Muthanna province has been subjected to bombing.",
+    "by": "n8n"
+  },
+  "2027-01-02-19nafla-1cgfp5e-37": {
+    "sourceHash": "54d8d58b363051431841a050cbf7095013a6bd6bb99a7e78f80511b2bcde075e",
+    "english": "Iran threatens to target ports, oil facilities and infrastructure if attacks against it continue",
+    "by": "n8n"
+  },
+  "2027-01-02-1jestmo-10dpwkg-725": {
+    "sourceHash": "4f6f7ffd5eb334316e92f2b1e7fb4fc64a8b2108c8a8e107362c1e088c6f10eb",
+    "english": "Airstrikes target the Ministry of Communications headquarters in Basra Governorate, southern Iraq.\n\nReports indicated that the bombardment was carried out by Israeli aircraft and hit a building belonging to the Ministry of Communications in Basra Governorate.",
+    "by": "n8n"
+  },
+  "2027-01-02-osv5jn-u7xjph-187": {
+    "sourceHash": "84213789aa772e69559523156692e9924aafd3fcc6448cad71c99676fcf80609",
+    "english": "The Lebanese president and prime minister call for keeping the country out of the regional conflict",
+    "by": "n8n"
+  },
+  "2027-01-02-t6j5xa-16gzbxw-130": {
+    "sourceHash": "1855e8dfe625041ec0fcefda964ee969dbc76ff7c3a1294e9c97a9d0ee844721",
+    "english": "Members of the Popular Mobilization Forces martyred in an airstrike in the Samawah desert in Iraq's Muthanna province",
+    "by": "n8n"
+  },
+  "2027-01-02-agnjtl-xcx7ax-35": {
+    "sourceHash": "c38ecf77c89291f1cf4af028889e0685cb6b1697600a875bf4bf5bdc99e018e2",
+    "english": "Communications tower targeted in Al-Nukhaib district of Iraq's Anbar province",
+    "by": "n8n"
+  },
   "2027-01-02-uzvdan-19md39z-215": {
     "sourceHash": "9808d67e7ee5803583cee7c09be8d6e7d5f672fdb3f3d84439e8db3366221d91",
     "english": "The Public Security Directorate in Jordan is dealing with reports of falling debris in various areas",
@@ -507,26 +592,6 @@
   "2027-01-02-58iqs9-iubtqp-145": {
     "sourceHash": "4c37e72314c20c81b16bc52383bb11f53b68b750029b54a46019b2d4ec6f7bae",
     "english": "Kuwaiti Ministry of Defense announces the death of 3 Egyptians due to falling shrapnel and the injury of 3 others, following Iranian attacks targeting vital, civilian facilities and residential areas in the country",
-    "by": "n8n"
-  },
-  "2027-01-02-tx70t8-1bno0i8-29": {
-    "sourceHash": "202fa6fa1cb8ab6ba804d911328b0d64500663beb7c8630efb11559ddae46f8a",
-    "english": "Saudi Foreign Ministry condemns what it described as \"Iranian attacks\" on Jordan, the UAE, Bahrain, Qatar and Kuwait",
-    "by": "n8n"
-  },
-  "2027-01-02-l9vxoe-1gzw6ni-65": {
-    "sourceHash": "5716755a980df3e4697a91165fac4306a48967288ef35d80a7b7928954710d3d",
-    "english": "Iran's main stock index drops 4.45 percent amid renewed US and Israeli strikes",
-    "by": "n8n"
-  },
-  "2027-01-02-zapgwf-ujbx1b-273": {
-    "sourceHash": "231682075ab2e24d5ec733f2a8cc89e7163185c36a36dacaac9e96207d3d9474",
-    "english": "Iran's Fordow nuclear facility subjected to aerial and missile attack",
-    "by": "n8n"
-  },
-  "2027-01-02-rpzb4h-x9vl13-194": {
-    "sourceHash": "9d57197624b12327d032fa24ddad85ea35e1ff353460badd74ab5c45d87a4ea7",
-    "english": "US strikes target the communications and post building in the Al-Khalis district of Iraq's Diyala province",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
