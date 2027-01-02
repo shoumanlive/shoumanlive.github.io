@@ -1,97 +1,22 @@
 {
-  "18705": {
-    "sourceHash": "ba649cd1289dd1aa9b735fd1699844bf6ee37fda94553d441a452a405ee6fdf1",
-    "english": "Chairman of the US Joint Chiefs of Staff: Abraham Lincoln and George Bush aircraft carrier groups participated in striking Iran",
+  "18984": {
+    "sourceHash": "5235f383b1784b51bc2c4f5ed18a41445664051f6ba5d39ac85d36436c31de51",
+    "english": "US National Security Advisor Mike Waltz warns Iran against targeting its neighbors' energy infrastructure",
     "by": "n8n"
   },
-  "18707": {
-    "sourceHash": "beb9d8448e1ab0f5b4bdc462b862c7532a005c20abd88cd8a9c84184b61a03d7",
-    "english": "Scenes from the sky over Tel Aviv",
+  "18997": {
+    "sourceHash": "2d210cbb2f6fca4d870c1f0869fbcb31100ecc235651e13a11aeba7a947a491b",
+    "english": "Suicide drones now launching over Iraq",
     "by": "n8n"
   },
-  "18872": {
-    "sourceHash": "b7da2f329edfdafcf8d81d41b1dfe161338663ad7278ea10b5bc5aa835d07f2b",
-    "english": "Two explosions heard in the Omani capital Muscat",
+  "19066": {
+    "sourceHash": "a4ce6cc00bb19b16237462e10e6d9ce05bd9724f4e010cc086558d1d67388a94",
+    "english": "US Embassy in Muscat bombarded",
     "by": "n8n"
   },
-  "18873": {
-    "sourceHash": "1c7ec73e09645b97c8e9c96ec612b89a9621be60b716f47075789066dbe749a4",
-    "english": "Iraqi diplomatic move as Fuad Hussein calls foreign ministers of Iran and Syria and directs submitting a memorandum to the Security Council on sovereignty violation",
-    "by": "n8n"
-  },
-  "18879": {
-    "sourceHash": "de3ce529d8f601ccf9d86a0587e8b00ee24011445d33d96e2324439e8536dd03",
-    "english": "Attack targets Bahrain",
-    "by": "n8n"
-  },
-  "18882": {
-    "sourceHash": "5e618d86a2822c364543a8ed0ed101577be2aad7e58c87717c02b03ba2a0716a",
-    "english": "Israeli Army Radio: Local defense teams in northern border towns summoned over potential resumption of confrontation with Hezbollah",
-    "by": "n8n"
-  },
-  "18963": {
-    "sourceHash": "9ddd3ab484c074d9ab005e112b7867a82abf9a1ad6533231f0a08f32758a7c69",
-    "english": "US National Security Advisor Mike Waltz describes the Iranian regime as a \"genocidal radical Islamic regime\"",
-    "by": "n8n"
-  },
-  "18969": {
-    "sourceHash": "25d4c345b2707e65bc9062bc811b79f40f391255d09c47914cf093db9fa4edc9",
-    "english": "Reuters citing Israeli officials: Fighting with Iran will continue for at least a week",
-    "by": "n8n"
-  },
-  "18974": {
-    "sourceHash": "e651499c80b499d01219f2c45d4e7dc2055d51e8deb5dd5a8779c4b0c269a72f",
-    "english": "Explosions heard in Bahrain",
-    "by": "n8n"
-  },
-  "19117": {
-    "sourceHash": "e71885c6b26cf17b7afecd1c037883bd780da15097e33122be3717582f117166",
-    "english": "Iranian foreign minister Araghaji in call with Lavrov: the attack on us on the eve of a multilateral meeting is evidence of United States and Israel opposition to regional countries' desire for peace",
-    "by": "n8n"
-  },
-  "19118": {
-    "sourceHash": "0ab1b9b6e0e753ceb5aa7c914b05bb1c4b0f8bff50a86d1b6ab47933bd71cf8b",
-    "english": "Bombing of the U.S. embassy in Muscat, Oman",
-    "by": "n8n"
-  },
-  "19122": {
-    "sourceHash": "714603b6225229ef423d29746251eda6e4cfd7ec2eef3dfea0e14d7edb0313ed",
-    "english": "Targeting of the Abbas combat brigade headquarters near the Green Belt in holy Karbala",
-    "by": "n8n"
-  },
-  "19156": {
-    "sourceHash": "999b33ee12cbc8505f5c96efbf3a121022b4492caf548f903464cf109bd8387d",
-    "english": "Map of alerts now in Israel",
-    "by": "n8n"
-  },
-  "19157": {
-    "sourceHash": "e9d7828369d6d0b3d88db7e359cb45a278566cd45e9c4dfb2cddc6eaf6cb0306",
-    "english": "New footage of the moment of the Israeli attack on holy Karbala this morning",
-    "by": "n8n"
-  },
-  "19158": {
-    "sourceHash": "7ed4402de2162426de8ac1221d24bde58aad0f12fac496cf8715b8c62219a655",
-    "english": "Early warning: Missile launches detected, sirens expected within minutes in Tel Aviv, Yarkon, the Coast, northern West Bank, Sharon, and the Jordan Valley",
-    "by": "n8n"
-  },
-  "19167": {
-    "sourceHash": "eecd6c2ea2d86b834eee5c275e738a5b1d34f3534f5ba9c8b4e9cda36d0dbe5b",
-    "english": "Iranian drone targets Al-Qurm area in eastern Muscat, Oman",
-    "by": "n8n"
-  },
-  "19171": {
-    "sourceHash": "a716e47eb13fa7f0954bfe0ac039eb65933dc0a1453825d44834e823d65f28b6",
-    "english": "Rocket barrages from Iran toward the occupied territories",
-    "by": "n8n"
-  },
-  "19204": {
-    "sourceHash": "b806905ef0059beacf83717671d17098412c6cdf810bd6fe5cc3de2e2403640e",
-    "english": "Following the Iranian bombing of Cyprus, France plans to send a warship there",
-    "by": "n8n"
-  },
-  "19208": {
-    "sourceHash": "ad2e157da97b45f8d8d30d803ddf77de43ded28d7bd6506ce0ddbae32675f581",
-    "english": "Azerbaijan, missiles keep coming",
+  "19076": {
+    "sourceHash": "c2d939922137071e646efc3c60892d17e418a94dce9e2dc40a0b29c7797d3c34",
+    "english": "White House refuses to confirm the targeting of Iranian Supreme Leader Mojtaba Khamenei and points out that the Israeli army claimed responsibility",
     "by": "n8n"
   },
   "zFE5HR_W2-E": {
@@ -394,124 +319,69 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
-  "2027-01-02-1rfcdde-1pbmbuq-3217": {
-    "sourceHash": "63870be044193d124fbbe5c8e3fb721ddcebc115ed6b06529f7b2facfe7b03d9",
-    "english": "Israel's internal front leadership declares the alert state lifted in wide areas",
+  "2027-01-02-m8pu6o-aplr0e-32": {
+    "sourceHash": "ec255a31dea5b9e1639fddba45d3d8626adc9bf73461439fdbca850cf6e8e2a8",
+    "english": "Explosions heard in Qatar\n\nPreliminary reports indicate that explosions were heard in various areas within the State of Qatar, with no further details regarding the nature or causes of these explosions reported so far.",
     "by": "n8n"
   },
-  "w19129": {
-    "sourceHash": "96f5c3090a98dcb4547960fc52e687596b5bd71d05e3c7f2ba4c8c5659ab7bdd",
-    "english": "US National Security Advisor Mike Waller warns of potential threats from small drones\n\nWaller said small drones could have large and devastating effects",
+  "2027-01-02-ws7gas-1onu7v8-213": {
+    "sourceHash": "475293cfafd2f1367f6ff006f4bf03d2de5cbced7c1388a84e67798fcb22ff09",
+    "english": "Jordanian foreign minister holds intensive contacts with counterparts in Arab countries to condemn Iranian strikes",
     "by": "n8n"
   },
-  "2027-01-02-9uqbkv-1nrz2sj-72": {
-    "sourceHash": "f7de71d233b16f5c273122028f2888a10ddeb922fe7d839227e9825b4aac4e0a",
-    "english": "US strikes target headquarters of Al-Tufuf 13 and 17 Brigades in Al-Rutba, Anbar, Iraq\n\nUS shelling in Anbar and Karbala targeted the 13th Brigade, the 17th Brigade, and the Al-Abbas Combat Division.",
+  "2027-01-02-72gwp9-1raiksn-47": {
+    "sourceHash": "521775e2726726be3a55a2585fbfff9cf9e0ee33472320194dce7076ee45a370",
+    "english": "Iranian state television announces the launch of a new wave of missiles",
     "by": "n8n"
   },
-  "w19069": {
-    "sourceHash": "91e976a0b6e6dc44ad9b977f415c60128c1a28c66d7d63c634d6928c4699f760",
-    "english": "Sites in Anbar desert in Iraq hit by airstrikes\n\nReports indicate that airstrikes targeted areas in the desert of Anbar province in western Iraq.",
+  "2027-01-02-nivzm6-teevfa-398": {
+    "sourceHash": "7732fdb0ea69867d3509928d291e09cf028658726653788437f8a056e2f4b3f2",
+    "english": "UAE Ministry of Defense announces its air defenses repelled a large-scale Iranian attack\n\nUAE Ministry of Defense announces the interception of Iranian missiles and drones.",
     "by": "n8n"
   },
-  "2027-01-02-1p82hxu-fd7le-59": {
-    "sourceHash": "3914d8ef99fb4aac8f6313e92a28c6ba46a9a5582702893b9d26d6d4a7a3134b",
-    "english": "Three European frigates head to Cyprus to enhance protection of US bases",
+  "2027-01-02-kmsndu-ki4kn8-132": {
+    "sourceHash": "5990a950a372acd0e0810882f4bfa6238fb802565be1f2965b060469204fa885",
+    "english": "Iranian Revolutionary Guard announces targeting of the US Akrotiri military base in Cyprus and a US troop encampment near Al-Kharj Air Base in Saudi Arabia",
     "by": "n8n"
   },
-  "2027-01-02-mt55ww-1u0ttse-265": {
-    "sourceHash": "37d2b55596c26412b521664f81c07d90ad220e77d703515b6a1511a62e51e160",
-    "english": "Iranian foreign minister Abbas Araghaji says the United States cannot destroy Iran's nuclear knowledge with bombs",
+  "2027-01-02-eut88x-him0xf-85": {
+    "sourceHash": "c12f2c1dcf6eb11513338e8fe31b3165c4bdbfe737dc595eb88f60a1e54182d8",
+    "english": "Footage shows Iranian missiles in the sky over the occupied Palestinian territories during the latest missile barrage",
     "by": "n8n"
   },
-  "2027-01-02-1nooitk-1qk15mg-114": {
-    "sourceHash": "8ee3acbacf52487af6389c9355b9f08615e25efcf4520d467bb42a13672cb3a6",
-    "english": "Israeli-owned Al-Al company suspends ticket sales until Jan. 23 and focuses on evacuation flights",
+  "2027-01-02-h3d7p-1vhg70z-112": {
+    "sourceHash": "f99f58fcd01c81966c68fd291e2d7ebc1d57563dc1cfecdb8d39ad58da2dbf8f",
+    "english": "White House: Verifying the results of targeting Iranian Supreme Leader Mojtaba Khamenei may take time",
     "by": "n8n"
   },
-  "2027-01-02-zpyy2d-bpg8er-188": {
-    "sourceHash": "cea5967dcaa511afa292b60db231948af71d089858385b61e54973baa864b1f6",
-    "english": "UAE air defenses intercept a large‑scale aerial attack",
+  "2027-01-02-1s9f3gx-1xed7op-22": {
+    "sourceHash": "70b3ba8879ffc57aff35c695bc72bd7848d9c58a0a97d6fd7893da41aaf9cbc6",
+    "english": "Rockets detected heading toward Israel",
     "by": "n8n"
   },
-  "2027-01-02-5wd74d-w8sl77-40": {
-    "sourceHash": "acee21c2657183e84ee2f9f339c30a839176da1d75afbc70ad7dceb953c4f46f",
-    "english": "Explosions heard around the U.S. base in Bahrain",
+  "2027-01-02-tww0mi-ou4f70-239": {
+    "sourceHash": "a93562e7dd0b76bee7c43baec7cf03a33c0ca0b9f40f63df5f68b941d311a6d7",
+    "english": "Disruptions in Gulf air traffic following renewed strikes on Iran",
     "by": "n8n"
   },
-  "2027-01-02-gf9pss-sk1ers-231": {
-    "sourceHash": "7bf813e03c63008fa5d688e98da91400f8e627d50f7b79f4095e80cd0b9da46f",
-    "english": "Israeli Minister of Security Yair Golan holds a security assessment with Police Commissioner Daniel Levi",
+  "2027-01-02-jo2xr7-1czqev9-179": {
+    "sourceHash": "679211949a0279494bbbc65660365c451da366bba3988c185aeb78f21df44a1f",
+    "english": "Attack pace escalates in the region as US President Donald Trump sticks to his stance",
     "by": "n8n"
   },
-  "2027-01-02-b81ba2-2alhdi-138": {
-    "sourceHash": "72da6b6283789c29a840affe38f12ff0614393f3d4613035166743f33f5a9a9b",
-    "english": "Iran threatens to attack oil terminals in the Gulf, and Saudi Arabia announces its largest refinery was hit",
+  "2027-01-02-11whcyx-1tja411-1669": {
+    "sourceHash": "b42ef81129ce619c43392c054fd27629386de16703e22cf56cd0b4dc8d28e92c",
+    "english": "US Chairman of the Joint Chiefs of Staff announces continued strikes on Iran, expanding to include the Iranian industrial complex",
     "by": "n8n"
   },
-  "2027-01-02-7x50za-10lxa2s-210": {
-    "sourceHash": "b20c1a039f40e8ffe16e6defbd345af95587744a14592347b87f850e645d11ab",
-    "english": "5 people killed and 2 others injured in attacks in Iran's Kurdistan Province",
+  "2027-01-02-6jorh3-14mdb8z-180": {
+    "sourceHash": "4596407b6dc78b5720d97d0b08e2f0f57718326483a613c26a430248df290de9",
+    "english": "US Chairman of the Joint Chiefs of Staff announces F‑16 fighter jets carry out strikes on targets in Iran",
     "by": "n8n"
   },
-  "2027-01-02-1abqrj6-1rcvzwm-229": {
-    "sourceHash": "172c2e4d74bba12d846d45d4636550d261298c8ad79f5588f6daad448c0ae007",
-    "english": "White House spokesperson Mike Waltz claims Iran is on the path to bankruptcy due to the repercussions of the war",
-    "by": "n8n"
-  },
-  "2027-01-02-1guor74-c6ar6o-216": {
-    "sourceHash": "1e1db37b1e0bcf7e5e3e6abd3d85a2de41f533ec648ab47e9ec4699f52a1e2ee",
-    "english": "US National Security Advisor Mike Waltz announces the end of Iran's opportunity to reach an agreement",
-    "by": "n8n"
-  },
-  "2027-01-02-1lhm0fv-7zsv0t-223": {
-    "sourceHash": "95a248a9a657c827f8745465fa9de106c8db7d2c9917c118e4585cca03c517b3",
-    "english": "Israeli army calls up 55,000 reservists and mobilizes defense forces in border areas\n\nIsraeli Army Radio: About 55,000 reservists called up on various fronts in preparation for war on Iran",
-    "by": "n8n"
-  },
-  "2027-01-02-j6cudr-v9retx-61": {
-    "sourceHash": "de31257dfbf93b368c1bfeba74e03f0eb1c3f4fc8c78b811318da9c4686ea48f",
-    "english": "Initial reports of shrapnel falling in the city of Petah Tikva in central Israel",
-    "by": "n8n"
-  },
-  "2027-01-02-143mzxm-1j0y4m0-206": {
-    "sourceHash": "db0add4594f576df260e1c4de0198c92b8d01e6d185a1bdb239d6be77d1f37f6",
-    "english": "Akrotiri base in Cyprus evacuated following security alert and sound of explosions",
-    "by": "n8n"
-  },
-  "2027-01-02-8qk568-2rxgys-45": {
-    "sourceHash": "9d9515eaa48b915bb1cf881e13a45908bb524efee240c65b2db52829a9120c7c",
-    "english": "US Consulate in Erbil in the Kurdistan Region of Iraq comes under attack",
-    "by": "n8n"
-  },
-  "2027-01-02-1sqhku4-12t0b7a-197": {
-    "sourceHash": "2784787c17603da6401ec960a29d9429f7e7e54dbcd98b3d88f0629a2f8e6307",
-    "english": "CIA claims Iran is accelerating development of chemical warheads",
-    "by": "n8n"
-  },
-  "2027-01-02-kagj25-1f89tj1-197": {
-    "sourceHash": "755260b97b1f61598ac41a7a68845bf252dc2a1630bb17b6c39b78208c5c55ab",
-    "english": "Second wave of US airstrikes begins in the region",
-    "by": "n8n"
-  },
-  "2027-01-02-13b9c4g-1i1tcd0-213": {
-    "sourceHash": "32ffe39869ec36766c0f4ee7b184a90de505976ee66c1801ccf87f3f900a5eeb",
-    "english": "Commander of US Central Command announces continuation of strikes against Iranian nuclear, chemical and biological capabilities",
-    "by": "n8n"
-  },
-  "2027-01-02-cb00q4-gke5tw-30": {
-    "sourceHash": "8dc063a61952ed8ad34fd1fd39c5c5802f766dedc44da0f4145df176954c0831",
-    "english": "Airstrikes target Akashat area in Anbar Province, western Iraq",
-    "by": "n8n"
-  },
-  "2027-01-02-1wvm8h0-1855nzw-134": {
-    "sourceHash": "8d4a1bea59b118c7ec6aaffb4536df267e6a95b92a9eed39cc8e2b686b058ade",
-    "english": "CIA Director John Ratcliffe presents intelligence regarding Iran",
-    "by": "n8n"
-  },
-  "2027-01-02-upxwsj-uitap3-43": {
-    "sourceHash": "81e76bdcd80e899a6f61b96d54887839716bfe9fc1bcc52a7d55e5544566d8e6",
-    "english": "Explosions shake central occupied Palestine and northern West Bank",
+  "2027-01-02-12llb39-q6rsnn-68": {
+    "sourceHash": "0894c151035de7fd42292db2d8375ef883ea50277a0fe5554301fb10c3e606f4",
+    "english": "Air raid sirens sound in Bahrain",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
