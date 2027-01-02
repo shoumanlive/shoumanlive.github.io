@@ -1,4 +1,59 @@
 {
+  "15230": {
+    "sourceHash": "c159306fe48243e2bd9a6a36ca1ab4f602467694fa05f51b2332bfe27ae0e317",
+    "english": "Missile barrage launched now from the Islamic Republic toward Israel and US bases in the region",
+    "by": "n8n"
+  },
+  "15231": {
+    "sourceHash": "92e9b1c432e3fd683d3959ad055831215d8fd5f6395b9fb7fb79a3caba5b1fdd",
+    "english": "Attack targets Bahrain",
+    "by": "n8n"
+  },
+  "15234": {
+    "sourceHash": "1dbf12fbd031ca9a01bad3d662a088f55f21d1bcffbeee7b6f926baf266e4e67",
+    "english": "Explosions shake the UAE",
+    "by": "n8n"
+  },
+  "15235": {
+    "sourceHash": "d561938710bf0548cc12cf430b795cb136d98ad2cd3bc51a50614dfcb0acd768",
+    "english": "Iranian missiles toward Israel",
+    "by": "n8n"
+  },
+  "15257": {
+    "sourceHash": "3a6ea90484d366f78e740b3c2e344280ddcaef2d87f46d60a5cf84d313c6db29",
+    "english": "🚨 War alerts\n\n🔴 Israel targeted Jabal Fas in Iran.",
+    "by": "n8n"
+  },
+  "15262": {
+    "sourceHash": "f42641ef44ef74acab4673a83878a529015568eb540a961d14939561be7a68fd",
+    "english": "🚨 War alerts\n\n🔴 Iranians in the squares.",
+    "by": "n8n"
+  },
+  "15263": {
+    "sourceHash": "12f85c7bec3e937911c96fb7ce3dfeab8de932c3560ca85eb3361bd0ae909c11",
+    "english": "🚨 War alerts\n\n🔴 American and Israeli airstrikes in the holy city of Karbala.",
+    "by": "n8n"
+  },
+  "15323": {
+    "sourceHash": "d4f479093c6af7b0637b38d0b6a93b187626fe5c1d20b731679b51188f45437d",
+    "english": "Powerful explosions in Kuwait, heard from the Iraqi side",
+    "by": "n8n"
+  },
+  "15369": {
+    "sourceHash": "c51c8d93f68280c40cecba8d34243afee535938259de235e054bc36fd2147f1e",
+    "english": "Explosion heard in Bandar Abbas, Iran",
+    "by": "n8n"
+  },
+  "15372": {
+    "sourceHash": "d29a6f4db8860cd58048ecac80731d1ffc82b9a78ca66f5c762ab4dd3428d5c9",
+    "english": "Explosions shake Abu Dhabi",
+    "by": "n8n"
+  },
+  "15381": {
+    "sourceHash": "7b573711bd746d4ec1145c178c8bbf4e8fa7957413cda10b45754789675f39cd",
+    "english": "Tel Aviv skies",
+    "by": "n8n"
+  },
   "zFE5HR_W2-E": {
     "sourceHash": "c162036feb11f2f1f5cd4457ff8e42e09bfc7f67f86e02126083b13ad79d07b3",
     "english": "Mustafa Shouman live on Mekameleen TV"
@@ -298,6 +353,51 @@
   "m165845": {
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
+  },
+  "2027-01-02-1vj9nl9-1pzepff-68": {
+    "sourceHash": "b97307fea36dbd420b25beae2cbbf4eac85f2b480b0422b82747c4d762ba9c3f",
+    "english": "Three passenger planes flying around Muscat International Airport in the Sultanate of Oman",
+    "by": "n8n"
+  },
+  "2027-01-02-9r5b0e-9necdu-89": {
+    "sourceHash": "54e0d0954ff60261dcf65ec9f659a27111ef23481f04bd76c8d26aef0a0a6b7c",
+    "english": "Representative of the Leader of the Revolution in the Supreme National Security Council of Iran, Dr. Saeed Jalili, martyred",
+    "by": "n8n"
+  },
+  "2027-01-02-19i6xi0-c3zig8-83": {
+    "sourceHash": "e61a95c654dbd48d708683301ebe9ac9a0e70f9b05906e4befd4ad8027fc6e81",
+    "english": "First image of the criminal Trump following the first wave of attacks on Iran in the operations room",
+    "by": "n8n"
+  },
+  "2027-01-02-1xed8r3-183yyqj-193": {
+    "sourceHash": "4b6b53a714d27239684af7dfe153cff9ad4ed20078ec1dca56d5ebb91140699e",
+    "english": "🚨 War alerts\n\n🔴 Destruction of two bridges in northwestern Iran due to American and Israeli strikes.",
+    "by": "n8n"
+  },
+  "2027-01-02-rq2mf1-18z1go3-24": {
+    "sourceHash": "352f68715ed0f24076f73e22b71fcd5dc208157904f9f49d317a2b7d8d3e3945",
+    "english": "🚨 War alerts\n\n🔴 The Israeli army publishes photos of its chief of staff and military leaders in the air force command room.",
+    "by": "n8n"
+  },
+  "2027-01-02-1pzm3me-12wz7ts-270": {
+    "sourceHash": "549169f07178e223b57118de050ddfa9d599373f7aa4831bd4002e848f511b11",
+    "english": "🚨 War alerts\n\n🔴 The United States shells the Jabal al-Fas area in Iran.",
+    "by": "n8n"
+  },
+  "2027-01-02-ev547u-1x77x5c-74": {
+    "sourceHash": "38cfd6cc7b84c6e8d55a26026c104903efd553c322d54bbdb43c22419a97dac7",
+    "english": "Additional missiles spotted launched from Iran toward Israel",
+    "by": "n8n"
+  },
+  "2027-01-02-1omc2br-tzjxen-53": {
+    "sourceHash": "c4cdf24860d9953968601da7f23e22b3655a1eee92ce375c6f9455e4582a1c6e",
+    "english": "Reports of a projectile launched from the Bidganeh area in Iran",
+    "by": "n8n"
+  },
+  "2027-01-01-1yagkhn-1a11zpx-47": {
+    "sourceHash": "8ac5dae58dd49c6498aac7d30574021b2f671d67f479b31bb04f4e3c53c24b03",
+    "english": "Attack occurs in Souq Al-Shuyukh district of Dhi Qar governorate in Iraq",
+    "by": "n8n"
   },
   "r1PShlJ4JEE": {
     "sourceHash": "b7fc1b3f774af5d4aa70650a93dbd10cce4abd3ac6021443c59c04bc2c3ef4b3",
