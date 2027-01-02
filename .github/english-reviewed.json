@@ -1,47 +1,117 @@
 {
-  "18100": {
-    "sourceHash": "9ce5041043d90579e0c67e67d8619cb59a7688ac6062a58dcfeb10b40676f5ea",
-    "english": "Iranian Foreign Minister Araghchi tells CNN: The Strait of Hormuz is currently closed and there are new arrangements for ship passage in light of the war",
+  "17914": {
+    "sourceHash": "5530f59d3535b1058b9a6f9728785e5e501063a8c2ca594c847f40b6c212a510",
+    "english": "Air raid sirens: missile launch\n\nSharon, Tel Aviv area, north of the West Bank, the Jordan Valley, Lachish, the coast, Yarkon, Ghorbet Shan",
     "by": "n8n"
   },
-  "18101": {
-    "sourceHash": "69eebd3b4324fabe3d9747c33bc9968f3c59ce3fdc8efd0247d070b13f2d7f89",
-    "english": "US Ambassador to Israel: US President Trump's strikes against Iran are necessary",
+  "17921": {
+    "sourceHash": "de3ce529d8f601ccf9d86a0587e8b00ee24011445d33d96e2324439e8536dd03",
+    "english": "Attack targets Bahrain",
     "by": "n8n"
   },
-  "18114": {
-    "sourceHash": "bc80ec7a311e44f66b400eb37173271da47186f7cdf8c162b5d1f47c64d80366",
-    "english": "Satellite data related to heat and fire on the ground recorded a spot at a Patriot defense site in eastern Saudi Arabia after the Iranian Revolutionary Guard attacks on this area",
+  "17924": {
+    "sourceHash": "125f6455396866c40815a0bfbcc7dac878239ceef9fb5b2553c8fb99359b162a",
+    "english": "Footage from the incident",
     "by": "n8n"
   },
-  "18117": {
-    "sourceHash": "da5f99c52b19d3d7d5df3b5815fa4462450d4841d6908ec6a82b073a3fe7b5ff",
-    "english": "Tel Aviv direct impacts",
+  "17926": {
+    "sourceHash": "8f1c159be6ba6d31632d1b8abbc93fd159872fdbbe0f82632ca659ed0a567a65",
+    "english": "Explosions reported again in Israel",
     "by": "n8n"
   },
-  "18243": {
-    "sourceHash": "999b33ee12cbc8505f5c96efbf3a121022b4492caf548f903464cf109bd8387d",
-    "english": "Map of current alerts in Israel",
+  "17949": {
+    "sourceHash": "528d2e3d24b5970b0fd38607366495462a01f81c70e5455a0a556393ed845e5f",
+    "english": "US-Israeli strikes target the Iranian side of the Shalamcheh border crossing with Iraq",
     "by": "n8n"
   },
-  "18244": {
-    "sourceHash": "9a60471c6cbce28a7290da544c8fb443819282dfc52dfb65424c78561fe99ec2",
-    "english": "Early warning: rockets detected, sirens expected within minutes in northern West Bank, Sharon",
+  "17951": {
+    "sourceHash": "e15c11fcf47b78ee98878bb974b1a1b8aa85963cfc06a74a2bedc93d8183ef5e",
+    "english": "British Prime Minister: Britain did not participate in the strikes against Iran and does not support them",
     "by": "n8n"
   },
-  "18245": {
-    "sourceHash": "140057515c0b0ce0417bee00ace3402dce5d1c97437f3f620249623d4cd47bf5",
-    "english": "Early warning: rockets detected, sirens expected within minutes in northern West Bank, Sharon, Tel Aviv area, Yarkon, the coast",
+  "17962": {
+    "sourceHash": "430a76c6288f9639a8649eed4333603b995f9b04a4afb5878d050e9326edd46c",
+    "english": "Missile launch from Iran",
     "by": "n8n"
   },
-  "18253": {
-    "sourceHash": "cf57059e93e748a4cda75a5cd42fddb975c2455a1f1b6f88f34b81b56bb272fd",
-    "english": "US President Trump says the latest strikes on Iran are far larger than the February 2026 attacks",
+  "17967": {
+    "sourceHash": "444420c47a6785f54ff9f9082138fa6cf6f532c0ae9057e9a545e8fee27d4ab9",
+    "english": "Head of the Israeli government Eisenkot: We seek to translate military achievements against Iran into long-term strategic achievements",
     "by": "n8n"
   },
-  "18255": {
-    "sourceHash": "4dbb7c2d217f15bc9e4fa156946c9679658fc6585b6aa1e6ed83e607d06661e6",
-    "english": "US President Trump says Democrats are doing a great service to Iran by demanding a halt to military operations",
+  "18122": {
+    "sourceHash": "e446b4492cd563c73bb7cabb07511a3745250b0e265556965286d128c9459470",
+    "english": "Footage shows the moment projectile shrapnel fell near citizens on Palestine Street in Baghdad",
+    "by": "n8n"
+  },
+  "18125": {
+    "sourceHash": "cb372f2de981da9ea38706039047a648472d2b611167a777118fae16d75e1bfe",
+    "english": "Live footage shows the moment interceptor missiles are launched",
+    "by": "n8n"
+  },
+  "18127": {
+    "sourceHash": "0de040ab4c684249d168cda42ffe2e63c0665e491fccf96c731fed0441932d76",
+    "english": "Suicide drones continue to be launched toward hostile targets",
+    "by": "n8n"
+  },
+  "18138": {
+    "sourceHash": "162e6482ea7452a73af32d7519f645d0fa22686604b69d5940c6921f79e20f6d",
+    "english": "Protests take place in Basra against the recent attack on Iraq and Iran",
+    "by": "n8n"
+  },
+  "18176": {
+    "sourceHash": "a8ae1c0964aff5b87d16da90235d405e45ae19efb6d6127a958c17ba29f0bc92",
+    "english": "US President Trump: The Iranian regime has supported terrorism for 47 years",
+    "by": "n8n"
+  },
+  "18181": {
+    "sourceHash": "9b1f65f26d9fca514f7d2b5b0ee80a077277a11abf614312115c5385c78698b8",
+    "english": "US President Trump: I ordered broad and devastating strikes on Iran to dismantle the threat of its radical terrorist regime",
+    "by": "n8n"
+  },
+  "18183": {
+    "sourceHash": "8ee3001712f7f570adb90103c315ac0b06baf26f7adcfef6c14ed7ec4bb49206",
+    "english": "US President Trump: We carried out an attack on Iran to win and achieved great success",
+    "by": "n8n"
+  },
+  "18191": {
+    "sourceHash": "63de8a1e3ed1484ff198c7c9af07fc95facbb6e6ebcdf31841666144f0c30e55",
+    "english": "Iranian Foreign Minister: \"The strait is closed now\"",
+    "by": "n8n"
+  },
+  "18193": {
+    "sourceHash": "96fcce529d82626b1c3ad412df0c66b22e56407f8c7bc0f2dd5fddf12ec4531a",
+    "english": "US President Trump: Iran is globally classified as the top state sponsor of terrorism, a description I did not make up",
+    "by": "n8n"
+  },
+  "18279": {
+    "sourceHash": "297e1668cd410911b9d4105975333a8309db2eda67dc5099945cef835c49a8d8",
+    "english": "US President Trump: the war will end within a week if we agree with the Democrats' stance.\nUS President Donald Trump claims the war with Iran will end in less than a week if Democrats rally behind him.\nUS President Donald Trump claims the war with Iran will end in less than a week if Democrats rally behind him.",
+    "by": "n8n"
+  },
+  "18446": {
+    "sourceHash": "5d17c1492d30f1d8dcaa67f96a8a67b9bce965f7465d7e3af85c3c364363dc1c",
+    "english": "US President Donald Trump announces release of classified documents revealing Iranian plans to target US officials",
+    "by": "n8n"
+  },
+  "18449": {
+    "sourceHash": "6ce5160d221fd350baa91470e7633f24a048e9b4371c3cf01a47ed0e0379f2db",
+    "english": "Suicide drones over Baghdad",
+    "by": "n8n"
+  },
+  "18514": {
+    "sourceHash": "50234fc628b23a8112d2709e24069cd8480412a34cd218ea02e433fd0e8881d8",
+    "english": "British Prime Minister: We are deeply frustrated by Iran's non-engagement in meaningful negotiations but renewed conflict is not a solution",
+    "by": "n8n"
+  },
+  "18532": {
+    "sourceHash": "9cb9cc13770df97a535bb463bf96f634336bb3eada1103a1d8155e1023e425cc",
+    "english": "US Secretary of Defense Hegseth: We will put an end to the Iranian threat on our terms",
+    "by": "n8n"
+  },
+  "18535": {
+    "sourceHash": "90a5dfdebb391ab1a31d1c52e3a6e3f17738bc3c8c0294b0455d4d89329e7f47",
+    "english": "Launch of another missile from Iran toward Israel is under examination and verification",
     "by": "n8n"
   },
   "zFE5HR_W2-E": {
@@ -344,39 +414,84 @@
     "sourceHash": "d19052cf77bce9f2ba6172005168a8e3ea7df634a7119aa7b9d351cdacc62047",
     "english": "Mustafa Shouman on “Akher Kalam” with Osama Gaweesh, Mekameleen TV"
   },
-  "2027-01-02-o9ynsd-1eyzpwn-146": {
-    "sourceHash": "66c8550aa2df5646965f7d9c9ed663574c8d604469788df9c066e50a9c920da3",
-    "english": "US President Donald Trump announces wide military strikes against Iran",
+  "2027-01-02-opu2uk-1cu2yv4-103": {
+    "sourceHash": "f59e5138abdf5f6e9f0df7221d7ff3b262b6e3513d3035a63879a026cba4efdc",
+    "english": "Explosion occurs in the city of Bushehr in Iran's Bushehr Province\n\nReports stated that an explosion occurred in the Iranian city of Bushehr at 18:07 local time.",
     "by": "n8n"
   },
-  "2027-01-02-1nm4ivo-1ffjcku-145": {
-    "sourceHash": "76e75e27e6f25a265f271f1ecbb67460152f54f95097a531bc3b9b3751b4acfd",
-    "english": "US President Donald Trump accuses Iran of stockpiling drones, ballistic missiles and seeking nuclear weapons",
+  "2027-01-02-13wipzb-11wywmr-20": {
+    "sourceHash": "f9d67a004b823f88dc09ee42e2d6d409918150cd2a099acd147326e5fee5f8fc",
+    "english": "Sounds of explosions heard in the city of Dubai in the UAE",
     "by": "n8n"
   },
-  "2027-01-02-vgn25m-h3gx0a-143": {
-    "sourceHash": "4e9e838d3611173fbc523785d373bcc88bae310d9feff2ef7df9e37c1c267f58",
-    "english": "US President Donald Trump accuses Iran of lying about its commitment not to pursue nuclear weapons",
+  "2027-01-02-w65obh-5nvgcr-80": {
+    "sourceHash": "d191fb64a05516bc96cc0de2f7fec2916f7745e60d228e86b282f162ddc73439",
+    "english": "Iranian health sector official announces 161 people martyred as a result of US and Israeli bombardment\n\nAl-Quds Al-Arabi newspaper reported that an Iranian health sector official stated that the martyr toll as a result of strikes carried out by US forces and Israeli forces reached 161 martyrs.",
     "by": "n8n"
   },
-  "2027-01-02-1v296j6-1ozrbq8-48": {
-    "sourceHash": "f63dc140a3a39655699774b7ea3635a1dee44e5958c004629a73771f9626b632",
-    "english": "Missiles launched from several Iranian cities toward hostile targets",
+  "2027-01-02-16zasr7-115k2d-115": {
+    "sourceHash": "68acd850644e99a708d2e9830436ce503787618b6b5da55715f8a95ccf98753c",
+    "english": "Air defenses activated in Iran's Khuzestan province",
     "by": "n8n"
   },
-  "2027-01-02-104jr1b-1e0srjl-153": {
-    "sourceHash": "4cf4e191694c17295a4ccdf93b113af50f6665ffa223837f8d357448909defbd",
-    "english": "Satellite data detected indicating thermal activity at a Patriot system site in eastern Saudi Arabia",
+  "2027-01-02-1bg3blm-1jareac-112": {
+    "sourceHash": "1c21ed698c91a3b1fc65dff1e2321f37a50b680347d496948f3a3a2b986cfc30",
+    "english": "Air defense activity detected in Dezful, Khuzestan province, Iran",
     "by": "n8n"
   },
-  "2027-01-02-332nce-937hnm-103": {
-    "sourceHash": "5d778bfec68412abe4afda154c7b032de12bcc562572d8f6671572a6dddc606f",
-    "english": "Iraqi News Agency: Foreign Minister orders submitting a memorandum to the Security Council regarding the attacks against Iraq",
+  "2027-01-02-rzi3zg-ovffta-1124": {
+    "sourceHash": "036747ef6b0258b9f00d5deff9bb0acc08ea09759c4e37981cb927769c85ef41",
+    "english": "Near-total internet outage in Iran and suspension of flights at Imam Khomeini Airport",
     "by": "n8n"
   },
-  "2027-01-02-1u36q3g-1glqsmw-97": {
-    "sourceHash": "3c5700120778555933fa4a25587c7e1c9c2d639582dabc73b1ce71e5d998b731",
-    "english": "Iranian Foreign Minister Araghchi tells CNN: Assassination of Iranian National Security Council member Saeed Jalili and Deputy Secretary of the Iranian Supreme National Security Council Ali Bagheri Kani deputy secretary of the council",
+  "2027-01-02-bgga6a-prg9o2-172": {
+    "sourceHash": "ad0a769d2907ad1439b1628a8330b497baa7cea3af63f241e760048586aeb27a",
+    "english": "France and Italy will send warships to waters off Cyprus after the area was hit by a missile strike",
+    "by": "n8n"
+  },
+  "2027-01-02-umw4v4-azz5iy-2303": {
+    "sourceHash": "aff53f235add6b2cf7221d00a57e673c360e0be75907f464389b3c53e882f661",
+    "english": "Houthi group limits itself to political solidarity with Iran without announcing military involvement in the confrontation",
+    "by": "n8n"
+  },
+  "https://t.me/alibk3/45337": {
+    "sourceHash": "7cb102b8d8f84ed82901f07877bd3d9d0ccec06e896830682bf19b3248aa384e",
+    "english": "Missiles launched from Iran\n\nSources reported the detection of missile launches originating from Iranian territory toward targets unspecified in the post.",
+    "by": "n8n"
+  },
+  "2027-01-02-edidrz-16czjt3-32": {
+    "sourceHash": "7c2d8d43b23d17ffa4fc499bb71fd758304156512a021236e58863e39cde6a79",
+    "english": "Iranian missiles detected crossing Iraqi airspace",
+    "by": "n8n"
+  },
+  "2027-01-02-1pis95-rl9rvt-534": {
+    "sourceHash": "f0b32c1f2c2e269493bd945223fc247e080a11800e2ded235570bdc7b322f824",
+    "english": "US Embassy in Israel issues emergency instructions to its staff and closes its consular sections",
+    "by": "n8n"
+  },
+  "2027-01-02-chnv0s-9twwk8-51": {
+    "sourceHash": "df671383e8090be6bbd5c0eee48fd76d87d94111dda0ba5a505b22d69488d897",
+    "english": "Plumes of smoke rise from US forces headquarters in Erbil, Iraq",
+    "by": "n8n"
+  },
+  "2027-01-02-lp0gle-yv99zg-137": {
+    "sourceHash": "e43cb54047fe9edb7e854ffaa430c8186b33467b6a555c4fb282223d908a477f",
+    "english": "US Embassy in the UAE instructs all its staff to stay home until further notice amid escalating tensions and hostilities in the region\n\nUS mission in the UAE orders its staff to shelter in place and postpones routine consular services.",
+    "by": "n8n"
+  },
+  "2027-01-02-1bwbagq-f5dm5k-147": {
+    "sourceHash": "6f3f5c087f9ad18be4267aa60e113c2c479e3d69369cda2754833c9b34c26d91",
+    "english": "Iraqi security source denies success of assassination operations targeting government figures in Iraq",
+    "by": "n8n"
+  },
+  "2027-01-02-1l7jvbe-1iyhyba-182": {
+    "sourceHash": "aedf454e2b28619319884e4056e3833803614e08cc71b3e7f339ffe90fab43a7",
+    "english": "Houthi-affiliated Al-Masirah channel claims Iranian forces targeted oil facilities in Saudi Arabia and the UAE",
+    "by": "n8n"
+  },
+  "2027-01-02-of43s4-1yzkmem-199": {
+    "sourceHash": "3d3a5ee7aaf2b67635ee961c0c397af91a1f717f82a49484ff1097bcb9ac13cb",
+    "english": "US State Department urges Americans in the Middle East to exercise caution",
     "by": "n8n"
   },
   "r1PShlJ4JEE": {
